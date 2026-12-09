@@ -1,0 +1,23 @@
+{
+  "status": "V13_HOLDING_SHIELD_BEFORE_RESULTS",
+  "utc": "2026-11-10T15:47:49.167746+00:00",
+  "motivation": "All four two-move policies caused actual trajectory harm despite feasible nominal plans; test a held-current-action shield without a hypothetical later correction",
+  "first_action": "Same original bounded-load-lead action as feasible anchor",
+  "future_common_increment_fixed_zero": true,
+  "nominal_speed_guard_deg_s": 0.005,
+  "position_guard_deg": 0.001,
+  "share_growths": [
+    0.02,
+    0.05
+  ],
+  "action_blends": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "blend": "Convex interpolation from feasible original action to QPtarget; all nominal convex constraints and executed-resource constraints retained",
+  "maximum_changed_pilot": 36,
+  "maximum_observed_extension": 576,
+  "original_all_actual_metrics_and_thresholds_unchanged": true,
+  "new_independent_control_seeds_locked": true
+}

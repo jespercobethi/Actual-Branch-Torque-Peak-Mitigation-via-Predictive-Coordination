@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-10T16:34:55.495189+00:00",
+  "before_analytic_outcomes": true,
+  "spectral_even_modes_per_axis": [
+    20,
+    40,
+    80
+  ],
+  "PDE": "-k*laplacian(theta)=q20*(1+alpha*(20+theta)); k*normal_derivative(theta)+h_contact*(theta-theta_stator)=0",
+  "eigenvalues": "mu*tan(mu*a)=h_contact/k; every even Robin branch separately bracketed",
+  "mean_modal_weight": "(integralcos)^2/(domainlength*integralcosSquared)",
+  "coupling": "Sum integrated active/end copper heat into external3node network, including local copper resistance feedback; solve external3x3system",
+  "output_comparison": "FVM and analytic mean winding rise and center hotspot rise, on all9uncertainty cases; no fit toFVMtemperatures",
+  "rise_relative_limit": 0.1,
+  "mode_refinement_C_limit": 1.0,
+  "original4node_comparison_failure_retained": true,
+  "original_FVM_report_sha256": "6556abdc9712c3c5632d890bf4cde3f582013be640d2f328a79d92286562b8ab"
+}

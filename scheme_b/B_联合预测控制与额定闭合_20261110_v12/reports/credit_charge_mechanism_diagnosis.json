@@ -1,0 +1,59 @@
+{
+  "utc": "2026-11-11T12:28:21.913614+00:00",
+  "observed_development_only": true,
+  "rows": [
+    {
+      "case": "S003",
+      "variant": "credit_d15_r1",
+      "charge_before_step_Nms": 20.862288549723207,
+      "credit_before_step_Nms": 20.862288549723203,
+      "floor_before_step_Nms": 431.44539109299825,
+      "minimum_frozen_current_ceiling_A": 42.66503289174137,
+      "charge_active_updates": 66,
+      "reverse_min_time_s": 3.2,
+      "reverse_min_deg_s": -3.077261628102088,
+      "raw_ref_speed_at2p15": 0.0,
+      "beta_error_before_step_deg": 0.018883768187861312
+    },
+    {
+      "case": "S003",
+      "variant": "credit_d20_r1",
+      "charge_before_step_Nms": 20.862288549723207,
+      "credit_before_step_Nms": 20.862288549723203,
+      "floor_before_step_Nms": 575.260521457331,
+      "minimum_frozen_current_ceiling_A": 42.66503289174137,
+      "charge_active_updates": 66,
+      "reverse_min_time_s": 3.2,
+      "reverse_min_deg_s": -3.0700098693768987,
+      "raw_ref_speed_at2p15": 0.0,
+      "beta_error_before_step_deg": 0.018883768187861312
+    },
+    {
+      "case": "S011",
+      "variant": "credit_d15_r1",
+      "charge_before_step_Nms": 55.91049005647429,
+      "credit_before_step_Nms": 431.44539109299825,
+      "floor_before_step_Nms": 431.44539109299825,
+      "minimum_frozen_current_ceiling_A": 43.47891409254221,
+      "charge_active_updates": 113,
+      "reverse_min_time_s": 3.2,
+      "reverse_min_deg_s": -4.577631954632085,
+      "raw_ref_speed_at2p15": 0.0,
+      "beta_error_before_step_deg": 0.017783400310919975
+    },
+    {
+      "case": "S011",
+      "variant": "credit_d20_r1",
+      "charge_before_step_Nms": 55.91049005647429,
+      "credit_before_step_Nms": 501.17734558387673,
+      "floor_before_step_Nms": 575.260521457331,
+      "minimum_frozen_current_ceiling_A": 43.47891409254221,
+      "charge_active_updates": 113,
+      "reverse_min_time_s": 3.2,
+      "reverse_min_deg_s": -4.5419572395346135,
+      "raw_ref_speed_at2p15": 0.0,
+      "beta_error_before_step_deg": 0.017052908207984337
+    }
+  ],
+  "limitation": "Fixedreservecouldexceedactuallyearnedprecharge; rawreference_derivativezeroafter2.15doesnotmeantrackingtaskcomplete"
+}

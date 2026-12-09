@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-13T09:47:02.424469+00:00",
+  "status": "PRODUCTION_V37_SCHEMA_CORRECTED_BEFORE_FIRST_FULL_TRAJECTORY",
+  "production_header": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\handoff_layout.h",
+  "production_header_sha256": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72",
+  "production_PG_COUNT": 81,
+  "generic_ROOT_header_PG_COUNT": 82,
+  "generic_ROOT_header_used_by_production": false,
+  "source": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\K001.bin",
+  "source_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+  "binary_header": [
+    60001,
+    6000,
+    1,
+    81,
+    450,
+    40
+  ],
+  "nominal_model_offset_bytes": 936,
+  "previous_audit_correction": "v1 production source audit said 82 nominal doubles by referencing generic ROOT header; production v37 and actual B4 input use 81",
+  "failed_run_process_receipt": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g34_repair_20261113_v1\\g4_port_regression_v1_20261113a_process.json",
+  "prior_failed_sources_preserved": true,
+  "files": [
+    {
+      "original": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input.py",
+      "original_sha256": "51d9842aa5a46f50767736e8049cb6337e72b1856d1aab69a8a954a5db3e9891",
+      "new": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input_v2.py",
+      "new_sha256": "c07e597244eadf79cebc87791013626c6e2f770664d7ac748bae63d71a62bd9f",
+      "replacements": [
+        [
+          "pg!=82",
+          "pg!=81"
+        ]
+      ]
+    },
+    {
+      "original": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port.py",
+      "original_sha256": "418fcf94d5858d69bf6e5200ab2a5416849201755285a8c6512bb611fbd5e9a5",
+      "new": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port_v2.py",
+      "new_sha256": "3d196dac8353c6d51b31d45f6b16a9e0bceaa526836e2113ba45eae104329c46",
+      "replacements": [
+        [
+          "p=array(template,(82,))",
+          "p=array(template,(81,))"
+        ]
+      ]
+    },
+    {
+      "original": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v1.py",
+      "original_sha256": "52a4218829e63d4af2825010366ddcb2a00f8cac6e8a3107da99f7334cf42454",
+      "new": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v2.py",
+      "new_sha256": "36bea463bf15d978458fd0bb2b73a887050249dac078dd7c40dd31e71d3ba674",
+      "replacements": [
+        [
+          "from g4_b4_input import *",
+          "from g4_b4_input_v2 import *"
+        ],
+        [
+          "from g4_actor_port import *",
+          "from g4_actor_port_v2 import *"
+        ]
+      ]
+    }
+  ],
+  "formal_G4_tasks": 0,
+  "G4_pass": false
+}

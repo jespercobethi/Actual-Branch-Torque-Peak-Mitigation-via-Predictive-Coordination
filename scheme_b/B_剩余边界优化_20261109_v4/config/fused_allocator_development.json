@@ -1,0 +1,30 @@
+{
+  "status": "DECLARED_BEFORE_FUSED_ALLOCATOR_DEVELOPMENT",
+  "utc": "2026-11-09T09:04:05.007141+00:00",
+  "weights": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "pilot_cases": [
+    "S001",
+    "S005",
+    "S009",
+    "S013",
+    "V039",
+    "V067"
+  ],
+  "additional_development_trajectories": 18,
+  "structural_change": "Complementary high-frequency elastic correction only in fixed-window allocation initial state; original total command, load observer, governor, activation and resource constraints unchanged",
+  "original_actor_source_sha256": "0025766b77d2a4e69f9c5d303f2b87cb018a864197bc0b89ff01535d5d83b658",
+  "lambda_zero_must_reproduce_old_physical_arrays": true,
+  "old_V80_S16_now_observed": true,
+  "no_new_independent_control_claim_from_pilot": true,
+  "resource_changes": false,
+  "reference_changes": false,
+  "true_online_parameters_or_torque": false,
+  "screening": "Original same-resource raw tracking and all non-inferiority gates. Full development must precede any new source/gain freeze and new paired validation. No further lambda tuning after pilot.",
+  "original_twelve_rejected_candidates_preserved": true,
+  "new_total_development_with_zero_equivalence": 91,
+  "root_cap": 128
+}

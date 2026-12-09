@@ -1,0 +1,2307 @@
+{
+  "status": "EXECUTION_PROVENANCE_VERIFIED",
+  "trajectory_tasks": 176,
+  "production_worker_invocations": 176,
+  "max_actual_tasks": 1,
+  "workers_concurrent": 1,
+  "all_current_exit_zero": true,
+  "authorized_resume_reviews": [
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\resume_provenance_20261107\\resumed\\evidence\\resume_review_fixture.json"
+  ],
+  "task_kinds": {
+    "new_integration": 152,
+    "verified_prior_commit": 23,
+    "recovered_complete_MAT": 1
+  },
+  "details": [
+    {
+      "phase": "observed_baselines1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "observed_baselines_fixture_001",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "observed_baselines_fixture_002",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "observed_baselines_fixture_003",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "observed_baselines_fixture_004",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "observed_baselines_fixture_005",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "observed_baselines_fixture_006",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "observed_baselines_fixture_007",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "observed_baselines8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "observed_baselines_fixture_008",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "ablations_fixture_001",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "ablations_fixture_002",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "ablations_fixture_003",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "ablations_fixture_004",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "ablations_fixture_005",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "ablations_fixture_006",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "ablations_fixture_007",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "ablations_fixture_008",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations9",
+      "worker": 9,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 9,
+          "label": "ablations_fixture_009",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations10",
+      "worker": 10,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 10,
+          "label": "ablations_fixture_010",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations11",
+      "worker": 11,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 11,
+          "label": "ablations_fixture_011",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations12",
+      "worker": 12,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 12,
+          "label": "ablations_fixture_012",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations13",
+      "worker": 13,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 13,
+          "label": "ablations_fixture_013",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations14",
+      "worker": 14,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 14,
+          "label": "ablations_fixture_014",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations15",
+      "worker": 15,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 15,
+          "label": "ablations_fixture_015",
+          "provenance": "verified_prior_commit"
+        }
+      ]
+    },
+    {
+      "phase": "ablations16",
+      "worker": 16,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 16,
+          "label": "ablations_fixture_016",
+          "provenance": "recovered_complete_MAT"
+        }
+      ]
+    },
+    {
+      "phase": "development1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "development_fixture_001",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "development_fixture_002",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "development_fixture_003",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "development_fixture_004",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "development_fixture_005",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "development_fixture_006",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "development_fixture_007",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "development_fixture_008",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development9",
+      "worker": 9,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 9,
+          "label": "development_fixture_009",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development10",
+      "worker": 10,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 10,
+          "label": "development_fixture_010",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development11",
+      "worker": 11,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 11,
+          "label": "development_fixture_011",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development12",
+      "worker": 12,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 12,
+          "label": "development_fixture_012",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development13",
+      "worker": 13,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 13,
+          "label": "development_fixture_013",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development14",
+      "worker": 14,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 14,
+          "label": "development_fixture_014",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development15",
+      "worker": 15,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 15,
+          "label": "development_fixture_015",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development16",
+      "worker": 16,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 16,
+          "label": "development_fixture_016",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development17",
+      "worker": 17,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 17,
+          "label": "development_fixture_017",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development18",
+      "worker": 18,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 18,
+          "label": "development_fixture_018",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development19",
+      "worker": 19,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 19,
+          "label": "development_fixture_019",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development20",
+      "worker": 20,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 20,
+          "label": "development_fixture_020",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development21",
+      "worker": 21,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 21,
+          "label": "development_fixture_021",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development22",
+      "worker": 22,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 22,
+          "label": "development_fixture_022",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development23",
+      "worker": 23,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 23,
+          "label": "development_fixture_023",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "development24",
+      "worker": 24,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 24,
+          "label": "development_fixture_024",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "calibration_fixture_001",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "calibration_fixture_002",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "calibration_fixture_003",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "calibration_fixture_004",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "calibration_fixture_005",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "calibration_fixture_006",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "calibration_fixture_007",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "calibration8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "calibration_fixture_008",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "context_development_fixture_001",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "context_development_fixture_002",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "context_development_fixture_003",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "context_development_fixture_004",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "context_development_fixture_005",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "context_development_fixture_006",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "context_development_fixture_007",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "context_development_fixture_008",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development9",
+      "worker": 9,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 9,
+          "label": "context_development_fixture_009",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development10",
+      "worker": 10,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 10,
+          "label": "context_development_fixture_010",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development11",
+      "worker": 11,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 11,
+          "label": "context_development_fixture_011",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development12",
+      "worker": 12,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 12,
+          "label": "context_development_fixture_012",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development13",
+      "worker": 13,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 13,
+          "label": "context_development_fixture_013",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development14",
+      "worker": 14,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 14,
+          "label": "context_development_fixture_014",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development15",
+      "worker": 15,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 15,
+          "label": "context_development_fixture_015",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development16",
+      "worker": 16,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 16,
+          "label": "context_development_fixture_016",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development17",
+      "worker": 17,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 17,
+          "label": "context_development_fixture_017",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development18",
+      "worker": 18,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 18,
+          "label": "context_development_fixture_018",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development19",
+      "worker": 19,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 19,
+          "label": "context_development_fixture_019",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development20",
+      "worker": 20,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 20,
+          "label": "context_development_fixture_020",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development21",
+      "worker": 21,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 21,
+          "label": "context_development_fixture_021",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development22",
+      "worker": 22,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 22,
+          "label": "context_development_fixture_022",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development23",
+      "worker": 23,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 23,
+          "label": "context_development_fixture_023",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "context_development24",
+      "worker": 24,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 24,
+          "label": "context_development_fixture_024",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation1",
+      "worker": 1,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 1,
+          "label": "validation_fixture_001",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation2",
+      "worker": 2,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 2,
+          "label": "validation_fixture_002",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation3",
+      "worker": 3,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 3,
+          "label": "validation_fixture_003",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation4",
+      "worker": 4,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 4,
+          "label": "validation_fixture_004",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation5",
+      "worker": 5,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 5,
+          "label": "validation_fixture_005",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation6",
+      "worker": 6,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 6,
+          "label": "validation_fixture_006",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation7",
+      "worker": 7,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 7,
+          "label": "validation_fixture_007",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation8",
+      "worker": 8,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 8,
+          "label": "validation_fixture_008",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation9",
+      "worker": 9,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 9,
+          "label": "validation_fixture_009",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation10",
+      "worker": 10,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 10,
+          "label": "validation_fixture_010",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation11",
+      "worker": 11,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 11,
+          "label": "validation_fixture_011",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation12",
+      "worker": 12,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 12,
+          "label": "validation_fixture_012",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation13",
+      "worker": 13,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 13,
+          "label": "validation_fixture_013",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation14",
+      "worker": 14,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 14,
+          "label": "validation_fixture_014",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation15",
+      "worker": 15,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 15,
+          "label": "validation_fixture_015",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation16",
+      "worker": 16,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 16,
+          "label": "validation_fixture_016",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation17",
+      "worker": 17,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 17,
+          "label": "validation_fixture_017",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation18",
+      "worker": 18,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 18,
+          "label": "validation_fixture_018",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation19",
+      "worker": 19,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 19,
+          "label": "validation_fixture_019",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation20",
+      "worker": 20,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 20,
+          "label": "validation_fixture_020",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation21",
+      "worker": 21,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 21,
+          "label": "validation_fixture_021",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation22",
+      "worker": 22,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 22,
+          "label": "validation_fixture_022",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation23",
+      "worker": 23,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 23,
+          "label": "validation_fixture_023",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation24",
+      "worker": 24,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 24,
+          "label": "validation_fixture_024",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation25",
+      "worker": 25,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 25,
+          "label": "validation_fixture_025",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation26",
+      "worker": 26,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 26,
+          "label": "validation_fixture_026",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation27",
+      "worker": 27,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 27,
+          "label": "validation_fixture_027",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation28",
+      "worker": 28,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 28,
+          "label": "validation_fixture_028",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation29",
+      "worker": 29,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 29,
+          "label": "validation_fixture_029",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation30",
+      "worker": 30,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 30,
+          "label": "validation_fixture_030",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation31",
+      "worker": 31,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 31,
+          "label": "validation_fixture_031",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation32",
+      "worker": 32,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 32,
+          "label": "validation_fixture_032",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation33",
+      "worker": 33,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 33,
+          "label": "validation_fixture_033",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation34",
+      "worker": 34,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 34,
+          "label": "validation_fixture_034",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation35",
+      "worker": 35,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 35,
+          "label": "validation_fixture_035",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation36",
+      "worker": 36,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 36,
+          "label": "validation_fixture_036",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation37",
+      "worker": 37,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 37,
+          "label": "validation_fixture_037",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation38",
+      "worker": 38,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 38,
+          "label": "validation_fixture_038",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation39",
+      "worker": 39,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 39,
+          "label": "validation_fixture_039",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation40",
+      "worker": 40,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 40,
+          "label": "validation_fixture_040",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation41",
+      "worker": 41,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 41,
+          "label": "validation_fixture_041",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation42",
+      "worker": 42,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 42,
+          "label": "validation_fixture_042",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation43",
+      "worker": 43,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 43,
+          "label": "validation_fixture_043",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation44",
+      "worker": 44,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 44,
+          "label": "validation_fixture_044",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation45",
+      "worker": 45,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 45,
+          "label": "validation_fixture_045",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation46",
+      "worker": 46,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 46,
+          "label": "validation_fixture_046",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation47",
+      "worker": 47,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 47,
+          "label": "validation_fixture_047",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation48",
+      "worker": 48,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 48,
+          "label": "validation_fixture_048",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation49",
+      "worker": 49,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 49,
+          "label": "validation_fixture_049",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation50",
+      "worker": 50,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 50,
+          "label": "validation_fixture_050",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation51",
+      "worker": 51,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 51,
+          "label": "validation_fixture_051",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation52",
+      "worker": 52,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 52,
+          "label": "validation_fixture_052",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation53",
+      "worker": 53,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 53,
+          "label": "validation_fixture_053",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation54",
+      "worker": 54,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 54,
+          "label": "validation_fixture_054",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation55",
+      "worker": 55,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 55,
+          "label": "validation_fixture_055",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation56",
+      "worker": 56,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 56,
+          "label": "validation_fixture_056",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation57",
+      "worker": 57,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 57,
+          "label": "validation_fixture_057",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation58",
+      "worker": 58,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 58,
+          "label": "validation_fixture_058",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation59",
+      "worker": 59,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 59,
+          "label": "validation_fixture_059",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation60",
+      "worker": 60,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 60,
+          "label": "validation_fixture_060",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation61",
+      "worker": 61,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 61,
+          "label": "validation_fixture_061",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation62",
+      "worker": 62,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 62,
+          "label": "validation_fixture_062",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation63",
+      "worker": 63,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 63,
+          "label": "validation_fixture_063",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation64",
+      "worker": 64,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 64,
+          "label": "validation_fixture_064",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation65",
+      "worker": 65,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 65,
+          "label": "validation_fixture_065",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation66",
+      "worker": 66,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 66,
+          "label": "validation_fixture_066",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation67",
+      "worker": 67,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 67,
+          "label": "validation_fixture_067",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation68",
+      "worker": 68,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 68,
+          "label": "validation_fixture_068",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation69",
+      "worker": 69,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 69,
+          "label": "validation_fixture_069",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation70",
+      "worker": 70,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 70,
+          "label": "validation_fixture_070",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation71",
+      "worker": 71,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 71,
+          "label": "validation_fixture_071",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation72",
+      "worker": 72,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 72,
+          "label": "validation_fixture_072",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation73",
+      "worker": 73,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 73,
+          "label": "validation_fixture_073",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation74",
+      "worker": 74,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 74,
+          "label": "validation_fixture_074",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation75",
+      "worker": 75,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 75,
+          "label": "validation_fixture_075",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation76",
+      "worker": 76,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 76,
+          "label": "validation_fixture_076",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation77",
+      "worker": 77,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 77,
+          "label": "validation_fixture_077",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation78",
+      "worker": 78,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 78,
+          "label": "validation_fixture_078",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation79",
+      "worker": 79,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 79,
+          "label": "validation_fixture_079",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation80",
+      "worker": 80,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 80,
+          "label": "validation_fixture_080",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation81",
+      "worker": 81,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 81,
+          "label": "validation_fixture_081",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation82",
+      "worker": 82,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 82,
+          "label": "validation_fixture_082",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation83",
+      "worker": 83,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 83,
+          "label": "validation_fixture_083",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation84",
+      "worker": 84,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 84,
+          "label": "validation_fixture_084",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation85",
+      "worker": 85,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 85,
+          "label": "validation_fixture_085",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation86",
+      "worker": 86,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 86,
+          "label": "validation_fixture_086",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation87",
+      "worker": 87,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 87,
+          "label": "validation_fixture_087",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation88",
+      "worker": 88,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 88,
+          "label": "validation_fixture_088",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation89",
+      "worker": 89,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 89,
+          "label": "validation_fixture_089",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation90",
+      "worker": 90,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 90,
+          "label": "validation_fixture_090",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation91",
+      "worker": 91,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 91,
+          "label": "validation_fixture_091",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation92",
+      "worker": 92,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 92,
+          "label": "validation_fixture_092",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation93",
+      "worker": 93,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 93,
+          "label": "validation_fixture_093",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation94",
+      "worker": 94,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 94,
+          "label": "validation_fixture_094",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation95",
+      "worker": 95,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 95,
+          "label": "validation_fixture_095",
+          "provenance": "new_integration"
+        }
+      ]
+    },
+    {
+      "phase": "validation96",
+      "worker": 96,
+      "tasks": 1,
+      "exit_code": 0,
+      "task_provenance": [
+        {
+          "task_id": 96,
+          "label": "validation_fixture_096",
+          "provenance": "new_integration"
+        }
+      ]
+    }
+  ],
+  "numerical_acceptance_gate_unchanged": true
+}

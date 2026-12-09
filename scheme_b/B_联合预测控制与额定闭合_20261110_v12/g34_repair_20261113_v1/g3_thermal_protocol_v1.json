@@ -1,0 +1,90 @@
+{
+  "utc": "2026-11-13T02:44:37.108582+00:00",
+  "before_outcomes": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "phase_peak_A": 80.0,
+  "rpm": 200.0,
+  "bus_V": 200.0,
+  "ambient_C": 40.0,
+  "conditional_design_temperature_limit_C": 120.0,
+  "temperature_limit_is_assumed_not_real_insulation_rating": true,
+  "k_composite_W_mK": 0.4,
+  "active_contact_W_m2K": 480.0,
+  "end_contact_W_m2K": 30.0,
+  "housing_ambient_W_K": 24.0,
+  "contact_basis": "Retained named design interfaces: active liner0.25mm/0.12WmK; end-contact30W/m2K; no measured cooling identification",
+  "external_edges_W_K": [
+    [
+      0,
+      1,
+      4.0
+    ],
+    [
+      0,
+      2,
+      35.0
+    ],
+    [
+      1,
+      2,
+      3.0
+    ]
+  ],
+  "cooling_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "noncu_multipliers": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "spacing_m": [
+    0.0006,
+    0.0003,
+    0.00015
+  ],
+  "phase_resolved": true,
+  "coil_sides_per_phase": 24,
+  "active_depth_m": 0.18,
+  "equivalent_end_depth_m": 0.175,
+  "copper_R_law": "Local cell R20*(1+alpha_R*(Tcell-20)); end turns included",
+  "thermal_capacity_assumptions": {
+    "copper_J_kgK": 385.0,
+    "resin_J_kgK": 1100.0,
+    "resin_density_kg_m3": 1200.0,
+    "steel_J_kgK": 460.0,
+    "PM_J_kgK": 460.0,
+    "housing_J_K": 12000.0
+  },
+  "loss_driver": "Linear interpolation of native20/120C iron/PM losses against common rotor/PM temperature; steel BH fixed as in G2",
+  "loss_domain": "Rotating200rpm/Id0/Iq80; ideal constant-current standstill has zero iron/PM eddy and zero mechanical loss",
+  "conservative_source": "Maximum sampled per-object loss over two rated native cycles, multiplied by1.05 named numerical padding; no interpolation outside20..120C",
+  "named_duty_cycles": [
+    {
+      "name": "rotate6_rest54",
+      "on_s": 6,
+      "off_s": 54
+    },
+    {
+      "name": "hold6_rest54",
+      "on_s": 6,
+      "off_s": 54
+    }
+  ],
+  "duty_is_a_design_assumption_not_measured_task": true,
+  "hot_start_uniform_C": 100.0,
+  "temporal_step_s": [
+    2.0,
+    1.0,
+    0.5
+  ],
+  "max_cycles": 500,
+  "periodic_tolerance_C": 0.01,
+  "mesh_or_step_change_C_max": 1.0,
+  "independent_rise_relative_max": 0.1,
+  "actual_thermal_measurements_available": false,
+  "G3_real_thermal_rating_pass": false,
+  "G4_pass": false
+}

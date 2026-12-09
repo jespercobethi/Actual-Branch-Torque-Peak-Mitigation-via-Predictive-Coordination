@@ -1,0 +1,10 @@
+{
+  "replay_root": "D:\\三电机设计与实际支路峰值约束\\week2_20261025_v1\\reproductions\\dryrun_v1",
+  "matlab": "E:\\matlab\\bin\\matlab.exe",
+  "command": "addpath('D:/三电机设计与实际支路峰值约束/week2_20261025_v1/reproductions/dryrun_v1/matlab'); week2_environment; run_unit_checks('unit_attempt01'); run_prediction_diagnostics; run_closed_loop('closed_loop_v1',40); postprocess_week2; audit_feasible_excess; run_parameter_contract_checks;",
+  "log": "D:\\三电机设计与实际支路峰值约束\\week2_20261025_v1\\reproductions\\dryrun_v1\\logs\\reproduction.log",
+  "external_inputs": "Original frozen confirmation_jobs.mat and six raw source trajectories remain required at paths in protocol.json.",
+  "maxwell_probe": "Not rerun automatically; previous interface failure remains a separate diagnostic.",
+  "timeout_minutes": 30,
+  "dry_run": true
+}

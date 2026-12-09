@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-10T17:03:44.318004+00:00",
+  "before_outcomes": true,
+  "reason": "V20fixed fullcapacity current harm; nominalzero-growth shield left observedS012reverse worsening0.07deg/s versus0.05gate. Preserve zero-growth failure.",
+  "bounded_nominal_peak_margin_fractions": [
+    0.0025,
+    0.005
+  ],
+  "margin_basis": "Onequarter or onehalf of original1percent percasepeak nondegradation allowance. Internal nominal planning budget, original actualtrajectory gate remains unchanged.",
+  "reverse_start_max_rate_fraction": 0.2,
+  "recovery_blend": 1.0,
+  "original_box_slew_ledger_share_information_task_and_thresholds_unchanged": true,
+  "old96_extension_max_candidates": 1,
+  "selection": "Smallest nominalmargin satisfying all6observedpilot and both namedfailedcounterexamples, then oneold96extension. No newholdouts observed.",
+  "new_seeds_locked": [
+    3397100,
+    3397200,
+    3397300
+  ]
+}

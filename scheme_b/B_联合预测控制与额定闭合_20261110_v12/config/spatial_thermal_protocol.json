@@ -1,0 +1,64 @@
+{
+  "utc": "2026-11-10T16:32:51.317519+00:00",
+  "status": "FROZEN_BEFORE_SPATIAL_OUTCOMES",
+  "basis": "80A phasepeak,200rpm,200VDC",
+  "ambient_C": 40,
+  "conditional_maximum_C": 120,
+  "internal_LPTN_target_C": 115,
+  "fill": 0.5,
+  "thermal_conductivity_composite_W_mK": 0.4,
+  "coil_width_m": 0.0066,
+  "coil_height_m": 0.012,
+  "active_extrusion_m": 0.18,
+  "equivalent_end_extrusion_m": 0.175,
+  "active_surface_h_W_m2K": 480,
+  "end_surface_h_W_m2K": 30,
+  "active_surface_basis": "Specified liner/interface resistance1/480m2K/W, numerically equivalent to0.25mm/0.12WmK; named design requirement, no actual material calibration",
+  "end_surface_basis": "Specified potting/end-contact conductance, not measured air convection",
+  "spatial_model": "Cell-centered2D conduction for72 identical active packs plus72 equivalent end packs, Robin contact to one stator node; stator/rotor/housing network retained",
+  "external_edges_W_K": [
+    [
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      2,
+      35
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "ambient_housing_W_K": 24,
+  "cooling_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "noncu_loss_multipliers": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "mesh_target_spacing_m": [
+    0.0006,
+    0.0003,
+    0.00015
+  ],
+  "alpha_R_per_K": 0.00393,
+  "losses": "Fine rotating native200rpm/80A source; geometry-derived copper resistance atfill0.5, nativefill0.4 copper equality retained separately",
+  "verification": {
+    "refinement_max_C": 1,
+    "independent_mean_rise_relative_max": 0.1,
+    "finite_volume_power_balance_max_W": 1e-06,
+    "comparison_temperature_C": 120,
+    "periodic_frequency_Hz": 20
+  },
+  "periodic_bound": "Freeze copper resistance at120C, solve mean+20Hz sinusoidal source in each pack; three balanced phases cancel external AC. If every spatial maximum+amplitude<120C, positive-system first-exit comparison bounds the real temperature-dependent resistive source from40C, including any on/off envelope of that sinusoid.",
+  "physics_limit": "Temperature-independent iron/PM material field, equivalent uniform coil packs and prescribed interfaces; no demagnetization-temperature validation or measured thermal acceptance",
+  "physical_cooling_and_temperature_limits_measured": false
+}

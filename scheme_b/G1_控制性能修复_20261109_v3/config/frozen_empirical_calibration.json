@@ -1,0 +1,301 @@
+{
+  "status": "CALIBRATION_ONLY_EMPIRICAL_ENVELOPES_FROZEN",
+  "tasks": 24,
+  "trajectories": 48,
+  "held_input_node_rows": 11380,
+  "feature_windows": 2276,
+  "policy_separate": true,
+  "margin_rule": "1.10 times calibration-only maximum absolute residual, by policy/context/node across all three branches; empty context falls back to that policy global node maximum",
+  "margins_Nm": {
+    "window_cost": {
+      "1": {
+        "0.001": 11092.440604232901,
+        "0.005": 10914.028853055162,
+        "0.01": 10678.355626350105,
+        "0.02": 10980.248104111011,
+        "0.03": 14749.59631188021
+      },
+      "2": {
+        "0.001": 14180.60387536683,
+        "0.005": 14286.129033534931,
+        "0.01": 14558.14105021045,
+        "0.02": 14396.55361104983,
+        "0.03": 15415.932460344131
+      }
+    },
+    "blade_handoff": {
+      "1": {
+        "0.001": 14370.557922348431,
+        "0.005": 13700.563665505202,
+        "0.01": 12422.39743791321,
+        "0.02": 10980.248104110979,
+        "0.03": 14749.596311880541
+      },
+      "2": {
+        "0.001": 15874.729591105002,
+        "0.005": 15411.94514338919,
+        "0.01": 14322.151063755482,
+        "0.02": 11928.849735441981,
+        "0.03": 14923.883842661531
+      }
+    }
+  },
+  "observed_feature_domains": {
+    "window_cost": {
+      "1": {
+        "raw_error_deg": {
+          "min": 0.0,
+          "max": 0.048914022805884,
+          "expanded_min": -0.004891402281588401,
+          "expanded_max": 0.0538054250874724,
+          "observed_finite_values": 699
+        },
+        "blade_speed_deg_s": {
+          "min": -0.0483158405976998,
+          "max": 2.56433456532737,
+          "expanded_min": -0.30958088119120675,
+          "expanded_max": 2.825599605920877,
+          "observed_finite_values": 699
+        },
+        "received_capacity_min_A": {
+          "min": 40.8627234599119,
+          "max": 80.0,
+          "expanded_min": 36.948995805902086,
+          "expanded_max": 83.9137276540098,
+          "observed_finite_values": 699
+        },
+        "received_capacity_max_A": {
+          "min": 80.0,
+          "max": 80.0,
+          "expanded_min": 79.999999999999,
+          "expanded_max": 80.000000000001,
+          "observed_finite_values": 699
+        },
+        "slow_support_utilization": {
+          "min": 0.0,
+          "max": 0.590158501829164,
+          "expanded_min": -0.0590158501839164,
+          "expanded_max": 0.6491743520130804,
+          "observed_finite_values": 699
+        },
+        "consistency_residual_Nm": {
+          "min": 0.0,
+          "max": 394.732813316099,
+          "expanded_min": -39.473281331610906,
+          "expanded_max": 434.2060946477099,
+          "observed_finite_values": 675
+        },
+        "measured_dq_peak_A": {
+          "min": 0.0,
+          "max": 46.9827316898204,
+          "expanded_min": -4.69827316898304,
+          "expanded_max": 51.68100485880344,
+          "observed_finite_values": 699
+        },
+        "estimated_branch_torque_peak_Nm": {
+          "min": 0.0,
+          "max": 38726.9891151636,
+          "expanded_min": -3872.6989115163606,
+          "expanded_max": 42599.688026679956,
+          "observed_finite_values": 699
+        },
+        "fast_support_utilization": null
+      },
+      "2": {
+        "raw_error_deg": {
+          "min": 0.0150033162232713,
+          "max": 1.56237762213379,
+          "expanded_min": -0.13973411436878058,
+          "expanded_max": 1.7171150527258419,
+          "observed_finite_values": 439
+        },
+        "blade_speed_deg_s": {
+          "min": -3.40419676900537,
+          "max": 3.23962594072218,
+          "expanded_min": -4.068579039979125,
+          "expanded_max": 3.904008211695935,
+          "observed_finite_values": 439
+        },
+        "received_capacity_min_A": {
+          "min": 40.8627234599119,
+          "max": 80.0,
+          "expanded_min": 36.948995805902086,
+          "expanded_max": 83.9137276540098,
+          "observed_finite_values": 439
+        },
+        "received_capacity_max_A": {
+          "min": 80.0,
+          "max": 80.0,
+          "expanded_min": 79.999999999999,
+          "expanded_max": 80.000000000001,
+          "observed_finite_values": 439
+        },
+        "slow_support_utilization": {
+          "min": 0.0882814320995566,
+          "max": 1.07692718868564,
+          "expanded_min": -0.010583143560051739,
+          "expanded_max": 1.1757917643452485,
+          "observed_finite_values": 439
+        },
+        "consistency_residual_Nm": {
+          "min": 0.11923464193751,
+          "max": 615.815550490035,
+          "expanded_min": -61.45039694287324,
+          "expanded_max": 677.3851820748457,
+          "observed_finite_values": 439
+        },
+        "measured_dq_peak_A": {
+          "min": 1.29443588020689,
+          "max": 80.1464693747433,
+          "expanded_min": -6.590767469247751,
+          "expanded_max": 88.03167272419795,
+          "observed_finite_values": 439
+        },
+        "estimated_branch_torque_peak_Nm": {
+          "min": 1728.93770776215,
+          "max": 78332.2779199007,
+          "expanded_min": -5931.396313451707,
+          "expanded_max": 85992.61194111456,
+          "observed_finite_values": 439
+        },
+        "fast_support_utilization": null
+      }
+    },
+    "blade_handoff": {
+      "1": {
+        "raw_error_deg": {
+          "min": 0.0,
+          "max": 0.0489140228058844,
+          "expanded_min": -0.004891402281588441,
+          "expanded_max": 0.053805425087472845,
+          "observed_finite_values": 712
+        },
+        "blade_speed_deg_s": {
+          "min": -0.0483158405976998,
+          "max": 2.56433456532737,
+          "expanded_min": -0.30958088119120675,
+          "expanded_max": 2.825599605920877,
+          "observed_finite_values": 712
+        },
+        "received_capacity_min_A": {
+          "min": 40.8627234599119,
+          "max": 80.0,
+          "expanded_min": 36.948995805902086,
+          "expanded_max": 83.9137276540098,
+          "observed_finite_values": 712
+        },
+        "received_capacity_max_A": {
+          "min": 80.0,
+          "max": 80.0,
+          "expanded_min": 79.999999999999,
+          "expanded_max": 80.000000000001,
+          "observed_finite_values": 712
+        },
+        "slow_support_utilization": {
+          "min": 0.0,
+          "max": 0.590158501829164,
+          "expanded_min": -0.0590158501839164,
+          "expanded_max": 0.6491743520130804,
+          "observed_finite_values": 712
+        },
+        "consistency_residual_Nm": {
+          "min": 0.0,
+          "max": 473.459257893285,
+          "expanded_min": -47.345925789329506,
+          "expanded_max": 520.8051836826145,
+          "observed_finite_values": 688
+        },
+        "measured_dq_peak_A": {
+          "min": 0.0,
+          "max": 46.9827316898203,
+          "expanded_min": -4.69827316898303,
+          "expanded_max": 51.68100485880333,
+          "observed_finite_values": 712
+        },
+        "estimated_branch_torque_peak_Nm": {
+          "min": 0.0,
+          "max": 38726.9891151635,
+          "expanded_min": -3872.6989115163515,
+          "expanded_max": 42599.688026679854,
+          "observed_finite_values": 712
+        },
+        "fast_support_utilization": {
+          "min": 0.0,
+          "max": 0.596323410634419,
+          "expanded_min": -0.059632341064441895,
+          "expanded_max": 0.6559557516988609,
+          "observed_finite_values": 712
+        }
+      },
+      "2": {
+        "raw_error_deg": {
+          "min": 0.00311567847310948,
+          "max": 1.54152131337827,
+          "expanded_min": -0.15072488501840658,
+          "expanded_max": 1.695361876869786,
+          "observed_finite_values": 426
+        },
+        "blade_speed_deg_s": {
+          "min": -3.34003015908449,
+          "max": 2.97941399182146,
+          "expanded_min": -3.9719745741760852,
+          "expanded_max": 3.6113584069130553,
+          "observed_finite_values": 426
+        },
+        "received_capacity_min_A": {
+          "min": 40.8627234599119,
+          "max": 80.0,
+          "expanded_min": 36.948995805902086,
+          "expanded_max": 83.9137276540098,
+          "observed_finite_values": 426
+        },
+        "received_capacity_max_A": {
+          "min": 80.0,
+          "max": 80.0,
+          "expanded_min": 79.999999999999,
+          "expanded_max": 80.000000000001,
+          "observed_finite_values": 426
+        },
+        "slow_support_utilization": {
+          "min": 0.0882814320995566,
+          "max": 1.07696706539494,
+          "expanded_min": -0.010587131230981728,
+          "expanded_max": 1.1758356287254783,
+          "observed_finite_values": 426
+        },
+        "consistency_residual_Nm": {
+          "min": 0.119234641958428,
+          "max": 729.940195049996,
+          "expanded_min": -72.86286139884632,
+          "expanded_max": 802.9222910908007,
+          "observed_finite_values": 426
+        },
+        "measured_dq_peak_A": {
+          "min": 2.02222614354941,
+          "max": 80.1461043172159,
+          "expanded_min": -5.79016167381824,
+          "expanded_max": 87.95849213458355,
+          "observed_finite_values": 426
+        },
+        "estimated_branch_torque_peak_Nm": {
+          "min": 1728.93770776215,
+          "max": 75794.5660315402,
+          "expanded_min": -5677.625124615657,
+          "expanded_max": 83201.12886391801,
+          "observed_finite_values": 426
+        },
+        "fast_support_utilization": {
+          "min": 0.0259486974351327,
+          "max": 1.14289036931196,
+          "expanded_min": -0.08574546975355006,
+          "expanded_max": 1.254584536500643,
+          "observed_finite_values": 426
+        }
+      }
+    }
+  },
+  "domain_rule": "Calibration min/max expanded by10% of observed span; unknown/nonfinite feature availability reported separately",
+  "scope": "Held command, scheduled true exogenous replay OFFLINE ONLY. No deterministic or probabilistic safety bound; no baseline-to-candidate coverage transfer; calibration does not tune controller gains.",
+  "algorithm_manifest": "evidence/algorithm_frozen_producerfix01.json",
+  "algorithm_manifest_sha256": "fecc326dd1c34d768f746858995ef2a7b65c24b245bc2f5ab02162ceda94648d"
+}

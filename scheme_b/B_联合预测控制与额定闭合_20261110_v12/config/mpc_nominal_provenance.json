@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-10T15:07:26.304623+00:00",
+  "source": "E:\\B_five_optimization_20261110_v6\\inputs_observed96\\S001_metadata.mat",
+  "source_sha256": "bfd521f429b935e7a661924e2f4a94d0186553794c8ba6a027354b88aa59837d",
+  "nominal_only": true,
+  "true_plant_parameters_not_used": true,
+  "current_bandwidth_rad_s": 800.0,
+  "tau_model_max_abs_difference": 6.612390279769897e-08,
+  "all_observed96_nominal_models_equal": true,
+  "new_header_sha256": "293e6e09362d17c26675b4a89ca3d21b660339eb237be9d0cf518a7501a574a3",
+  "array_shapes": {
+    "MPC_HORIZONS": [
+      5
+    ],
+    "MPC_FREE_BETA": [
+      5,
+      11
+    ],
+    "MPC_FREE_SPEED": [
+      5,
+      11
+    ],
+    "MPC_LOAD_BETA": [
+      5
+    ],
+    "MPC_LOAD_SPEED": [
+      5
+    ],
+    "MPC_INPUT_BETA": [
+      5,
+      3
+    ],
+    "MPC_INPUT_SPEED": [
+      5,
+      3
+    ],
+    "MPC_DELAY_TAU": [
+      5,
+      3,
+      3
+    ],
+    "MPC_DELAY_BETA": [
+      5,
+      3
+    ],
+    "MPC_DELAY_SPEED": [
+      5,
+      3
+    ],
+    "MPC_PARAMETER_SIGNATURE": [
+      35
+    ],
+    "MPC_MODEL_SIGNATURE": [
+      450
+    ]
+  },
+  "source_symbols": "Original11state nominal current-lag model, beta index3 and beta_speed index7"
+}

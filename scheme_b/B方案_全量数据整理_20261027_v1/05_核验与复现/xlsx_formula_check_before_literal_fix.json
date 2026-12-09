@@ -1,0 +1,37 @@
+{
+  "file": "D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/B方案_全量数据整理_20261027_v1/01_总台账/B方案_全量数据总台账.xlsx",
+  "sheets_checked": [
+    "总览",
+    "运行指标",
+    "历史400轨迹",
+    "任务配置索引",
+    "版本与证据",
+    "CSV数据集",
+    "全部文件",
+    "电机与文献参数",
+    "字段字典"
+  ],
+  "formula_count": 8,
+  "shared_formula_ranges": 0,
+  "error_count": 2,
+  "errors": [
+    {
+      "type": "unknown_name_ref",
+      "sheet": "总览",
+      "cell": "B6",
+      "formula": "COUNTIFS('运行指标'!$B$2:$B$399,\"W3v1\")",
+      "unknown_name": "W3v1",
+      "defined_names": [],
+      "note": "Heuristic check — verify manually if this is a false positive"
+    },
+    {
+      "type": "unknown_name_ref",
+      "sheet": "总览",
+      "cell": "B7",
+      "formula": "COUNTIFS('运行指标'!$B$2:$B$399,\"W3v2\")",
+      "unknown_name": "W3v2",
+      "defined_names": [],
+      "note": "Heuristic check — verify manually if this is a false positive"
+    }
+  ]
+}

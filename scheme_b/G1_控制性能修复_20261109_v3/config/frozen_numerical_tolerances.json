@@ -1,0 +1,39 @@
+{
+  "excess_integral_Nms": 1e-06,
+  "excess_duration_s": 0.0001,
+  "rule": "Before validation: twice the maximum original-vs-4-substep difference on fresh K003/K007 and both policies; floors 1e-6 Nms and one original 100us sample. Original peak/RMSE/relative gates unchanged.",
+  "cases": [
+    {
+      "case_id": "K003",
+      "variant": "window_cost",
+      "original_substeps": 1,
+      "reference_substeps": 4,
+      "excess_integral_difference_Nms": 1.063898480424541e-08,
+      "excess_duration_difference_s": 0.0
+    },
+    {
+      "case_id": "K003",
+      "variant": "blade_handoff",
+      "original_substeps": 1,
+      "reference_substeps": 4,
+      "excess_integral_difference_Nms": 0.0,
+      "excess_duration_difference_s": 0.0
+    },
+    {
+      "case_id": "K007",
+      "variant": "window_cost",
+      "original_substeps": 1,
+      "reference_substeps": 4,
+      "excess_integral_difference_Nms": 0.0,
+      "excess_duration_difference_s": 0.0
+    },
+    {
+      "case_id": "K007",
+      "variant": "blade_handoff",
+      "original_substeps": 1,
+      "reference_substeps": 4,
+      "excess_integral_difference_Nms": 0.0,
+      "excess_duration_difference_s": 0.0
+    }
+  ]
+}

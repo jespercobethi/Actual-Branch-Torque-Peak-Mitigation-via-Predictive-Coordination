@@ -1,0 +1,1602 @@
+{
+  "comparison_processes": 176,
+  "plan": {
+    "java_vm_enabled": false,
+    "hash_backend": "Windows_NET_streaming_SHA256",
+    "schema": "g0_bounded_process_v4",
+    "workers_concurrent": 1,
+    "launch_mode": "direct_base_command",
+    "plan": [
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 8,
+        "stage": "observed_baselines",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 9,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          9
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 10,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          10
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 11,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          11
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 12,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          12
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 13,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          13
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 14,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          14
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 15,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          15
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 16,
+        "partitions": 16,
+        "stage": "ablations",
+        "task_ids": [
+          16
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 9,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          9
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 10,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          10
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 11,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          11
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 12,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          12
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 13,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          13
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 14,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          14
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 15,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          15
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 16,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          16
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 17,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          17
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 18,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          18
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 19,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          19
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 20,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          20
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 21,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          21
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 22,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          22
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 23,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          23
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 24,
+        "partitions": 24,
+        "stage": "development",
+        "task_ids": [
+          24
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 8,
+        "stage": "calibration",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 9,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          9
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 10,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          10
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 11,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          11
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 12,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          12
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 13,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          13
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 14,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          14
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 15,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          15
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 16,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          16
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 17,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          17
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 18,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          18
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 19,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          19
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 20,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          20
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 21,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          21
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 22,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          22
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 23,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          23
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 24,
+        "partitions": 24,
+        "stage": "context_development",
+        "task_ids": [
+          24
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 1,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          1
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 2,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          2
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 3,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          3
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 4,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          4
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 5,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          5
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 6,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          6
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 7,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          7
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 8,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          8
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 9,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          9
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 10,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          10
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 11,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          11
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 12,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          12
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 13,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          13
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 14,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          14
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 15,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          15
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 16,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          16
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 17,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          17
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 18,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          18
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 19,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          19
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 20,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          20
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 21,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          21
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 22,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          22
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 23,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          23
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 24,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          24
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 25,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          25
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 26,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          26
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 27,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          27
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 28,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          28
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 29,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          29
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 30,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          30
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 31,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          31
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 32,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          32
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 33,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          33
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 34,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          34
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 35,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          35
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 36,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          36
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 37,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          37
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 38,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          38
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 39,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          39
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 40,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          40
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 41,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          41
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 42,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          42
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 43,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          43
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 44,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          44
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 45,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          45
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 46,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          46
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 47,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          47
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 48,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          48
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 49,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          49
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 50,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          50
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 51,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          51
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 52,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          52
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 53,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          53
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 54,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          54
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 55,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          55
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 56,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          56
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 57,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          57
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 58,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          58
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 59,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          59
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 60,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          60
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 61,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          61
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 62,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          62
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 63,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          63
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 64,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          64
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 65,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          65
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 66,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          66
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 67,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          67
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 68,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          68
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 69,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          69
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 70,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          70
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 71,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          71
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 72,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          72
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 73,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          73
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 74,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          74
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 75,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          75
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 76,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          76
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 77,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          77
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 78,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          78
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 79,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          79
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 80,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          80
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 81,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          81
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 82,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          82
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 83,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          83
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 84,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          84
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 85,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          85
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 86,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          86
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 87,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          87
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 88,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          88
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 89,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          89
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 90,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          90
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 91,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          91
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 92,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          92
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 93,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          93
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 94,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          94
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 95,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          95
+        ]
+      },
+      {
+        "tasks": 1,
+        "worker": 96,
+        "partitions": 96,
+        "stage": "validation",
+        "task_ids": [
+          96
+        ]
+      }
+    ],
+    "max_tasks_per_process": 1
+  },
+  "scope": "Original frozen 176-task schedule, each task exactly once, one task per process, serial compute and serial comparisons",
+  "integration_processes": 176,
+  "workers": 1,
+  "passed": true,
+  "max_tasks_per_process": 1
+}

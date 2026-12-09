@@ -1,0 +1,137 @@
+{
+  "utc": "2026-11-19T11:54:27.993836+00:00",
+  "inputs": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\h22_fullsuite_native_manifest.json",
+    "sha256": "17b7ccc21c6146227d446967c6899263a8cb441736cc4d969786e626427aba11"
+  },
+  "native_result": [
+    {
+      "role": "h22a_T20_q94_M1_coarse",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M1_coarse_rated_readback.json",
+        "sha256": "a4cb291bc3d21ae1d64538716830933549b39b7bc4e73baa0aa7045e8c00f580"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23760.568954818464,
+        "shaft_Nm": 195.6006206811304,
+        "required_DC_V": 373.96450045445897,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T20_q94_M1_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M1_fine_rated_readback.json",
+        "sha256": "8a4bb854a5bbf5acbb2afa37dd3cc40546f27cdc33160138a258ae4966f805e7"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23760.06569575662,
+        "shaft_Nm": 195.59647777592275,
+        "required_DC_V": 374.0738597785453,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T20_q94_M2_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M2_fine_rated_readback.json",
+        "sha256": "cf3661c591a2049c1f5b97b2f1af7a8e4e5ab4b247096fca408fe56a95ca45d6"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23748.185317644948,
+        "shaft_Nm": 195.49867669477067,
+        "required_DC_V": 374.1940035302188,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T120_q102_M2_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T120_q102_M2_fine_rated_readback.json",
+        "sha256": "053bbb231780a20602c3d72e89731f853a16e3631dbe43e314aa88d5f44232f9"
+      },
+      "measured": {
+        "temperature_C": 120,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          102
+        ],
+        "shaft_W": 23234.52600046394,
+        "shaft_Nm": 191.27015500194832,
+        "required_DC_V": 376.51453527307837,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T80_q98p8_M1_holdout",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T80_q98p8_M1_holdout_rated_readback.json",
+        "sha256": "262e8600b6d975e78a1c347d4d0ccd6a606128684223de0614eecb5a129fd6c6"
+      },
+      "measured": {
+        "temperature_C": 80,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          98.8
+        ],
+        "shaft_W": 23567.208683033066,
+        "shaft_Nm": 194.00884948877325,
+        "required_DC_V": 376.1100539913151,
+        "gate": true
+      }
+    }
+  ],
+  "refinements": [
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M1_fine_refinement.json",
+      "sha256": "c64596d2b86989af5dc369341b4213be50dc0ef9c9b9e2689f812933a1c1a57a"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M2_fine_refinement.json",
+      "sha256": "a69ef712dfc7a02f592f65f5104d3ed3124ba470366337cfe3d7b615f1a49772"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T120_q102_M2_fine_refinement.json",
+      "sha256": "231f058cdaf0a0d82ceb64cf85fd167285f1c785572d76be02d32625d28e608c"
+    }
+  ],
+  "retained_previous_120C_readback": [
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_20261119_v1\\h22_rated_1160_q102_20261119i_h22_hot_m1_coarse_rated_readback.json",
+      "sha256": "fea6eea08647280eca23760c0179723ab75fcec8c9902880b8479d8a03bd8df6"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_20261119_v1\\h22_rated_1160_q102_20261119i_h22_hot_m1_fine_rated_readback.json",
+      "sha256": "eb26dc3f325605e619ed6f47e4dbebc35976271ed28cacadca8b35dcb925163c"
+    }
+  ],
+  "thermal": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\thermal\\h22_seven_sampled_witnesses_conditioned_heat.json",
+    "sha256": "9eb06bc350bb8375184dc929ac10b70ed892a9daa34dc35c6dba2d81ff281fa4"
+  },
+  "conditional_electromagnetic_five_new_native_points_pass": true,
+  "conditional_thermal_pass": true,
+  "no_wide_current_state_field_model_released_for_closed_loop": true,
+  "real_continuous_rating_pass": false,
+  "G4_pass": false
+}

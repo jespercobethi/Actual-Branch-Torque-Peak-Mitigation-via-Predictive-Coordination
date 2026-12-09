@@ -1,0 +1,10 @@
+{
+  "vector_change": "max(abs(U-Ub))",
+  "total_change": "sum(U)-sum(Ub)",
+  "vector_tolerance_Nm": 0.02,
+  "total_tolerance_Nm": 0.02,
+  "comparison": "strict greater than; blend must be positive",
+  "pure_differential_example": {"delta_Nm": [1,-1,0], "vector_intervened": true, "total_intervened": false},
+  "delegate_full_governance_vector_baseline": "unknown; no additional counterfactual solver added by G0",
+  "legacy_admitted_updates": "total change counter retained for backward comparison"
+}

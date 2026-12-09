@@ -1,0 +1,26 @@
+{
+  "status": "DECLARED_BEFORE_STANDALONE_RUNTIME_EXECUTION",
+  "fixture_sha256": "003293326e15a7c9810a67c5f2bf2d49f7e0e75a69bf43eb87c351404a07bfeb",
+  "fixed_equations_source": "Unmodified frozen controller/currentPI and frozen monitor C sources; only small array-API shim replaces MATLAB allocation",
+  "warmup_updates": 10000,
+  "measured_updates": 30000,
+  "independent_replay_updates": 10000,
+  "all_first_periods_included": true,
+  "targets": {
+    "p99_ms": 0.8,
+    "max_ms": 1.0,
+    "actor_current_equivalence_A": 1e-06,
+    "actor_forecast_equivalence_Nm": 0.001,
+    "monitor_forecast_equivalence_Nm": 0.001,
+    "current_PI_voltage_equivalence_V": 1e-07
+  },
+  "scope": "Standalone Windows C controller+monitor+ten chronological currentPI replay. This does not relabel the MATLAB pipeline or prove physical hardware WCET.",
+  "no_priority_affinity_changes": true,
+  "no_outlier_removal": true,
+  "source_hashes": {
+    "native/handoff_controller_mex.c": "0025766b77d2a4e69f9c5d303f2b87cb018a864197bc0b89ff01535d5d83b658",
+    "native/handoff_current_mex.c": "25289d788678f35dc4ce33b2ef276b7a77c04986ea0250480e006434304b7dd3",
+    "native/monitor_mex.c": "00d6d0c68f148c10e43e6569a84cc811f56267b3407a01fcae1ff7156007cb43",
+    "native/handoff_layout.h": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72"
+  }
+}

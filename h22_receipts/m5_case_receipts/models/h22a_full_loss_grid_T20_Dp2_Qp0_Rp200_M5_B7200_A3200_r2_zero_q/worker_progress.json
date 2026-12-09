@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-08T02:31:05.867935+00:00",
+  "status": "RUNNING",
+  "points": [],
+  "G4_pass": false,
+  "job": {
+    "label": "h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_r2_zero_q",
+    "tilt_deg": 20,
+    "temperature_C": 20,
+    "steel_mm": 1.25,
+    "gap_mm": 0.1,
+    "points": [
+      {
+        "id_A": 2,
+        "iq_A": 0,
+        "rpm": 200
+      }
+    ],
+    "dt_s": 6.25e-05,
+    "native_cores": 1,
+    "purpose": "Same M5 B7200 coordinate resumed after host sleep timeout; prior failed attempt preserved untouched",
+    "band_sides": 7200,
+    "prior_failed_label": "h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_zero_q"
+  },
+  "project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_r2_zero_q\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_r2_zero_q.aedt",
+  "stage": "NATIVE_SOLVING",
+  "heartbeat": 847
+}

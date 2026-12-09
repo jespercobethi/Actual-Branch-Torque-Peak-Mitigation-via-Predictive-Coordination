@@ -1,0 +1,164 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "observed_baselines receipts",
+      "passed": true,
+      "detail": {
+        "done": 8,
+        "failed": 0,
+        "mat": 8,
+        "expected": 8
+      }
+    },
+    {
+      "name": "observed_baselines no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "ablations receipts",
+      "passed": true,
+      "detail": {
+        "done": 16,
+        "failed": 0,
+        "mat": 16,
+        "expected": 16
+      }
+    },
+    {
+      "name": "ablations no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "development receipts",
+      "passed": true,
+      "detail": {
+        "done": 24,
+        "failed": 0,
+        "mat": 24,
+        "expected": 24
+      }
+    },
+    {
+      "name": "development no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "calibration receipts",
+      "passed": true,
+      "detail": {
+        "done": 8,
+        "failed": 0,
+        "mat": 8,
+        "expected": 8
+      }
+    },
+    {
+      "name": "calibration no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "context_development receipts",
+      "passed": true,
+      "detail": {
+        "done": 24,
+        "failed": 0,
+        "mat": 24,
+        "expected": 24
+      }
+    },
+    {
+      "name": "context_development no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "validation receipts",
+      "passed": true,
+      "detail": {
+        "done": 96,
+        "failed": 0,
+        "mat": 96,
+        "expected": 96
+      }
+    },
+    {
+      "name": "validation no partial",
+      "passed": true,
+      "detail": "partial saves checked"
+    },
+    {
+      "name": "calibration window artifacts",
+      "passed": true,
+      "detail": 8
+    },
+    {
+      "name": "validation window artifacts",
+      "passed": true,
+      "detail": 96
+    },
+    {
+      "name": "controller checks",
+      "passed": true,
+      "detail": {
+        "checks": 214,
+        "passed": 214,
+        "all_passed": true
+      }
+    },
+    {
+      "name": "176 trajectory signals exact",
+      "passed": true,
+      "detail": {
+        "trajectory_count": 176,
+        "signal_checks": 2992,
+        "exact_equal": 2992,
+        "nonexact": 0,
+        "all_exact": true,
+        "maximum_absolute_difference": 0
+      }
+    },
+    {
+      "name": "metric comparison",
+      "passed": true,
+      "detail": {
+        "rows": 176,
+        "field_checks": 17776,
+        "mismatches": 0
+      }
+    },
+    {
+      "name": "frozen replay source bytes match",
+      "passed": true,
+      "detail": 131
+    },
+    {
+      "name": "week3_margin.json reused unchanged",
+      "passed": true,
+      "detail": "byte equality"
+    },
+    {
+      "name": "context_calibration.json reused unchanged",
+      "passed": true,
+      "detail": "byte equality"
+    },
+    {
+      "name": "original source matches prevalidation freeze",
+      "passed": true,
+      "detail": {
+        "checked": 129,
+        "mismatch": []
+      }
+    },
+    {
+      "name": "ANSYS empty-shell readback",
+      "passed": true,
+      "detail": "A working empty shell is not a motor"
+    }
+  ]
+}

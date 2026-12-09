@@ -1,0 +1,632 @@
+{
+  "utc": "2026-11-13T02:42:24.508829+00:00",
+  "owner": "g4_ranges",
+  "stage": "COMPLETE",
+  "report": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g4_frozen96_range_audit.json",
+  "groups": {
+    "primary80": {
+      "count": 80,
+      "ranges": {
+        "beta_reference_rad": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 0.052302481746716804,
+          "max_case": "V027",
+          "max_abs": 0.052302481746716804,
+          "max_abs_case": "V027"
+        },
+        "beta_reference_speed_rad_s": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 0.04784822489423132,
+          "max_case": "V054",
+          "max_abs": 0.04784822489423132,
+          "max_abs_case": "V054"
+        },
+        "reference_required_motor_rpm": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 274.15013436322545,
+          "max_case": "V054",
+          "max_abs": 274.15013436322545,
+          "max_abs_case": "V054"
+        },
+        "actual_motor_rpm": {
+          "min": -387.3064546795213,
+          "min_case": "V067",
+          "max": 332.30361288545157,
+          "max_case": "V067",
+          "max_abs": 387.3064546795213,
+          "max_abs_case": "V067"
+        },
+        "actual_Id_A": {
+          "min": -0.3932986898681862,
+          "min_case": "V067",
+          "max": 0.39472143024915635,
+          "max_case": "V015",
+          "max_abs": 0.39472143024915635,
+          "max_abs_case": "V015"
+        },
+        "actual_Iq_A": {
+          "min": -10.182069934520772,
+          "min_case": "V016",
+          "max": 80.2635112202441,
+          "max_case": "V031",
+          "max_abs": 80.2635112202441,
+          "max_abs_case": "V031"
+        },
+        "actual_dq_A": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 80.26434052316792,
+          "max_case": "V031",
+          "max_abs": 80.26434052316792,
+          "max_abs_case": "V031"
+        },
+        "measured_Id_A": {
+          "min": -0.4876055949515797,
+          "min_case": "V067",
+          "max": 0.45936427035782834,
+          "max_case": "V015",
+          "max_abs": 0.4876055949515797,
+          "max_abs_case": "V067"
+        },
+        "measured_Iq_A": {
+          "min": -10.255628658816065,
+          "min_case": "V016",
+          "max": 80.31357695621337,
+          "max_case": "V071",
+          "max_abs": 80.31357695621337,
+          "max_abs_case": "V071"
+        },
+        "measured_dq_A": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 80.31360370663943,
+          "max_case": "V071",
+          "max_abs": 80.31360370663943,
+          "max_abs_case": "V071"
+        },
+        "controller_Iq_requested_A": {
+          "min": -10.238574803355599,
+          "min_case": "V016",
+          "max": 80.0,
+          "max_case": "V003",
+          "max_abs": 80.0,
+          "max_abs_case": "V003"
+        },
+        "controller_Iq_applied_A": {
+          "min": -10.238574803355599,
+          "min_case": "V016",
+          "max": 80.0,
+          "max_case": "V003",
+          "max_abs": 80.0,
+          "max_abs_case": "V003"
+        },
+        "capacity_true_A": {
+          "min": 40.20331958675272,
+          "min_case": "V074",
+          "max": 80.0,
+          "max_case": "V001",
+          "max_abs": 80.0,
+          "max_abs_case": "V001"
+        },
+        "capacity_reported_A": {
+          "min": 40.20331958675272,
+          "min_case": "V074",
+          "max": 80.0,
+          "max_case": "V001",
+          "max_abs": 80.0,
+          "max_abs_case": "V001"
+        },
+        "external_load_Nm": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 180000.0,
+          "max_case": "V003",
+          "max_abs": 180000.0,
+          "max_abs_case": "V003"
+        },
+        "actual_branch_torque_Nm": {
+          "min": -14920.425428033092,
+          "min_case": "V019",
+          "max": 81851.64596406868,
+          "max_case": "V059",
+          "max_abs": 81851.64596406868,
+          "max_abs_case": "V059"
+        },
+        "actual_em_torque_Nm": {
+          "min": -13.94893837919844,
+          "min_case": "V016",
+          "max": 113.35183174068476,
+          "max_case": "V007",
+          "max_abs": 113.35183174068476,
+          "max_abs_case": "V007"
+        }
+      },
+      "actual_parameter_ranges": {
+        "Rs": {
+          "min": 0.028283678269228864,
+          "max": 0.0345137713861467,
+          "max_abs": 0.0345137713861467
+        },
+        "Ld": {
+          "min": 0.0033745852412297695,
+          "max": 0.0037251289667309282,
+          "max_abs": 0.0037251289667309282
+        },
+        "Lq": {
+          "min": 0.003538964138499238,
+          "max": 0.003908029917217308,
+          "max_abs": 0.003908029917217308
+        },
+        "psi": {
+          "min": 0.2960041279344205,
+          "max": 0.3142792463114771,
+          "max_abs": 0.3142792463114771
+        },
+        "J": {
+          "min": 0.048003886026688924,
+          "max": 0.07191695493707441,
+          "max_abs": 0.07191695493707441
+        },
+        "b": {
+          "min": 0.0014119979990816912,
+          "max": 0.0025963770886683534,
+          "max_abs": 0.0025963770886683534
+        },
+        "N": {
+          "min": 600.0,
+          "max": 600.0,
+          "max_abs": 600.0
+        },
+        "k": {
+          "min": 15007076.472155003,
+          "max": 24970281.775759507,
+          "max_abs": 24970281.775759507
+        },
+        "c": {
+          "min": 160750.1454026963,
+          "max": 239526.06163698947,
+          "max_abs": 239526.06163698947
+        },
+        "pole_pairs": {
+          "min": 3.0,
+          "max": 3.0,
+          "max_abs": 3.0
+        },
+        "Jbeta": {
+          "min": 85092.80969215673,
+          "max": 114655.74105214853,
+          "max_abs": 114655.74105214853
+        },
+        "bbeta": {
+          "min": 2424.9265268303766,
+          "max": 3595.040889762433,
+          "max_abs": 3595.040889762433
+        },
+        "Udc": {
+          "min": 190.01950050845912,
+          "max": 209.71255979088585,
+          "max_abs": 209.71255979088585
+        }
+      }
+    },
+    "stress16": {
+      "count": 16,
+      "ranges": {
+        "beta_reference_rad": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 0.05235987755982988,
+          "max_case": "S001",
+          "max_abs": 0.05235987755982988,
+          "max_abs_case": "S001"
+        },
+        "beta_reference_speed_rad_s": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 0.04908738521234052,
+          "max_case": "S001",
+          "max_abs": 0.04908738521234052,
+          "max_abs_case": "S001"
+        },
+        "reference_required_motor_rpm": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 281.25,
+          "max_case": "S001",
+          "max_abs": 281.25,
+          "max_abs_case": "S001"
+        },
+        "actual_motor_rpm": {
+          "min": -473.7324308269598,
+          "min_case": "S010",
+          "max": 333.4275973031372,
+          "max_case": "S016",
+          "max_abs": 473.7324308269598,
+          "max_abs_case": "S010"
+        },
+        "actual_Id_A": {
+          "min": -0.392989219030586,
+          "min_case": "S010",
+          "max": 0.3664293483246078,
+          "max_case": "S012",
+          "max_abs": 0.392989219030586,
+          "max_abs_case": "S010"
+        },
+        "actual_Iq_A": {
+          "min": -13.45634357366991,
+          "min_case": "S010",
+          "max": 80.27660682970993,
+          "max_case": "S012",
+          "max_abs": 80.27660682970993,
+          "max_abs_case": "S012"
+        },
+        "actual_dq_A": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 80.27729261219196,
+          "max_case": "S012",
+          "max_abs": 80.27729261219196,
+          "max_abs_case": "S012"
+        },
+        "measured_Id_A": {
+          "min": -0.45462787945043526,
+          "min_case": "S010",
+          "max": 0.46450283754276067,
+          "max_case": "S012",
+          "max_abs": 0.46450283754276067,
+          "max_abs_case": "S012"
+        },
+        "measured_Iq_A": {
+          "min": -13.431987560591097,
+          "min_case": "S010",
+          "max": 80.39334327051644,
+          "max_case": "S012",
+          "max_abs": 80.39334327051644,
+          "max_abs_case": "S012"
+        },
+        "measured_dq_A": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 80.39417379701658,
+          "max_case": "S012",
+          "max_abs": 80.39417379701658,
+          "max_abs_case": "S012"
+        },
+        "controller_Iq_requested_A": {
+          "min": -16.348482939920288,
+          "min_case": "S009",
+          "max": 80.0,
+          "max_case": "S001",
+          "max_abs": 80.0,
+          "max_abs_case": "S001"
+        },
+        "controller_Iq_applied_A": {
+          "min": -16.348482939920288,
+          "min_case": "S009",
+          "max": 80.0,
+          "max_case": "S001",
+          "max_abs": 80.0,
+          "max_abs_case": "S001"
+        },
+        "capacity_true_A": {
+          "min": 40.0,
+          "min_case": "S001",
+          "max": 80.0,
+          "max_case": "S001",
+          "max_abs": 80.0,
+          "max_abs_case": "S001"
+        },
+        "capacity_reported_A": {
+          "min": 40.0,
+          "min_case": "S001",
+          "max": 80.0,
+          "max_case": "S001",
+          "max_abs": 80.0,
+          "max_abs_case": "S001"
+        },
+        "external_load_Nm": {
+          "min": 0.0,
+          "min_case": "S001",
+          "max": 180000.0,
+          "max_case": "S001",
+          "max_abs": 180000.0,
+          "max_abs_case": "S001"
+        },
+        "actual_branch_torque_Nm": {
+          "min": -20181.842153345602,
+          "min_case": "S001",
+          "max": 81995.34948744813,
+          "max_case": "S002",
+          "max_abs": 81995.34948744813,
+          "max_abs_case": "S002"
+        },
+        "actual_em_torque_Nm": {
+          "min": -17.921704564500796,
+          "min_case": "S010",
+          "max": 113.36202281896554,
+          "max_case": "S012",
+          "max_abs": 113.36202281896554,
+          "max_abs_case": "S012"
+        }
+      },
+      "actual_parameter_ranges": {
+        "Rs": {
+          "min": 0.028351991000527807,
+          "max": 0.034528183231652014,
+          "max_abs": 0.034528183231652014
+        },
+        "Ld": {
+          "min": 0.0033815052143137615,
+          "max": 0.0037223988277916057,
+          "max_abs": 0.0037223988277916057
+        },
+        "Lq": {
+          "min": 0.0035381488601300033,
+          "max": 0.0039024290176082515,
+          "max_abs": 0.0039024290176082515
+        },
+        "psi": {
+          "min": 0.29597857423366875,
+          "max": 0.3142865272790503,
+          "max_abs": 0.3142865272790503
+        },
+        "J": {
+          "min": 0.048,
+          "max": 0.072,
+          "max_abs": 0.072
+        },
+        "b": {
+          "min": 0.0014941213524886435,
+          "max": 0.0025756967417979782,
+          "max_abs": 0.0025756967417979782
+        },
+        "N": {
+          "min": 600.0,
+          "max": 600.0,
+          "max_abs": 600.0
+        },
+        "k": {
+          "min": 15000000.0,
+          "max": 25000000.0,
+          "max_abs": 25000000.0
+        },
+        "c": {
+          "min": 160000.0,
+          "max": 240000.0,
+          "max_abs": 240000.0
+        },
+        "pole_pairs": {
+          "min": 3.0,
+          "max": 3.0,
+          "max_abs": 3.0
+        },
+        "Jbeta": {
+          "min": 85000.0,
+          "max": 114999.99999999999,
+          "max_abs": 114999.99999999999
+        },
+        "bbeta": {
+          "min": 2401.4992713435513,
+          "max": 3589.2366847094404,
+          "max_abs": 3589.2366847094404
+        },
+        "Udc": {
+          "min": 190.0,
+          "max": 208.11087438666868,
+          "max_abs": 208.11087438666868
+        }
+      }
+    },
+    "all96": {
+      "count": 96,
+      "ranges": {
+        "beta_reference_rad": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 0.05235987755982988,
+          "max_case": "S001",
+          "max_abs": 0.05235987755982988,
+          "max_abs_case": "S001"
+        },
+        "beta_reference_speed_rad_s": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 0.04908738521234052,
+          "max_case": "S001",
+          "max_abs": 0.04908738521234052,
+          "max_abs_case": "S001"
+        },
+        "reference_required_motor_rpm": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 281.25,
+          "max_case": "S001",
+          "max_abs": 281.25,
+          "max_abs_case": "S001"
+        },
+        "actual_motor_rpm": {
+          "min": -473.7324308269598,
+          "min_case": "S010",
+          "max": 333.4275973031372,
+          "max_case": "S016",
+          "max_abs": 473.7324308269598,
+          "max_abs_case": "S010"
+        },
+        "actual_Id_A": {
+          "min": -0.3932986898681862,
+          "min_case": "V067",
+          "max": 0.39472143024915635,
+          "max_case": "V015",
+          "max_abs": 0.39472143024915635,
+          "max_abs_case": "V015"
+        },
+        "actual_Iq_A": {
+          "min": -13.45634357366991,
+          "min_case": "S010",
+          "max": 80.27660682970993,
+          "max_case": "S012",
+          "max_abs": 80.27660682970993,
+          "max_abs_case": "S012"
+        },
+        "actual_dq_A": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 80.27729261219196,
+          "max_case": "S012",
+          "max_abs": 80.27729261219196,
+          "max_abs_case": "S012"
+        },
+        "measured_Id_A": {
+          "min": -0.4876055949515797,
+          "min_case": "V067",
+          "max": 0.46450283754276067,
+          "max_case": "S012",
+          "max_abs": 0.4876055949515797,
+          "max_abs_case": "V067"
+        },
+        "measured_Iq_A": {
+          "min": -13.431987560591097,
+          "min_case": "S010",
+          "max": 80.39334327051644,
+          "max_case": "S012",
+          "max_abs": 80.39334327051644,
+          "max_abs_case": "S012"
+        },
+        "measured_dq_A": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 80.39417379701658,
+          "max_case": "S012",
+          "max_abs": 80.39417379701658,
+          "max_abs_case": "S012"
+        },
+        "controller_Iq_requested_A": {
+          "min": -16.348482939920288,
+          "min_case": "S009",
+          "max": 80.0,
+          "max_case": "V003",
+          "max_abs": 80.0,
+          "max_abs_case": "V003"
+        },
+        "controller_Iq_applied_A": {
+          "min": -16.348482939920288,
+          "min_case": "S009",
+          "max": 80.0,
+          "max_case": "V003",
+          "max_abs": 80.0,
+          "max_abs_case": "V003"
+        },
+        "capacity_true_A": {
+          "min": 40.0,
+          "min_case": "S001",
+          "max": 80.0,
+          "max_case": "V001",
+          "max_abs": 80.0,
+          "max_abs_case": "V001"
+        },
+        "capacity_reported_A": {
+          "min": 40.0,
+          "min_case": "S001",
+          "max": 80.0,
+          "max_case": "V001",
+          "max_abs": 80.0,
+          "max_abs_case": "V001"
+        },
+        "external_load_Nm": {
+          "min": 0.0,
+          "min_case": "V001",
+          "max": 180000.0,
+          "max_case": "V003",
+          "max_abs": 180000.0,
+          "max_abs_case": "V003"
+        },
+        "actual_branch_torque_Nm": {
+          "min": -20181.842153345602,
+          "min_case": "S001",
+          "max": 81995.34948744813,
+          "max_case": "S002",
+          "max_abs": 81995.34948744813,
+          "max_abs_case": "S002"
+        },
+        "actual_em_torque_Nm": {
+          "min": -17.921704564500796,
+          "min_case": "S010",
+          "max": 113.36202281896554,
+          "max_case": "S012",
+          "max_abs": 113.36202281896554,
+          "max_abs_case": "S012"
+        }
+      },
+      "actual_parameter_ranges": {
+        "Rs": {
+          "min": 0.028283678269228864,
+          "max": 0.034528183231652014,
+          "max_abs": 0.034528183231652014
+        },
+        "Ld": {
+          "min": 0.0033745852412297695,
+          "max": 0.0037251289667309282,
+          "max_abs": 0.0037251289667309282
+        },
+        "Lq": {
+          "min": 0.0035381488601300033,
+          "max": 0.003908029917217308,
+          "max_abs": 0.003908029917217308
+        },
+        "psi": {
+          "min": 0.29597857423366875,
+          "max": 0.3142865272790503,
+          "max_abs": 0.3142865272790503
+        },
+        "J": {
+          "min": 0.048,
+          "max": 0.072,
+          "max_abs": 0.072
+        },
+        "b": {
+          "min": 0.0014119979990816912,
+          "max": 0.0025963770886683534,
+          "max_abs": 0.0025963770886683534
+        },
+        "N": {
+          "min": 600.0,
+          "max": 600.0,
+          "max_abs": 600.0
+        },
+        "k": {
+          "min": 15000000.0,
+          "max": 25000000.0,
+          "max_abs": 25000000.0
+        },
+        "c": {
+          "min": 160000.0,
+          "max": 240000.0,
+          "max_abs": 240000.0
+        },
+        "pole_pairs": {
+          "min": 3.0,
+          "max": 3.0,
+          "max_abs": 3.0
+        },
+        "Jbeta": {
+          "min": 85000.0,
+          "max": 114999.99999999999,
+          "max_abs": 114999.99999999999
+        },
+        "bbeta": {
+          "min": 2401.4992713435513,
+          "max": 3595.040889762433,
+          "max_abs": 3595.040889762433
+        },
+        "Udc": {
+          "min": 190.0,
+          "max": 209.71255979088585,
+          "max_abs": 209.71255979088585
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "utc": "2026-11-12T10:30:03.854007+00:00",
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "S012",
+      "variant": "guard_disabled_equiv",
+      "actual_exit_code": 0,
+      "elapsed_s": 0.07800000000861473,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=57\r\n",
+      "stderr": "",
+      "output_sha256": "9cb81ed553c4f7b6cfa749c91c5dbc9cd6618769789cf462c6fb005040b22a67",
+      "input_sha256": "1a79811d892416a7ed59bf0123c383ec5a0876327d9bb05d236db9f989d4e944",
+      "disposable_output_removed_after_metrics": true,
+      "all_physical_actions_and_nontiming_diagnostics_exact": true
+    },
+    {
+      "case": "V059",
+      "variant": "guard_disabled_equiv",
+      "actual_exit_code": 0,
+      "elapsed_s": 0.09299999999348074,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=57\r\n",
+      "stderr": "",
+      "output_sha256": "106bbc063e231f2d2dd2f333f890f3a4f7886e375fff1c3f400094bff2c0cab2",
+      "input_sha256": "43e6b2f987e1ff0e5e148603901b02fc20cebcb0acbb5ed172c8dbf2e36eb769",
+      "disposable_output_removed_after_metrics": true,
+      "all_physical_actions_and_nontiming_diagnostics_exact": true
+    },
+    {
+      "case": "V003",
+      "variant": "guard_disabled_equiv",
+      "actual_exit_code": 0,
+      "elapsed_s": 0.07800000000861473,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": "",
+      "output_sha256": "c83426a94c3d10676994cf722a11aa1d8cde57127bdb35d94c09d70f28d895c8",
+      "input_sha256": "ed9d15d198fca6066030548600c77cb195a14f390b90fa35783f3234082f9879",
+      "disposable_output_removed_after_metrics": true,
+      "all_physical_actions_and_nontiming_diagnostics_exact": true
+    }
+  ]
+}

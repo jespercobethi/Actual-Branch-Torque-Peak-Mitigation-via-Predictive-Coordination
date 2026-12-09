@@ -1,0 +1,440 @@
+{
+  "material_passport": {
+    "origin_skill": "academic-research-suite/experiment-agent",
+    "origin_mode": "validate/reproducibility",
+    "verification_status": "ANALYZED_WITH_INDEPENDENT_REIMPLEMENTATION",
+    "version_label": "g3_independent_audit_v1",
+    "source_authority": "frozen local hypothetical model and numerical records",
+    "permitted_use": "finite-domain conditional discrete thermal-model audit; no measured rating"
+  },
+  "utc": "2026-11-13T03:08:10.035371+00:00",
+  "status": "COMPLETE_CONDITIONAL_MODEL_AUDIT_WITH_SCOPE_NOTES",
+  "all_independent_numeric_checks_pass": true,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "protected_11_selected_G1_G2_hashes_before",
+      "passed": true,
+      "count": 11
+    },
+    {
+      "name": "v2_package_all_source_hashes",
+      "passed": true,
+      "count": 12
+    },
+    {
+      "name": "mass_resistance_and_end_turn_consistency",
+      "passed": true,
+      "copper_mass_from_packs_kg": 9.069096959999998,
+      "copper_mass_G2_kg": 9.069096959999996,
+      "active_copper_mass_kg": 4.598415359999999,
+      "end_copper_mass_kg": 4.470681599999999,
+      "resin_mass_assumed_kg": 1.2146111999999998,
+      "all_pack_capacity_J_K": 4827.674649599999,
+      "R20_from_wire_ohm": 0.03338557993730408,
+      "R20_G2_ohm": 0.03338557993730408,
+      "active_R20_phase_ohm": 0.01692789968652038,
+      "end_R20_phase_ohm": 0.0164576802507837,
+      "R120_phase_ohm": 0.04650611285266459,
+      "active_fraction": 0.5070422535211268,
+      "copper20_rotating_W": 320.50156739811916,
+      "copper20_canonical_hold_W": 320.50156739811916,
+      "copper120_rotating_or_balanced_hold_W": 446.45868338558
+    },
+    {
+      "name": "current_RMS_DC_total_heat_consistency",
+      "passed": true,
+      "rotate_phase_RMS_A": [
+        56.5685424949238,
+        56.5685424949238,
+        56.5685424949238
+      ],
+      "canonical_DC_absolute_A": [
+        80,
+        40,
+        40
+      ],
+      "exact_G2_DC_A": [
+        -79.99998014046771,
+        40.04880752181655,
+        39.951172618651164
+      ]
+    },
+    {
+      "name": "native_mean_loss_T20",
+      "passed": true,
+      "final_cycle_duration_s": 0.1,
+      "samples": 801
+    },
+    {
+      "name": "native_mean_loss_T120",
+      "passed": true,
+      "final_cycle_duration_s": 0.1,
+      "samples": 801
+    },
+    {
+      "name": "native_sampled_noncu_source_envelope",
+      "passed": true,
+      "independent_W": [
+        43.202329724681505,
+        9.055498151475001,
+        10.5
+      ],
+      "interpretation": "Prescribed envelope in the conditional model; sampled endpoint maxima plus 5% are not a continuum or physical-source proof"
+    },
+    {
+      "name": "K_C_positive_substochastic_conditions",
+      "passed": true,
+      "nodes": 21873,
+      "minimum_C_J_K": 0.21763508148148145,
+      "minimum_row_sum_W_K": -1.1102230246251565e-15,
+      "maximum_offdiagonal_W_K": -0.018377900552486188,
+      "symmetry_error": 0.0,
+      "connected_components": 1,
+      "sink_anchor_W_K": 12.0,
+      "actual_grid": [
+        45,
+        81,
+        0.00014666666666666666,
+        0.00014814814814814815
+      ],
+      "proof": "Connected undirected positive-conductance graph with one positive ambient anchor => K SPD. C>0 => -C^-1 K Metzler with nonpositive row sums => positive substochastic semigroup."
+    },
+    {
+      "name": "capacity_assembly_consistency",
+      "passed": true,
+      "assembled_pack_capacity_J_K": 4827.6746496
+    },
+    {
+      "name": "independent_sparse_steady_match",
+      "passed": true,
+      "hotspot_C": 111.2326935000368,
+      "recorded_C": 111.23269349988874,
+      "difference_C": 1.4806289527768968e-10,
+      "residual_W": 7.80602249506046e-11,
+      "driver": "Rcu uses each local copper cell; loss interpolation uses common rotor/PM node; Ta=40C is boundary temperature"
+    },
+    {
+      "name": "independent_Robin_rederivation",
+      "passed": true,
+      "independent": [
+        {
+          "hotspot_C": 111.23182274334971,
+          "external_C": [
+            92.79132412417894,
+            87.74540858765278,
+            80.05865140218442
+          ],
+          "count": 96
+        },
+        {
+          "hotspot_C": 111.23182274446762,
+          "external_C": [
+            92.79132412418328,
+            87.74540858765664,
+            80.05865140218769
+          ],
+          "count": 192
+        }
+      ],
+      "recorded_C": 111.23182274205826,
+      "FVM_vs_continuum_C": 0.0008707555691813695
+    },
+    {
+      "name": "canonical_hold_and_balanced_fixed_angle_limit",
+      "passed": true,
+      "Iq_A": 76.08209941471297,
+      "constant_R120_at80_hotspot_C": 127.34581252920567,
+      "reason": "Three identical phase subnetworks couple through their common stator node. At fixed balanced angle total copper source is constant, so all external temperatures are angle independent; each phase's local increment is maximized at its own 80A peak. This is the canonical 80/40/40 case up to phase permutation."
+    },
+    {
+      "name": "rotation_harmonic_and_cold_start_dominance",
+      "passed": true,
+      "maximum_C": 116.21323724906439,
+      "amplitude_C": 0.0007367969484258579,
+      "minimum_periodic_temperature_C": 83.48067306979002,
+      "cold_start_proof": "Any electrical phase has positive periodic temperature rise dc-amplitude>0; cold Ta state lies componentwise below that periodic state. Positive semigroup plus first-exit source comparison bounds cold startup by periodic dc+amplitude."
+    },
+    {
+      "name": "independent_BDF_local_R_T_cycle_0.0006",
+      "passed": true,
+      "spacing_m": 0.0006,
+      "nodes": 507,
+      "initial_C": 100.0,
+      "on_s": 6.0,
+      "rest_s": 54.0,
+      "actual_peak_C": 101.04832506145813,
+      "frozen_upper_peak_C": 101.10927715854073,
+      "minimum_upper_minus_actual_C": 0.0,
+      "minimum_actual_C": 96.82480742279161,
+      "PM_temperature_range_C": [
+        99.98555781990525,
+        100.00065354408207
+      ],
+      "recorded_all_cycles_bound_C": 106.98923580739654,
+      "all_cycle_bound_minus_independent_actual_peak_C": 5.94091074593841,
+      "actual_stats": {
+        "nfev": 390,
+        "nlu": 40,
+        "accepted_internal_steps": 193
+      },
+      "upper_stats": {
+        "nfev": 394,
+        "nlu": 41,
+        "accepted_internal_steps": 195
+      },
+      "scope": "One independently integrated ON/REST cycle; all-three-phase80A source is a conservative mathematical envelope, not a physical balanced current vector. Does not independently simulate infinitely many cycles."
+    },
+    {
+      "name": "independent_BDF_local_R_T_cycle_0.0003",
+      "passed": true,
+      "spacing_m": 0.0003,
+      "nodes": 1889,
+      "initial_C": 100.0,
+      "on_s": 6.0,
+      "rest_s": 54.0,
+      "actual_peak_C": 101.04847506338828,
+      "frozen_upper_peak_C": 101.10943540863403,
+      "minimum_upper_minus_actual_C": 0.0,
+      "minimum_actual_C": 96.82484068126935,
+      "PM_temperature_range_C": [
+        99.98556077756868,
+        100.00065380346825
+      ],
+      "recorded_all_cycles_bound_C": 106.99049910564764,
+      "all_cycle_bound_minus_independent_actual_peak_C": 5.942024042259362,
+      "actual_stats": {
+        "nfev": 424,
+        "nlu": 44,
+        "accepted_internal_steps": 210
+      },
+      "upper_stats": {
+        "nfev": 426,
+        "nlu": 45,
+        "accepted_internal_steps": 211
+      },
+      "scope": "One independently integrated ON/REST cycle; all-three-phase80A source is a conservative mathematical envelope, not a physical balanced current vector. Does not independently simulate infinitely many cycles."
+    },
+    {
+      "name": "independent_BDF_spatial_comparison",
+      "passed": true,
+      "difference_peak_C": 0.0001500019301516886
+    },
+    {
+      "name": "submitted_all_scenario_numerical_checks",
+      "passed": true,
+      "steady_spatial_cases": 18,
+      "Robin_cases": 18,
+      "duty_refinement_cases": 6,
+      "maximum_steady_mesh_delta_C": 0.005238806153002429,
+      "maximum_Robin_rise_relative_error": 0.00011574187346536658,
+      "maximum_duty_mesh_delta_C": 0.0012632982511036062,
+      "maximum_duty_step_bound_delta_C": 0.09247903303148064,
+      "maximum_BE_modal_comparison_C": 0.0011079684257495614
+    },
+    {
+      "name": "negative_80A_hold_result_preserved",
+      "passed": true,
+      "independent_worst_cold_constant_R120_C": 127.34581252920567
+    },
+    {
+      "name": "real_rating_and_G4_remain_false",
+      "passed": true
+    },
+    {
+      "name": "protected_11_selected_G1_G2_hashes_after",
+      "passed": true,
+      "count": 11,
+      "scope": "Selected protected files plus package inputs only; this audit did not rehash the complete frozen9045-file G2 tree"
+    }
+  ],
+  "findings": [
+    {
+      "id": "G3-A01",
+      "severity": "CONSUMER_AMBIGUITY",
+      "finding": "v2 top-level balanced fixed-angle limit is76.082A, but inherited ratings still calls60.814A unknown_angle_hold; the earlier stage certificate and prose point to v1.",
+      "required_disposition": "Keep v1/v2 immutable; publish new version that names generic independent-phase bound separately and adds balanced fixed-angle rows with source provenance."
+    },
+    {
+      "id": "G3-A02",
+      "severity": "BOUNDARY",
+      "finding": "The1.05 times two-temperature sampled noncu maxima is not a proof that unsampled time peaks, arbitrary temperature states, starts/stops, speed, PWM or another design lie below it.",
+      "required_disposition": "Use it only as a named prescribed source assumption at80A/200rpm; keep500rpm/M_new and real thermal-rating gates closed until separate evidence exists."
+    },
+    {
+      "id": "G3-A03",
+      "severity": "NUMERICAL_SCOPE",
+      "finding": "The maximum-principle certificate is exact for the stated discrete K/C model;1C mesh/step checks are numerical convergence evidence and do not prove a continuum discretization-error enclosure.",
+      "required_disposition": "State discrete-space conditional bound; do not label the mesh check as a rigorous continuum or hardware certificate."
+    },
+    {
+      "id": "G3-A04",
+      "severity": "INDEPENDENCE_DISCLOSURE",
+      "finding": "Submitted BE and exact orbit share modal eigenvectors/eigenvalues; they are two temporal formulas with common spectral implementation, not independent solver stacks.",
+      "required_disposition": "Disclose the common spectral basis. This audit adds a separate Kronecker operator assembly and sparse BDF time path; it covers one cycle only."
+    },
+    {
+      "id": "G3-A05",
+      "severity": "MODEL_SCOPE",
+      "finding": "Zero-loss54s REST and fixed-angle zero-speed hold are ideal named conditions. The sharper76.082A limit requires fixed balanced electrical angle; it does not by itself admit time-varying current-angle motion or arbitrary phase currents.",
+      "required_disposition": "Carry named duty, fixed-angle and balanced-three-wire qualifications into consumers."
+    }
+  ],
+  "proofs": [
+    "For C dtheta/dt=-Ktheta+q, positive C and connected anchored conductance K imply E(t)=exp(-C^-1 K t)>=0 and E(t)1<=1. This is an infinity-norm contraction with positive order preservation.",
+    "Before a first cell reaches120C, p20_i(t)[1+alpha(T_i-20)]<=p20_i(t)[1+alpha(120-20)] for alpha>0 and p20_i>=0. With the named noncu source dominance, Duhamel positivity bounds actual temperatures by the frozen-R120 comparison solution. A comparison bound strictly below120C rules out that first exit.",
+    "For a periodic comparison solution z_p and uniform start100C, initial difference is componentwise<=delta1, delta=max(0,max(100-z_p(0))). Then z(t)-z_p(t)=E(t)(z(0)-z_p(0))<=delta1. Consequently sup_t max z(t)<=periodic_global_upper+delta for every subsequent cycle.",
+    "At any global thermal maximum, -C^-1 Ktheta<=0, so its upper Dini derivative is<=max_i(q_i/C_i). Sampled global maximum plus that rate times sampling interval bounds intersample global maxima. OFF global maxima cannot increase when q=0. The submitted padding is conservative for the named nonnegative frozen source.",
+    "The rotating frozen source has DC plus20Hz heat harmonics. The computed dc-amplitude is positive in every component, so ambient initial conditions lie below a periodic trajectory for every harmonic phase. This supplies the omitted explicit cold-start comparison premise."
+  ],
+  "independence": {
+    "submitted_solver_imported": false,
+    "Maxwell_used": false,
+    "independent_assembly": "Kronecker incidence Laplacians and Robin face elimination",
+    "time_solver": "SciPy sparse BDF, independent of submitted modal propagator",
+    "shared_elements": "Same frozen geometry, material assumptions, source records and governing equations; reviewer saw submitted code/results",
+    "coverage": "Independent recomputation concentrates on weakest cooling and maximum noncu scale; all other scenario rows inspected but not individually rerun"
+  },
+  "reproducibility": {
+    "classification": "deterministic numerical experiment",
+    "method": "independent implementation plus hash checks, not byte-identical rerun",
+    "verdict": "INDEPENDENT_VALUES_WITHIN_REPORTED_NUMERICAL_ERROR",
+    "full_original_replay": "NOT_ATTEMPTED to preserve immutable original outputs"
+  },
+  "statistics": {
+    "inferential_tests_present": false,
+    "fallacy_coverage": "11/11 reviewed; N/A as statistical tests",
+    "fallacy_scan": [
+      {
+        "name": "Simpson's paradox",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Ecological fallacy",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Berkson's paradox",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Collider bias",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Base rate neglect",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Regression to the mean",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Survivorship bias",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Look-elsewhere effect",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Garden of forking paths",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Correlation versus causation",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      },
+      {
+        "name": "Reverse causality",
+        "status": "N/A",
+        "reason": "Deterministic assumed-model simulation; no sampled-population or causal hardware inference is accepted"
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "temp": "E:\\B_G34_20261113_v1\\_temp",
+    "threads": 1,
+    "script_path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_audit\\independent_thermal_audit_v1.py",
+    "script_sha256": "bc5cb852c16f8a26e4affddd64148ec028b62a7167774be242b480e6358e82e3"
+  },
+  "source_hashes": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal.py",
+      "sha256": "5bfe47d75e54be5cc3150a4f2595aded5170754dc42e4642d0bc77f9d09d0149",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_model_v2.py",
+      "sha256": "b8786451bfb8509ecfe8e3a0c8ffe68a3a5d679ed4116d64d8d4b13f0c81ab0f",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelopes.py",
+      "sha256": "96ac92fc89fb0b16075ec81762cd903801d5b1daacba33c51d738b2027fcef6e",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_protocol_v1.json",
+      "sha256": "cfd29b6b3e4fd2a1c0cfbdcd11f3ff5c3d49842f43a8f761004cc238833d2318",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelope_protocol_v1.json",
+      "sha256": "b6e86159872853a97e2bcac5db2c0fa2167c0d3adeff4354d8c8e4c68e3eaaf2",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_thermal_v1.json",
+      "sha256": "0960712946acdcccbe821b3131b70a068dda303b0e45dfd573e6926d4226e8ad",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_envelopes_v1.json",
+      "sha256": "0e789637d1fe9e0ff7fdda482436037aae0c3a61f009df77ba0f21bc93f1d096",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\G2_N38AH_verified_model.json",
+      "sha256": "20d7790cde1eefebb8173174b375ad5b44fff2823fa006c10a498061a27bfd91",
+      "matches": true
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\A4_T20_Q80_Space3_waveforms.csv",
+      "sha256": "dbac9ac78fc2d34b98ff03d1e2e897ec279592f5411ef42dae6e8ef76d4432f6",
+      "matches": true
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\A4_T120_Q80_Space3_waveforms.csv",
+      "sha256": "df8b1688e8a4f35e773bd6ecc6c74ec1768398ca0b516655f764bef2fcf36fa8",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_balanced_hold_angle_protocol_v2.json",
+      "sha256": "31fb828403a3528488988fd826f09c821a26d2170903e638bcf0d72006319c5e",
+      "matches": true
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_balanced_hold_angle_v2.json",
+      "sha256": "4e6583956fdbc176a4189dfe721997581ba23dcb0f6e7fc4a9ee0790cbaba58b",
+      "matches": true
+    }
+  ],
+  "source_model_design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "G3_real_thermal_rating_pass": false,
+  "G4_release_pass": false
+}

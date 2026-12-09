@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-13T03:11:49.902370+00:00",
+  "status": "PASS_FINITE_CONDITIONAL_G3_NUMERICAL_WITH_INDEPENDENT_AUDIT",
+  "G3_numerical_pass": true,
+  "G3_real_thermal_rating_pass": false,
+  "G4_thermal_release": false,
+  "model": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v3.json",
+  "model_sha256": "76fd14b5681e47b8c99ac62d02099d3566cd94185ab5f5af82583b6dcd2050bc",
+  "mat": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v3.mat",
+  "mat_sha256": "bb075d95a7e49e3bb210c9227c754425332a275d1860653cd307156c52282be7",
+  "preserved_previous_versions": [
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v1.json",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v2.json"
+  ],
+  "independent_checks": 20,
+  "same_geometry_AH_only": true,
+  "hold_arbitrary_fixed_angle_Iq_A": 76.08209941476528,
+  "zero_speed80A_continuous_all_cooling_pass": false,
+  "remaining_for_G4": [
+    "500rpm/82A map and losses",
+    "Distinct same-resource M_new electromagnetic map",
+    "M_new thermal source rerun",
+    "Four-combination unseen-task acceptance"
+  ],
+  "real_measurement_evidence": "Unavailable by user statement; real rating remains OPEN",
+  "G1_G2_unchanged": true
+}

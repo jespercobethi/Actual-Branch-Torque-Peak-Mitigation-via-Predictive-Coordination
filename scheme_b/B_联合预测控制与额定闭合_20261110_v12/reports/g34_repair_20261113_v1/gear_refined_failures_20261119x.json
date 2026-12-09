@@ -1,0 +1,3465 @@
+{
+  "schema": "B_G4_OBSERVED_MECHANICAL_FAILURE_REFINEMENT_V1",
+  "utc": "2026-11-19T04:40:35.860204+00:00",
+  "source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\gear_closed_loop_20261119w.json",
+    "sha256": "1d9879bf4bc169d922eda17ac8846d62752595fd1b99265b2458a3dbea6dcb9b"
+  },
+  "refined_case_cells": [
+    {
+      "case": "S004",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "71b41a352c39461ccf14c75818c2f5f12ab581070319293c9dbfabd967d983db",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__window__nominal_both__x2.log",
+        "sha256": "9c407f8958bd3dc169ed8a7e3aaca33ca97f1634629f4527dad125c3b4a8a280"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__window__nominal_both__x2.bin",
+        "sha256": "6470fad330e5efbf3e59d119e0cc5cd2a770231b5a5532c5dfc2130e39bca32c"
+      },
+      "metrics": {
+        "case_id": "S004",
+        "scenario_class": 4,
+        "tau_peak_Nm": 85036.99761078757,
+        "angle_rmse_deg": 0.46463900217614984,
+        "current_peak_A": 80.16441204946292,
+        "capacity_share_rms_Nm": 1558.2618766937273,
+        "minimum_blade_speed_deg_s": -3.3156137991198387,
+        "reverse_duration_s": 1.504,
+        "common_excess_integral_Nms": 147.03157460943916,
+        "common_excess_any_branch_s": 0.0443,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.212700000000001,
+        "tail_settled_confirmed_s": 5.212700000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26487,
+          "t_s": 2.6487000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 85036.99761078757
+        },
+        "maximum_motor_rpm": 343.08450470785016,
+        "Vdq_peak_V": 44.584639323678566,
+        "last_second_RMSE_deg": 0.00628779806696587,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        77709.03899418817,
+        85036.99761078757,
+        44419.97682839671
+      ],
+      "new_true_blade_inertia": 114884.1686194793,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.08454859085681905,
+        0.09353177447042549,
+        0.0848652522457959
+      ],
+      "contact_loss_per_branch_J": [
+        54.83493204196846,
+        45.744803083137704,
+        55.54795206627834
+      ]
+    },
+    {
+      "case": "S004",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "71b41a352c39461ccf14c75818c2f5f12ab581070319293c9dbfabd967d983db",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__risk__nominal_both__x2.log",
+        "sha256": "8a3c45a090401b0df51895816211519b9f54fcaa202b512da9374f312c92e8fd"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__risk__nominal_both__x2.bin",
+        "sha256": "914025edfe9217653f311f57007256b2a9a7a6da4815061f9da4c7edd2912171"
+      },
+      "metrics": {
+        "case_id": "S004",
+        "scenario_class": 4,
+        "tau_peak_Nm": 81602.72382087927,
+        "angle_rmse_deg": 0.4227250101338181,
+        "current_peak_A": 80.15751960823134,
+        "capacity_share_rms_Nm": 1758.153016905035,
+        "minimum_blade_speed_deg_s": -3.2077563144534857,
+        "reverse_duration_s": 1.192,
+        "common_excess_integral_Nms": 31.313175623630926,
+        "common_excess_any_branch_s": 0.0286,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.084300000000001,
+        "tail_settled_confirmed_s": 5.084300000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26328,
+          "t_s": 2.6328,
+          "branch": 2,
+          "signed_tau_Nm": 81602.72382087927
+        },
+        "maximum_motor_rpm": 327.6974535034723,
+        "Vdq_peak_V": 48.57461383183174,
+        "last_second_RMSE_deg": 0.0006861974845169423,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        71697.69997820428,
+        81602.72382087927,
+        44436.54702056947
+      ],
+      "new_true_blade_inertia": 114884.1686194793,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.09279845335911067,
+        0.11004816586390227,
+        0.10263162280628656
+      ],
+      "contact_loss_per_branch_J": [
+        79.77344265581007,
+        69.6022143222512,
+        71.12260451872062
+      ]
+    },
+    {
+      "case": "S005",
+      "group": "stress",
+      "class_id": 1,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "af52321bad53ce345afff8110fb89ec4cbb9a8e26179f2a8ae8b072388dc1ee4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__window__nominal_both__x2.log",
+        "sha256": "943eec1cf36ae0c96e459f19af4c75a4937eac1ef118fa9a858255660346eed6"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__window__nominal_both__x2.bin",
+        "sha256": "cbfc06db0aee47676dc42ddcc647cf08953735f22c9557db5c71a9a164f7037b"
+      },
+      "metrics": {
+        "case_id": "S005",
+        "scenario_class": 1,
+        "tau_peak_Nm": 79906.14649852333,
+        "angle_rmse_deg": 0.686844139512976,
+        "current_peak_A": 80.14050392453754,
+        "capacity_share_rms_Nm": 1593.8178115688597,
+        "minimum_blade_speed_deg_s": -4.625842493578258,
+        "reverse_duration_s": 0.8722000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.817500000000001,
+        "tail_settled_confirmed_s": 4.817500000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26336,
+          "t_s": 2.6336,
+          "branch": 1,
+          "signed_tau_Nm": 79906.14649852333
+        },
+        "maximum_motor_rpm": 468.5532279293168,
+        "Vdq_peak_V": 60.69320477767922,
+        "last_second_RMSE_deg": 0.0005607032697240632,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        79906.14649852333,
+        77558.2735429604,
+        51066.652798367904
+      ],
+      "new_true_blade_inertia": 90511.5853232563,
+      "new_true_motor_inertia": [
+        0.05486911262539053,
+        0.06198556499268041,
+        0.06744751059972208
+      ],
+      "gap_fraction_per_branch": [
+        0.0866652222462959,
+        0.08501524974583757,
+        0.0863985600239996
+      ],
+      "contact_loss_per_branch_J": [
+        73.8246414370724,
+        75.19240562966205,
+        58.72146998617688
+      ]
+    },
+    {
+      "case": "S005",
+      "group": "stress",
+      "class_id": 1,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "af52321bad53ce345afff8110fb89ec4cbb9a8e26179f2a8ae8b072388dc1ee4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__risk__nominal_both__x2.log",
+        "sha256": "16ddb856cfbfd931c289e3a83a51975539c040aa3cdfd5b03ac413d507b5f2c9"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__risk__nominal_both__x2.bin",
+        "sha256": "0bfbed84e155cdd4085a9ea17d3c9641125742beaf55a0b188b2366280f0ff13"
+      },
+      "metrics": {
+        "case_id": "S005",
+        "scenario_class": 1,
+        "tau_peak_Nm": 76588.1191862208,
+        "angle_rmse_deg": 0.6480708539611924,
+        "current_peak_A": 80.13905037396783,
+        "capacity_share_rms_Nm": 1592.4132517107987,
+        "minimum_blade_speed_deg_s": -4.537175610971006,
+        "reverse_duration_s": 0.931,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.119800000000001,
+        "tail_settled_confirmed_s": 5.119800000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26228,
+          "t_s": 2.6228000000000002,
+          "branch": 1,
+          "signed_tau_Nm": 76588.1191862208
+        },
+        "maximum_motor_rpm": 459.41201857846636,
+        "Vdq_peak_V": 59.46228803744096,
+        "last_second_RMSE_deg": 0.00311839831001256,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76588.1191862208,
+        74088.14003572191,
+        51066.652798367904
+      ],
+      "new_true_blade_inertia": 90511.5853232563,
+      "new_true_motor_inertia": [
+        0.05486911262539053,
+        0.06198556499268041,
+        0.06744751059972208
+      ],
+      "gap_fraction_per_branch": [
+        0.09879835336077732,
+        0.09569840502658289,
+        0.10541490975150414
+      ],
+      "contact_loss_per_branch_J": [
+        94.93417365408159,
+        93.1467681096371,
+        67.08661156840111
+      ]
+    },
+    {
+      "case": "S009",
+      "group": "stress",
+      "class_id": 1,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "44333b828b08029ab39faf2bf342ff554224ef25307c0ab477f56425dd59865c",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__window__nominal_both__x2.log",
+        "sha256": "090c0bef7df22ac1f9ccfe20a944994cc70ac572baf1bafa8c625604aafedd46"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__window__nominal_both__x2.bin",
+        "sha256": "4a348f22b9bef3bae97ff4f75848829710d0a1df552635fc920ad50ef0110278"
+      },
+      "metrics": {
+        "case_id": "S009",
+        "scenario_class": 1,
+        "tau_peak_Nm": 82189.34508853215,
+        "angle_rmse_deg": 0.6496680822272782,
+        "current_peak_A": 80.26218207711746,
+        "capacity_share_rms_Nm": 1723.6629923010087,
+        "minimum_blade_speed_deg_s": -4.475436336502533,
+        "reverse_duration_s": 0.9052,
+        "common_excess_integral_Nms": 53.87471744538321,
+        "common_excess_any_branch_s": 0.0373,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.8352,
+        "tail_settled_confirmed_s": 4.8352
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26495,
+          "t_s": 2.6495,
+          "branch": 2,
+          "signed_tau_Nm": 82189.34508853215
+        },
+        "maximum_motor_rpm": 455.7181663127194,
+        "Vdq_peak_V": 60.74962391779099,
+        "last_second_RMSE_deg": 0.0017721736772120203,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        79261.57690671038,
+        82189.34508853215,
+        50787.764531470464
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.05764792519133253,
+        0.0674824431887,
+        0.058594024457968324
+      ],
+      "gap_fraction_per_branch": [
+        0.10028166197230046,
+        0.08789853502441626,
+        0.10088165197246712
+      ],
+      "contact_loss_per_branch_J": [
+        54.706655378853064,
+        58.19844881544248,
+        47.58197817781064
+      ]
+    },
+    {
+      "case": "S009",
+      "group": "stress",
+      "class_id": 1,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "44333b828b08029ab39faf2bf342ff554224ef25307c0ab477f56425dd59865c",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__risk__nominal_both__x2.log",
+        "sha256": "c5396f077f85869c30a16a3874a5ec48c47d108c1db37432e9c07e4cc510bb1f"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__risk__nominal_both__x2.bin",
+        "sha256": "0011c97ab17dfb0f6111cd321c13245b09dd778a53c415ccbb1cae3b044214cf"
+      },
+      "metrics": {
+        "case_id": "S009",
+        "scenario_class": 1,
+        "tau_peak_Nm": 77762.02900117141,
+        "angle_rmse_deg": 0.6124360722752261,
+        "current_peak_A": 80.23558547595088,
+        "capacity_share_rms_Nm": 1679.9549757951472,
+        "minimum_blade_speed_deg_s": -4.388185839227372,
+        "reverse_duration_s": 1.0057,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.2090000000000005,
+        "tail_settled_confirmed_s": 5.2090000000000005
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26440,
+          "t_s": 2.644,
+          "branch": 2,
+          "signed_tau_Nm": 77762.02900117141
+        },
+        "maximum_motor_rpm": 446.19532403597225,
+        "Vdq_peak_V": 64.70197058737186,
+        "last_second_RMSE_deg": 0.0018012383956429064,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        75287.50032336614,
+        77762.02900117141,
+        50787.764531470464
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.05764792519133253,
+        0.0674824431887,
+        0.058594024457968324
+      ],
+      "gap_fraction_per_branch": [
+        0.10968150530824486,
+        0.10256495725071249,
+        0.1181146980883652
+      ],
+      "contact_loss_per_branch_J": [
+        72.10998619860119,
+        73.2161674282482,
+        56.27751571109821
+      ]
+    },
+    {
+      "case": "S010",
+      "group": "stress",
+      "class_id": 2,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "0d5c7353adddbb4dd044d7d682c9caa3e49b3439dfd34ae176d9d9f6de6d1b3f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__window__nominal_both__x2.log",
+        "sha256": "891ac19b562a23985895b8009de1e133765d799dca7be9851d53a0e59d582a99"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__window__nominal_both__x2.bin",
+        "sha256": "7f891820dac561baab398adb8610fcffbf42e06c8f004fe58ccb26c0be49dad8"
+      },
+      "metrics": {
+        "case_id": "S010",
+        "scenario_class": 2,
+        "tau_peak_Nm": 79954.22877568651,
+        "angle_rmse_deg": 0.6591615229099195,
+        "current_peak_A": 80.25111831584009,
+        "capacity_share_rms_Nm": 1952.2616320629327,
+        "minimum_blade_speed_deg_s": -4.518142563753133,
+        "reverse_duration_s": 0.9005000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.7917000000000005,
+        "tail_settled_confirmed_s": 4.7917000000000005
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26435,
+          "t_s": 2.6435,
+          "branch": 2,
+          "signed_tau_Nm": 79954.22877568651
+        },
+        "maximum_motor_rpm": 461.2485558910119,
+        "Vdq_peak_V": 61.21012028176675,
+        "last_second_RMSE_deg": 0.0018944401554288576,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76613.7059587293,
+        79954.22877568651,
+        58681.5400282308
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.051993797429543694,
+        0.05515053008183824,
+        0.06794960185120848
+      ],
+      "gap_fraction_per_branch": [
+        0.08236529391176814,
+        0.08253195780070333,
+        0.1071815469742171
+      ],
+      "contact_loss_per_branch_J": [
+        68.30188422082294,
+        85.43877015063764,
+        50.423408983123636
+      ]
+    },
+    {
+      "case": "S010",
+      "group": "stress",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "0d5c7353adddbb4dd044d7d682c9caa3e49b3439dfd34ae176d9d9f6de6d1b3f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__risk__nominal_both__x2.log",
+        "sha256": "c26932f9f874ea7c762526b7753530033044d0af34821b6f512ff1c11e114e76"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__risk__nominal_both__x2.bin",
+        "sha256": "dfa0583e978286061110c401c26813bff8b60d8bbeba8df65fbd1653f6aeaed5"
+      },
+      "metrics": {
+        "case_id": "S010",
+        "scenario_class": 2,
+        "tau_peak_Nm": 73956.84006519034,
+        "angle_rmse_deg": 0.6489053620235449,
+        "current_peak_A": 80.24837123579356,
+        "capacity_share_rms_Nm": 1854.4110410911408,
+        "minimum_blade_speed_deg_s": -4.541746876675917,
+        "reverse_duration_s": 0.9843000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.117,
+        "tail_settled_confirmed_s": 5.117
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26234,
+          "t_s": 2.6234,
+          "branch": 2,
+          "signed_tau_Nm": 73956.84006519034
+        },
+        "maximum_motor_rpm": 461.05225738165717,
+        "Vdq_peak_V": 66.70488339579553,
+        "last_second_RMSE_deg": 0.0029374613701815145,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        70376.9078201545,
+        73956.84006519034,
+        58681.5400282308
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.051993797429543694,
+        0.05515053008183824,
+        0.06794960185120848
+      ],
+      "gap_fraction_per_branch": [
+        0.09226512891451809,
+        0.09511508141530975,
+        0.12026466225562907
+      ],
+      "contact_loss_per_branch_J": [
+        83.03705313440763,
+        104.56822151317914,
+        55.41905239415527
+      ]
+    },
+    {
+      "case": "S011",
+      "group": "stress",
+      "class_id": 3,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "c385762a43e641541df7d482ffa244dc7a6ee8304ac97d0bb536e90de4c919be",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S011__window__nominal_both__x2.log",
+        "sha256": "2cb9f7937088c36ab5b720ec549bc46bcc22ad7aad052d4eaaaf0008484b3c6e"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S011__window__nominal_both__x2.bin",
+        "sha256": "b9aec51a9af92a1737d815d79a80f1bc8029ea65802138d998275a259137dd1c"
+      },
+      "metrics": {
+        "case_id": "S011",
+        "scenario_class": 3,
+        "tau_peak_Nm": 82396.19588358894,
+        "angle_rmse_deg": 0.6647306222931482,
+        "current_peak_A": 80.25289377623805,
+        "capacity_share_rms_Nm": 1456.440045775253,
+        "minimum_blade_speed_deg_s": -4.576839418320364,
+        "reverse_duration_s": 0.8726,
+        "common_excess_integral_Nms": 48.69501677864995,
+        "common_excess_any_branch_s": 0.0304,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.9013,
+        "tail_settled_confirmed_s": 4.9013
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26382,
+          "t_s": 2.6382000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 82396.19588358894
+        },
+        "maximum_motor_rpm": 461.19182403361185,
+        "Vdq_peak_V": 62.183980819341095,
+        "last_second_RMSE_deg": 0.0013035828625527475,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        80103.020108815,
+        82396.19588358894,
+        52840.24968183126
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.07004575104565203,
+        0.05549066694010617,
+        0.04986741616391782
+      ],
+      "gap_fraction_per_branch": [
+        0.09536507724871252,
+        0.09131514474758753,
+        0.09694838419359678
+      ],
+      "contact_loss_per_branch_J": [
+        55.63853526442226,
+        58.9941328764579,
+        56.902065658010315
+      ]
+    },
+    {
+      "case": "S011",
+      "group": "stress",
+      "class_id": 3,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "c385762a43e641541df7d482ffa244dc7a6ee8304ac97d0bb536e90de4c919be",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S011__risk__nominal_both__x2.log",
+        "sha256": "6546c6e67e023d8867f2e8cfcc6cf3a899a6258f888183ad9551d4e0716d3ef4"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S011__risk__nominal_both__x2.bin",
+        "sha256": "a38c3b6352d39a61f9bbe55bbfa47a90a8f7d0fb262a255f96d11af171e75610"
+      },
+      "metrics": {
+        "case_id": "S011",
+        "scenario_class": 3,
+        "tau_peak_Nm": 76700.48410182098,
+        "angle_rmse_deg": 0.6338230553844131,
+        "current_peak_A": 80.24781909427455,
+        "capacity_share_rms_Nm": 1409.9850259868997,
+        "minimum_blade_speed_deg_s": -4.523646774869565,
+        "reverse_duration_s": 0.9919,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1996,
+        "tail_settled_confirmed_s": 5.1996
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26235,
+          "t_s": 2.6235,
+          "branch": 2,
+          "signed_tau_Nm": 76700.48410182098
+        },
+        "maximum_motor_rpm": 456.1988215211374,
+        "Vdq_peak_V": 65.59579832107885,
+        "last_second_RMSE_deg": 0.002220127486408465,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76112.56666163502,
+        76700.48410182098,
+        52840.24968183126
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.07004575104565203,
+        0.05549066694010617,
+        0.04986741616391782
+      ],
+      "gap_fraction_per_branch": [
+        0.1071815469742171,
+        0.10128164530591156,
+        0.11353144114264763
+      ],
+      "contact_loss_per_branch_J": [
+        69.73270079892622,
+        75.07665410217497,
+        66.34979540570018
+      ]
+    },
+    {
+      "case": "S012",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "a9e4e38e820a4f982c0e60a0599e155901a9dbd2968fb65a21c90099796a52e4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__window__nominal_both__x2.log",
+        "sha256": "0f9ec4ab25a33dd1cd72e50caaa2b385796faa8ac545a6d965576eb77fbed5e5"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__window__nominal_both__x2.bin",
+        "sha256": "a4e0bdfa0cee5c38bf0f194f3ffe9ccb433684b0234464c59c7df6ab7bae522b"
+      },
+      "metrics": {
+        "case_id": "S012",
+        "scenario_class": 4,
+        "tau_peak_Nm": 82522.79324052093,
+        "angle_rmse_deg": 0.655177814942004,
+        "current_peak_A": 80.27008019936423,
+        "capacity_share_rms_Nm": 1614.5876064020558,
+        "minimum_blade_speed_deg_s": -4.496543892505138,
+        "reverse_duration_s": 0.8530000000000001,
+        "common_excess_integral_Nms": 67.54117677303813,
+        "common_excess_any_branch_s": 0.040600000000000004,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.8003,
+        "tail_settled_confirmed_s": 4.8003
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26500,
+          "t_s": 2.65,
+          "branch": 2,
+          "signed_tau_Nm": 82522.79324052093
+        },
+        "maximum_motor_rpm": 457.86948349566103,
+        "Vdq_peak_V": 60.1158041085329,
+        "last_second_RMSE_deg": 0.0018411712416600478,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76002.9158362836,
+        82522.79324052093,
+        53636.2654805403
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.049085532443387446,
+        0.0712462893048555,
+        0.06213411916949735
+      ],
+      "gap_fraction_per_branch": [
+        0.08279862002299962,
+        0.08733187780203663,
+        0.09333177780370328
+      ],
+      "contact_loss_per_branch_J": [
+        76.44129866626886,
+        78.30780186609987,
+        64.8114905631068
+      ]
+    },
+    {
+      "case": "S012",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "a9e4e38e820a4f982c0e60a0599e155901a9dbd2968fb65a21c90099796a52e4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__risk__nominal_both__x2.log",
+        "sha256": "95f3ac4b6320cdb9b275e2fcc8d1a6acac406caa3a530132a9cc1fa9261d985d"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__risk__nominal_both__x2.bin",
+        "sha256": "ed991a6ecc33f4afbcb9fc6e7881fff6a1d8e0af101c0d022200ca70be257111"
+      },
+      "metrics": {
+        "case_id": "S012",
+        "scenario_class": 4,
+        "tau_peak_Nm": 77768.20050619736,
+        "angle_rmse_deg": 0.6387352733504829,
+        "current_peak_A": 80.2696516900225,
+        "capacity_share_rms_Nm": 1578.7712534917769,
+        "minimum_blade_speed_deg_s": -4.495908053257312,
+        "reverse_duration_s": 0.9284,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1183000000000005,
+        "tail_settled_confirmed_s": 5.1183000000000005
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26447,
+          "t_s": 2.6447000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 77768.20050619736
+        },
+        "maximum_motor_rpm": 454.1667953986816,
+        "Vdq_peak_V": 59.616135899813415,
+        "last_second_RMSE_deg": 0.0026512952195469073,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        70592.34934144933,
+        77768.20050619736,
+        53636.2654805403
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.049085532443387446,
+        0.0712462893048555,
+        0.06213411916949735
+      ],
+      "gap_fraction_per_branch": [
+        0.09356510724821253,
+        0.09969833836102732,
+        0.10779820336327728
+      ],
+      "contact_loss_per_branch_J": [
+        93.08708754616967,
+        93.23734432166177,
+        72.57581700095065
+      ]
+    },
+    {
+      "case": "S001",
+      "group": "stress",
+      "class_id": 1,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "8f8999618901209f165b3c894431a75f5a835d7258202f227395d51baa119ad8",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S001__window__worst_gap_both__x2.log",
+        "sha256": "0f65bf24716e22bd74e2ee277b0bd3d8e0c4bba6b855890c9a2a68d44a1bc32b"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S001__window__worst_gap_both__x2.bin",
+        "sha256": "565fca0e5cc45ae2419d6de5b4bcecdb2cfa0d606d2998b19639f16e472cdeff"
+      },
+      "metrics": {
+        "case_id": "S001",
+        "scenario_class": 1,
+        "tau_peak_Nm": 82677.41261910301,
+        "angle_rmse_deg": 0.553075542081367,
+        "current_peak_A": 80.13119057127903,
+        "capacity_share_rms_Nm": 1776.6046572413507,
+        "minimum_blade_speed_deg_s": -3.847324786629236,
+        "reverse_duration_s": 1.2570000000000001,
+        "common_excess_integral_Nms": 55.810705250720545,
+        "common_excess_any_branch_s": 0.0315,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.101400000000001,
+        "tail_settled_confirmed_s": 5.101400000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26452,
+          "t_s": 2.6452,
+          "branch": 2,
+          "signed_tau_Nm": 82677.41261910301
+        },
+        "maximum_motor_rpm": 397.11358946775454,
+        "Vdq_peak_V": 51.378714753733284,
+        "last_second_RMSE_deg": 0.004249667791946158,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        78552.50719679314,
+        82677.41261910301,
+        47950.35827662783
+      ],
+      "new_true_blade_inertia": 108871.78235107451,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.095798403359944,
+        0.1157814036432726,
+        0.09728171197146714
+      ],
+      "contact_loss_per_branch_J": [
+        65.85347235882469,
+        57.829106240314296,
+        64.76212681901843
+      ]
+    },
+    {
+      "case": "S001",
+      "group": "stress",
+      "class_id": 1,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "8f8999618901209f165b3c894431a75f5a835d7258202f227395d51baa119ad8",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S001__risk__worst_gap_both__x2.log",
+        "sha256": "dcaf1fca1dc17fe48248bcbc6e0ab0de5f3f3b0fed385f65dd4ef486066612a3"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S001__risk__worst_gap_both__x2.bin",
+        "sha256": "d5dc166c060b548e397c0c147bfc787942e8a113326bd0c02e2f46ab6bc8560c"
+      },
+      "metrics": {
+        "case_id": "S001",
+        "scenario_class": 1,
+        "tau_peak_Nm": 79574.3566498093,
+        "angle_rmse_deg": 0.5099885370529739,
+        "current_peak_A": 80.12785211850404,
+        "capacity_share_rms_Nm": 1866.6838036910706,
+        "minimum_blade_speed_deg_s": -3.7320422705690692,
+        "reverse_duration_s": 1.2891000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.4152000000000005,
+        "tail_settled_confirmed_s": 5.4152000000000005
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26308,
+          "t_s": 2.6308000000000002,
+          "branch": 2,
+          "signed_tau_Nm": 79574.3566498093
+        },
+        "maximum_motor_rpm": 382.8525306072247,
+        "Vdq_peak_V": 55.08279098411628,
+        "last_second_RMSE_deg": 0.0017385908420724002,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        72399.13769458336,
+        79574.3566498093,
+        47950.35827662783
+      ],
+      "new_true_blade_inertia": 108871.78235107451,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.12461458975683738,
+        0.14906418226362894,
+        0.13889768503858269
+      ],
+      "contact_loss_per_branch_J": [
+        107.59324805329564,
+        95.52774921830319,
+        94.29443474028295
+      ]
+    },
+    {
+      "case": "S004",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "71b41a352c39461ccf14c75818c2f5f12ab581070319293c9dbfabd967d983db",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__window__worst_gap_both__x2.log",
+        "sha256": "47f970bda3c4d5ae3ebc9e17290a1f58e08730c3d2fad39a78f74340aa62e6ec"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__window__worst_gap_both__x2.bin",
+        "sha256": "cf9b58896c0f6ccd24f313136ebc588aa3c570136d6784c27058462d875e2b9e"
+      },
+      "metrics": {
+        "case_id": "S004",
+        "scenario_class": 4,
+        "tau_peak_Nm": 85035.96457392232,
+        "angle_rmse_deg": 0.4645157492900013,
+        "current_peak_A": 80.16443880833539,
+        "capacity_share_rms_Nm": 1595.0945017428392,
+        "minimum_blade_speed_deg_s": -3.3141933869227325,
+        "reverse_duration_s": 1.493,
+        "common_excess_integral_Nms": 146.9897264943174,
+        "common_excess_any_branch_s": 0.0443,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1908,
+        "tail_settled_confirmed_s": 5.1908
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26487,
+          "t_s": 2.6487000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 85035.96457392232
+        },
+        "maximum_motor_rpm": 342.9436071515938,
+        "Vdq_peak_V": 44.565651877482814,
+        "last_second_RMSE_deg": 0.006124224420797298,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        77709.43422961372,
+        85035.96457392232,
+        46908.54505703394
+      ],
+      "new_true_blade_inertia": 114884.1686194793,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.09666505558240696,
+        0.11298145030916151,
+        0.0977817036382727
+      ],
+      "contact_loss_per_branch_J": [
+        61.5005654514001,
+        52.77324600006972,
+        64.48107037501703
+      ]
+    },
+    {
+      "case": "S004",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "71b41a352c39461ccf14c75818c2f5f12ab581070319293c9dbfabd967d983db",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__risk__worst_gap_both__x2.log",
+        "sha256": "b7d6cbb9ff2c3e6d3d8cb6bd97c1e4c4f9b1e84c41b0ecf3fb149d6fdfec74d8"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S004__risk__worst_gap_both__x2.bin",
+        "sha256": "788709b2030691254741b65f63128cbe756fa0ddc25a1cbf33d2ba9a556ecba1"
+      },
+      "metrics": {
+        "case_id": "S004",
+        "scenario_class": 4,
+        "tau_peak_Nm": 81594.99824089755,
+        "angle_rmse_deg": 0.4226900658476953,
+        "current_peak_A": 80.15752577535905,
+        "capacity_share_rms_Nm": 1867.3935640443578,
+        "minimum_blade_speed_deg_s": -3.206748560859039,
+        "reverse_duration_s": 1.3425,
+        "common_excess_integral_Nms": 31.101756612999306,
+        "common_excess_any_branch_s": 0.0286,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.4411000000000005,
+        "tail_settled_confirmed_s": 5.4411000000000005
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26328,
+          "t_s": 2.6328,
+          "branch": 2,
+          "signed_tau_Nm": 81594.99824089755
+        },
+        "maximum_motor_rpm": 327.59665197714435,
+        "Vdq_peak_V": 48.56104198712561,
+        "last_second_RMSE_deg": 0.0028932990134593432,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.842170943040401e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        71696.1551534491,
+        81594.99824089755,
+        46920.10555554154
+      ],
+      "new_true_blade_inertia": 114884.1686194793,
+      "new_true_motor_inertia": [
+        0.04836337477328322,
+        0.07236337477328321,
+        0.04836337477328322
+      ],
+      "gap_fraction_per_branch": [
+        0.12764787253545773,
+        0.15068082198630023,
+        0.14121431309478175
+      ],
+      "contact_loss_per_branch_J": [
+        108.13641244160506,
+        95.6492357414095,
+        93.42647946669064
+      ]
+    },
+    {
+      "case": "S005",
+      "group": "stress",
+      "class_id": 1,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "af52321bad53ce345afff8110fb89ec4cbb9a8e26179f2a8ae8b072388dc1ee4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__window__worst_gap_both__x2.log",
+        "sha256": "6b32e52170169a13eabd4fb3ecb704cffa9c2f7d634396a52259dbc8eea49700"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__window__worst_gap_both__x2.bin",
+        "sha256": "83e8c3faa9b9c9bbc4de4bd7b862a756c3645cc3b06f5cdaf46f312a442601d2"
+      },
+      "metrics": {
+        "case_id": "S005",
+        "scenario_class": 1,
+        "tau_peak_Nm": 79906.24027234135,
+        "angle_rmse_deg": 0.6868336735074705,
+        "current_peak_A": 80.14050389938643,
+        "capacity_share_rms_Nm": 1604.8740075923138,
+        "minimum_blade_speed_deg_s": -4.625773661770327,
+        "reverse_duration_s": 0.8793000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.8365,
+        "tail_settled_confirmed_s": 4.8365
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26336,
+          "t_s": 2.6336,
+          "branch": 1,
+          "signed_tau_Nm": 79906.24027234135
+        },
+        "maximum_motor_rpm": 468.54652122017455,
+        "Vdq_peak_V": 60.69227914481647,
+        "last_second_RMSE_deg": 0.000385752890294256,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        79906.24027234135,
+        77558.30112540329,
+        52877.27089427987
+      ],
+      "new_true_blade_inertia": 90511.5853232563,
+      "new_true_motor_inertia": [
+        0.05486911262539053,
+        0.06198556499268041,
+        0.06744751059972208
+      ],
+      "gap_fraction_per_branch": [
+        0.10418159697338378,
+        0.09816503058282362,
+        0.1000483325277912
+      ],
+      "contact_loss_per_branch_J": [
+        81.4050343716,
+        81.63584764847454,
+        63.88116573687348
+      ]
+    },
+    {
+      "case": "S005",
+      "group": "stress",
+      "class_id": 1,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "af52321bad53ce345afff8110fb89ec4cbb9a8e26179f2a8ae8b072388dc1ee4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__risk__worst_gap_both__x2.log",
+        "sha256": "9794b181ff119cc2371c0f601d68377d0dffff39ce0b305d9a9f6661bc6d0a81"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S005__risk__worst_gap_both__x2.bin",
+        "sha256": "2f5610939ea4b13efc7994b7bb74407cf9fd97e67d006fd5836bea0beb64845c"
+      },
+      "metrics": {
+        "case_id": "S005",
+        "scenario_class": 1,
+        "tau_peak_Nm": 76588.00887374608,
+        "angle_rmse_deg": 0.6480716755997068,
+        "current_peak_A": 80.13905030549202,
+        "capacity_share_rms_Nm": 1630.4778802452815,
+        "minimum_blade_speed_deg_s": -4.537103983066245,
+        "reverse_duration_s": 1.0423,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1638,
+        "tail_settled_confirmed_s": 5.1638
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26228,
+          "t_s": 2.6228000000000002,
+          "branch": 1,
+          "signed_tau_Nm": 76588.00887374608
+        },
+        "maximum_motor_rpm": 459.404896511375,
+        "Vdq_peak_V": 59.46132355177401,
+        "last_second_RMSE_deg": 0.0021147764042322116,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.842170943040401e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76588.00887374608,
+        74088.02088744845,
+        52877.27089427987
+      ],
+      "new_true_blade_inertia": 90511.5853232563,
+      "new_true_motor_inertia": [
+        0.05486911262539053,
+        0.06198556499268041,
+        0.06744751059972208
+      ],
+      "gap_fraction_per_branch": [
+        0.12018133031116147,
+        0.11494808419859669,
+        0.12583123614606423
+      ],
+      "contact_loss_per_branch_J": [
+        114.01664119057628,
+        109.50602942057253,
+        76.12480335164183
+      ]
+    },
+    {
+      "case": "S008",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "5a1c8998adfd9a8670b38b986fdabbaa552d7dbe4e62155ea5825121cbaef169",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S008__window__worst_gap_both__x2.log",
+        "sha256": "38673908d67eab1436514745e5b7699d086d0b1056cdde4933e7d75910451766"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S008__window__worst_gap_both__x2.bin",
+        "sha256": "3d4f6c45ea834c7cfccdee1320df2dcaf02fcbe732ccf299fdb54ced547bc59b"
+      },
+      "metrics": {
+        "case_id": "S008",
+        "scenario_class": 4,
+        "tau_peak_Nm": 81693.37995542493,
+        "angle_rmse_deg": 0.5838390765239709,
+        "current_peak_A": 80.18059434738062,
+        "capacity_share_rms_Nm": 1519.6108911616836,
+        "minimum_blade_speed_deg_s": -3.9636220752336997,
+        "reverse_duration_s": 1.0397,
+        "common_excess_integral_Nms": 32.13142195371712,
+        "common_excess_any_branch_s": 0.0286,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.958,
+        "tail_settled_confirmed_s": 4.958
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26497,
+          "t_s": 2.6497,
+          "branch": 1,
+          "signed_tau_Nm": 81693.37995542493
+        },
+        "maximum_motor_rpm": 404.0192704138437,
+        "Vdq_peak_V": 53.96916100719425,
+        "last_second_RMSE_deg": 0.0026668369356175614,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        81693.37995542493,
+        74941.8562714125,
+        48805.14182858357
+      ],
+      "new_true_blade_inertia": 114688.45507952037,
+      "new_true_motor_inertia": [
+        0.06639891202807273,
+        0.05201270553992501,
+        0.06884789667827675
+      ],
+      "gap_fraction_per_branch": [
+        0.08809853169113849,
+        0.0845985900234996,
+        0.08979850335827737
+      ],
+      "contact_loss_per_branch_J": [
+        46.186052445508835,
+        55.61371210013105,
+        34.79932041964461
+      ]
+    },
+    {
+      "case": "S008",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "5a1c8998adfd9a8670b38b986fdabbaa552d7dbe4e62155ea5825121cbaef169",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S008__risk__worst_gap_both__x2.log",
+        "sha256": "3e59992733b6c31082b8cf2c9e8d3b56717040e33febaf7bea1ded19b1aed111"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S008__risk__worst_gap_both__x2.bin",
+        "sha256": "d7ad6ecce0df102866e8d81b3eb5e355d4db9b11619440a89b31989ba9cf41db"
+      },
+      "metrics": {
+        "case_id": "S008",
+        "scenario_class": 4,
+        "tau_peak_Nm": 77271.86976069328,
+        "angle_rmse_deg": 0.5428526836678476,
+        "current_peak_A": 80.18049067246537,
+        "capacity_share_rms_Nm": 1536.1312778054316,
+        "minimum_blade_speed_deg_s": -3.877037470033687,
+        "reverse_duration_s": 1.1789,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.325200000000001,
+        "tail_settled_confirmed_s": 5.325200000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26341,
+          "t_s": 2.6341,
+          "branch": 1,
+          "signed_tau_Nm": 77271.86976069328
+        },
+        "maximum_motor_rpm": 392.7088555843602,
+        "Vdq_peak_V": 52.63487345957173,
+        "last_second_RMSE_deg": 0.001192083414348878,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        77271.86976069328,
+        69783.1359269439,
+        48805.14182858357
+      ],
+      "new_true_blade_inertia": 114688.45507952037,
+      "new_true_motor_inertia": [
+        0.06639891202807273,
+        0.05201270553992501,
+        0.06884789667827675
+      ],
+      "gap_fraction_per_branch": [
+        0.11998133364443926,
+        0.10536491058482358,
+        0.1331311144814253
+      ],
+      "contact_loss_per_branch_J": [
+        85.11284053541846,
+        100.3499169652504,
+        52.082200158541404
+      ]
+    },
+    {
+      "case": "S009",
+      "group": "stress",
+      "class_id": 1,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "44333b828b08029ab39faf2bf342ff554224ef25307c0ab477f56425dd59865c",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__window__worst_gap_both__x2.log",
+        "sha256": "d4e77306171e5bf787ddf751024d1c70d34592bb453dc61119840227ee1a3dab"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__window__worst_gap_both__x2.bin",
+        "sha256": "a13fa8b8e60332d17cbe3ea643b76aa6e0d5be23869d7c3b7d205dc4bd764006"
+      },
+      "metrics": {
+        "case_id": "S009",
+        "scenario_class": 1,
+        "tau_peak_Nm": 82192.45546015739,
+        "angle_rmse_deg": 0.6496253501211854,
+        "current_peak_A": 80.26218186380133,
+        "capacity_share_rms_Nm": 1739.9747517001297,
+        "minimum_blade_speed_deg_s": -4.475152443601608,
+        "reverse_duration_s": 0.9903000000000001,
+        "common_excess_integral_Nms": 53.98168285632256,
+        "common_excess_any_branch_s": 0.0373,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.009200000000001,
+        "tail_settled_confirmed_s": 5.009200000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26495,
+          "t_s": 2.6495,
+          "branch": 2,
+          "signed_tau_Nm": 82192.45546015739
+        },
+        "maximum_motor_rpm": 455.68986096393365,
+        "Vdq_peak_V": 60.74573759869762,
+        "last_second_RMSE_deg": 0.001596290072126383,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        79266.83267275234,
+        82192.45546015739,
+        54962.78178034284
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.05764792519133253,
+        0.0674824431887,
+        0.058594024457968324
+      ],
+      "gap_fraction_per_branch": [
+        0.1157647372543791,
+        0.09933167780536992,
+        0.11573140447659205
+      ],
+      "contact_loss_per_branch_J": [
+        66.15022173339045,
+        68.83031141617009,
+        58.28940592713594
+      ]
+    },
+    {
+      "case": "S009",
+      "group": "stress",
+      "class_id": 1,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "44333b828b08029ab39faf2bf342ff554224ef25307c0ab477f56425dd59865c",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__risk__worst_gap_both__x2.log",
+        "sha256": "8388f47bb4365d17116b0c99ded5f43dba45d7e13b2b191f79d84920f578b30d"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S009__risk__worst_gap_both__x2.bin",
+        "sha256": "3d6511106fc1471323b9e35fdfb7eba69e317489f2bb711a905c6b3f231c2e8b"
+      },
+      "metrics": {
+        "case_id": "S009",
+        "scenario_class": 1,
+        "tau_peak_Nm": 77764.40586659547,
+        "angle_rmse_deg": 0.612461830023483,
+        "current_peak_A": 80.23558614335653,
+        "capacity_share_rms_Nm": 1729.2551876632526,
+        "minimum_blade_speed_deg_s": -4.387956946236541,
+        "reverse_duration_s": 1.2205000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.450900000000001,
+        "tail_settled_confirmed_s": 5.450900000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26440,
+          "t_s": 2.644,
+          "branch": 2,
+          "signed_tau_Nm": 77764.40586659547
+        },
+        "maximum_motor_rpm": 446.17270898835835,
+        "Vdq_peak_V": 64.6988370001308,
+        "last_second_RMSE_deg": 0.0016229488687333818,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        75291.40986932602,
+        77764.40586659547,
+        54962.78178034284
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.05764792519133253,
+        0.0674824431887,
+        0.058594024457968324
+      ],
+      "gap_fraction_per_branch": [
+        0.14651422476292061,
+        0.1306644889251846,
+        0.15683071948800853
+      ],
+      "contact_loss_per_branch_J": [
+        102.71512031820214,
+        102.65744856406086,
+        76.35279023281309
+      ]
+    },
+    {
+      "case": "S010",
+      "group": "stress",
+      "class_id": 2,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "0d5c7353adddbb4dd044d7d682c9caa3e49b3439dfd34ae176d9d9f6de6d1b3f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__window__worst_gap_both__x2.log",
+        "sha256": "23e420ed845e3f187bbe1beae5574f26d26baf1c0ddedc5fa0d945f54b2ebe23"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__window__worst_gap_both__x2.bin",
+        "sha256": "e193b571580df5f78c19766915b38bb5dbebdebeea0034934bf31baa38f2a952"
+      },
+      "metrics": {
+        "case_id": "S010",
+        "scenario_class": 2,
+        "tau_peak_Nm": 79949.97585318488,
+        "angle_rmse_deg": 0.6590686768547339,
+        "current_peak_A": 80.25111791447458,
+        "capacity_share_rms_Nm": 1951.387162732752,
+        "minimum_blade_speed_deg_s": -4.517243430236441,
+        "reverse_duration_s": 0.9677,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.879300000000001,
+        "tail_settled_confirmed_s": 4.879300000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26435,
+          "t_s": 2.6435,
+          "branch": 2,
+          "signed_tau_Nm": 79949.97585318488
+        },
+        "maximum_motor_rpm": 461.1579846538891,
+        "Vdq_peak_V": 61.19769004533729,
+        "last_second_RMSE_deg": 0.0017129817544901203,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76608.80767726435,
+        79949.97585318488,
+        63230.16290668748
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.051993797429543694,
+        0.05515053008183824,
+        0.06794960185120848
+      ],
+      "gap_fraction_per_branch": [
+        0.10054832419459675,
+        0.10038166030566158,
+        0.13083115281411978
+      ],
+      "contact_loss_per_branch_J": [
+        80.00116009884107,
+        100.23124610591097,
+        60.036361086885655
+      ]
+    },
+    {
+      "case": "S010",
+      "group": "stress",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "0d5c7353adddbb4dd044d7d682c9caa3e49b3439dfd34ae176d9d9f6de6d1b3f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__risk__worst_gap_both__x2.log",
+        "sha256": "71839010644202a3820103363ba2bd2a67498fcdc287f2ca4ebcfd13c2e3d57b"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S010__risk__worst_gap_both__x2.bin",
+        "sha256": "9549da103d09e3cb090fe42b609cf226e06775273664854b7508031b508b7c90"
+      },
+      "metrics": {
+        "case_id": "S010",
+        "scenario_class": 2,
+        "tau_peak_Nm": 73953.59174286391,
+        "angle_rmse_deg": 0.6489914468871569,
+        "current_peak_A": 80.24837119948864,
+        "capacity_share_rms_Nm": 1871.2798955569438,
+        "minimum_blade_speed_deg_s": -4.541953624779056,
+        "reverse_duration_s": 1.0994000000000002,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1649,
+        "tail_settled_confirmed_s": 5.1649
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26234,
+          "t_s": 2.6234,
+          "branch": 2,
+          "signed_tau_Nm": 73953.59174286391
+        },
+        "maximum_motor_rpm": 461.0719678769465,
+        "Vdq_peak_V": 66.70729900835316,
+        "last_second_RMSE_deg": 0.0020435671301701533,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        70373.87016340013,
+        73953.59174286391,
+        63230.16290668748
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.051993797429543694,
+        0.05515053008183824,
+        0.06794960185120848
+      ],
+      "gap_fraction_per_branch": [
+        0.11954800753320778,
+        0.11913134781086981,
+        0.1566973883768604
+      ],
+      "contact_loss_per_branch_J": [
+        106.3200771711757,
+        133.98592513046898,
+        69.4532062697577
+      ]
+    },
+    {
+      "case": "S011",
+      "group": "stress",
+      "class_id": 3,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "c385762a43e641541df7d482ffa244dc7a6ee8304ac97d0bb536e90de4c919be",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_closed_loop_20261119w\\raw\\S011__window__worst_gap_both__x2.log",
+        "sha256": "dfc5874993dd3e8b51dac69370f4134016b207b6a6954c1118f4b3c8ec8593c8"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_closed_loop_20261119w\\raw\\S011__window__worst_gap_both__x2.bin",
+        "sha256": "ed9c297085b4eb3311ea191b25289417e66c3190e734794717ab6d1472c799ee"
+      },
+      "metrics": {
+        "case_id": "S011",
+        "scenario_class": 3,
+        "tau_peak_Nm": 82390.85899870313,
+        "angle_rmse_deg": 0.6646922206276951,
+        "current_peak_A": 80.25289376539602,
+        "capacity_share_rms_Nm": 1464.5571048680824,
+        "minimum_blade_speed_deg_s": -4.576666840748908,
+        "reverse_duration_s": 0.9459000000000001,
+        "common_excess_integral_Nms": 48.50943299333611,
+        "common_excess_any_branch_s": 0.0304,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.932600000000001,
+        "tail_settled_confirmed_s": 4.932600000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26382,
+          "t_s": 2.6382000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 82390.85899870313
+        },
+        "maximum_motor_rpm": 461.1747643470717,
+        "Vdq_peak_V": 62.18155532821084,
+        "last_second_RMSE_deg": 0.0011271350267783,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        80097.50397877609,
+        82390.85899870313,
+        58280.7534659355
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.07004575104565203,
+        0.05549066694010617,
+        0.04986741616391782
+      ],
+      "gap_fraction_per_branch": [
+        0.11541474308761521,
+        0.10829819503008284,
+        0.11113148114198097
+      ],
+      "contact_loss_per_branch_J": [
+        67.4911681570102,
+        71.98022725334759,
+        71.25337308824294
+      ]
+    },
+    {
+      "case": "S011",
+      "group": "stress",
+      "class_id": 3,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "c385762a43e641541df7d482ffa244dc7a6ee8304ac97d0bb536e90de4c919be",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_closed_loop_20261119w\\raw\\S011__risk__worst_gap_both__x2.log",
+        "sha256": "c59fa4c3603124b68cfb6f861ab443a4637b9bd90757455d477e33b6a9f0bb2c"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_closed_loop_20261119w\\raw\\S011__risk__worst_gap_both__x2.bin",
+        "sha256": "41b1987d67a5f46cc8a2eccb464b44175edd8bdc030262f43b3401d999c318d1"
+      },
+      "metrics": {
+        "case_id": "S011",
+        "scenario_class": 3,
+        "tau_peak_Nm": 76696.63472293664,
+        "angle_rmse_deg": 0.6338023417059744,
+        "current_peak_A": 80.24781776991281,
+        "capacity_share_rms_Nm": 1452.8315670390818,
+        "minimum_blade_speed_deg_s": -4.523466174646359,
+        "reverse_duration_s": 1.199,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.445900000000001,
+        "tail_settled_confirmed_s": 5.445900000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26235,
+          "t_s": 2.6235,
+          "branch": 2,
+          "signed_tau_Nm": 76696.63472293664
+        },
+        "maximum_motor_rpm": 456.1793845043914,
+        "Vdq_peak_V": 65.59369853401698,
+        "last_second_RMSE_deg": 0.0019933797994135644,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76108.26068991875,
+        76696.63472293664,
+        58280.7534659355
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.07004575104565203,
+        0.05549066694010617,
+        0.04986741616391782
+      ],
+      "gap_fraction_per_branch": [
+        0.15176413726437893,
+        0.14201429976167063,
+        0.14981416976383727
+      ],
+      "contact_loss_per_branch_J": [
+        98.84321205868441,
+        108.48067701112564,
+        92.22976578761188
+      ]
+    },
+    {
+      "case": "S012",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "a9e4e38e820a4f982c0e60a0599e155901a9dbd2968fb65a21c90099796a52e4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__window__worst_gap_both__x2.log",
+        "sha256": "e3eab1e1827c62d7fc277952c88aa1b3078725012cc6eee6abf231bb27110aac"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__window__worst_gap_both__x2.bin",
+        "sha256": "7644f217b44896cd8e218680b613e77d9290533f759876571456c22e8230afe4"
+      },
+      "metrics": {
+        "case_id": "S012",
+        "scenario_class": 4,
+        "tau_peak_Nm": 82522.81312337445,
+        "angle_rmse_deg": 0.6551637161123056,
+        "current_peak_A": 80.2700802024809,
+        "capacity_share_rms_Nm": 1610.4997992666467,
+        "minimum_blade_speed_deg_s": -4.496528386115882,
+        "reverse_duration_s": 0.9114000000000001,
+        "common_excess_integral_Nms": 67.54191640719168,
+        "common_excess_any_branch_s": 0.040600000000000004,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 4.885700000000001,
+        "tail_settled_confirmed_s": 4.885700000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26500,
+          "t_s": 2.65,
+          "branch": 2,
+          "signed_tau_Nm": 82522.81312337445
+        },
+        "maximum_motor_rpm": 457.867940920145,
+        "Vdq_peak_V": 60.115596668833355,
+        "last_second_RMSE_deg": 0.0016780593063489453,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76002.94226250962,
+        82522.81312337445,
+        53907.88127823392
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.049085532443387446,
+        0.0712462893048555,
+        0.06213411916949735
+      ],
+      "gap_fraction_per_branch": [
+        0.09243179280345327,
+        0.09478175363743938,
+        0.10531491141814303
+      ],
+      "contact_loss_per_branch_J": [
+        79.41402234789369,
+        81.14216484154822,
+        66.51755225717663
+      ]
+    },
+    {
+      "case": "S012",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "a9e4e38e820a4f982c0e60a0599e155901a9dbd2968fb65a21c90099796a52e4",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__risk__worst_gap_both__x2.log",
+        "sha256": "c9565e404b3a2527baa451a5e07f79fc4a905f56eebe540667025b6ea53de2ac"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S012__risk__worst_gap_both__x2.bin",
+        "sha256": "cf75fdb597687e41cc8279ebce769909b6080f3fd5b22fcce9d3264859b871a4"
+      },
+      "metrics": {
+        "case_id": "S012",
+        "scenario_class": 4,
+        "tau_peak_Nm": 77768.14306557304,
+        "angle_rmse_deg": 0.6387451789663342,
+        "current_peak_A": 80.26965169224728,
+        "capacity_share_rms_Nm": 1589.7741856189905,
+        "minimum_blade_speed_deg_s": -4.495891705860287,
+        "reverse_duration_s": 1.0363,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.163,
+        "tail_settled_confirmed_s": 5.163
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26447,
+          "t_s": 2.6447000000000003,
+          "branch": 2,
+          "signed_tau_Nm": 77768.14306557304
+        },
+        "maximum_motor_rpm": 454.16515383610033,
+        "Vdq_peak_V": 59.6159149502459,
+        "last_second_RMSE_deg": 0.0017791433293514057,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        70592.30721602036,
+        77768.14306557304,
+        53907.88127823392
+      ],
+      "new_true_blade_inertia": 88770.26977286767,
+      "new_true_motor_inertia": [
+        0.049085532443387446,
+        0.0712462893048555,
+        0.06213411916949735
+      ],
+      "gap_fraction_per_branch": [
+        0.11106481558640689,
+        0.11374810419826337,
+        0.12294795086748554
+      ],
+      "contact_loss_per_branch_J": [
+        107.90607780467388,
+        106.24627349651135,
+        79.29627274321253
+      ]
+    },
+    {
+      "case": "S014",
+      "group": "stress",
+      "class_id": 2,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "834bdd8f50f8d63c1a77393ac60ce5081de642e078860035c63bf65cac72298f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S014__window__worst_gap_both__x2.log",
+        "sha256": "74dc5d4ac6944971bbaea4d47718db0643d7e18a83fe5b60124a9d7dd647e604"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S014__window__worst_gap_both__x2.bin",
+        "sha256": "352de76765fec4732f14fa4432f89241a707e4c457a977cde846f1c3145e5a90"
+      },
+      "metrics": {
+        "case_id": "S014",
+        "scenario_class": 2,
+        "tau_peak_Nm": 80973.28882302756,
+        "angle_rmse_deg": 0.5177181277090809,
+        "current_peak_A": 80.06902757430862,
+        "capacity_share_rms_Nm": 2238.8007573293353,
+        "minimum_blade_speed_deg_s": -3.571102893554376,
+        "reverse_duration_s": 1.4024,
+        "common_excess_integral_Nms": 13.193344854334976,
+        "common_excess_any_branch_s": 0.020300000000000002,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1135,
+        "tail_settled_confirmed_s": 5.1135
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26488,
+          "t_s": 2.6488,
+          "branch": 1,
+          "signed_tau_Nm": 80973.28882302756
+        },
+        "maximum_motor_rpm": 364.82402764765544,
+        "Vdq_peak_V": 46.27559303185755,
+        "last_second_RMSE_deg": 0.004342046998931814,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        80973.28882302756,
+        75014.66568751846,
+        51946.636157383095
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.11523141280978651,
+        0.09996500058332361,
+        0.11641472642122631
+      ],
+      "contact_loss_per_branch_J": [
+        48.69072595688788,
+        73.22289109384413,
+        45.14149005578554
+      ]
+    },
+    {
+      "case": "S014",
+      "group": "stress",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "834bdd8f50f8d63c1a77393ac60ce5081de642e078860035c63bf65cac72298f",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S014__risk__worst_gap_both__x2.log",
+        "sha256": "38a005c2a6043a2c27ec19debadeef9e6702131e1166c85a42f9eb0f2d49b65e"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S014__risk__worst_gap_both__x2.bin",
+        "sha256": "00bff69cba3596d4d2ddced45e56f6c90da2202c18fe40fcd08fe8389e11d77b"
+      },
+      "metrics": {
+        "case_id": "S014",
+        "scenario_class": 2,
+        "tau_peak_Nm": 77226.84140549165,
+        "angle_rmse_deg": 0.47942368123114604,
+        "current_peak_A": 80.05908126304008,
+        "capacity_share_rms_Nm": 2518.3101963749823,
+        "minimum_blade_speed_deg_s": -3.505881324632882,
+        "reverse_duration_s": 1.3052000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.3285,
+        "tail_settled_confirmed_s": 5.3285
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26294,
+          "t_s": 2.6294,
+          "branch": 1,
+          "signed_tau_Nm": 77226.84140549165
+        },
+        "maximum_motor_rpm": 355.4237052089986,
+        "Vdq_peak_V": 50.42046081979244,
+        "last_second_RMSE_deg": 0.0012331560047026003,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        77226.84140549165,
+        69445.93277437943,
+        57438.309647246664
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.14996416726387893,
+        0.11813136447725871,
+        0.1616639722671289
+      ],
+      "contact_loss_per_branch_J": [
+        76.82771863687324,
+        110.95999909327026,
+        65.86234992518244
+      ]
+    },
+    {
+      "case": "S015",
+      "group": "stress",
+      "class_id": 3,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "b9dd800b99b9bb611c4a4c02ea6491896512356ac1862f4b52dc509779cb1ffa",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S015__window__worst_gap_both__x2.log",
+        "sha256": "c6a147c2278d521c29ce07d1f711669f367e5fb46f15255fc2ebeffe81119663"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S015__window__worst_gap_both__x2.bin",
+        "sha256": "0cf3d2caffeb1884f29c31bc9969796f063e4f7405f698f8dcd734a0afe1c0b7"
+      },
+      "metrics": {
+        "case_id": "S015",
+        "scenario_class": 3,
+        "tau_peak_Nm": 81912.8823818307,
+        "angle_rmse_deg": 0.5415348641247438,
+        "current_peak_A": 80.12818726997402,
+        "capacity_share_rms_Nm": 1966.186220144052,
+        "minimum_blade_speed_deg_s": -3.7088373727169266,
+        "reverse_duration_s": 1.1771,
+        "common_excess_integral_Nms": 36.52766422156174,
+        "common_excess_any_branch_s": 0.028800000000000003,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.090800000000001,
+        "tail_settled_confirmed_s": 5.090800000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26488,
+          "t_s": 2.6488,
+          "branch": 1,
+          "signed_tau_Nm": 81912.8823818307
+        },
+        "maximum_motor_rpm": 378.8642010200958,
+        "Vdq_peak_V": 49.555414372092486,
+        "last_second_RMSE_deg": 0.0036450373775147697,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        81912.8823818307,
+        73538.12459718966,
+        64095.02965167481
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.10644822586290228,
+        0.1002316628056199,
+        0.10906484891918468
+      ],
+      "contact_loss_per_branch_J": [
+        50.29262140783188,
+        76.57211951727668,
+        48.08933529622898
+      ]
+    },
+    {
+      "case": "S015",
+      "group": "stress",
+      "class_id": 3,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "b9dd800b99b9bb611c4a4c02ea6491896512356ac1862f4b52dc509779cb1ffa",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S015__risk__worst_gap_both__x2.log",
+        "sha256": "286d7cad5cd095a017526942ac3c8119e83062e3736df6f71c0c2276c5460fcb"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S015__risk__worst_gap_both__x2.bin",
+        "sha256": "6d75ec7b8736b82d537b0ea5ab7fb7cbad9cb0daa28ca0ede23f0cb8f20599bf"
+      },
+      "metrics": {
+        "case_id": "S015",
+        "scenario_class": 3,
+        "tau_peak_Nm": 78088.27775753532,
+        "angle_rmse_deg": 0.49729766956310184,
+        "current_peak_A": 80.11605484692721,
+        "capacity_share_rms_Nm": 2047.390922710036,
+        "minimum_blade_speed_deg_s": -3.596833192553505,
+        "reverse_duration_s": 1.2114,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.328900000000001,
+        "tail_settled_confirmed_s": 5.328900000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26298,
+          "t_s": 2.6298,
+          "branch": 1,
+          "signed_tau_Nm": 78088.27775753532
+        },
+        "maximum_motor_rpm": 365.3762665415392,
+        "Vdq_peak_V": 52.96591390165582,
+        "last_second_RMSE_deg": 0.0011011797830944928,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.842170943040401e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        78088.27775753532,
+        68328.40135465474,
+        64095.02965167481
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.14094765087248545,
+        0.11749804169930501,
+        0.15441409309844836
+      ],
+      "contact_loss_per_branch_J": [
+        81.00464130663477,
+        119.20890234614956,
+        63.0423311422661
+      ]
+    },
+    {
+      "case": "S016",
+      "group": "stress",
+      "class_id": 4,
+      "role": "window",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "fb56014b0fae9ad7db92c875fa14de53558102eab5d2eb90cec412ea4bbe8508",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S016__window__worst_gap_both__x2.log",
+        "sha256": "256a03420a2a403c8f46251a89aed313c454df9e12a078bf56f40b03c41cdf03"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S016__window__worst_gap_both__x2.bin",
+        "sha256": "5dd626f68e7f4db57553ebe80c228904e43170d8a8cd0cd383afdbfc4f6ccfff"
+      },
+      "metrics": {
+        "case_id": "S016",
+        "scenario_class": 4,
+        "tau_peak_Nm": 79405.24791862183,
+        "angle_rmse_deg": 0.5390068287690174,
+        "current_peak_A": 80.20363450004443,
+        "capacity_share_rms_Nm": 2202.2892463789904,
+        "minimum_blade_speed_deg_s": -3.6737037392187517,
+        "reverse_duration_s": 1.3516000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.1009,
+        "tail_settled_confirmed_s": 5.1009
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26469,
+          "t_s": 2.6469,
+          "branch": 1,
+          "signed_tau_Nm": 79405.24791862183
+        },
+        "maximum_motor_rpm": 378.6551755257103,
+        "Vdq_peak_V": 49.26047151731457,
+        "last_second_RMSE_deg": 0.0038339361595561058,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        79405.24791862183,
+        76450.39688708149,
+        49252.45672789403
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.11633139447675872,
+        0.09931501141647639,
+        0.11883135281078648
+      ],
+      "contact_loss_per_branch_J": [
+        54.61604791402274,
+        64.0596197124596,
+        39.03275643753436
+      ]
+    },
+    {
+      "case": "S016",
+      "group": "stress",
+      "class_id": 4,
+      "role": "risk",
+      "scenario": "worst_gap_both",
+      "step_factor": 2,
+      "input_sha256": "fb56014b0fae9ad7db92c875fa14de53558102eab5d2eb90cec412ea4bbe8508",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S016__risk__worst_gap_both__x2.log",
+        "sha256": "d2959feaa42d350044607fa7f6a6e23585541bde570a08224cbd3ac3a18c3939"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\S016__risk__worst_gap_both__x2.bin",
+        "sha256": "f9701eb0c2dfa28c46b9e96f16084486421cec2318834fe5ddf0bef68c9f1e98"
+      },
+      "metrics": {
+        "case_id": "S016",
+        "scenario_class": 4,
+        "tau_peak_Nm": 76020.52398200105,
+        "angle_rmse_deg": 0.5001639587806923,
+        "current_peak_A": 80.18252292323311,
+        "capacity_share_rms_Nm": 2331.158432834608,
+        "minimum_blade_speed_deg_s": -3.616021518349271,
+        "reverse_duration_s": 1.4857,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 5.739000000000001,
+        "tail_settled_confirmed_s": 5.739000000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 26275,
+          "t_s": 2.6275,
+          "branch": 1,
+          "signed_tau_Nm": 76020.52398200105
+        },
+        "maximum_motor_rpm": 368.15666822875085,
+        "Vdq_peak_V": 53.21736212909549,
+        "last_second_RMSE_deg": 0.006115094692308737,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 2.1316282072803006e-14,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        76020.52398200105,
+        70376.46591923472,
+        51495.91227894518
+      ],
+      "new_true_blade_inertia": 118770.26977286766,
+      "new_true_motor_inertia": [
+        0.07236337477328321,
+        0.04836337477328322,
+        0.07236337477328321
+      ],
+      "gap_fraction_per_branch": [
+        0.1712638122697955,
+        0.1401643305944901,
+        0.19029682838619355
+      ],
+      "contact_loss_per_branch_J": [
+        107.60759349443563,
+        123.43201784638647,
+        65.83928900295655
+      ]
+    },
+    {
+      "case": "V026",
+      "group": "primary",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "nominal_both",
+      "step_factor": 2,
+      "input_sha256": "c9200da075d3587c099f5d4b82d3fb57d34ceef2c5732818dfd76cb350b177c2",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__nominal_both__x2.log",
+        "sha256": "032416418ba178735f9819827882f8d23ab693eeec27ca1e39a0262ccf75091a"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__nominal_both__x2.bin",
+        "sha256": "fbfdeb4eeea2fad8fcb00a5a0ea36cce891bb53c0cf4ee655462ac59c06c9a34"
+      },
+      "metrics": {
+        "case_id": "V026",
+        "scenario_class": 2,
+        "tau_peak_Nm": 41126.61184327375,
+        "angle_rmse_deg": 0.03923792778317611,
+        "current_peak_A": 31.84290942719142,
+        "capacity_share_rms_Nm": 612.4033665625307,
+        "minimum_blade_speed_deg_s": -0.24205340754073287,
+        "reverse_duration_s": 0.6324000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.8750000000000004,
+        "tail_settled_confirmed_s": 5.5705
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 17641,
+          "t_s": 1.7641,
+          "branch": 3,
+          "signed_tau_Nm": 41126.61184327375
+        },
+        "maximum_motor_rpm": 224.9264484613343,
+        "Vdq_peak_V": 25.097195030285725,
+        "last_second_RMSE_deg": 0.021178269354963194,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        40714.4264585415,
+        33726.39912469597,
+        41126.61184327375
+      ],
+      "new_true_blade_inertia": 90584.45534607663,
+      "new_true_motor_inertia": [
+        0.06421494969126199,
+        0.06512794341450251,
+        0.0722575338583177
+      ],
+      "gap_fraction_per_branch": [
+        0.13721437976033732,
+        0.11846469225512908,
+        0.151830802819953
+      ],
+      "contact_loss_per_branch_J": [
+        21.471988287153966,
+        21.763703573438736,
+        20.322485965150417
+      ]
+    },
+    {
+      "case": "V026",
+      "group": "primary",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "backlash_only",
+      "step_factor": 2,
+      "input_sha256": "c9200da075d3587c099f5d4b82d3fb57d34ceef2c5732818dfd76cb350b177c2",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__backlash_only__x2.log",
+        "sha256": "617cbf467f6b051376603ca06ecb90e0f1b7fb2d7d9b08364c5ae7414c0d4cce"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__backlash_only__x2.bin",
+        "sha256": "e3f7ed0bc7d88030359512cd5dd9a4d41c55e94735adddccdbe2f59ae25c7fdb"
+      },
+      "metrics": {
+        "case_id": "V026",
+        "scenario_class": 2,
+        "tau_peak_Nm": 41518.68653760096,
+        "angle_rmse_deg": 0.039233165446636256,
+        "current_peak_A": 31.846939723809317,
+        "capacity_share_rms_Nm": 620.3267783893889,
+        "minimum_blade_speed_deg_s": -0.2490805712066011,
+        "reverse_duration_s": 0.6395000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.8621000000000003,
+        "tail_settled_confirmed_s": 5.564100000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 17626,
+          "t_s": 1.7626000000000002,
+          "branch": 3,
+          "signed_tau_Nm": 41518.68653760096
+        },
+        "maximum_motor_rpm": 225.82460294521482,
+        "Vdq_peak_V": 25.33478114655716,
+        "last_second_RMSE_deg": 0.021238885607002368,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        41125.8660606634,
+        34015.36915578028,
+        41518.68653760096
+      ],
+      "new_true_blade_inertia": 86814.18557320896,
+      "new_true_motor_inertia": [
+        0.06385157491797877,
+        0.0647645686412193,
+        0.07189415908503448
+      ],
+      "gap_fraction_per_branch": [
+        0.1389976833719438,
+        0.12198130031166148,
+        0.15311411476475392
+      ],
+      "contact_loss_per_branch_J": [
+        22.76684201180756,
+        22.943882340109546,
+        21.489041993167824
+      ]
+    },
+    {
+      "case": "V026",
+      "group": "primary",
+      "class_id": 2,
+      "role": "risk",
+      "scenario": "inertia_only",
+      "step_factor": 2,
+      "input_sha256": "c9200da075d3587c099f5d4b82d3fb57d34ceef2c5732818dfd76cb350b177c2",
+      "closed_loop_job_exit_code": 0,
+      "log": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__inertia_only__x2.log",
+        "sha256": "9545883da915c0722ceed5404a742c959454f8acd5a8536fce079884811e9bb0"
+      },
+      "binary": {
+        "path": "E:\\B_G34_20261113_v1\\mechanical_gear_dynamics_20261119w\\gear_refined_failures_20261119x\\raw\\V026__risk__inertia_only__x2.bin",
+        "sha256": "33a906e6ffeab8354e0ff79ea50cee1a1e4b1c57182dc2a1d6ecabe67cbe7998"
+      },
+      "metrics": {
+        "case_id": "V026",
+        "scenario_class": 2,
+        "tau_peak_Nm": 31163.692212669717,
+        "angle_rmse_deg": 0.03845542265793384,
+        "current_peak_A": 31.046659142673256,
+        "capacity_share_rms_Nm": 614.1162479085426,
+        "minimum_blade_speed_deg_s": -0.19788702656954268,
+        "reverse_duration_s": 0.6556000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.8931000000000004,
+        "tail_settled_confirmed_s": 5.6017
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 17690,
+          "t_s": 1.7690000000000001,
+          "branch": 3,
+          "signed_tau_Nm": 31163.692212669717
+        },
+        "maximum_motor_rpm": 198.96261596792255,
+        "Vdq_peak_V": 19.182490309264004,
+        "last_second_RMSE_deg": 0.021371680993580378,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "expected_peak_by_branch_Nm": [
+        30872.74816870146,
+        26783.1076736144,
+        31163.692212669717
+      ],
+      "new_true_blade_inertia": 90584.45534607663,
+      "new_true_motor_inertia": [
+        0.06421494969126199,
+        0.06512794341450251,
+        0.0722575338583177
+      ],
+      "gap_fraction_per_branch": null,
+      "contact_loss_per_branch_J": [
+        8.13131444071219,
+        9.208906592584261,
+        7.599391780082469
+      ]
+    }
+  ],
+  "paired_differences": [
+    {
+      "case": "S004",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.0021462251752382144,
+      "rmse_change_deg": 9.408835655033698e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.0835717316733735,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S004",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.0038715756527381018,
+      "rmse_change_deg": -1.2215877032151212e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.06641025890917263,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S005",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.00014815435861237347,
+      "rmse_change_deg": 5.311364681404029e-10,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.09759753923549397,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S005",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.000162965472554788,
+      "rmse_change_deg": 5.279752191000853e-10,
+      "reverse_change_s": 9.999999999998899e-05,
+      "share_change_Nm": -0.032999617712448526,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S009",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": -0.0008085302106337622,
+      "rmse_change_deg": -3.57080531809828e-09,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": 0.007900674539541797,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S009",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": -0.0023810494458302855,
+      "rmse_change_deg": -1.4497248956857334e-09,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.0051281512380683125,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S010",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.0006910434167366475,
+      "rmse_change_deg": 1.5813719556057038e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.0411739198750638,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S010",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": -0.0009414131636731327,
+      "rmse_change_deg": -1.5168627798267664e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.0698300410003867,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S011",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": -0.0013347760104807094,
+      "rmse_change_deg": -1.119685466566267e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.0141590178595834,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S011",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": -0.0014541261771228164,
+      "rmse_change_deg": -6.50969733673179e-09,
+      "reverse_change_s": 9.999999999998899e-05,
+      "share_change_Nm": 0.05035542660380088,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S012",
+      "role": "window",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.0001228789333254099,
+      "rmse_change_deg": 7.762175013859007e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.007670955915727973,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S012",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": 2.7296555344946682e-05,
+      "rmse_change_deg": -1.7363984361473683e-08,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.06610841926044486,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S001",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.0018492944800527766,
+      "rmse_change_deg": 1.9948143914483296e-08,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.006932257917469542,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S001",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.0002709313703235239,
+      "rmse_change_deg": -3.859177200027375e-09,
+      "reverse_change_s": -0.00029999999999996696,
+      "share_change_Nm": 0.0656850491870955,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S004",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.00045833003241568804,
+      "rmse_change_deg": -1.650829328792014e-08,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": 0.005731315580305818,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S004",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 1.0662595741450787e-05,
+      "rmse_change_deg": -1.9569821135823062e-07,
+      "reverse_change_s": 9.999999999998899e-05,
+      "share_change_Nm": -0.05401977823839843,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S005",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.00014009636652190238,
+      "rmse_change_deg": -4.5519508162783495e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.08796953770115579,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S005",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 4.994373011868447e-05,
+      "rmse_change_deg": -9.25651633121305e-09,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.06136107824636383,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S008",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -3.969129465986043e-05,
+      "rmse_change_deg": 1.001526750421533e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.0006289901971285872,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S008",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -4.820620233658701e-05,
+      "rmse_change_deg": 1.3854660196876978e-08,
+      "reverse_change_s": 0.00019999999999997797,
+      "share_change_Nm": -0.008255011368191845,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S009",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.0012473395327106118,
+      "rmse_change_deg": -1.2206141208892518e-08,
+      "reverse_change_s": 9.999999999998899e-05,
+      "share_change_Nm": 0.021387743435525408,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S009",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.004349701557657681,
+      "rmse_change_deg": -3.26570218645017e-08,
+      "reverse_change_s": -0.00039999999999995595,
+      "share_change_Nm": -0.023691620036515815,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S010",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.00027195173606742173,
+      "rmse_change_deg": -1.2212158839730591e-08,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.011287080912552483,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S010",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.0026283254119334742,
+      "rmse_change_deg": 5.485399046101236e-08,
+      "reverse_change_s": 0.00010000000000021103,
+      "share_change_Nm": -0.00886221722839764,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S011",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.0002535240346333012,
+      "rmse_change_deg": -1.1700617474907915e-08,
+      "reverse_change_s": 0.00019999999999997797,
+      "share_change_Nm": -0.009346137351712969,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S011",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.004292038065614179,
+      "rmse_change_deg": -4.359502092654566e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.11442193926700384,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S012",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.0003240146907046437,
+      "rmse_change_deg": 1.4815424442815583e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.03653937918579686,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S012",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.0009364806028315797,
+      "rmse_change_deg": 8.355870773080198e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.029313485393004157,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S014",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.011565402819542214,
+      "rmse_change_deg": 2.6012697551536235e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.10826817398856292,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S014",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 0.019122279481962323,
+      "rmse_change_deg": 4.830529145016804e-07,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.01954572088425266,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S015",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": 4.897803592029959e-05,
+      "rmse_change_deg": -5.436708638839605e-09,
+      "reverse_change_s": -9.999999999998899e-05,
+      "share_change_Nm": -0.03134483293570156,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S015",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.004052327043609694,
+      "rmse_change_deg": -2.9813960961133645e-07,
+      "reverse_change_s": -0.00019999999999997797,
+      "share_change_Nm": -0.05015096696047294,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S016",
+      "role": "window",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.0018405357259325683,
+      "rmse_change_deg": -1.984638120511306e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.026804218177403527,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "S016",
+      "role": "risk",
+      "scene": "worst_gap_both",
+      "peak_change_Nm": -0.059970298199914396,
+      "rmse_change_deg": -2.464699202509024e-07,
+      "reverse_change_s": -0.00019999999999997797,
+      "share_change_Nm": 0.21872659705286424,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "V026",
+      "role": "risk",
+      "scene": "nominal_both",
+      "peak_change_Nm": 0.3598792308475822,
+      "rmse_change_deg": -2.3045710555169574e-08,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": 0.07658856908187772,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "V026",
+      "role": "risk",
+      "scene": "backlash_only",
+      "peak_change_Nm": -2.1815428419649834,
+      "rmse_change_deg": -8.205250832948874e-09,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -0.022155389074896448,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    },
+    {
+      "case": "V026",
+      "role": "risk",
+      "scene": "inertia_only",
+      "peak_change_Nm": -1.608423190191388e-07,
+      "rmse_change_deg": 2.5805746428630982e-14,
+      "reverse_change_s": 0.0,
+      "share_change_Nm": -4.859202817897312e-09,
+      "original_tail_settling": 1,
+      "refined_tail_settling": 1
+    }
+  ],
+  "refined_stress_failure_gates": {
+    "nominal_both": {
+      "S004": {
+        "capacity_sharing_rms_harm_percent": 12.827827158001881,
+        "reverse_duration_increase_s": -0.31200000000000006,
+        "share_gate_violated": true,
+        "reverse_gate_violated": false
+      },
+      "S005": {
+        "capacity_sharing_rms_harm_percent": -0.08812549639399814,
+        "reverse_duration_increase_s": 0.05879999999999996,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S009": {
+        "capacity_sharing_rms_harm_percent": -2.5357634700686638,
+        "reverse_duration_increase_s": 0.10050000000000003,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S010": {
+        "capacity_sharing_rms_harm_percent": -5.012165857523632,
+        "reverse_duration_increase_s": 0.08379999999999999,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S011": {
+        "capacity_sharing_rms_harm_percent": -3.189628019574653,
+        "reverse_duration_increase_s": 0.11929999999999996,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S012": {
+        "capacity_sharing_rms_harm_percent": -2.218297277166148,
+        "reverse_duration_increase_s": 0.07539999999999991,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      }
+    },
+    "worst_gap_both": {
+      "S001": {
+        "capacity_sharing_rms_harm_percent": 5.0702977774240265,
+        "reverse_duration_increase_s": 0.03210000000000002,
+        "share_gate_violated": true,
+        "reverse_gate_violated": true
+      },
+      "S004": {
+        "capacity_sharing_rms_harm_percent": 17.071030086555883,
+        "reverse_duration_increase_s": -0.15050000000000008,
+        "share_gate_violated": true,
+        "reverse_gate_violated": false
+      },
+      "S005": {
+        "capacity_sharing_rms_harm_percent": 1.595382100516396,
+        "reverse_duration_increase_s": 0.16299999999999992,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S008": {
+        "capacity_sharing_rms_harm_percent": 1.0871458437046844,
+        "reverse_duration_increase_s": 0.1392,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S009": {
+        "capacity_sharing_rms_harm_percent": -0.6160758382501186,
+        "reverse_duration_increase_s": 0.23020000000000007,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S010": {
+        "capacity_sharing_rms_harm_percent": -4.105144725028564,
+        "reverse_duration_increase_s": 0.13170000000000015,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S011": {
+        "capacity_sharing_rms_harm_percent": -0.8006200502544969,
+        "reverse_duration_increase_s": 0.2531,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S012": {
+        "capacity_sharing_rms_harm_percent": -1.2869056958028646,
+        "reverse_duration_increase_s": 0.1248999999999999,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S014": {
+        "capacity_sharing_rms_harm_percent": 12.48478401352131,
+        "reverse_duration_increase_s": -0.09719999999999995,
+        "share_gate_violated": true,
+        "reverse_gate_violated": false
+      },
+      "S015": {
+        "capacity_sharing_rms_harm_percent": 4.130061625598946,
+        "reverse_duration_increase_s": 0.0343,
+        "share_gate_violated": false,
+        "reverse_gate_violated": true
+      },
+      "S016": {
+        "capacity_sharing_rms_harm_percent": 5.8516013129294775,
+        "reverse_duration_increase_s": 0.13409999999999989,
+        "share_gate_violated": true,
+        "reverse_gate_violated": true
+      }
+    }
+  },
+  "same_peak_locus": {
+    "case": "V026",
+    "side": "1",
+    "old_peak_Nm": 31373.601596897377,
+    "new_peak_Nm": 41126.2519640429,
+    "peak_increase_percent": 31.085530097730295,
+    "peak_branch_one_based": 3,
+    "peak_time_s": 1.7641,
+    "last_contact_geometric_entry_s": 1.713,
+    "peak_delay_from_last_entry_s": 0.05109999999999992,
+    "relative_closing_speed_at_entry_deg_s": 2.0984937955722964,
+    "nearest_frozen_event_s": 1.674,
+    "entering_mesh_is_a_model_event_not_a_measured_impact": true,
+    "refined_combined_peak_Nm": 41126.61184327375
+  },
+  "all_modified_model_and_resource_inputs_fixed": true,
+  "target_cases_selected_after_observing_outcomes": true,
+  "new_independent_validation_units": 0,
+  "G4_pass": false
+}

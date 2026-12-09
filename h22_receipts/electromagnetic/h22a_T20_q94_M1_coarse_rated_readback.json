@@ -1,0 +1,176 @@
+{
+  "case": {
+    "label": "h22a_T20_q94_M1_coarse",
+    "tilt_deg": 20,
+    "temperature_C": 20,
+    "rpm": 1160,
+    "id_A": -52,
+    "iq_A": 94,
+    "time_step_s": 4.3103448275862066e-05,
+    "mesh": {
+      "steel_mm": 5,
+      "gap_mm": 0.5
+    },
+    "time_window_s": [
+      0.017241379310344827,
+      0.034482758620689655
+    ],
+    "samples": {
+      "stator_core_W": {
+        "mean": 277.08536687711484,
+        "minimum": 219.160859370201,
+        "maximum": 332.920965304462
+      },
+      "rotor_core_W": {
+        "mean": 13.357560357498922,
+        "minimum": 11.9919798507598,
+        "maximum": 15.2622375305794
+      },
+      "PM_eddy_W": {
+        "mean": 8.38875076678768,
+        "minimum": 1.24104912258433,
+        "maximum": 17.605638896811097
+      },
+      "native_winding_W": {
+        "mean": 293.0219436170347,
+        "minimum": 293.021943556153,
+        "maximum": 293.021943677917
+      },
+      "native_moving_torque_Nm": {
+        "mean": 199.06177086168634,
+        "minimum": 172.573353945703,
+        "maximum": 217.565683879173
+      },
+      "total_core_W": {
+        "mean": 290.4429272346137,
+        "minimum": 232.30007653552,
+        "maximum": 348.022117845349
+      }
+    },
+    "flux_mean_dq_Wb": [
+      0.2824537419360606,
+      0.34033245513184385
+    ],
+    "winding_geometric_mean_W": 577.9043887147337,
+    "phase_current_peak_A": 107.424191789136,
+    "field_balance_relative": 0.002945435482516667,
+    "field_induction_electrical_W": 24260.859429018445,
+    "field_mechanical_W": 24181.011882053077,
+    "periodicity_relative": {
+      "Moving1.Torque": 7.497148214898145e-07,
+      "CoreLoss": 1.3467859464862782e-06,
+      "SolidLoss": 5.148672249289155e-05,
+      "StrandedLoss": 1.9399031403292976e-16
+    },
+    "core_partition_residual_W": 1.0036416142611415e-12,
+    "PM_partition_residual_W": 9.592326932761353e-14,
+    "position_error_rad": 1.000080018798144e-10,
+    "native_motion_validation": {
+      "position_error_rad": 1.000080018798144e-10,
+      "step_error_rad": 1.0002398822400727e-10,
+      "signed_rpm_from_raw_angle": 1159.999999999989,
+      "full_turn_jumps": 0,
+      "two_independent_angle_lifts_agree_rad": 1.3877787807814457e-17,
+      "raw_position_unchanged": true
+    },
+    "dq_command_error_max_A": [
+      2.8201625923429674e-08,
+      1.5600903680024203e-08
+    ],
+    "H_snapshot_bound": {
+      "present": true,
+      "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+      "coverage_pass": true,
+      "minimum_margin_A_m": 1011179.5533570338,
+      "sample_count": 34
+    },
+    "gates": {
+      "current_and_position_binding": true,
+      "periodicity": true,
+      "field_balance": true,
+      "loss_sign_and_native_object_partition": true
+    },
+    "finite_case_numeric_pass": true,
+    "native_axis_value_hashes_exact": true,
+    "moving_torque_contains_PM_eddy": true,
+    "geometric_copper_separate": true,
+    "raw_waveform": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\native_waveforms.csv",
+      "sha256": "121bb4e263ec297451d2f29a66a69b1e327e83a54f122f18db8fd4a78657e6ab"
+    },
+    "native_axes": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\native_quantity_axes.json",
+      "sha256": "ab7aab779758cba2ac2a863473c58ea69a44bae4c571f4c33b3a51f715cd7ddb"
+    },
+    "native_project": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\h22a_T20_q94_M1_coarse.aedt",
+      "sha256": "d1439cfaf3ca9062aedd569d2d2fe43773f7b661d856c1d6a95d10680da13bed"
+    },
+    "worker_result": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\worker_result.json",
+      "sha256": "c1fee513625326544745018e7eaa665d650fa29b8c524838a4c4f4dc222f8abd"
+    },
+    "watchdog_result": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\control\\h22a_T20_q94_M1_coarse\\watchdog_result.json",
+      "sha256": "5e12c920be260cb68bd5be0669fcffeda91dbe61a81229267e196ee425d4ff82"
+    }
+  },
+  "setup_readback": {
+    "label": "h22a_T20_q94_M1_coarse",
+    "rpm": 1160,
+    "dt_s": 4.3103448275862066e-05,
+    "stop_s": 0.034482758620689655,
+    "project": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\h22a_T20_q94_M1_coarse.aedt",
+      "sha256": "d1439cfaf3ca9062aedd569d2d2fe43773f7b661d856c1d6a95d10680da13bed"
+    },
+    "profiles": [
+      {
+        "source": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_T20_q94_M1_coarse\\h22a_T20_q94_M1_coarse.aedtresults\\G2Sector.results\\DV214_S190_V0.profile",
+          "sha256": "3d3083ac548023644e8294df0cb7e4cf354c96eb1e38a8bfef60934fdd90b083"
+        },
+        "native_cores": 1,
+        "initial_triangles": 5762
+      }
+    ],
+    "original_motion_and_current_axes_checked": true,
+    "exact_decimal_time_readback": [
+      {
+        "key": "TimeStep",
+        "saved_s": "0.0000431034482758621",
+        "expected_s": "0.000043103448275862066",
+        "abs_delta_s": 3.4e-20
+      },
+      {
+        "key": "StopTime",
+        "saved_s": "0.0344827586206897",
+        "expected_s": "0.034482758620689655",
+        "abs_delta_s": 4.5e-17
+      }
+    ]
+  },
+  "test_conditions": {
+    "physical_prescribed_current_not_closed_loop_inverter": true,
+    "phase_rms_A": 75.96051605933205,
+    "terminal_base_peak_V": 186.89139251344105,
+    "voltage_bound_with_assumed_leakage_V": 198.63582460436618,
+    "required_minimum_DC_for_declared_fraction_V": 373.96450045445897,
+    "conservative_conditional_shaft_W": 23760.568954818464,
+    "conservative_conditional_shaft_Nm": 195.6006206811304,
+    "field_mech_W": 24181.011882053077,
+    "core_mean_W": 290.44292723461376,
+    "mechanical_allowance_W": 130,
+    "mean_copper_W": 577.9043887147337,
+    "PM_eddy_mean_W": 8.38875076678768
+  },
+  "numerical_work_point_checks": {
+    "conditional_shaft_at_least_22kW": true,
+    "native_current_peak_below_150A": true,
+    "minimum_dc_bus_and_8pct_modulation_headroom": true,
+    "field_and_saved_H_numeric": true
+  },
+  "conditional_22kW_point_on_charged_shaft_screen": true,
+  "real_continuous_rating_pass": false,
+  "G4_pass": false
+}

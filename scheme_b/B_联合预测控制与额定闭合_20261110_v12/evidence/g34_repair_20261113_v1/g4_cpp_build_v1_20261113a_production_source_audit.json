@@ -1,0 +1,136 @@
+{
+  "utc": "2026-11-13T03:11:22.595754+00:00",
+  "status": "READ_ONLY_AUDIT_AND_EXACT_SOURCE_SNAPSHOT",
+  "production_language": "C, compiled by Zig cc; not C++",
+  "production_executable": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\v37_pipeline.exe",
+  "production_sha256": "20284290148a3620732e658c1924e183cd557476c8390673687999873cfb72ea",
+  "original_compile": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DV17_UTIL=.625",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=1",
+    "-DV6_BLEND=.75",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-DV18_REVERSE=.2",
+    "-DV18_RECOVERY=1",
+    "-DV21_MARGIN=.003",
+    "-DV34_DELAY_SCALE=.9",
+    "-DV36_LOOKAHEAD_S=0.01",
+    "-DV37_RISK_START=0.45",
+    "-DV37_RISK_EXTRA=0.001",
+    "-DV37_RISK_WIDTH=.1",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\csim\\v37_pipeline.c",
+    "-o",
+    "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\v37_pipeline.exe"
+  ],
+  "files": [
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\csim\\v37_pipeline.c",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\csim\\v37_pipeline.c",
+      "sha256": "7144ca7ab7a4b3c26fa2195bcbed28126f868b785b8aac96416638665278734d"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\handoff_current_mex.c",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\handoff_current_mex.c",
+      "sha256": "25289d788678f35dc4ce33b2ef276b7a77c04986ea0250480e006434304b7dd3"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\handoff_layout.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\handoff_layout.h",
+      "sha256": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\minimax_peak.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\minimax_peak.h",
+      "sha256": "438679be0cf651560d630917bbb28855376f41b09a12ababbb5b7c102b6d1dc0"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\monitor_mex.c",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\monitor_mex.c",
+      "sha256": "00d6d0c68f148c10e43e6569a84cc811f56267b3407a01fcae1ff7156007cb43"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\qp_core.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\qp_core.h",
+      "sha256": "3a33783a0d83975521badb7b63d0784a11cfb214453397bae0f156248c9ad1af"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\recovery_layout.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\recovery_layout.h",
+      "sha256": "67a4587162cfe54cf8eb814ead2f0edcbfcf2cfa5ffc037732f692da9e09bb74"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\share_fraction.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\share_fraction.h",
+      "sha256": "ebed73d5c9c86bcf9a9f937ae85e91e64e1fddde5c2b8e6c3f01715f2c1104d5"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\v37_controller.c",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\v37_controller.c",
+      "sha256": "562902e04ddd0987e6de734ab80c69eb48f39b5d477b2787452ee4950bc46011"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\v37_monitor_coefficients.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\v37_monitor_coefficients.h",
+      "sha256": "f27139fac6c350a31b9cabfd011f3de07d028dcda2c34ef15abfc30c093d9f38"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime\\controller_v37.c",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\runtime\\controller_v37.c",
+      "sha256": "a7d4a3c5cab419d34da078bc3035cb643d3474c294c556483f5959ed1aec5531"
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime\\mex.h",
+      "copy": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\runtime\\mex.h",
+      "sha256": "c0b14bbe6709d4517a358381e2df925d66ce30d9c125cac1c34714425f352a1e"
+    }
+  ],
+  "old_input_magic": "B4SIM001",
+  "old_output_magic": "B41OUT01",
+  "old_input_layout": {
+    "header_bytes": 40,
+    "actual_parameter_doubles": 31,
+    "actual_parameter_fields": [
+      "Rs3",
+      "Ld3",
+      "Lq3",
+      "psi3",
+      "J3",
+      "b3",
+      "N3",
+      "k3",
+      "c3",
+      "p",
+      "Jbeta",
+      "bbeta",
+      "bus"
+    ],
+    "nominal_parameter_doubles": 82,
+    "nominal_model_doubles": 450,
+    "nominal_model_offset_bytes": 944,
+    "covariance_or_model_binding_hash_in_binary": false
+  },
+  "causal_call_boundary": [
+    "current measured state14",
+    "current reference2",
+    "current received capability3"
+  ],
+  "old_electrical_model": "Linear constant Ld/Lq/psi dq plant and current-PI feedforward",
+  "old_predictor": "450-entry fixed 11-state nominal mechanical/torque-response propagator",
+  "nonlinear_model_in_old_input": false,
+  "new_field_map_must_not_reuse_old_cache": true,
+  "snapshot_for_audit_only": true,
+  "old_controller_not_automatically_accepted_for_G4": true,
+  "prior_calibration_intervals_not_validated_for_new_Md": true,
+  "G4_pass": false,
+  "formal_G4_tasks": 0
+}

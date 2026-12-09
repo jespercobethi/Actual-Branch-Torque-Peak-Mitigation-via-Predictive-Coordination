@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-18T03:31:40.068998+00:00",
+  "stage": "development",
+  "tag": "g4_dc_development_execute_v2_20261118a",
+  "command": [
+    "E:\\matlab\\bin\\matlab.exe",
+    "-wait",
+    "-batch",
+    "addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/B_联合预测控制与额定闭合_20261110_v12/g34_repair_20261113_v1/g4_cpp');g4_export_dc_v2('development','g4_dc_development_execute_v2_20261118a');",
+    "-logfile",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\g4_dc_development_execute_v2_20261118a.matlab.log"
+  ],
+  "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v2.m",
+  "source_sha256": "89a8e3c0a03b7a911479c40dbd803cdfcc72b8c6fe8217e02fa28491b9e98aa7",
+  "protocol_sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427",
+  "seed_registration_sha256": "04c7787fdeb18cb5ffd6cb2b71a210ddda41ca8fc0b416204ff6669725ca52ad",
+  "count": 32,
+  "seed_base": 3401100,
+  "destination": "E:\\B_G34_20261113_v1\\g4_cpp\\tasks\\development_g4_dc_development_execute_v2_20261118a",
+  "preferences": "E:\\B_G34_20261113_v1\\g4_cpp\\_matlabprefs\\g4_dc_development_execute_v2_20261118a",
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "MATLAB_PREFDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_matlabprefs\\g4_dc_development_execute_v2_20261118a",
+    "ZIG_GLOBAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_global_cache",
+    "ZIG_LOCAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_local_cache"
+  },
+  "formal_V_S_generation_permitted": false,
+  "executed": true,
+  "actual_exit_code": 1,
+  "elapsed_s": 28.15599999999995,
+  "pid": 23536,
+  "timed_out": false,
+  "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\g4_dc_development_execute_v2_20261118a.matlab.log",
+  "log_sha256": "9a5ba6737c7e93a1c60a62a888a9633965a8cfb253e028bb2c929d93199514b8",
+  "stdout": "E:\\B_G34_20261113_v1\\g4_cpp\\g4_dc_development_execute_v2_20261118a_matlab_stdout.log",
+  "stdout_sha256": "4c1b34c101550fb52ed7563da4de570e9f343fa42377c843cfa917208f3567e9"
+}

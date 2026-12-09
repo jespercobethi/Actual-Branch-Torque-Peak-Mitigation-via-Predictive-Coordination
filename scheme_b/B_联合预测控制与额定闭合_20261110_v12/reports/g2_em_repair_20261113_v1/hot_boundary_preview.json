@@ -1,0 +1,130 @@
+{
+  "utc": "2026-11-12T17:29:37.067886+00:00",
+  "status": "HOT_BOUNDARY_PREVIEW_COMPLETE",
+  "full_equivalent_torque_Nm": 119.2661893302426,
+  "minimum_H_parallel_A_m": -984781.8394322894,
+  "linearity_boundary_H_A_m": -802000.0,
+  "minimum_recoil_linearity_margin_A_m": -182781.83943228936,
+  "fields": {
+    "phase_flux_Wb": {
+      "A": -0.05311377190609597,
+      "B": 0.0690482640139908,
+      "C": -0.01975579560017496
+    },
+    "flux_alpha_beta_Wb": [
+      -0.05184000407533593,
+      0.05127104772337018
+    ],
+    "lambda_dq_Wb": [
+      0.05122994190173247,
+      0.05188062653754351
+    ],
+    "torque_Nm": 19.8776982217071,
+    "raw_coil_integrals": [
+      {
+        "coil": "Coil00T",
+        "area_m2": 3.9599999999999966e-05,
+        "Az_integral": -1.071265864944118e-06,
+        "phase_flux_contribution_Wb": -0.007304085442800811
+      },
+      {
+        "coil": "Coil00B",
+        "area_m2": 7.919999999999993e-05,
+        "Az_integral": 2.5933660534176724e-06,
+        "phase_flux_contribution_Wb": -0.017682041273302328
+      },
+      {
+        "coil": "Coil01T",
+        "area_m2": 7.92e-05,
+        "Az_integral": -8.683743687897655e-07,
+        "phase_flux_contribution_Wb": -0.005920734332657492
+      },
+      {
+        "coil": "Coil01B",
+        "area_m2": 3.960000000000032e-05,
+        "Az_integral": 1.0928139685225308e-06,
+        "phase_flux_contribution_Wb": -0.007451004330835377
+      },
+      {
+        "coil": "Coil02T",
+        "area_m2": 7.919999999999996e-05,
+        "Az_integral": 8.235279316855515e-07,
+        "phase_flux_contribution_Wb": -0.0056149631705833085
+      },
+      {
+        "coil": "Coil03T",
+        "area_m2": 7.920000000000004e-05,
+        "Az_integral": 2.1697592911250705e-06,
+        "phase_flux_contribution_Wb": -0.014793813348580018
+      },
+      {
+        "coil": "Coil04T",
+        "area_m2": 7.919999999999981e-05,
+        "Az_integral": 2.6922346769544048e-06,
+        "phase_flux_contribution_Wb": 0.018356145524689164
+      },
+      {
+        "coil": "Coil05T",
+        "area_m2": 7.919999999999978e-05,
+        "Az_integral": 2.5809278040661e-06,
+        "phase_flux_contribution_Wb": 0.017597235027723458
+      },
+      {
+        "coil": "Coil06T",
+        "area_m2": 3.960000000000008e-05,
+        "Az_integral": 1.071403338601933e-06,
+        "phase_flux_contribution_Wb": -0.0073050227631949825
+      },
+      {
+        "coil": "Coil31B",
+        "area_m2": 3.960000000000003e-05,
+        "Az_integral": -1.0927962852847313e-06,
+        "phase_flux_contribution_Wb": -0.00745088376330498
+      },
+      {
+        "coil": "Coil32B",
+        "area_m2": 7.920000000000001e-05,
+        "Az_integral": -8.938168016520445e-07,
+        "phase_flux_contribution_Wb": 0.006094205465809393
+      },
+      {
+        "coil": "Coil33B",
+        "area_m2": 7.920000000000011e-05,
+        "Az_integral": 7.980462668670853e-07,
+        "phase_flux_contribution_Wb": -0.005441224546821028
+      },
+      {
+        "coil": "Coil34B",
+        "area_m2": 7.920000000000003e-05,
+        "Az_integral": 2.1821550561316565e-06,
+        "phase_flux_contribution_Wb": 0.01487832992817038
+      },
+      {
+        "coil": "Coil35B",
+        "area_m2": 7.919999999999985e-05,
+        "Az_integral": 2.6717611848998067e-06,
+        "phase_flux_contribution_Wb": 0.018216553533407807
+      }
+    ],
+    "PM_H_parallel_minima": [
+      {
+        "object": "PM0_R",
+        "minimum_H_parallel_A_m": -931540.4455283378
+      },
+      {
+        "object": "PM1_L",
+        "minimum_H_parallel_A_m": -984781.8394322894
+      }
+    ],
+    "minimum_H_parallel_A_m": -984781.8394322894,
+    "demag_postprocessing_complete": true
+  },
+  "nominal_recoil_linearity_check_pass": false,
+  "project": "E:\\B_G2_em_20261113_v1\\models\\Sector120Preview\\Sector120Preview.aedt",
+  "scope": "Finite saved-field minimum with sharp rectangular magnet corners; numerical risk screen, not irreversible-history or real-batch certification",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 54330.\n",
+    "Project: Sector120Preview, Design: G2Sector (Magnetostatic, XY), [info]  Normal completion of simulation on server: Local Machine. (02:35:08 AM  Nov 13, 2026)"
+  ],
+  "G1_unchanged": true
+}

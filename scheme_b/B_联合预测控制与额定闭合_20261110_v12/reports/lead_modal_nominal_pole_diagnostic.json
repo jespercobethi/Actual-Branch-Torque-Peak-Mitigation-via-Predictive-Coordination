@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-11T12:03:28.462546+00:00",
+  "status": "PASS_THREE_NOMINAL_COMMON_MODE_CURRENT_LAG_ROOTS",
+  "poles": [
+    {
+      "zeta": 0.025,
+      "wn_rad_s": 39.063101847215435,
+      "Kd_Nms_rad": 126564.44998497803,
+      "maximum_real_pole": -8.625297142858532
+    },
+    {
+      "zeta": 0.05,
+      "wn_rad_s": 39.063101847215435,
+      "Kd_Nms_rad": 253128.89996995605,
+      "maximum_real_pole": -9.62604482973557
+    },
+    {
+      "zeta": 0.1,
+      "wn_rad_s": 39.063101847215435,
+      "Kd_Nms_rad": 506257.7999399121,
+      "maximum_real_pole": -11.643096642456944
+    }
+  ],
+  "source": "Publicnominalcontrollerparameters, nottrueplant",
+  "scope": "No14stateglobalsaturatedplantclaim",
+  "nominal_Jbeta": 100000.0,
+  "nominal_motor_output_inertia_sum": 64800.0,
+  "nominal_max_rate_rad_s": 0.05235987755982988
+}

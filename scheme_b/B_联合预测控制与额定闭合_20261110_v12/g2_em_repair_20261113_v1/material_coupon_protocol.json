@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-12T16:20:01.116299+00:00",
+  "before_results": true,
+  "geometry": "10mm width,5.5mm height uniform PM rectangle;1mm extrusion",
+  "boundary": "Az(left)=0,Az(right)=-B*0.01m; top/bottom normal H symmetry",
+  "temperatures_C": [
+    20,
+    120
+  ],
+  "imposed_B_T": [
+    0.0,
+    0.4,
+    0.8
+  ],
+  "expected": "H_parallel obtained independently by inverse interpolation of the original library normal B-H points",
+  "maximum_B_abs_error_T": 1e-05,
+  "maximum_H_error": "max(1000A/m,2%*abs(expectedH))",
+  "PM_axis": "global +Y; negative coercivity magnitude as specified by the library",
+  "solver": "Maxwell2D2024.2 Magnetostatic",
+  "maximum_seconds_per_solve": 300
+}

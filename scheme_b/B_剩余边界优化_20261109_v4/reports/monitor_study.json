@@ -1,0 +1,51 @@
+{
+  "status": "CAUSAL_MONITOR_SELECTED_FROM_OBSERVED_DATA_ONLY",
+  "source_trajectories": 120,
+  "legacy_node_reconstructions": 29200,
+  "legacy_max_reconstruction_difference_Nm": 1.673470251262188e-09,
+  "candidates": [
+    {
+      "weight": 0,
+      "normalized_RMS": 0.9999999999999999,
+      "max_abs_error_Nm": 16435.0603048122,
+      "max_not_increased": true
+    },
+    {
+      "weight": 0.5,
+      "normalized_RMS": 0.7314192901411698,
+      "max_abs_error_Nm": 15935.828731222562,
+      "max_not_increased": true
+    },
+    {
+      "weight": 1,
+      "normalized_RMS": 0.5850021638395088,
+      "max_abs_error_Nm": 15965.828797652324,
+      "max_not_increased": true
+    }
+  ],
+  "selected": {
+    "weight": 1,
+    "normalized_RMS": 0.5850021638395088,
+    "max_abs_error_Nm": 15965.828797652324,
+    "max_not_increased": true
+  },
+  "margins_Nm": {
+    "1": {
+      "0.001": 3855.858634902499,
+      "0.005": 4727.942647571524,
+      "0.01": 6150.15184992799,
+      "0.02": 10235.490555737653,
+      "0.03": 16494.30769862901
+    },
+    "2": {
+      "0.001": 6935.989588941722,
+      "0.005": 7181.577409869065,
+      "0.01": 7569.42025641392,
+      "0.02": 11746.556871124154,
+      "0.03": 17562.411677417556
+    }
+  },
+  "raw_actuals_basis": "Old independent held-node artifact readback; monitor residual is old residual minus causal forecast change",
+  "fresh_outcomes_accessed": false,
+  "deterministic_safety_certificate": false
+}

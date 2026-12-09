@@ -1,0 +1,132 @@
+{
+  "utc": "2026-11-13T09:36:18.940374+00:00",
+  "status": "NOMINAL_MAP_HOOKED_ORIGINAL_ACTOR_PORTS",
+  "profiles": [
+    {
+      "policy": "policy0_window",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-shared",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=1e100",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=0",
+        "-DV6_BLEND=0",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV36_LOOKAHEAD_S=0",
+        "-DV37_RISK_EXTRA=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\g4_nominal_actor.c",
+        "-o",
+        "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\policy0_window.dll"
+      ],
+      "actual_exit_code": 0,
+      "elapsed_s": 1.3440000000118744,
+      "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\policy0_window.dll",
+      "sha256": "03afbcd2d3595e6d57970d153cf32a578f9a78e747dcdd7e73539dd0cfc64dc4",
+      "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\policy0_window_compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "policy": "risk_s45_e1000_a10",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-shared",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=.625",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=1",
+        "-DV6_BLEND=.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV18_REVERSE=.2",
+        "-DV18_RECOVERY=1",
+        "-DV21_MARGIN=.003",
+        "-DV34_DELAY_SCALE=.9",
+        "-DV36_LOOKAHEAD_S=0.01",
+        "-DV37_RISK_START=0.45",
+        "-DV37_RISK_EXTRA=0.001",
+        "-DV37_RISK_WIDTH=.1",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\g4_nominal_actor.c",
+        "-o",
+        "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\risk_s45_e1000_a10.dll"
+      ],
+      "actual_exit_code": 0,
+      "elapsed_s": 1.2349999999860302,
+      "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\risk_s45_e1000_a10.dll",
+      "sha256": "eee2900520b4294d016e9a3b8a31847a4bf7c9406bfe7eff69042163c9110034",
+      "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_actor_build_v1_20261113a\\risk_s45_e1000_a10_compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_original": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\legacy_snapshot_v1\\native\\v37_controller.c",
+  "source_original_sha256": "562902e04ddd0987e6de734ab80c69eb48f39b5d477b2787452ee4950bc46011",
+  "generated": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\g4_nominal_actor.c",
+  "generated_sha256": "79b2999fd2b7c7dfa0e1dd42b000b48110dfac07cdb4a82522c4fde128a45d2d",
+  "exact_changes": [
+    "prediction hook uses new 20-state nominal cache",
+    "nominal measured torque uses full coenergy map",
+    "nominal symmetric torque capability uses current received Iq limits and full coenergy map",
+    "returned legacy linear iq conversion discarded; caller solves nominal nonlinear inverse torque",
+    "DLL errors return through setjmp rather than terminating caller"
+  ],
+  "original_allocation_observer_governor_logic_preserved": true,
+  "old_450_cache_reused": false,
+  "old_G1_G2_modified": false,
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "PYTHONPYCACHEPREFIX": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\pycache",
+    "XDG_CACHE_HOME": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\cache",
+    "MPLCONFIGDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\mplconfig",
+    "NUMBA_CACHE_DIR": "E:\\B_G34_20261113_v1\\_temp\\numba",
+    "ZIG_GLOBAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_global_cache",
+    "ZIG_LOCAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_local_cache"
+  },
+  "files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\g4_nominal_actor.c",
+      "sha256": "79b2999fd2b7c7dfa0e1dd42b000b48110dfac07cdb4a82522c4fde128a45d2d"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\handoff_layout.h",
+      "sha256": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\mex.h",
+      "sha256": "2cdbef05363af0377c86e3e04052e9213f218e8fc76285055f91bed681a69246"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\minimax_peak.h",
+      "sha256": "438679be0cf651560d630917bbb28855376f41b09a12ababbb5b7c102b6d1dc0"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\qp_core.h",
+      "sha256": "3a33783a0d83975521badb7b63d0784a11cfb214453397bae0f156248c9ad1af"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\recovery_layout.h",
+      "sha256": "67a4587162cfe54cf8eb814ead2f0edcbfcf2cfa5ffc037732f692da9e09bb74"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\actor_port_v1\\share_fraction.h",
+      "sha256": "ebed73d5c9c86bcf9a9f937ae85e91e64e1fddde5c2b8e6c3f01715f2c1104d5"
+    }
+  ],
+  "formal_G4_tasks": 0,
+  "G4_pass": false
+}

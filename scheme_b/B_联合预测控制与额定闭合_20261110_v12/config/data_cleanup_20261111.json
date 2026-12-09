@@ -1,0 +1,80 @@
+{
+  "utc": "2026-11-11T11:42:50.485014+00:00",
+  "status": "FROZEN_BEFORE_CLEANUP",
+  "output": "C:\\Users\\xuan1\\Documents\\B_scheme_data_cleanup_20261111_v1",
+  "strategy": "Onlyownrejecteddevelopment.binfilesmigratetoSHA256verifiedlosslessZIP; source/build/MATLAB/license/prefs/acceptedinputs/frozenartifactsnotmoved",
+  "archive_scopes": [
+    {
+      "path": "C:/Users/xuan1/Documents/B_G1_robust_recovery_20261111_v26/robust_extension",
+      "files": 384
+    },
+    {
+      "path": "C:/Users/xuan1/Documents/B_G1_full_allocation_20261111_v29/fullalloc_extension",
+      "files": 192
+    }
+  ],
+  "stable_main": "V10src/run_merged_backend96_v2.m, acceptedG0softwarepath; controlimprovementnotclaimed",
+  "protected": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\src\\run_merged_backend96_v2.m",
+      "sha256": "cbcc0b92f881e6e11dd49ef940ba33fa3d583fffbc605e90162b274a0adb00d8",
+      "bytes": 2913
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\src\\read_b10_output.m",
+      "sha256": "76da153308db04bca6c96378b25c96ab253aecce2839a567a1088622ef394c84",
+      "bytes": 852
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\src\\load_v10_case.m",
+      "sha256": "af5cde099d4babe71c83fc176fc436c6302628e112501e564fa4688763b11baf",
+      "bytes": 2248
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\src\\forecast_scope_status.m",
+      "sha256": "104bf92119803c3738be3bcc780f8cb4c1a6d8e72eef39d7a817db088d2fdc2d",
+      "bytes": 459
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\config\\merged_backend.json",
+      "sha256": "b9263f56026acb374e240de790f06a7de5ffe4d40968f334f9cb6af1281f51a7",
+      "bytes": 2234
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\reports\\merged_backend_acceptance.json",
+      "sha256": "01eb54d2a8d5cc1440a0446b6ffeb3bfeb6a4ce9ce604bdc21e011613a084692",
+      "bytes": 56287
+    },
+    {
+      "path": "E:\\B_commonmode_energy_model_20261110_v10\\build\\b10_production.exe",
+      "sha256": "f38994838be026bb2d304e88f27537bd276bcbeb0975a841dbe8008e109e7fc0",
+      "bytes": 207360
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\G0_ACCEPTANCE_DONE.json",
+      "sha256": "d5d59b0be83e10a9e23e7efd5b6aa5aa9e81339d0fbe8cd6158e38805986dd29",
+      "bytes": 2661
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\evidence\\final_artifact_manifest.json",
+      "sha256": "5342848b1663be3d8c44b09a08fd0e26627cc14431150e456ca30cbafaa7428e",
+      "bytes": 505940
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\80A_200rpm_200V_设计级条件仿真验收证书_v3.json",
+      "sha256": "0ba6e9b81fba59fea0ddec4f4704c95a4880d4a3dcc41f0714e9bcf1c06d1fe8",
+      "bytes": 9276
+    }
+  ],
+  "protected_input_directory": "E:/B_remaining_optimization_20261109_v4/csim/inputs",
+  "protected_reference_directory": "E:/B_commonmode_energy_model_20261110_v10/merged",
+  "stable_smoke_cases": [
+    "W001",
+    "T003",
+    "Q001"
+  ],
+  "before_counts": {
+    "inputs": 96,
+    "references": 176
+  }
+}

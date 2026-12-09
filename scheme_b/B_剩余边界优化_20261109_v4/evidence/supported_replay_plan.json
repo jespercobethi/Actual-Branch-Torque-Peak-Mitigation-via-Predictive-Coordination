@@ -1,0 +1,28 @@
+{
+  "status": "ENTRY_ONLY_REPLAY_FIX_BEFORE_IDENTICAL56TASK_REPLICATION",
+  "utc": "2026-11-09T03:08:24.207554+00:00",
+  "reason": "Generic batch launcher omitted explicit settings initialization and parent audit-before-exit handshake used by accepted G0 route. Earlier producer exited0xC0000374 after all numerical commits; that failed exit remains failed.",
+  "frozen_algorithm_or_monitor_changed": false,
+  "validation_outcomes_used_for_tuning": false,
+  "tasks_are_same56_not56additional_independent_units": true,
+  "required_exact_physical_fields": 14,
+  "required_exact_forecast_arrays": true,
+  "source_files": [
+    {
+      "path": "src\\+gmonsupported\\run_fresh.m",
+      "sha256": "f5952b16a41a10bb3a4f6823d9293a61b502ec8f706ccf84e804ec3d24429a52"
+    },
+    {
+      "path": "src\\+gmonsupported\\run_windows.m",
+      "sha256": "592dae478e9f3d62258c419a2a6f4a3c5132f1c414979aeaea5087b12302551c"
+    },
+    {
+      "path": "tools\\supported_entry.m",
+      "sha256": "a7b73e8841b44de0dd8e4ef8634d56db7727e3b4c9cb50eb372c9eff5491851f"
+    },
+    {
+      "path": "tools\\audit_supported_monitor.py",
+      "sha256": "932e230cb2e05bcbc734dba21feb73cb0f982f2df8fa921315689ee2c9bdb739"
+    }
+  ]
+}

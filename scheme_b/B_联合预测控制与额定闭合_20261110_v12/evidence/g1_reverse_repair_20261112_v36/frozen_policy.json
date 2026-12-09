@@ -1,0 +1,176 @@
+{
+  "utc": "2026-11-12T10:43:09.055661+00:00",
+  "status": "POLICY_FROZEN_BEFORE_NEW_K24_AND_FOURTH_PRIMARY80_STRESS16",
+  "policy": "risk_s45_e1000_a10",
+  "build": {
+    "name": "risk_s45_e1000_a10",
+    "risk_start": 0.45,
+    "risk_extra": 0.001,
+    "lookahead_s": 0.01,
+    "exe": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\risk_s45_e1000_a10.exe",
+    "sha256": "b9253a0d1a4beb8a66ebf3b6677a9bc436c3df84b58e40b7303fc2cc4f27ae91",
+    "flags": [
+      "-DV17_UTIL=.625",
+      "-DV17_CHARGE=0",
+      "-DV11_LEAD=1",
+      "-DV6_BLEND=.75",
+      "-DV7_SHARE_ALLOW=.05",
+      "-DV6_FUSED=0",
+      "-DV18_REVERSE=.2",
+      "-DV18_RECOVERY=1",
+      "-DV21_MARGIN=.003",
+      "-DV34_DELAY_SCALE=.9",
+      "-DV36_LOOKAHEAD_S=0.01",
+      "-DV37_RISK_START=0.45",
+      "-DV37_RISK_EXTRA=0.001",
+      "-DV37_RISK_WIDTH=.1"
+    ],
+    "command": [
+      "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "cc",
+      "-target",
+      "x86_64-windows-gnu",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-DV17_UTIL=.625",
+      "-DV17_CHARGE=0",
+      "-DV11_LEAD=1",
+      "-DV6_BLEND=.75",
+      "-DV7_SHARE_ALLOW=.05",
+      "-DV6_FUSED=0",
+      "-DV18_REVERSE=.2",
+      "-DV18_RECOVERY=1",
+      "-DV21_MARGIN=.003",
+      "-DV34_DELAY_SCALE=.9",
+      "-DV36_LOOKAHEAD_S=0.01",
+      "-DV37_RISK_START=0.45",
+      "-DV37_RISK_EXTRA=0.001",
+      "-DV37_RISK_WIDTH=.1",
+      "-I",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\csim\\v37_simulator.c",
+      "-o",
+      "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\risk_s45_e1000_a10.exe"
+    ],
+    "actual_exit_code": 0
+  },
+  "baseline": {
+    "utc": "2026-11-10T16:45:26.065652+00:00",
+    "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\window_cost_equivalent.exe",
+    "sha256": "2fc17320c0679b7151a5cefd9539558c6a52ce2f827ed8c4897e71c4e712a113",
+    "command": [
+      "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "cc",
+      "-target",
+      "x86_64-windows-gnu",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-DV17_UTIL=1e100",
+      "-DV17_CHARGE=0",
+      "-DV11_LEAD=0",
+      "-DV6_BLEND=0",
+      "-DV7_SHARE_ALLOW=.05",
+      "-DV6_FUSED=0",
+      "-I",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\early_refined_simulator.c",
+      "-o",
+      "E:\\B_joint_prediction_rating_20261110_v12\\build\\window_cost_equivalent.exe"
+    ],
+    "actual_exit_code": 0,
+    "reason": "Force all new actions off. The common momentumobserver,ESO,governor and originalwindowQP remain; must pass old96equivalence before new task generation."
+  },
+  "counts": {
+    "calibration": 24,
+    "primary": 80,
+    "stress": 16
+  },
+  "seed_bases": {
+    "calibration": 3399100,
+    "primary": 3399200,
+    "stress": 3399300
+  },
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\v37_controller.c",
+      "sha256": "562902e04ddd0987e6de734ab80c69eb48f39b5d477b2787452ee4950bc46011"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime\\controller_v37.c",
+      "sha256": "a7d4a3c5cab419d34da078bc3035cb643d3474c294c556483f5959ed1aec5531"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\csim\\v37_simulator.c",
+      "sha256": "a839da8b8f3f03f6174a5590f697afca25b1db43f88fdaaf23373eee68b0c309"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\recovery_layout.h",
+      "sha256": "67a4587162cfe54cf8eb814ead2f0edcbfcf2cfa5ffc037732f692da9e09bb74"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\handoff_layout.h",
+      "sha256": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\qp_core.h",
+      "sha256": "3a33783a0d83975521badb7b63d0784a11cfb214453397bae0f156248c9ad1af"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\minimax_peak.h",
+      "sha256": "438679be0cf651560d630917bbb28855376f41b09a12ababbb5b7c102b6d1dc0"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\share_fraction.h",
+      "sha256": "ebed73d5c9c86bcf9a9f937ae85e91e64e1fddde5c2b8e6c3f01715f2c1104d5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\handoff_current_mex.c",
+      "sha256": "25289d788678f35dc4ce33b2ef276b7a77c04986ea0250480e006434304b7dd3"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\monitor_mex.c",
+      "sha256": "00d6d0c68f148c10e43e6569a84cc811f56267b3407a01fcae1ff7156007cb43"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime\\mex.h",
+      "sha256": "c0b14bbe6709d4517a358381e2df925d66ce30d9c125cac1c34714425f352a1e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\tools\\control_metrics.py",
+      "sha256": "d690b2162ffc5dea938ddfdf6f387617aa363f1c8f3c7659a77fd0c184e28be4"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\tools\\evaluate_gates.py",
+      "sha256": "6147a04932d08de4581bf7beb23b906ed4744a112a7fbd7c49001a2500548fe4"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\src\\+g1v37\\export_inputs.m",
+      "sha256": "a39143c7defb9910133f99c9c3abbdd738504f4d697ae11368109b360b333057"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\g1_v37_validation_protocol.json",
+      "sha256": "d1d6083a8a95c0b585e02cdc71618a54be97eeb33588bd28fcfddbfc7953ef55"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\sample.m",
+      "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\src\\+g1final\\stress_case.m",
+      "sha256": "a8e5274a002c054d35539a9190d72645fab5b48e133cf95e4770358817b480f9"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\stress_spec.json",
+      "sha256": "92de690623c6628b59ecad2f528e7a6ea259e8722ecfeb21549ce8f18d091b6f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\tools\\independent_validation.py",
+      "sha256": "52d07b8b0ffb597ba2f0307f120d7461797243ef09649397ac3b16760f0a2f27"
+    }
+  ],
+  "old192_development_pass": true,
+  "original_contract_and_gates_unchanged": true,
+  "no_independent_tuning_allowed": true
+}

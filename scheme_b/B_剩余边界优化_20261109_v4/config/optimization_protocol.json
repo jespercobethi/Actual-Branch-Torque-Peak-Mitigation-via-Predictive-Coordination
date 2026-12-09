@@ -1,0 +1,41 @@
+{
+  "status": "PREDECLARED_BEFORE_V4_DEVELOPMENT",
+  "utc": "2026-11-09T02:02:58.311662+00:00",
+  "observed_parent": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3",
+  "old_V80_K24_S16_now_observed": true,
+  "pilot_cases": [
+    "S001",
+    "S005",
+    "S009",
+    "S013",
+    "V039",
+    "V067"
+  ],
+  "pilot_parameters": {
+    "deficit_deg_s": [
+      0,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "modal_delay_scale": [
+      1
+    ]
+  },
+  "new_development_trajectory_cap": 128,
+  "resource_or_reference_changes": false,
+  "negative_credit_scope": "Nominal command-impulse budget, only on received capacity imbalance; not a measured velocity certificate",
+  "fresh_calibration_base": 3384200,
+  "fresh_validation_base": 3384300,
+  "fresh_stress_base": 3384400,
+  "thermal_and_em_scope": "Conditional source-library material/cooling assumptions; no measured rating or physical identification claim",
+  "raw_storage_actual": "E:/B_remaining_optimization_20261109_v4/results",
+  "raw_storage_visible": "results/ (NTFS junction)",
+  "targets": [
+    "fresh stress heavy reduction>=5% with original noninferiority",
+    "retain random primary gate>=5%",
+    "all30k predeclared warm serial-stack timing samples<=1ms andp99<=.8ms",
+    "fresh policy-specific held-node audit zero observed misses; no probabilistic safety claim",
+    "conditional G2 transient/dq/loss and linked thermal numerical checks"
+  ]
+}

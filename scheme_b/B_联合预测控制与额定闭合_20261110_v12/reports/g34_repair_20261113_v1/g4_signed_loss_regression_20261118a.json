@@ -1,0 +1,100 @@
+{
+  "utc": "2026-11-18T04:11:23.493199+00:00",
+  "status": "SIGNED_KERNEL_SOFTWARE_PASS",
+  "checks": [
+    {
+      "name": "signed_grid_and_regularization_match_independent_equations",
+      "passed": true,
+      "points": 675,
+      "max_error": 2.842170943040401e-14
+    },
+    {
+      "name": "passive_power_and_drag_identity",
+      "passed": true,
+      "smallest_component_W": 0.0,
+      "maximum_identity_W": 2.842170943040401e-14
+    },
+    {
+      "name": "direction_changes_loss_not_only_force_sign",
+      "passed": true,
+      "reverse_minus_forward_W": [
+        9.335374999999999,
+        27.892625000000002,
+        6.781624999999998
+      ]
+    },
+    {
+      "name": "continuous_drag_derivative_at_-2.5",
+      "passed": true
+    },
+    {
+      "name": "continuous_drag_derivative_at_0.0",
+      "passed": true
+    },
+    {
+      "name": "continuous_drag_derivative_at_2.5",
+      "passed": true
+    },
+    {
+      "name": "refused_positive_speed_domain",
+      "passed": true,
+      "reason": "SIGNED_LOSS_DOMAIN_AXIS_3: 55.100000000000001 not in [-55,55]"
+    },
+    {
+      "name": "refused_negative_speed_domain",
+      "passed": true,
+      "reason": "SIGNED_LOSS_DOMAIN_AXIS_3: -55.100000000000001 not in [-55,55]"
+    },
+    {
+      "name": "refused_negative_current_domain",
+      "passed": true,
+      "reason": "SIGNED_LOSS_DOMAIN_AXIS_2: -82.099999999999994 not in [-82,82]"
+    },
+    {
+      "name": "refused_temperature_domain",
+      "passed": true,
+      "reason": "SIGNED_LOSS_DOMAIN_AXIS_0: 120.09999999999999 not in [20,120]"
+    },
+    {
+      "name": "refused_negative_core_coefficients",
+      "passed": true,
+      "reason": "SIGNED_LOW_SPEED_CORE_REQUIRES_NONNEGATIVE_UNCLIPPED_COEFFICIENTS"
+    },
+    {
+      "name": "refused_single_speed_each_side",
+      "passed": true,
+      "reason": "NEED_TWO_NONZERO_SPEED_LEVELS_PER_DIRECTION_ABOVE_REGULARIZATION"
+    },
+    {
+      "name": "refused_unverified_formal_map",
+      "passed": true,
+      "reason": "PHYSICAL_GRID_RELEASE_NOT_IMPLEMENTED_WITHOUT_NATIVE_ACCEPTANCE"
+    },
+    {
+      "name": "three_rotors_get_own_signed_drag_once",
+      "passed": true,
+      "max_rhs_abs_delta": 0.0
+    },
+    {
+      "name": "signed_complete_rk4_step_matches_separate_reconstruction",
+      "passed": true,
+      "max_state_abs_delta": 0.0
+    },
+    {
+      "name": "directional_total_energy_ledger",
+      "passed": true,
+      "fd_W": -1294.430109055611,
+      "ledger_W": -1294.4301105810632
+    }
+  ],
+  "source_sha256": "5747bf08b5baf1272c9b900f0a07616edc75e3713486cb4da89e9e84d40226ea",
+  "compile_receipt": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g34_repair_20261113_v1\\g4_signed_build_20261118a_compile_receipt.json",
+    "sha256": "9ad7790f965a550b84697daf9b372f9c686422747fa6f67df161293be6326b33"
+  },
+  "dll_sha256": "0f0589004a8f3eee8064f5a37d286f9adefc4a938f28ab24c59fcb94cefea2a7",
+  "signed_actual_loss_fixture": true,
+  "native_Maxwell_full_domain_validated": false,
+  "formal_G4_trajectories": 0,
+  "G4_pass": false
+}

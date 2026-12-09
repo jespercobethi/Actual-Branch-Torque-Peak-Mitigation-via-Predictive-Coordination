@@ -1,0 +1,171 @@
+{
+  "utc": "2026-11-12T11:20:32.775908+00:00",
+  "status": "G1_PASSED_SIMULATION_ACCEPTANCE_AND_MAIN_ADOPTED",
+  "G1_all_gates_pass": true,
+  "controller_adopted": true,
+  "policy": "risk_s45_e1000_a10",
+  "new_calibration_tasks": 24,
+  "new_independent_primary_tasks": 80,
+  "new_independent_stress_tasks": 16,
+  "new_seed_bases": {
+    "calibration": 3399100,
+    "primary": 3399200,
+    "stress": 3399300
+  },
+  "independent_attempt_number": 4,
+  "prior_failed_independent_attempts_preserved": true,
+  "original_reference_physical_resources_currentPI_and_information_contract_unchanged": true,
+  "original_evaluator_sha256": "6147a04932d08de4581bf7beb23b906ed4744a112a7fbd7c49001a2500548fe4",
+  "actor_or_gate_tuning_after_freeze": false,
+  "observed192_development_pass": true,
+  "cohorts": [
+    {
+      "cohort": "primary",
+      "tasks": 80,
+      "heavy_tasks": 20,
+      "heavy_mean_peak_baseline_Nm": 80950.6301398256,
+      "heavy_mean_peak_candidate_Nm": 75500.08251394548,
+      "heavy_peak_reduction_percent": 6.73317504319042,
+      "all_mean_peak_baseline_Nm": 49880.22708608949,
+      "all_mean_peak_candidate_Nm": 48517.59017961946,
+      "mean_raw_RMSE_baseline_deg": 0.11240510171329969,
+      "mean_raw_RMSE_candidate_deg": 0.10615757105852461,
+      "mean_RMSE_change_percent": -5.558049020506228,
+      "completion_baseline": 80,
+      "completion_candidate": 80,
+      "tail_settled_baseline": 80,
+      "tail_settled_candidate": 80,
+      "mean_first_completion_baseline_s": 3.4486725000000007,
+      "mean_first_completion_candidate_s": 3.3511750000000005,
+      "mean_tail_completion_baseline_s": 5.4761625,
+      "mean_tail_completion_candidate_s": 5.36834375,
+      "reverse_speed_worst_worsening_deg_s": 0.0,
+      "all_original_and_additional_gates_pass": true
+    },
+    {
+      "cohort": "stress",
+      "tasks": 16,
+      "heavy_tasks": 4,
+      "heavy_mean_peak_baseline_Nm": 82843.1785727456,
+      "heavy_mean_peak_candidate_Nm": 78584.39522099198,
+      "heavy_peak_reduction_percent": 5.140777339939861,
+      "all_mean_peak_baseline_Nm": 82008.85546689393,
+      "all_mean_peak_candidate_Nm": 77825.49267962835,
+      "mean_raw_RMSE_baseline_deg": 0.5843872882729029,
+      "mean_raw_RMSE_candidate_deg": 0.5494806037909806,
+      "mean_RMSE_change_percent": -5.973210776895133,
+      "completion_baseline": 16,
+      "completion_candidate": 16,
+      "tail_settled_baseline": 16,
+      "tail_settled_candidate": 16,
+      "mean_first_completion_baseline_s": 5.013625,
+      "mean_first_completion_candidate_s": 4.9075875,
+      "mean_tail_completion_baseline_s": 5.013625,
+      "mean_tail_completion_candidate_s": 4.9075875,
+      "reverse_speed_worst_worsening_deg_s": 0.04047087153795026,
+      "all_original_and_additional_gates_pass": true
+    }
+  ],
+  "selected_held_nodes": 23520,
+  "outer_uncovered_nodes": 0,
+  "narrow_uncovered_nodes": 0,
+  "narrow_maximum_width_ratio_to_outer": 0.8800000000000002,
+  "narrow_mean_width_ratio_to_outer": 0.5139429314578595,
+  "confirmed_domain_exit_periods": 0,
+  "unknown_periods": 96,
+  "empirical_interval_not_global_physical_or_probability_guarantee": true,
+  "software": {
+    "full_pipeline96": true,
+    "two_MATLAB_full96_sessions": true,
+    "MEX_frames": 36000,
+    "all_native_exit_codes_zero": true,
+    "serial_samples": 72000,
+    "serial_p99_ms": 0.016500025987625122,
+    "serial_maximum_ms": 0.31679999828338623,
+    "serial_gate_pass": true,
+    "all_first_periods_included": true,
+    "outliers_removed": 0,
+    "best_run_selection": false,
+    "hardware_WCET": false
+  },
+  "receipts": [
+    {
+      "tag": "v37_export_calibration",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_export_calibration_process.json",
+      "sha256": "3416bca2eef70aab257b096ada2dca5e0646157a84360929c1e0d3462c6a29df",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_calibration",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_calibration_process.json",
+      "sha256": "eb5e886c915f60e97910131439c9a8c3965142b76db5208ff2d0c5c8f475e6ff",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_export_acceptance",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_export_acceptance_process.json",
+      "sha256": "d7321c4a5a753f90194da927398cd5151806c5caffd3746037e6c75196d5fd75",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_acceptance",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_acceptance_process.json",
+      "sha256": "6d4e439b8b8d5bcffed9024dac5ebbee3880c348bf1aac92f6a332e91f64372a",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_verify_pipeline",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_verify_pipeline_process.json",
+      "sha256": "d4aeb460e3dc596ab72d5b6788de2311b38a2a0772d672b37568f410e52278d6",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_mex_session1",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_mex_session1_process.json",
+      "sha256": "d27e74c98eddf63f6d9ef3263efdc19ab50d9158461086fad613f5adfaf2ee8e",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_mex_session2",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_mex_session2_process.json",
+      "sha256": "d2bb2651a02e88843ee12733db7b3c9b619f0d3614625d0b6834d8edf5883cb5",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_full_session1",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_full_session1_process.json",
+      "sha256": "86c4618facc7ffee4ea498f31df416c0bb05283d0f3719086b216cd322b78bab",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_full_session2",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_full_session2_process.json",
+      "sha256": "f3818ee11cac5029abd5046887618bbb04265c3da022379c02d75cf3ade38eb6",
+      "actual_exit_code": 0
+    },
+    {
+      "tag": "v37_formal_timing",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\v37_formal_timing_process.json",
+      "sha256": "6655ae030aa348b6e1668698d9a7123ebb54c171f18023836bfb42e335ebe2e7",
+      "actual_exit_code": 0
+    }
+  ],
+  "work": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36",
+  "reports": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g1_reverse_repair_20261112_v36",
+  "frozen_policy_sha256": "a4953f8ec348492c68d7165d311098b5fca3d521fb5a696dd8e86f4d3c7a0fb1",
+  "native_pipeline_sha256": "20284290148a3620732e658c1924e183cd557476c8390673687999873cfb72ea",
+  "conditional_80A_200rpm_200V_design_pass_unchanged": true,
+  "real_motor_rating_pass": false,
+  "joint_real_machine_validation_pass": false,
+  "original_G1_old_raw_retired_by_user": 1255,
+  "no_old_N200_rerun": true,
+  "C_project_writes": false,
+  "retained_dense_software_duplicates": false,
+  "source": "Frozen paired raw trajectories and independent source/readback validation",
+  "accepted_main_entry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\src\\run_g1_v37_production.m",
+  "accepted_main_entry_sha256": "a96c625f2387b9082fa76d5a4aa8cd4b24ea990a37ed06fd8fd146d4121950a8",
+  "user_launcher": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\run_scheme_B_G1_20261112.m",
+  "user_launcher_sha256": "41345f93a214f2ad4f1f81490fe8726b2d4fceeef0d964888e9fe3fca9dde3dd",
+  "production_entry_smoke_pass": true,
+  "production_entry_smoke_receipt_sha256": "1cea39b45bad5a364ee8572916fb80ec0f026322ddcd4a1369d5a4fdc8a5bafb"
+}

@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE_CONDITIONAL_BR_SENSITIVITY_SOLVES",
+  "project": "E:\\B_five_optimization_20261110_v6\\em\\br_sensitivity\\B6_Br_sensitivity.aedt",
+  "plan": {
+    "utc": "2026-11-10T03:56:30.169482+00:00",
+    "Br_multipliers": [
+      1,
+      0.9,
+      0.85
+    ],
+    "id_A": 0,
+    "iq_A": 80,
+    "phase_peak_A": 80,
+    "conditional_PM_only": true,
+    "temperature_C_mapping_unavailable": true,
+    "no_loss_or_demagnetization_rating_claim": true,
+    "steel_mesh_mm": 2,
+    "airgap_mesh_mm": 0.2,
+    "energy_target_percent": 0.5,
+    "solver_timeout_per_point_s": 900,
+    "source_sha256": "fcea4f3dede24bc743ec9f76d4dd3c26e3bac9c8cadb4b8e70290263c0530714"
+  },
+  "points": [
+    {
+      "setup": "B6_Br100",
+      "Br_multiplier": 1,
+      "torque_Nm": -4106205907997.65,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 113.04700000002049
+    },
+    {
+      "setup": "B6_Br090",
+      "Br_multiplier": 0.9,
+      "torque_Nm": -3327153890285.14,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 118.93800000002375
+    },
+    {
+      "setup": "B6_Br085",
+      "Br_multiplier": 0.85,
+      "torque_Nm": -2968331155075.86,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 112.54599999997299
+    }
+  ],
+  "actual_current_bindings": {
+    "PhaseA": "I_A",
+    "PhaseB": "I_B",
+    "PhaseC": "I_C"
+  },
+  "actual_phase_current_A": {
+    "A": -79.99998432330032,
+    "B": 40.04336500773828,
+    "C": 39.956619315562044
+  },
+  "real_temperature_identification": false,
+  "demagnetization_rating": false,
+  "thermal_loss_curves_verified": false,
+  "elapsed_s": 438.56200000003446
+}

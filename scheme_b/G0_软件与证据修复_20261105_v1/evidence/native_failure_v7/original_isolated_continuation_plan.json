@@ -1,0 +1,64 @@
+{
+  "preference_isolation_root": "E:/G0_MATLAB_Preferences_Full_v7_20261106",
+  "workers": 1,
+  "probe_trajectories_reused": false,
+  "historical_failed_trajectories_reused": false,
+  "comparison_tasks_per_process": 1,
+  "runtime_validation": {
+    "core_unit_checks_sha256": "277cc1e2e07b84e3481572a852d40a5226b49701abb8e881d0fbc626d2f8d431",
+    "full_G0_pass": false,
+    "directory": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_isolated_runtime_20261106",
+    "runtime_validation_sha256": "ff43ec3497b78f316f053787d0a497bfe9c7b9c232f270fc4f9c4c62591a377c"
+  },
+  "created_utc": "2026-11-06T12:03:50.7653201Z",
+  "run_root": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v7_original_isolated",
+  "preference_isolation_mode": "fresh_per_process",
+  "sources": [
+    {
+      "sha256": "D43A37F14728F18095DE5DDCE2F5A9CDA899CF21591DF2FBA4C6812A0AF925E9",
+      "path": "tools/run_repair_pipeline.ps1"
+    },
+    {
+      "sha256": "7959447E190C00A7D31F53BA71F35E63EF547D88ECA39560F9AC8E1984C9270C",
+      "path": "tools/runtime_identity.ps1"
+    },
+    {
+      "sha256": "461B949776C14A0B3524258B3C34062DBAD5180F652AA895CE7511B9C500251A",
+      "path": "tools/accept_g0.ps1"
+    },
+    {
+      "sha256": "0B7965098A05FB7B5AC0C4D733044BDD8B9E21FD8B5981AC051FCB24262A366C",
+      "path": "tools/build_g0_report.py"
+    },
+    {
+      "sha256": "64F2107901684E50DAAEF933DB00E37F2138F5B0157E5012DD632DFC5B3F349B",
+      "path": "tools/verify_derived_outputs.py"
+    },
+    {
+      "sha256": "20F78E69C7E4F9F0312116746BB72FBBC3FA159C5E91E776BC7286581A13B30E",
+      "path": "tools/package_g0.py"
+    },
+    {
+      "sha256": "7267A3A23F9E86C0C1AF417040FAAFCF62C312ABCF86F24297C7B095B7380B32",
+      "path": "tools/validate_runtime.ps1"
+    },
+    {
+      "sha256": "0D627E36CE61CD832F8388D9E14FEAD147A53D9C242E988BFEE401A03B5E1549",
+      "path": "tests/verify_g0_regression.m"
+    },
+    {
+      "sha256": "A9B3A7442926AE6CDC2F254B1ECF5531FB1EB4C627EBDF06B124FFD4235AD227",
+      "path": "tests/merge_regression_parts.py"
+    },
+    {
+      "sha256": "2E1ECE89BED4419499EC966EE4A0937CF05C863FF9C31E9CBA05B28C27421A7D",
+      "path": "tests/compare_g0_metrics.py"
+    },
+    {
+      "sha256": "B5651ABBAADE20BCD6A9526EC61D509DA1FFD45EA42BEDB712A9042F0531C056",
+      "path": "tests/test_g0_core.m"
+    }
+  ],
+  "max_tasks_per_process": 1,
+  "original_numerical_acceptance_gate_unchanged": true
+}

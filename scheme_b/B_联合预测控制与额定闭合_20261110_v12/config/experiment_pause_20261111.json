@@ -1,0 +1,30 @@
+{
+  "status": "ACTIVE_BY_USER_G34_REPAIR",
+  "reason": "User requested repair of thermal rating and G4; user selected conditional thermal simulation and G4 without measurements",
+  "last_completed_segment": "g2_root_finalize_20261113",
+  "last_segment_exit_code": 0,
+  "new_development_calibration_validation_or_MATLAB_runs_authorized_while_paused": false,
+  "read_only_storage_inventory_and_reporting_authorized": true,
+  "completed_round_used_seed_bases": [
+    3399100,
+    3399200,
+    3399300
+  ],
+  "resume_requires_later_user_instruction": true,
+  "all_project_experimental_outputs_on_D_or_E_only": true,
+  "resume_utc": "2026-11-13T02:40:06.8388335+00:00",
+  "resume_request": "现在开始修复G2",
+  "active_round": "g34_repair_20261113_v1",
+  "scope": "Verified numerical EM model at80A phase peak/200rpm/200V; keep G1 Mf/controller frozen; no real thermal certification",
+  "completed_round": "g2_em_repair_20261113_v1",
+  "completed_utc": "2026-11-13T10:18:08.155994+09:00",
+  "round_execution_complete": false,
+  "G1_all_gates_pass": true,
+  "new_round_requires_later_user_instruction": true,
+  "controller_adopted": true,
+  "G2_numerical_gates_pass": true,
+  "G2_final_certificate": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\G2_数值电磁模型最终验收证书_20261113.json",
+  "G3_numerical_revalidated_for_AH": false,
+  "G3_real_thermal_rating_pass": false,
+  "G4_joint_control_design_pass": false
+}

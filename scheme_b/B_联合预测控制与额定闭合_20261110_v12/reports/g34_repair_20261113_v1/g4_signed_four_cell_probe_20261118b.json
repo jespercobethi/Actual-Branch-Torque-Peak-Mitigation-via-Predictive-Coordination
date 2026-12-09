@@ -1,0 +1,769 @@
+{
+  "utc": "2026-11-18T04:18:33.264645+00:00",
+  "status": "COMPLETE_SOFTWARE_ONLY",
+  "reused_exogenous_original": "E:/B_scheme_workspaces_C_to_E_20261111_v1/future_experiments/B_G1_reverse_repair_20261112_v36/inputs/K001.bin",
+  "reused_exogenous_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+  "four_cells_receive_same_task": true,
+  "timed_untimed_physical_files_byte_identical": true,
+  "completed": 4,
+  "raw_receipts": [
+    {
+      "utc": "2026-11-18T04:18:26.320715+00:00",
+      "scope": "SOFTWARE_ONLY_NOT_G4_D_C_V_OR_S",
+      "task_id": "READ_ONLY_OLD_K001_SIGNED_SOFTWARE_PROBE",
+      "task_sha256": "bfaedff27111fd572f3116a5c2510489f350cfcbec0d0e530459020ad397a06b",
+      "physical_task_sha256": "f35eca0622b34a416efcbea7087044dae67ff314fa4f2dbd9127e3d9c892e2fd",
+      "actor": {
+        "policy": "policy0_window",
+        "nominal_model_sha256": "99e2e26e0a485d854910aea34f7df738cc9e0c18bc739f0e01a7dbd37af40e79",
+        "nominal_cache_content_sha256": "02daebc67fc9750ccab94c7a1ec7c660dd041d96024adccbc9a9f25b6eba06c6",
+        "actor_dll_sha256": "03afbcd2d3595e6d57970d153cf32a578f9a78e747dcdd7e73539dd0cfc64dc4",
+        "controller_source_sha256": "a9efc9077694df99356b2dcd9953749c72148978b3ba14f502e22add853dd0bb",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true,
+        "outer_period_s": 0.001,
+        "current_period_s": 0.0001,
+        "nonlinear_Iq_inverse_evaluated_only_at_outer_update": true,
+        "inverse_angle_anchor": "current measured rotor angle at the outer update",
+        "Iq_requested_zero_order_hold_for_10_physical_steps": true,
+        "current_loop_reinverts_held_torque": false,
+        "inner_step_precise_nominal_torque_tracking_claimed": false,
+        "actual_actuator_reference": "held Iq request clipped by current true capability at every physical step",
+        "nominal_effective_torque_for_audit": "Te_nom(0,Iq_applied,theta_measured_current,Tnom)*N",
+        "outer_raw_U_not_relabelled_as_effective_torque": true
+      },
+      "backend_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+      "motor_design": "software_A",
+      "realization_sha256": "b0ce069496f9d1ebdb52f9e1265ab2023ad0f295198235962cf360e263b56537",
+      "actual_field_sha256": "4400a159c32bf683beeaf80507f0095c8cbbf8d832a43f2965614061d5974a83",
+      "nominal_model_sha256": "99e2e26e0a485d854910aea34f7df738cc9e0c18bc739f0e01a7dbd37af40e79",
+      "signed_loss_hashes": [
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428",
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428",
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428"
+      ],
+      "completed": true,
+      "native_code": 0,
+      "completed_states": 60001,
+      "completed_steps": 60000,
+      "failure": null,
+      "updated_outer": 6000,
+      "raw": {
+        "state": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\state.npy",
+          "sha256": "54763524c1e6a3dfb5cb9e7d8674caa3f09b4e85d2c52628cfe9f97cf5bb4e77",
+          "bytes": 6720240,
+          "shape": [
+            60001,
+            14
+          ]
+        },
+        "ledger": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\ledger.npy",
+          "sha256": "2640b347a54ac1b76aef506ef547a948284eaa521268c9cfabc72cc9e6498dbe",
+          "bytes": 12960128,
+          "shape": [
+            60000,
+            27
+          ]
+        },
+        "Iq_requested": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\Iq_requested.npy",
+          "sha256": "6e9e30e26296f6075bd48d39845bfd18823c45da5024a05c0a379ab7a429ef69",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "Iq_applied": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\Iq_applied.npy",
+          "sha256": "6e9e30e26296f6075bd48d39845bfd18823c45da5024a05c0a379ab7a429ef69",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "voltage": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\voltage.npy",
+          "sha256": "3a9d2b2ccfb2feb7b01affe3cd72bcc701e061b381f5d766a3cb1764769e308d",
+          "bytes": 2880128,
+          "shape": [
+            60000,
+            3,
+            2
+          ]
+        },
+        "outer_packet": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\outer_packet.npy",
+          "sha256": "a72880aab5c2187d325c2e6451a5bd0e6ef11b8dc034d53f2ab54e14604ea36a",
+          "bytes": 3840128,
+          "shape": [
+            6000,
+            80
+          ]
+        },
+        "full_cycle_ms": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\full_cycle_ms.npy",
+          "sha256": "366258c361bcc5806c7b3aaa350546b91d7c42fdab31d246a03c60b051ccd14c",
+          "bytes": 48128,
+          "shape": [
+            6000
+          ]
+        }
+      },
+      "online_cycles": 6000,
+      "p99_ms": 0.443701,
+      "max_ms": 13.1366,
+      "all_first_cycles_included": true,
+      "physical_driver_wall_s": 1.616905100000622,
+      "physical_states_clamped": false,
+      "timing_for_formal_acceptance": false,
+      "source_sha256": "da5c51665e1fa30d80e7384d326449451f4a29e8e26f8b8a69c2d8d17f843118",
+      "G4_pass": false
+    },
+    {
+      "utc": "2026-11-18T04:18:29.763045+00:00",
+      "scope": "SOFTWARE_ONLY_NOT_G4_D_C_V_OR_S",
+      "task_id": "READ_ONLY_OLD_K001_SIGNED_SOFTWARE_PROBE",
+      "task_sha256": "bfaedff27111fd572f3116a5c2510489f350cfcbec0d0e530459020ad397a06b",
+      "physical_task_sha256": "f35eca0622b34a416efcbea7087044dae67ff314fa4f2dbd9127e3d9c892e2fd",
+      "actor": {
+        "policy": "risk_s45_e1000_a10",
+        "nominal_model_sha256": "99e2e26e0a485d854910aea34f7df738cc9e0c18bc739f0e01a7dbd37af40e79",
+        "nominal_cache_content_sha256": "02daebc67fc9750ccab94c7a1ec7c660dd041d96024adccbc9a9f25b6eba06c6",
+        "actor_dll_sha256": "eee2900520b4294d016e9a3b8a31847a4bf7c9406bfe7eff69042163c9110034",
+        "controller_source_sha256": "17dea98af69f1308a78b9a6dc2c5f37e922f481a0c1ed5fbf0a194a761b8c62c",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true,
+        "outer_period_s": 0.001,
+        "current_period_s": 0.0001,
+        "nonlinear_Iq_inverse_evaluated_only_at_outer_update": true,
+        "inverse_angle_anchor": "current measured rotor angle at the outer update",
+        "Iq_requested_zero_order_hold_for_10_physical_steps": true,
+        "current_loop_reinverts_held_torque": false,
+        "inner_step_precise_nominal_torque_tracking_claimed": false,
+        "actual_actuator_reference": "held Iq request clipped by current true capability at every physical step",
+        "nominal_effective_torque_for_audit": "Te_nom(0,Iq_applied,theta_measured_current,Tnom)*N",
+        "outer_raw_U_not_relabelled_as_effective_torque": true
+      },
+      "backend_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+      "motor_design": "software_A",
+      "realization_sha256": "b0ce069496f9d1ebdb52f9e1265ab2023ad0f295198235962cf360e263b56537",
+      "actual_field_sha256": "4400a159c32bf683beeaf80507f0095c8cbbf8d832a43f2965614061d5974a83",
+      "nominal_model_sha256": "99e2e26e0a485d854910aea34f7df738cc9e0c18bc739f0e01a7dbd37af40e79",
+      "signed_loss_hashes": [
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428",
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428",
+        "97e4f56da04607eccc79ee564756d79dc08048f5549f5f9f03cfc3f0f1ff6428"
+      ],
+      "completed": true,
+      "native_code": 0,
+      "completed_states": 60001,
+      "completed_steps": 60000,
+      "failure": null,
+      "updated_outer": 6000,
+      "raw": {
+        "state": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\state.npy",
+          "sha256": "54763524c1e6a3dfb5cb9e7d8674caa3f09b4e85d2c52628cfe9f97cf5bb4e77",
+          "bytes": 6720240,
+          "shape": [
+            60001,
+            14
+          ]
+        },
+        "ledger": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\ledger.npy",
+          "sha256": "2640b347a54ac1b76aef506ef547a948284eaa521268c9cfabc72cc9e6498dbe",
+          "bytes": 12960128,
+          "shape": [
+            60000,
+            27
+          ]
+        },
+        "Iq_requested": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\Iq_requested.npy",
+          "sha256": "6e9e30e26296f6075bd48d39845bfd18823c45da5024a05c0a379ab7a429ef69",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "Iq_applied": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\Iq_applied.npy",
+          "sha256": "6e9e30e26296f6075bd48d39845bfd18823c45da5024a05c0a379ab7a429ef69",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "voltage": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\voltage.npy",
+          "sha256": "3a9d2b2ccfb2feb7b01affe3cd72bcc701e061b381f5d766a3cb1764769e308d",
+          "bytes": 2880128,
+          "shape": [
+            60000,
+            3,
+            2
+          ]
+        },
+        "outer_packet": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\outer_packet.npy",
+          "sha256": "085a6743bdc1b699c83383771b77ccb084c852253512514e7435c283ec3b7cfd",
+          "bytes": 3840128,
+          "shape": [
+            6000,
+            80
+          ]
+        },
+        "full_cycle_ms": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\full_cycle_ms.npy",
+          "sha256": "1500464fe6b1f8f08b168616db3393ee352e8215fdc00eaa2f10f5daaffd3421",
+          "bytes": 48128,
+          "shape": [
+            6000
+          ]
+        }
+      },
+      "online_cycles": 6000,
+      "p99_ms": 0.4679060000000001,
+      "max_ms": 0.9382,
+      "all_first_cycles_included": true,
+      "physical_driver_wall_s": 1.68023280000034,
+      "physical_states_clamped": false,
+      "timing_for_formal_acceptance": false,
+      "source_sha256": "da5c51665e1fa30d80e7384d326449451f4a29e8e26f8b8a69c2d8d17f843118",
+      "G4_pass": false
+    },
+    {
+      "utc": "2026-11-18T04:18:31.492631+00:00",
+      "scope": "SOFTWARE_ONLY_NOT_G4_D_C_V_OR_S",
+      "task_id": "READ_ONLY_OLD_K001_SIGNED_SOFTWARE_PROBE",
+      "task_sha256": "bfaedff27111fd572f3116a5c2510489f350cfcbec0d0e530459020ad397a06b",
+      "physical_task_sha256": "f35eca0622b34a416efcbea7087044dae67ff314fa4f2dbd9127e3d9c892e2fd",
+      "actor": {
+        "policy": "policy0_window",
+        "nominal_model_sha256": "4540e94f0d7cf8a11478823458bc966a9f48d987408576a6885124b8f6d94713",
+        "nominal_cache_content_sha256": "d23eab1459d4520de37e9fdaafaed00f2391251ade380a8e11898b1417cede0a",
+        "actor_dll_sha256": "03afbcd2d3595e6d57970d153cf32a578f9a78e747dcdd7e73539dd0cfc64dc4",
+        "controller_source_sha256": "17b0b04d7dc1fb93001e365cc374e794c9b0d14530b014ceb6c779a3188b6d5d",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true,
+        "outer_period_s": 0.001,
+        "current_period_s": 0.0001,
+        "nonlinear_Iq_inverse_evaluated_only_at_outer_update": true,
+        "inverse_angle_anchor": "current measured rotor angle at the outer update",
+        "Iq_requested_zero_order_hold_for_10_physical_steps": true,
+        "current_loop_reinverts_held_torque": false,
+        "inner_step_precise_nominal_torque_tracking_claimed": false,
+        "actual_actuator_reference": "held Iq request clipped by current true capability at every physical step",
+        "nominal_effective_torque_for_audit": "Te_nom(0,Iq_applied,theta_measured_current,Tnom)*N",
+        "outer_raw_U_not_relabelled_as_effective_torque": true
+      },
+      "backend_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+      "motor_design": "software_B",
+      "realization_sha256": "b0ce069496f9d1ebdb52f9e1265ab2023ad0f295198235962cf360e263b56537",
+      "actual_field_sha256": "4400a159c32bf683beeaf80507f0095c8cbbf8d832a43f2965614061d5974a83",
+      "nominal_model_sha256": "4540e94f0d7cf8a11478823458bc966a9f48d987408576a6885124b8f6d94713",
+      "signed_loss_hashes": [
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8",
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8",
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8"
+      ],
+      "completed": true,
+      "native_code": 0,
+      "completed_states": 60001,
+      "completed_steps": 60000,
+      "failure": null,
+      "updated_outer": 6000,
+      "raw": {
+        "state": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\state.npy",
+          "sha256": "4ec4f291e233ec8a4cdd63e4acf5ca1d8661290249fb68c4927d24240da4782c",
+          "bytes": 6720240,
+          "shape": [
+            60001,
+            14
+          ]
+        },
+        "ledger": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\ledger.npy",
+          "sha256": "cafe3b1bf0700c719726a086b1f93841f527cd1d5481c56de0ade75544259dbe",
+          "bytes": 12960128,
+          "shape": [
+            60000,
+            27
+          ]
+        },
+        "Iq_requested": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\Iq_requested.npy",
+          "sha256": "0382105db7404cd304f529d753b4f31c8268c71c827c6a516a29b2fdb9b0abd9",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "Iq_applied": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\Iq_applied.npy",
+          "sha256": "0382105db7404cd304f529d753b4f31c8268c71c827c6a516a29b2fdb9b0abd9",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "voltage": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\voltage.npy",
+          "sha256": "2422c43bfbebbea5624f2b8df308f42a6277b671514ac9594dd83cdfba5f9c37",
+          "bytes": 2880128,
+          "shape": [
+            60000,
+            3,
+            2
+          ]
+        },
+        "outer_packet": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\outer_packet.npy",
+          "sha256": "96b6630a7670b12aa74b51e3e169a29c6385a035bd8b90251fa3cb7395a14746",
+          "bytes": 3840128,
+          "shape": [
+            6000,
+            80
+          ]
+        },
+        "full_cycle_ms": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\full_cycle_ms.npy",
+          "sha256": "da0db63d538b1f40bec537353399112b333ade6029e67d8f53502027eb7b3ddc",
+          "bytes": 48128,
+          "shape": [
+            6000
+          ]
+        }
+      },
+      "online_cycles": 6000,
+      "p99_ms": 0.4492030000000001,
+      "max_ms": 0.5856,
+      "all_first_cycles_included": true,
+      "physical_driver_wall_s": 1.6220241000000897,
+      "physical_states_clamped": false,
+      "timing_for_formal_acceptance": false,
+      "source_sha256": "da5c51665e1fa30d80e7384d326449451f4a29e8e26f8b8a69c2d8d17f843118",
+      "G4_pass": false
+    },
+    {
+      "utc": "2026-11-18T04:18:33.227444+00:00",
+      "scope": "SOFTWARE_ONLY_NOT_G4_D_C_V_OR_S",
+      "task_id": "READ_ONLY_OLD_K001_SIGNED_SOFTWARE_PROBE",
+      "task_sha256": "bfaedff27111fd572f3116a5c2510489f350cfcbec0d0e530459020ad397a06b",
+      "physical_task_sha256": "f35eca0622b34a416efcbea7087044dae67ff314fa4f2dbd9127e3d9c892e2fd",
+      "actor": {
+        "policy": "risk_s45_e1000_a10",
+        "nominal_model_sha256": "4540e94f0d7cf8a11478823458bc966a9f48d987408576a6885124b8f6d94713",
+        "nominal_cache_content_sha256": "d23eab1459d4520de37e9fdaafaed00f2391251ade380a8e11898b1417cede0a",
+        "actor_dll_sha256": "eee2900520b4294d016e9a3b8a31847a4bf7c9406bfe7eff69042163c9110034",
+        "controller_source_sha256": "45d5f97e897d09ad5d4aafbfcf6ba2054a61fc7a49bf8dec691de70f4b2ee252",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true,
+        "outer_period_s": 0.001,
+        "current_period_s": 0.0001,
+        "nonlinear_Iq_inverse_evaluated_only_at_outer_update": true,
+        "inverse_angle_anchor": "current measured rotor angle at the outer update",
+        "Iq_requested_zero_order_hold_for_10_physical_steps": true,
+        "current_loop_reinverts_held_torque": false,
+        "inner_step_precise_nominal_torque_tracking_claimed": false,
+        "actual_actuator_reference": "held Iq request clipped by current true capability at every physical step",
+        "nominal_effective_torque_for_audit": "Te_nom(0,Iq_applied,theta_measured_current,Tnom)*N",
+        "outer_raw_U_not_relabelled_as_effective_torque": true
+      },
+      "backend_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+      "motor_design": "software_B",
+      "realization_sha256": "b0ce069496f9d1ebdb52f9e1265ab2023ad0f295198235962cf360e263b56537",
+      "actual_field_sha256": "4400a159c32bf683beeaf80507f0095c8cbbf8d832a43f2965614061d5974a83",
+      "nominal_model_sha256": "4540e94f0d7cf8a11478823458bc966a9f48d987408576a6885124b8f6d94713",
+      "signed_loss_hashes": [
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8",
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8",
+        "ef70bc29cab499a368c92198e0c3b356d719ec5702008eaaa74abac6751f51f8"
+      ],
+      "completed": true,
+      "native_code": 0,
+      "completed_states": 60001,
+      "completed_steps": 60000,
+      "failure": null,
+      "updated_outer": 6000,
+      "raw": {
+        "state": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\state.npy",
+          "sha256": "4ec4f291e233ec8a4cdd63e4acf5ca1d8661290249fb68c4927d24240da4782c",
+          "bytes": 6720240,
+          "shape": [
+            60001,
+            14
+          ]
+        },
+        "ledger": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\ledger.npy",
+          "sha256": "cafe3b1bf0700c719726a086b1f93841f527cd1d5481c56de0ade75544259dbe",
+          "bytes": 12960128,
+          "shape": [
+            60000,
+            27
+          ]
+        },
+        "Iq_requested": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\Iq_requested.npy",
+          "sha256": "0382105db7404cd304f529d753b4f31c8268c71c827c6a516a29b2fdb9b0abd9",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "Iq_applied": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\Iq_applied.npy",
+          "sha256": "0382105db7404cd304f529d753b4f31c8268c71c827c6a516a29b2fdb9b0abd9",
+          "bytes": 1440128,
+          "shape": [
+            60000,
+            3
+          ]
+        },
+        "voltage": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\voltage.npy",
+          "sha256": "2422c43bfbebbea5624f2b8df308f42a6277b671514ac9594dd83cdfba5f9c37",
+          "bytes": 2880128,
+          "shape": [
+            60000,
+            3,
+            2
+          ]
+        },
+        "outer_packet": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\outer_packet.npy",
+          "sha256": "13b374e2c147adf8708188786d68a869c20e9537a65fb8b67c6e58602b47bc11",
+          "bytes": 3840128,
+          "shape": [
+            6000,
+            80
+          ]
+        },
+        "full_cycle_ms": {
+          "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\full_cycle_ms.npy",
+          "sha256": "ddb8225c82a4877878bf9dd75f41e31aa1adad347cea4a2a551ac324854983ac",
+          "bytes": 48128,
+          "shape": [
+            6000
+          ]
+        }
+      },
+      "online_cycles": 6000,
+      "p99_ms": 0.4585080000000002,
+      "max_ms": 0.6472,
+      "all_first_cycles_included": true,
+      "physical_driver_wall_s": 1.6404882000006182,
+      "physical_states_clamped": false,
+      "timing_for_formal_acceptance": false,
+      "source_sha256": "da5c51665e1fa30d80e7384d326449451f4a29e8e26f8b8a69c2d8d17f843118",
+      "G4_pass": false
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "software_A",
+      "policy": "policy0_window",
+      "metrics": {
+        "tau_peak_Nm": 42094.818059203106,
+        "angle_rmse_deg": 0.0548491108056237,
+        "current_peak_A": 48.554683788540046,
+        "capacity_share_rms_Nm": 448.0315695547354,
+        "minimum_blade_speed_deg_s": -0.22983400857274847,
+        "reverse_duration_s": 0.8496,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.9056,
+        "tail_settled_confirmed_s": 5.478000000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 16318,
+          "t_s": 1.6318000000000001,
+          "branch": 1,
+          "signed_tau_Nm": 42094.818059203106
+        },
+        "maximum_motor_rpm": 191.49173908609683,
+        "Vdq_peak_V": 21.690708043441436,
+        "last_second_RMSE_deg": 0.011778641757039451,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "elapsed_ms_p99": 0.443701,
+      "elapsed_ms_max": 13.1366,
+      "cycles": 6000,
+      "absolute_max_outer_residual_or_violation_Nm": 2.9103830456733704e-11,
+      "branch_torque_readback_error_Nm": 0.0,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__policy0_window\\result.json",
+        "sha256": "182659f46763e2300bd32969fec9590dfcfdc704f8ca0149b63773a66c9c1421"
+      }
+    },
+    {
+      "model": "software_A",
+      "policy": "risk_s45_e1000_a10",
+      "metrics": {
+        "tau_peak_Nm": 42094.818059203106,
+        "angle_rmse_deg": 0.0548491108056237,
+        "current_peak_A": 48.554683788540046,
+        "capacity_share_rms_Nm": 448.0315695547354,
+        "minimum_blade_speed_deg_s": -0.22983400857274847,
+        "reverse_duration_s": 0.8496,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.9056,
+        "tail_settled_confirmed_s": 5.478000000000001
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 16318,
+          "t_s": 1.6318000000000001,
+          "branch": 1,
+          "signed_tau_Nm": 42094.818059203106
+        },
+        "maximum_motor_rpm": 191.49173908609683,
+        "Vdq_peak_V": 21.690708043441436,
+        "last_second_RMSE_deg": 0.011778641757039451,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "elapsed_ms_p99": 0.4679060000000001,
+      "elapsed_ms_max": 0.9382,
+      "cycles": 6000,
+      "absolute_max_outer_residual_or_violation_Nm": 2.9103830456733704e-11,
+      "branch_torque_readback_error_Nm": 0.0,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_A__risk_s45_e1000_a10\\result.json",
+        "sha256": "41b119406e315df55abe70666b426d95010a2378327db76947a6af783525181b"
+      }
+    },
+    {
+      "model": "software_B",
+      "policy": "policy0_window",
+      "metrics": {
+        "tau_peak_Nm": 42079.05256888358,
+        "angle_rmse_deg": 0.054867416086909884,
+        "current_peak_A": 48.63163451222755,
+        "capacity_share_rms_Nm": 448.2241578385095,
+        "minimum_blade_speed_deg_s": -0.2280880086573589,
+        "reverse_duration_s": 0.8540000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.9090000000000003,
+        "tail_settled_confirmed_s": 5.4828
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 16318,
+          "t_s": 1.6318000000000001,
+          "branch": 1,
+          "signed_tau_Nm": 42079.05256888358
+        },
+        "maximum_motor_rpm": 191.5122770868433,
+        "Vdq_peak_V": 21.701257513623236,
+        "last_second_RMSE_deg": 0.01181256804216582,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "elapsed_ms_p99": 0.4492030000000001,
+      "elapsed_ms_max": 0.5856,
+      "cycles": 6000,
+      "absolute_max_outer_residual_or_violation_Nm": 2.9103830456733704e-11,
+      "branch_torque_readback_error_Nm": 0.0,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__policy0_window\\result.json",
+        "sha256": "8ee61f91de617b735703f6c37c286f46b128bf8b4927e69f8df203f62487f321"
+      }
+    },
+    {
+      "model": "software_B",
+      "policy": "risk_s45_e1000_a10",
+      "metrics": {
+        "tau_peak_Nm": 42079.05256888358,
+        "angle_rmse_deg": 0.054867416086909884,
+        "current_peak_A": 48.63163451222755,
+        "capacity_share_rms_Nm": 448.2241578385095,
+        "minimum_blade_speed_deg_s": -0.2280880086573589,
+        "reverse_duration_s": 0.8540000000000001,
+        "common_excess_integral_Nms": 0.0,
+        "common_excess_any_branch_s": 0.0,
+        "completion_observed": 1,
+        "tail_settled_observed": 1,
+        "current_failure": 0,
+        "voltage_failure": 0,
+        "speed_failure": 0,
+        "tracking_failure": 0,
+        "failure": 0,
+        "legacy_software_failure": 0,
+        "numeric_failure_steps": 0,
+        "candidate_numeric_failures": 0,
+        "completion_confirmed_s": 2.9090000000000003,
+        "tail_settled_confirmed_s": 5.4828
+      },
+      "checks": {
+        "peak_locator": {
+          "sample": 16318,
+          "t_s": 1.6318000000000001,
+          "branch": 1,
+          "signed_tau_Nm": 42079.05256888358
+        },
+        "maximum_motor_rpm": 191.5122770868433,
+        "Vdq_peak_V": 21.701257513623236,
+        "last_second_RMSE_deg": 0.01181256804216582,
+        "fallback_steps": 0,
+        "applied_Iq_cap_excess_A": 0.0,
+        "outer_held_Iq_error_A": 0.0,
+        "requested_received_cap_excess_A": 0.0,
+        "applied_Iq_reconstruction_error_A": 0.0
+      },
+      "elapsed_ms_p99": 0.4585080000000002,
+      "elapsed_ms_max": 0.6472,
+      "cycles": 6000,
+      "absolute_max_outer_residual_or_violation_Nm": 2.9103830456733704e-11,
+      "branch_torque_readback_error_Nm": 0.0,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_signed_four_cell_probe_20261118b\\software_B__risk_s45_e1000_a10\\result.json",
+        "sha256": "31d559b0660225b3f94a07c744952c5ff8c843bed18f2fb543777135dba6a052"
+      }
+    }
+  ],
+  "backend_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+  "formal_G4_trajectories": 0,
+  "actual_V20_V21_used": false,
+  "hardware_WCET": false,
+  "performance_or_timing_acceptance_granted": false,
+  "timer_interference": "Native Maxwell queue concurrent; diagnostic only.",
+  "scope": "Old K001 input; both motors are analytic software fixtures. All 6000 cycles per cell retained.",
+  "G4_pass": false
+}

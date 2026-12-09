@@ -1,0 +1,1321 @@
+{
+  "schema": "B_H22_NEW_LOCATION_S_VALIDATED_INPUT_REGISTRY_V1",
+  "utc": "2026-11-19T10:36:02.487401+00:00",
+  "source_native_manifest": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\h22_fullsuite_native_manifest.json",
+    "sha256": "17b7ccc21c6146227d446967c6899263a8cb441736cc4d969786e626427aba11"
+  },
+  "source_G4_protocol": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_experiment_protocol_root_v2.json",
+    "sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427"
+  },
+  "implemented_preflight": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_fullsuite_S_preflight_v1.py",
+    "sha256": "7baae82701250c58c4593fe03ef7349d2a5f7382eb9807a3c1816c263b21ec6b"
+  },
+  "work_model_root": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models",
+  "registered_physical_drive_positions": {
+    "datum": "Blade root along pitch axis; x right, y up; one rotor electrical frame per motor.",
+    "pinion_xy_mm": [
+      [
+        7.641796026679485e-14,
+        1248.0
+      ],
+      [
+        1080.7997039229795,
+        -623.9999999999999
+      ],
+      [
+        -1080.7997039229795,
+        -623.9999999999999
+      ]
+    ],
+    "angle_clockwise_deg": [
+      0,
+      120,
+      240
+    ],
+    "drive_order": [
+      "top",
+      "lower_right",
+      "lower_left"
+    ],
+    "placement_used_as_electrical_phase_offset": false,
+    "layout_parent": {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\机械齿形与装配设计_20261119_v1\\gear_design_numeric.json",
+      "sha256": "6f1ba48773a9428f17ac03f10716911a4072aee068130dd0ef58171343a77d13"
+    }
+  },
+  "observed_paired_cases_with_actual_raw_readback": [
+    {
+      "case_id": "S001",
+      "case_class": 1,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399301,
+      "noise_seed": 3399300001,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S001_calibrated_input.bin",
+        "sha256": "8f8999618901209f165b3c894431a75f5a835d7258202f227395d51baa119ad8"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S001_metadata.mat",
+        "sha256": "390b824f65c126268b6c8bd51e9765ef4c4ba190e2793f364a0957202fb57404"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "02f6f1dee91142644e619067af34c76a6b00ede4f47cdc343ee688488eb440d6"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "44fd2d2ac82041f0006ac5cc46ae2b11d3ae36202c82489536f24affbeb686c4"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S002",
+      "case_class": 2,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399302,
+      "noise_seed": 3399300002,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S002_calibrated_input.bin",
+        "sha256": "d2e7acfc408aae4235592ca49b2549be722c09366fe904650b4c5cc9a2a80ba2"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S002_metadata.mat",
+        "sha256": "5f9e597f9a64f6c9ee271e7e5f00db8a3219baaeb6b1ca150de21078eeeede85"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "15d868cb304ce76ec9742f02df8546a2c7461e38dfb584215c78aa6251035ea2"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "f37d798048b1d3eeae5e35e324ba79f435acb8c2d5ad26491370f20a06fa7dd7"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S003",
+      "case_class": 3,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399303,
+      "noise_seed": 3399300003,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S003_calibrated_input.bin",
+        "sha256": "3030536349f9d0b5c84ebe1e047219c823e7a2382fed302d363f568101db8ab5"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S003_metadata.mat",
+        "sha256": "951f1cc5cbaf971fb4c8713f3d24826341edb06b92d7fabe23e69e5e715cb7b1"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "b5b339fb9ab52d7fe4080f8a1ed4a0942ce61b46c2fe046364b11489b86283c7"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "5f58d20d033ebfa32fb9bff7acee52bdc4f1c2f5188facabd00a3237e0721724"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S004",
+      "case_class": 4,
+      "observed_old_case": true,
+      "stage": "development",
+      "plant_seed": 3399304,
+      "noise_seed": 3399300004,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S004_calibrated_input.bin",
+        "sha256": "71b41a352c39461ccf14c75818c2f5f12ab581070319293c9dbfabd967d983db"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S004_metadata.mat",
+        "sha256": "8e35a1f90bf53e48e68556711247304bacbf70a133f7ce4f68f139defea14cc6"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "9d0ddf2821e9295a4d65d30d4057823fab63559df1ea9d7e040c981ba88d2995"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "2ecefa0ada3dcd2c53fa87520223fb0d2c03297bf5cae562a25c5bad390aede6"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "3364b1cdbd0a91a2edc174e46327638a3d721fb934f45e1a2670d03046374ef9"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S005",
+      "case_class": 1,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399305,
+      "noise_seed": 3399300005,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S005_calibrated_input.bin",
+        "sha256": "af52321bad53ce345afff8110fb89ec4cbb9a8e26179f2a8ae8b072388dc1ee4"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S005_metadata.mat",
+        "sha256": "18f17f340fcb26889ca34452c3f554b4d1235f66ecf38ec35c0415734ec9265c"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "fc5e7d90094197f6e5dc0977784a67966e8be5d170ce9ef2e59ae5496453dd60"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "cdbc5c7d92aee6e044e39abbb6c11fd5ad5c84ea0bbb329034a2c433aa203cd0"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "07768e0b585f549deccd1782786ee68d914974b5cf719bde1d392a6cfc33343f"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S006",
+      "case_class": 2,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399306,
+      "noise_seed": 3399300006,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S006_calibrated_input.bin",
+        "sha256": "7009839f19a361b09094cbfafaf2d98fd7d4c766a6415c1ef97ffe3c8ab10174"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S006_metadata.mat",
+        "sha256": "586133e866af12d5e3af618942200ace1b261eb4c1e8b6816b81476d0b8c4cc9"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "99526986ff53f1e24832269b215772d9fe6235b5f0f87144e97dd7e23e17730d"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "05a7ad3c29f4e46a2ce826d5d2c96f575eb9fb3f3ba83fd6080c74346a3eb6d3"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "07768e0b585f549deccd1782786ee68d914974b5cf719bde1d392a6cfc33343f"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S007",
+      "case_class": 3,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399307,
+      "noise_seed": 3399300007,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S007_calibrated_input.bin",
+        "sha256": "e0169d01d07270e149d9311e50ff1c79abbd4d9699afdc5d178755faae558cec"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S007_metadata.mat",
+        "sha256": "f92d18847d76f6b37befc6aeb95676a179ef4876aae66c288d0624ba18c74915"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "54c8ae5a3764ebfb00913ed70b5a4df8d29b5a33fb671fee557d495d98a6c90c"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "9fd0aeb5bcb1b1cdfb62dcb6ad8a8007930bdffd5c8af498ab9f60e0bb760973"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "07768e0b585f549deccd1782786ee68d914974b5cf719bde1d392a6cfc33343f"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S008",
+      "case_class": 4,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399308,
+      "noise_seed": 3399300008,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S008_calibrated_input.bin",
+        "sha256": "5a1c8998adfd9a8670b38b986fdabbaa552d7dbe4e62155ea5825121cbaef169"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S008_metadata.mat",
+        "sha256": "e8da4536e626d336b676f09036bd9014a8fdfb7164a0670655d2d43b56c007ee"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "192afc5795d4a3a4af5b1b5f02c17807fc435aa46f5cbe5596f588d32bbff2f0"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "f2cf08048db4993dd5eaca852ec4810e549a954788ad0bd57c07d923d8f5e31d"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "07768e0b585f549deccd1782786ee68d914974b5cf719bde1d392a6cfc33343f"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S009",
+      "case_class": 1,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399309,
+      "noise_seed": 3399300009,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S009_calibrated_input.bin",
+        "sha256": "44333b828b08029ab39faf2bf342ff554224ef25307c0ab477f56425dd59865c"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S009_metadata.mat",
+        "sha256": "8845aa1d9edb41c56e385e88db81e41a18a17c2ac9ae45b3738474fd15d47ee5"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "74477e41e8fb8d8a8ef019ec88d0053b44eaaac3b44580706c99dcf227345ea1"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a1e1fcdea5a27b3fed2d03cdb6fa32e56b6147ac007a33daaafb233f0122308b"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S010",
+      "case_class": 2,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399310,
+      "noise_seed": 3399300010,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S010_calibrated_input.bin",
+        "sha256": "0d5c7353adddbb4dd044d7d682c9caa3e49b3439dfd34ae176d9d9f6de6d1b3f"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S010_metadata.mat",
+        "sha256": "646dca053792bc1da7dcdfb61bf140d54e662eeee22fdc0c353553d030e78fc4"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "3522e401093bbd79b818080feeb696ae5fdbb01e5d6fb83e6304d3b3199281c6"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "43b0c0fead2bf53f318096ecc9b83b9aa450a866a7507bfdbf1d882f5b56db7e"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S011",
+      "case_class": 3,
+      "observed_old_case": true,
+      "stage": "development",
+      "plant_seed": 3399311,
+      "noise_seed": 3399300011,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S011_calibrated_input.bin",
+        "sha256": "c385762a43e641541df7d482ffa244dc7a6ee8304ac97d0bb536e90de4c919be"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S011_metadata.mat",
+        "sha256": "d803ec76c9b3e9493116cec03119f17e8fea54509543ce156d8ef6f5d4c99896"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "7424abc747994d5cbd416a0d66f4f44ee279144d2db8f4584c412be77954c0e3"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "8da9a245fee3dafc0d316b4c459c8805a747d481d0b38e61d6b6656f4355ebab"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S012",
+      "case_class": 4,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399312,
+      "noise_seed": 3399300012,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S012_calibrated_input.bin",
+        "sha256": "a9e4e38e820a4f982c0e60a0599e155901a9dbd2968fb65a21c90099796a52e4"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S012_metadata.mat",
+        "sha256": "11e581fa337da4ec35a5971fcda591564b39821e1f2d9aca85409e0eeafc1bd9"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "f3f3c436ad9fc841c2ada59b8f9ffd1ac2d6d25f081d5b175ae78da360de4075"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "32d375e63caa18977b53ee000bea6ebaca69a153e31e43b8d953b9cce991fbee"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "9fdd605c7b34aeeadf5fc68684bee14ff339cc973207165813d01ed6fcd431cf"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S013",
+      "case_class": 1,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399313,
+      "noise_seed": 3399300013,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S013_calibrated_input.bin",
+        "sha256": "5370621558bd5ca42ac9347c70c4a870b6520c1864c86ceb0f613f083f20aaee"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S013_metadata.mat",
+        "sha256": "3392768e69037bf7e66d73cbb499aa026ad6a2b96431c6f62ecacdf9a75b0a77"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "728e1c67e7d8f366cb80df88f355d8a37233ba9a8966ef3d97e2701a821f55ef"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "94204012e1148794468320a5fc23012e789a9f4e9d95bfa418d785b44410f03c"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S014",
+      "case_class": 2,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399314,
+      "noise_seed": 3399300014,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S014_calibrated_input.bin",
+        "sha256": "834bdd8f50f8d63c1a77393ac60ce5081de642e078860035c63bf65cac72298f"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S014_metadata.mat",
+        "sha256": "f8ad86a43e940b6da64768c11b3e9fcf2d8ae2ecb84a5af636b6fb65d28baef3"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "550ee1350656c87a4e410af60ac7c39a3e850678eb523feb00b0e61536219c17"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "773ab79133480ea488172322c4b874734a60ccbf9679492039ed70619e0b9354"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S015",
+      "case_class": 3,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399315,
+      "noise_seed": 3399300015,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S015_calibrated_input.bin",
+        "sha256": "b9dd800b99b9bb611c4a4c02ea6491896512356ac1862f4b52dc509779cb1ffa"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S015_metadata.mat",
+        "sha256": "59ad47844b47fa085dfbbf9a3cda993d3bbcc1c5d13d4aa5da0b3e89bde91515"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "d77f917878ec97b9ae56f154df30705f527259f19529d0c757c74beba2707dda"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "94204012e1148794468320a5fc23012e789a9f4e9d95bfa418d785b44410f03c"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    },
+    {
+      "case_id": "S016",
+      "case_class": 4,
+      "observed_old_case": true,
+      "stage": "paired_regression",
+      "plant_seed": 3399316,
+      "noise_seed": 3399300016,
+      "legacy_source": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\acceptance\\S016_calibrated_input.bin",
+        "sha256": "fb56014b0fae9ad7db92c875fa14de53558102eab5d2eb90cec412ea4bbe8508"
+      },
+      "legacy_meta": {
+        "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\inputs\\S016_metadata.mat",
+        "sha256": "4e2f88c8ed85b3fffc58544c53855f5e2cc150e245a90fb077fbce38949c45cc"
+      },
+      "dt_s": 0.0001,
+      "outer_dt_s": 0.001,
+      "inner_RK4_substeps": 1,
+      "measured_load_peak_Nm": 180000.0,
+      "source_report_limit_peak_A": 80.0,
+      "source_true_maximum_capacity_A": 80.0,
+      "reference_amplitude_deg": 3.0,
+      "exogenous_fields": {
+        "t": {
+          "shape": [
+            60001
+          ],
+          "sha256": "300b286d9f64b0c48d49275ebcd83775d8db84c5c9848553c295b4d97defd39a"
+        },
+        "ref": {
+          "shape": [
+            60001
+          ],
+          "sha256": "a118774f1d5c35c19cad8f09e36ca3b06b5976fb7aef498f97cd24084778c429"
+        },
+        "speed": {
+          "shape": [
+            6000
+          ],
+          "sha256": "542634be6039e60f298e68beb81a078e2eeeb657eca3005813eb3356d38dc4a2"
+        },
+        "noise": {
+          "shape": [
+            60001,
+            14
+          ],
+          "sha256": "bebdfa2fd64bfc23df99ab430ae66e203b5eb590bd486baaff5a25c9c34bad58"
+        },
+        "load": {
+          "shape": [
+            60001
+          ],
+          "sha256": "f0abf0d9fa3f816065394ae250d11967152e501b87b7c9f47391aaae7e95ff63"
+        },
+        "capacity_true": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "5a29c1bd9f3ab5778c108744218c0fe7fd6c2ed56f60a7ba48f562b8f63746ac"
+        },
+        "capacity_reported": {
+          "shape": [
+            60001,
+            3
+          ],
+          "sha256": "3bddda9799ccfe7831a1b28f9d40d4e869e4f610c03a656aa7cbb6d30a2fe8e1"
+        },
+        "initial": {
+          "shape": [
+            14
+          ],
+          "sha256": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa"
+        }
+      },
+      "actual_plant_parameter_transfer_authorized_by_this_file": false
+    }
+  ],
+  "new_blind_inputs_not_generated": {
+    "validation": {
+      "count": 80,
+      "not_previously_evaluated_by_this_preflight": true,
+      "predetermined_heavy_count": 20,
+      "preregistered_seed_base": 3403100,
+      "new_trajectories_generated": 0
+    },
+    "stress": {
+      "count": 16,
+      "not_previously_evaluated_by_this_preflight": true,
+      "predetermined_heavy_count": 4,
+      "preregistered_seed_base": 3404100,
+      "new_trajectories_generated": 0
+    }
+  },
+  "read_only_input_hashes_verified_without_reusing_prior_actual_plant_parameters": true,
+  "development_first": [
+    "S004",
+    "S011"
+  ],
+  "actuator_interface_public_unchanged": [
+    "raw14",
+    "reference2",
+    "received_capacity3"
+  ],
+  "explicit_G4_gate_authority_required": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_qualified_plant_and_run_binding.json",
+  "required_unmet_model_gates": [
+    "H22 signed dynamic field/loss model covering task current/speed and both temperature scenarios",
+    "time and mesh independent validation for the selected H22 model",
+    "actual nominal controller/predictor cache that matches H22 and applies the latest contact/gear parameters",
+    "explicit treatment of original capacity reports and matched resources for the two controllers",
+    "development/independent calibration freeze before formal V80 and S16"
+  ],
+  "same_H22_plant_two_controller_rule_requires_equal_resources": true,
+  "comparing_200V80A_to_400V150A_is_not_an_isolated_controller_or_motor_effect": true,
+  "S_native_or_closed_loop_ran_here": false,
+  "G4_pass": false
+}

@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-10T17:53:09.841880+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_governor_feedback_20261111_v28",
+  "hypothesis": "Thefastloadcompensationrequestisusedinantiwindup, so its earlier saturation may slowbeta_governor evenwhileexecutedforwardforceimproves. Testdecouplingfromthisauxiliarychannel.",
+  "formula": "alpha=(1-lambda)*clip(1-|newRequest-undampedTotal|/max(|newRequest|,100),0,1)+lambda*clip(1-|baseRequest-baseFeasibleTotal|/max(|baseRequest|,100),0,1)",
+  "base": "CurrentmeasuredframeoriginalLADRC/windowQPcommandalreadycomputedforimpulseledger, NOTofflinebaselineortrueplant",
+  "weights": [
+    0.5,
+    1.0
+  ],
+  "util_start": [
+    0.625,
+    0.675
+  ],
+  "additional_recovery_disabled": true,
+  "original_LADRC_gains_current_PI_resources_ledger_bounds_raw_external_reference_and_gates_unchanged": true,
+  "balancedcapacity_exactwindowcost": true,
+  "maximum_pilot": 24,
+  "maximum_namedfailure_regression": 12,
+  "maximum_old96extension": 384,
+  "next_independent_bases_still_locked": [
+    3398100,
+    3398200,
+    3398300
+  ]
+}

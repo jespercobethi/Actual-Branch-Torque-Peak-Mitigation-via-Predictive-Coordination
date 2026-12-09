@@ -1,0 +1,165 @@
+{
+  "status": "COMPLETED_OFFLINE_STACKWALK",
+  "dump": "C:\\Users\\xuan1\\AppData\\Local\\CrashDumps\\MATLAB.exe.7460.dmp",
+  "dump_sha256": "bb396a152d0d513d865db7b794534ae2ce2a69a7af6c0f174145da66d5e5aeef",
+  "exception_code": "0xc0000374",
+  "exception_thread_id": 38908,
+  "exception_address": "0x7ffbed1d8095",
+  "engine": "Windows System32 DbgHelp StackWalk64 with offline dump memory callbacks",
+  "live_process_attached": false,
+  "remote_dump_upload": false,
+  "frames": [
+    {
+      "index": 0,
+      "pc": "0x7ffbed1d8095",
+      "sp": "0x172ceff450",
+      "symbol": "ntdll.dll!RtlpMuiRegCreateRegistryInfo+0x1b5"
+    },
+    {
+      "index": 1,
+      "pc": "0x7ffbed139265",
+      "sp": "0x172ceff4a0",
+      "symbol": "ntdll.dll!LdrResSearchResource+0x835"
+    },
+    {
+      "index": 2,
+      "pc": "0x7ffbed0cae02",
+      "sp": "0x172ceff590",
+      "symbol": "ntdll.dll!RtlSetProcessPreferredUILanguages+0xba2"
+    },
+    {
+      "index": 3,
+      "pc": "0x7ffbed1e0a1a",
+      "sp": "0x172ceff5c0",
+      "symbol": "ntdll.dll!RtlLengthCurrentClearRunForwardEx+0x41a"
+    },
+    {
+      "index": 4,
+      "pc": "0x7ffbed0e7515",
+      "sp": "0x172ceff5f0",
+      "symbol": "ntdll.dll!RtlFreeHeap+0x285"
+    },
+    {
+      "index": 5,
+      "pc": "0x7ffbeaaf2d7b",
+      "sp": "0x172ceff6e0",
+      "symbol": "ucrtbase.dll!free_base+0x1b"
+    },
+    {
+      "index": 6,
+      "pc": "0x7ffb31cc08b0",
+      "sp": "0x172ceff710",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x352d0"
+    },
+    {
+      "index": 7,
+      "pc": "0x7ffb31cc0dd4",
+      "sp": "0x172ceff740",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x357f4"
+    },
+    {
+      "index": 8,
+      "pc": "0x7ffb31cc0af8",
+      "sp": "0x172ceff770",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x35518"
+    },
+    {
+      "index": 9,
+      "pc": "0x7ffb31cb2ef3",
+      "sp": "0x172ceff7a0",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x27913"
+    },
+    {
+      "index": 10,
+      "pc": "0x7ffb31cb4fa9",
+      "sp": "0x172ceff7d0",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x299c9"
+    },
+    {
+      "index": 11,
+      "pc": "0x7ffb31cd0ccd",
+      "sp": "0x172ceff800",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x456ed"
+    },
+    {
+      "index": 12,
+      "pc": "0x7ffb31cbc7c3",
+      "sp": "0x172ceff870",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x311e3"
+    },
+    {
+      "index": 13,
+      "pc": "0x7ffb31cbc3e8",
+      "sp": "0x172ceff8b0",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x30e08"
+    },
+    {
+      "index": 14,
+      "pc": "0x7ffb31cba8bd",
+      "sp": "0x172ceff930",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x2f2dd"
+    },
+    {
+      "index": 15,
+      "pc": "0x7ffb31cb8c18",
+      "sp": "0x172ceff970",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x2d638"
+    },
+    {
+      "index": 16,
+      "pc": "0x7ffb31cb8d8a",
+      "sp": "0x172ceff9b0",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x2d7aa"
+    },
+    {
+      "index": 17,
+      "pc": "0x7ffb31cbd078",
+      "sp": "0x172ceffa20",
+      "symbol": "DeclarativeServices1.dll!us_set_bundle_context_instance_declarative_services+0x31a98"
+    },
+    {
+      "index": 18,
+      "pc": "0x7ffb31c8a23f",
+      "sp": "0x172ceffab0",
+      "symbol": "DeclarativeServices1.dll+0xa23f"
+    },
+    {
+      "index": 19,
+      "pc": "0x7ffb31c89f2b",
+      "sp": "0x172ceffb90",
+      "symbol": "DeclarativeServices1.dll+0x9f2b"
+    },
+    {
+      "index": 20,
+      "pc": "0x7ffb31c8b395",
+      "sp": "0x172ceffbd0",
+      "symbol": "DeclarativeServices1.dll+0xb395"
+    },
+    {
+      "index": 21,
+      "pc": "0x7ffbeab0cd30",
+      "sp": "0x172ceffc00",
+      "symbol": "ucrtbase.dll!wcsrchr+0x150"
+    },
+    {
+      "index": 22,
+      "pc": "0x7ffbeb76dda7",
+      "sp": "0x172ceffc30",
+      "symbol": "kernel32.dll!BaseThreadInitThunk+0x17"
+    },
+    {
+      "index": 23,
+      "pc": "0x7ffbed13ee4c",
+      "sp": "0x172ceffc60",
+      "symbol": "ntdll.dll!RtlUserThreadStart+0x2c"
+    }
+  ],
+  "registered_modules": 700,
+  "unwind_stop": "StackWalk64 returned false",
+  "memory_source_counts": {
+    "dump": 220,
+    "local_matching_image": 1146,
+    "unavailable": 0
+  },
+  "finished_utc": "2026-11-07T03:43:25.590996+00:00"
+}

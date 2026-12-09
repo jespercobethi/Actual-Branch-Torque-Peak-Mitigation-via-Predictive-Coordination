@@ -1,0 +1,249 @@
+{
+  "reverse_extra_s": 0.0533,
+  "case": "C011",
+  "decision": {
+    "variant": "blade_5",
+    "paired_tasks": 24,
+    "heavy_tasks": 6,
+    "heavy_mean_peak_reduction_percent": 5.402829816567467,
+    "heavy_mean_of_paired_reductions_descriptive_percent": 5.407702743739158,
+    "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+    "primary_existing_gates": {
+      "heavy_mean_peak_reduction_at_least_5": true,
+      "per_task_peak_harm_at_most_1": true,
+      "per_task_raw_RMSE_harm_at_most_5": true,
+      "no_new_legacy_failure": true,
+      "no_new_tail_completion_censoring": true,
+      "zero_numerical_failures": true
+    },
+    "primary_existing_gate_pass": true,
+    "additional_performance_gates": {
+      "all_mean_peak_not_increased": true,
+      "actual_current_peak_harm_at_most_1": true,
+      "capacity_share_RMS_harm_at_most_5": true,
+      "reverse_extra_duration_at_most_10ms": false,
+      "reverse_speed_worsening_at_most_0p05_deg_s": true,
+      "excess_integral_not_increased": true,
+      "excess_any_duration_not_increased": true,
+      "first_completion_not_lost": true
+    },
+    "additional_performance_pass": false,
+    "development_or_validation_performance_pass": false,
+    "worst": {
+      "peak_harm_pct": 3.774758283725532E-13,
+      "peak_harm_pct_case": "C001",
+      "RMSE_harm_pct": 3.3306690738754696E-13,
+      "RMSE_harm_pct_case": "C024",
+      "current_harm_pct": 0.0007028436351808054,
+      "current_harm_pct_case": "C019",
+      "share_harm_pct": 3.885780586188048E-12,
+      "share_harm_pct_case": "C009",
+      "reverse_extra_s": 0.0532999999999999,
+      "reverse_speed_worsening_deg_s": 0.016107132139754787
+    },
+    "mean_baseline_peak_Nm": 49811.182508607366,
+    "mean_candidate_peak_Nm": 48715.42416983319,
+    "baseline_completion_count": 24,
+    "candidate_completion_count": 24,
+    "baseline_tail_settled_count": 24,
+    "candidate_tail_settled_count": 24,
+    "case_details": [
+      {
+        "case": "C001",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000038,
+        "raw_RMSE_ratio": 0.9999999999999993,
+        "share_RMS_ratio": 0.9999999999999732,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C002",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000002,
+        "raw_RMSE_ratio": 0.9999999999999981,
+        "share_RMS_ratio": 0.9999999999999785,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C003",
+        "new_failure": false,
+        "peak_ratio": 0.9263121698323892,
+        "raw_RMSE_ratio": 0.9776313796126301,
+        "share_RMS_ratio": 0.9659157301828982,
+        "reverse_extra_s": 9.999999999998899E-05
+      },
+      {
+        "case": "C004",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.0000000000000009,
+        "share_RMS_ratio": 1.0000000000000002,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C005",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 0.9999999999999993,
+        "share_RMS_ratio": 1.0000000000000138,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C006",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999994,
+        "raw_RMSE_ratio": 1.0000000000000018,
+        "share_RMS_ratio": 0.9999999999999761,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C007",
+        "new_failure": false,
+        "peak_ratio": 0.9430980603270868,
+        "raw_RMSE_ratio": 0.9670093917423892,
+        "share_RMS_ratio": 0.9112710261359843,
+        "reverse_extra_s": -0.00019999999999997797
+      },
+      {
+        "case": "C008",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999994,
+        "raw_RMSE_ratio": 0.9999999999999969,
+        "share_RMS_ratio": 1.0000000000000238,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C009",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.000000000000001,
+        "share_RMS_ratio": 1.0000000000000389,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C010",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999998,
+        "raw_RMSE_ratio": 0.9999999999999989,
+        "share_RMS_ratio": 1.0000000000000173,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C011",
+        "new_failure": false,
+        "peak_ratio": 0.9596622918398238,
+        "raw_RMSE_ratio": 0.9656782967000982,
+        "share_RMS_ratio": 0.9549614257334167,
+        "reverse_extra_s": 0.0532999999999999
+      },
+      {
+        "case": "C012",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000002,
+        "raw_RMSE_ratio": 1.0000000000000004,
+        "share_RMS_ratio": 0.9999999999999721,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C013",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999981,
+        "raw_RMSE_ratio": 1.0000000000000009,
+        "share_RMS_ratio": 0.999999999999978,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C014",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.0000000000000007,
+        "share_RMS_ratio": 1.0000000000000067,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C015",
+        "new_failure": false,
+        "peak_ratio": 0.9392758786834089,
+        "raw_RMSE_ratio": 0.9804398928844977,
+        "share_RMS_ratio": 0.9692662861497592,
+        "reverse_extra_s": 0.0008000000000001339
+      },
+      {
+        "case": "C016",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999968,
+        "raw_RMSE_ratio": 1.0000000000000018,
+        "share_RMS_ratio": 1.0000000000000027,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C017",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999996,
+        "raw_RMSE_ratio": 1.000000000000002,
+        "share_RMS_ratio": 1.0000000000000189,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C018",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999991,
+        "raw_RMSE_ratio": 0.9999999999999991,
+        "share_RMS_ratio": 0.9999999999999939,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C019",
+        "new_failure": false,
+        "peak_ratio": 0.9455536304863416,
+        "raw_RMSE_ratio": 0.963394949635454,
+        "share_RMS_ratio": 0.9613384453315823,
+        "reverse_extra_s": -0.0005999999999999339
+      },
+      {
+        "case": "C020",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999997,
+        "raw_RMSE_ratio": 1.0000000000000024,
+        "share_RMS_ratio": 0.9999999999999873,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C021",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999993,
+        "raw_RMSE_ratio": 1.0000000000000027,
+        "share_RMS_ratio": 1.0000000000000107,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C022",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999957,
+        "raw_RMSE_ratio": 0.999999999999999,
+        "share_RMS_ratio": 1.000000000000018,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "C023",
+        "new_failure": false,
+        "peak_ratio": 0.9616358042066003,
+        "raw_RMSE_ratio": 0.9520326745040625,
+        "share_RMS_ratio": 0.9462609802973628,
+        "reverse_extra_s": -0.0025000000000001688
+      },
+      {
+        "case": "C024",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.0000000000000033,
+        "share_RMS_ratio": 0.9999999999999734,
+        "reverse_extra_s": 0.0
+      }
+    ]
+  },
+  "next_revision": "D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261109_v3",
+  "allowed_extra_s": 0.01,
+  "validation_executed": false,
+  "status": "CALIBRATION_NONINFERIORITY_COUNTEREXAMPLE_NO_VALIDATION_RUN"
+}

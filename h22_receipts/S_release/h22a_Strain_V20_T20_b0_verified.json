@@ -1,0 +1,398 @@
+{
+  "inputs": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_Strain_V20_T20_b0.json",
+    "sha256": "1aaa19149a2c8600e75771a80246b824e0767287316e3346bc0c3f6644c42338"
+  },
+  "independent_static_readback": {
+    "passed": true,
+    "rows": [
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": 82,
+        "angle_deg": 15.625,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.3462362085076324,
+          0.293644741801998
+        ],
+        "Te_Nm": 112.766231000287,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1233170.9782193908,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_000\\native_waveforms.csv",
+          "sha256": "a52f287a093adb32c9a1a632240f1dc03d46d31b776c5f37dd24e418db4729bd"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_000"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": 82,
+        "angle_deg": 2.2916666666666665,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.34338972610589213,
+          0.2948041807598441
+        ],
+        "Te_Nm": 129.766997344967,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1286281.2753779173,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_001\\native_waveforms.csv",
+          "sha256": "d4835da3876aad111c95a664114305695b0408be1064a2b4244144f980d5248a"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_001"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": -82,
+        "angle_deg": 16.875,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.3438320461179765,
+          -0.29716986528176675
+        ],
+        "Te_Nm": -129.161753577638,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1283598.64203148,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_002\\native_waveforms.csv",
+          "sha256": "a9f51434d9f08ee705fe92321882dc4ef7552163e665047ccc9c5f92e015e249"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_002"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": -60,
+        "angle_deg": 4.375,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.3603533433517561,
+          -0.24269552221027374
+        ],
+        "Te_Nm": -85.5232747208828,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1257560.0356966557,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_003\\native_waveforms.csv",
+          "sha256": "e08ec81e166946c5919b0a194a8afcf77c9cd4324a6ad2bca544f496993aca22"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_003"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": 82,
+        "angle_deg": 8.958333333333334,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.3466924165096529,
+          0.2887269700921915
+        ],
+        "Te_Nm": 130.446501662626,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1229676.7717189786,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_004\\native_waveforms.csv",
+          "sha256": "bee1ff88026f1666bccf837b6eae7ac1acea9b50247b3c7074ec5ff3756c4e99"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_004"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": -60,
+        "angle_deg": 11.041666666666666,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.3580076632402215,
+          -0.23899795565527096
+        ],
+        "Te_Nm": -100.71270544282,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1247882.8099404,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_005\\native_waveforms.csv",
+          "sha256": "9d604d98ccb50e4264412a8b705b06c15da562c23b4ab16c599456f54abdb856"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_005"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": 82,
+        "angle_deg": 17.708333333333332,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.34682239378424473,
+          0.29185021359631597
+        ],
+        "Te_Nm": 126.159982043923,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1167737.4661474256,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_006\\native_waveforms.csv",
+          "sha256": "369780cd6e34a4c1081c10ac9416ac9113c2ae56e13fe5dba4e9db275a21060a"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_006"
+      },
+      {
+        "tilt_deg": 20,
+        "temperature_C": 20,
+        "id_A": 2,
+        "iq_A": 82,
+        "angle_deg": 4.375,
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "mesh_level": 1,
+        "lambda_dq_Wb": [
+          0.34516838425616303,
+          0.2956783121024022
+        ],
+        "Te_Nm": 122.415961954519,
+        "finite_static_checks_pass": true,
+        "H_snapshot_bound": {
+          "present": true,
+          "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+          "coverage_pass": true,
+          "minimum_margin_A_m": 1263144.0312751234,
+          "sample_count": 2
+        },
+        "original_native_axis_and_value_exact": true,
+        "native_project": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+        "raw_waveform": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\G4_Block_007\\native_waveforms.csv",
+          "sha256": "7f6af7e21874739b404e76a8ba9233972298076425f4fd2999208451a9a0ba65"
+        },
+        "source_report": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\worker_result.json",
+        "source_setup": "G4_Block_007"
+      }
+    ]
+  },
+  "saved_native_settings": {
+    "label": "h22a_Strain_V20_T20_b0",
+    "group": "h22a_Strain_V20_T20_b0",
+    "tilt_deg": 20,
+    "temperature_C": 20,
+    "steel_mm": 5.0,
+    "gap_mm": 0.5,
+    "mesh_level": 1,
+    "setups": [
+      {
+        "name": "G4_Block_000",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_001",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_002",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_003",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_004",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_005",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_006",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      },
+      {
+        "name": "G4_Block_007",
+        "dt_s": 0.000125,
+        "stop_s": 0.000125,
+        "nonlinear_residual": 1e-07,
+        "native_method_value": 0,
+        "adaptive_dt": false
+      }
+    ],
+    "use_band_mapping_angle": false,
+    "run_project": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedt",
+      "sha256": "300cdbbf01d7718f4fc1cb58e137d4b8a1ef31798f77b9351a9240c90a4ab4f4"
+    },
+    "native_profiles": [
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV226_S202_V0.profile",
+          "sha256": "a25d1bd06df0061f60efa0bfceef8e3d33d236cc7efdc42303b582347b2fa940"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV269_S245_V0.profile",
+          "sha256": "f6c9ba33c2537dd1c64e71158c1dbc9c4bf318b3b9bc2d351eaa06091ff93c21"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV311_S287_V0.profile",
+          "sha256": "73cddfa9412b858a79db6df6087ba8e6398295908ceb9e3759c8dda4a2cdc4fc"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV353_S329_V0.profile",
+          "sha256": "f46a1b71522db1a96662af0f66dda06e5f25428b33fb285a629c058d78900577"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV395_S371_V0.profile",
+          "sha256": "c7a8e88daaa8010206b18d1cef70ebe36608d17accd54d2c82ea4fee4fb1686c"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV437_S413_V0.profile",
+          "sha256": "68a8ce4096764120efe8fad385122091ec2d3243925634e9dcb71e2e49cd1498"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV479_S455_V0.profile",
+          "sha256": "799ffb9e5afb9957514ea0a525627d6d03bf9bdcc3df1a55f3ab6513abe3afc8"
+        }
+      },
+      {
+        "triangles_after_manual_refinement": 5762,
+        "solve_cores": 1,
+        "native_profile": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_Strain_V20_T20_b0\\h22a_Strain_V20_T20_b0.aedtresults\\G2Sector.results\\DV521_S497_V0.profile",
+          "sha256": "36cc2243f5921a59be78cce1bc808efae5e9f90e89d07a6d5958a5de771fe5fc"
+        }
+      }
+    ]
+  },
+  "formal_S_release": false
+}

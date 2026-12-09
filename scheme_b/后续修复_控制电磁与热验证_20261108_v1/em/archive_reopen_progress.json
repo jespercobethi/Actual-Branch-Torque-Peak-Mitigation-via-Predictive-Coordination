@@ -1,0 +1,46 @@
+[
+  {
+    "tag": "linear",
+    "design_id": "H36P6_V140_20261108_v1",
+    "status": "PASS",
+    "objects": 88,
+    "coils": 72,
+    "magnets": 12,
+    "windings": 3,
+    "coil_boundaries": 72,
+    "solved_torque_Nm": 15.0132876636374,
+    "setup_names": [
+      "MS_Coarse",
+      "MeshL1",
+      "MeshL2",
+      "MeshL3",
+      "Op_NoLoad",
+      "Op_D40",
+      "Op_D80",
+      "Op_Q40",
+      "Op_Q80"
+    ]
+  },
+  {
+    "tag": "nonlinear_library",
+    "design_id": "H36P6_DW465lib_20261108_v2",
+    "BH_points_verified": 39,
+    "status": "PASS",
+    "objects": 88,
+    "coils": 72,
+    "magnets": 12,
+    "windings": 3,
+    "coil_boundaries": 72,
+    "solved_torque_Nm": 130.57765373716,
+    "setup_names": [
+      "MS_Coarse",
+      "MeshL1",
+      "MeshL2",
+      "MeshL3",
+      "NL_NoLoad",
+      "NL_Q80_L1",
+      "NL_Q80_L2",
+      "NL_Q80_L3"
+    ]
+  }
+]

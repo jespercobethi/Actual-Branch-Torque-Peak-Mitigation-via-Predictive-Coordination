@@ -1,0 +1,163 @@
+{
+  "utc": "2026-11-10T04:07:42.196096+00:00",
+  "builds": [
+    {
+      "name": "zero",
+      "eta": 0,
+      "gain": 0,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\zero.exe",
+      "sha256": "8b499ff4590b3b1b8ef6cece4b3f84c93022ab08a97a8d2676d7fd894815879c",
+      "actual_exit_code": 0
+    },
+    {
+      "name": "share_e00_g60",
+      "eta": 0,
+      "gain": 0.6,
+      "share_allowance": 0,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e00_g60.exe",
+      "sha256": "5eb6618109e05713321f4a06c074102b82a82ee2bde381bcbcdc7a01163d1386",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.6",
+        "-DV7_SHARE_ALLOW=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e00_g60.exe"
+      ]
+    },
+    {
+      "name": "share_e00_g75",
+      "eta": 0,
+      "gain": 0.75,
+      "share_allowance": 0,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e00_g75.exe",
+      "sha256": "d82802ff65808ba530bb7bc3dc5cda95bd1c7f6b8181e21b032d4368aec466ec",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e00_g75.exe"
+      ]
+    },
+    {
+      "name": "share_e02_g60",
+      "eta": 0,
+      "gain": 0.6,
+      "share_allowance": 0.02,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e02_g60.exe",
+      "sha256": "2737d29e0febb5d2de3ac55400ea05951123a66bdb22e1c19670092877ceba50",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.6",
+        "-DV7_SHARE_ALLOW=0.02",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e02_g60.exe"
+      ]
+    },
+    {
+      "name": "share_e02_g75",
+      "eta": 0,
+      "gain": 0.75,
+      "share_allowance": 0.02,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e02_g75.exe",
+      "sha256": "83f7775d48aaaf0e944e897b23c95d2a64b74dc7b387d2e37b7b1ec6c539d8fb",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=0.02",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e02_g75.exe"
+      ]
+    },
+    {
+      "name": "share_e05_g60",
+      "eta": 0,
+      "gain": 0.6,
+      "share_allowance": 0.05,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e05_g60.exe",
+      "sha256": "ca8f2eb26d6aaeeb0484b152aaff9ad3b5f16d21651b0bd04b7e92c0ea686520",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.6",
+        "-DV7_SHARE_ALLOW=0.05",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e05_g60.exe"
+      ]
+    },
+    {
+      "name": "share_e05_g75",
+      "eta": 0,
+      "gain": 0.75,
+      "share_allowance": 0.05,
+      "exe": "E:\\B_five_optimization_20261110_v6\\build\\share_e05_g75.exe",
+      "sha256": "2ae743cba0ccf85a1e982f8065b478f437bf6b0ed3cb62270b5a327f1a0bcfc7",
+      "actual_exit_code": 0,
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=0.05",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\share_guard_simulator.c",
+        "-o",
+        "E:\\B_five_optimization_20261110_v6\\build\\share_e05_g75.exe"
+      ]
+    }
+  ]
+}

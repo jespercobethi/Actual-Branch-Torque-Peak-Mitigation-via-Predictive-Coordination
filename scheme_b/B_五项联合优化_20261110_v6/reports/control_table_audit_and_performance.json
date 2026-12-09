@@ -1,0 +1,230 @@
+{
+  "status": "PASS1624_RAW_RECALCULATIONS_AND_ORIGINAL_GATE_DECISIONS_UNCHANGED",
+  "utc": "2026-11-10T04:30:29.000885+00:00",
+  "trajectory_rows": 1624,
+  "changed_trajectories": 1620,
+  "zero_regressions": 4,
+  "unique_observed_tasks": 96,
+  "new_independent_control_units": 0,
+  "raw_metric_checks": 16240,
+  "corrected_stale_completion_time_cells": 1415,
+  "maximum_stale_time_difference_s": 0.7518000000000002,
+  "defect": "Prototype tables copied all baseline columns, leaving uncomputed timing/auxiliary fields stale. Only explicitly recomputed raw metrics were used by the gate evaluator. Old wide tables retained as history; canonical whitelist table replaces them for reporting.",
+  "authoritative_table": "reports/audited_control_metrics_v2.csv",
+  "old_gate_verdicts_recalculated_and_unchanged": true,
+  "verified_full_decisions": [
+    {
+      "stage": "v6",
+      "variant": "peak_f0_g25",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.558188847271282,
+      "primary_reduction_percent": 6.472062843216286
+    },
+    {
+      "stage": "v6",
+      "variant": "peak_f0_g50",
+      "all_other_gates_pass": false,
+      "stress_reduction_percent": 4.632612015366721,
+      "primary_reduction_percent": 8.754139351384627
+    },
+    {
+      "stage": "v6",
+      "variant": "peak_f1_g25",
+      "all_other_gates_pass": false,
+      "stress_reduction_percent": 3.5553501835550505,
+      "primary_reduction_percent": 6.440723645176549
+    },
+    {
+      "stage": "v6",
+      "variant": "peak_f1_g50",
+      "all_other_gates_pass": false,
+      "stress_reduction_percent": 4.693068982992377,
+      "primary_reduction_percent": 8.469626823821308
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e00_g60",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 2.938264588924411,
+      "primary_reduction_percent": 6.049656264163506
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e00_g75",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 2.9382770777067746,
+      "primary_reduction_percent": 6.048321728690054
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e02_g60",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.345053616900484,
+      "primary_reduction_percent": 6.336670471433181
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e02_g75",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.3457052295524647,
+      "primary_reduction_percent": 6.339079764696731
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e05_g60",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.83205700890632,
+      "primary_reduction_percent": 6.663807559475088
+    },
+    {
+      "stage": "v7",
+      "variant": "share_e05_g75",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.83659838061422,
+      "primary_reduction_percent": 6.660119061268288
+    },
+    {
+      "stage": "v8",
+      "variant": "near_t60_g60",
+      "all_other_gates_pass": false,
+      "stress_reduction_percent": 3.9990838214240987,
+      "primary_reduction_percent": 6.779004591526272
+    },
+    {
+      "stage": "v8",
+      "variant": "near_t65_g60",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 3.330167126381467,
+      "primary_reduction_percent": 6.220086079432241
+    },
+    {
+      "stage": "v8",
+      "variant": "near_t70_g60",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 2.9381021308616195,
+      "primary_reduction_percent": 5.998322088228103
+    },
+    {
+      "stage": "v8",
+      "variant": "near_t70_g75",
+      "all_other_gates_pass": true,
+      "stress_reduction_percent": 2.9381021308616195,
+      "primary_reduction_percent": 6.004828894543246
+    },
+    {
+      "stage": "v8",
+      "variant": "near_t70_g100",
+      "all_other_gates_pass": false,
+      "stress_reduction_percent": 2.9381021308616195,
+      "primary_reduction_percent": 6.013324730093384
+    }
+  ],
+  "best_noninferior_candidate": {
+    "stage": "v7",
+    "variant": "share_e05_g75",
+    "all_other_gates_pass": true,
+    "stress_reduction_percent": 3.83659838061422,
+    "primary_reduction_percent": 6.660119061268288
+  },
+  "best_noninferior_performance": [
+    {
+      "cohort": "stress",
+      "tasks": 16,
+      "candidate_completion_count": 16,
+      "baseline_completion_count": 16,
+      "candidate_tail_count": 16,
+      "metrics": {
+        "tau_peak_Nm": {
+          "paired_observed": 16,
+          "baseline_mean": 82025.0748217449,
+          "candidate_mean": 78885.57260953952
+        },
+        "angle_rmse_deg": {
+          "paired_observed": 16,
+          "baseline_mean": 0.6031142359938104,
+          "candidate_mean": 0.5885995616910839
+        },
+        "current_peak_A": {
+          "paired_observed": 16,
+          "baseline_mean": 80.18245366049155,
+          "candidate_mean": 80.1790661137685
+        },
+        "capacity_share_rms_Nm": {
+          "paired_observed": 16,
+          "baseline_mean": 1603.3968559451819,
+          "candidate_mean": 1574.947157989746
+        },
+        "reverse_duration_s": {
+          "paired_observed": 16,
+          "baseline_mean": 1.06456875,
+          "candidate_mean": 0.86091875
+        },
+        "minimum_blade_speed_deg_s": {
+          "paired_observed": 16,
+          "baseline_mean": -4.134732502265397,
+          "candidate_mean": -4.09398796305409
+        },
+        "completion_confirmed_s": {
+          "paired_observed": 16,
+          "baseline_mean": 4.7818375,
+          "candidate_mean": 4.9162437500000005
+        },
+        "tail_settled_confirmed_s": {
+          "paired_observed": 16,
+          "baseline_mean": 4.9374875,
+          "candidate_mean": 5.073112500000001
+        }
+      }
+    },
+    {
+      "cohort": "primary",
+      "tasks": 80,
+      "candidate_completion_count": 80,
+      "baseline_completion_count": 80,
+      "candidate_tail_count": 80,
+      "metrics": {
+        "tau_peak_Nm": {
+          "paired_observed": 80,
+          "baseline_mean": 50352.84703999186,
+          "candidate_mean": 48995.43085915482
+        },
+        "angle_rmse_deg": {
+          "paired_observed": 80,
+          "baseline_mean": 0.12062749739552547,
+          "candidate_mean": 0.11991733804064442
+        },
+        "current_peak_A": {
+          "paired_observed": 80,
+          "baseline_mean": 52.20645664566605,
+          "candidate_mean": 52.20458083923037
+        },
+        "capacity_share_rms_Nm": {
+          "paired_observed": 80,
+          "baseline_mean": 730.9028550468372,
+          "candidate_mean": 711.8124377970053
+        },
+        "reverse_duration_s": {
+          "paired_observed": 80,
+          "baseline_mean": 0.8877862499999999,
+          "candidate_mean": 0.7576050000000001
+        },
+        "minimum_blade_speed_deg_s": {
+          "paired_observed": 80,
+          "baseline_mean": -0.9504827078670001,
+          "candidate_mean": -0.9436285830451343
+        },
+        "completion_confirmed_s": {
+          "paired_observed": 80,
+          "baseline_mean": 3.4694625,
+          "candidate_mean": 3.3675225000000006
+        },
+        "tail_settled_confirmed_s": {
+          "paired_observed": 80,
+          "baseline_mean": 5.4873175,
+          "candidate_mean": 5.3753125
+        }
+      }
+    }
+  ],
+  "new_controller_adopted": false
+}

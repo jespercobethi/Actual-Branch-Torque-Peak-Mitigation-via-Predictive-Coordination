@@ -1,0 +1,121 @@
+{
+  "utc": "2026-11-12T07:35:37.946032+00:00",
+  "status": "COMPLETE_OLD_DATA_AND_SHARED_REMOVED_CURRENT_RUNTIME_VERIFIED",
+  "deleted_old_numerical_files": 17482,
+  "deleted_old_numerical_GiB": 306.9037044271827,
+  "deleted_shared_GiB": 46.89738783240318,
+  "removed_shared_directories": [
+    "D:\\Three motors journal",
+    "D:\\三电机论文复现包_20261011",
+    "D:\\三电机Origin绘图数据_20261011"
+  ],
+  "nominal_removed_allocated_GiB": 353.80109225958586,
+  "before_scheme_B_GiB": 349.9212980270386,
+  "before_shared_GiB": 46.89738783240318,
+  "after_scheme_B_GiB": 43.050861932337284,
+  "after_shared_GiB": 0.0,
+  "net_registered_storage_reduction_GiB": 353.7678239271045,
+  "cumulative_since_before_ZIP_cleanup_GiB": 449.17586144804955,
+  "protected_file_SHA256_checks": 2446,
+  "failed_integrity_checks": 0,
+  "latest_round_raw_files_intact": true,
+  "original_G1_raw_files_retired_by_user": 1255,
+  "MATLAB_version": "9.11.0.1769968 (R2021b)",
+  "maintenance_cases": [
+    {
+      "case_id": "W001",
+      "C_actual_exit_code": 0,
+      "all_physical_and_controller_signals_exact": true,
+      "tau_identity_max_Nm": 0,
+      "Te_identity_max_Nm": 0,
+      "energy_identity_max_J": 5.684341886080802e-14,
+      "outer_updates": 6000,
+      "current_updates": 60000
+    },
+    {
+      "case_id": "T003",
+      "C_actual_exit_code": 0,
+      "all_physical_and_controller_signals_exact": true,
+      "tau_identity_max_Nm": 0,
+      "Te_identity_max_Nm": 0,
+      "energy_identity_max_J": 2.2737367544323206e-13,
+      "outer_updates": 6000,
+      "current_updates": 60000
+    },
+    {
+      "case_id": "Q001",
+      "C_actual_exit_code": 0,
+      "all_physical_and_controller_signals_exact": true,
+      "tau_identity_max_Nm": 0,
+      "Te_identity_max_Nm": 0,
+      "energy_identity_max_J": 2.2737367544323206e-13,
+      "outer_updates": 6000,
+      "current_updates": 60000
+    }
+  ],
+  "MATLAB_actual_exit_code": 0,
+  "temporary_smoke_waveforms_removed": true,
+  "new_independent_experiments": 0,
+  "control_performance_or_gate_changed": false,
+  "controller_adopted": false,
+  "conditional_motor_design_pass_unchanged": true,
+  "real_motor_rating_pass": false,
+  "source_code_configs_reports_and_current_native_fields_retained": true,
+  "source_package_snapshot": "E:/B_archive_cleanup_preserved_20261112_v1/290_889a4005bd38",
+  "current_manifest": "E:\\B_latest_direction_support_20261112_v1\\LATEST_RETAINED_DATA_MANIFEST.json",
+  "current_retention_config": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\data_retention_current_20261112.json",
+  "storage_snapshot": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\实验磁盘占用盘点_仅保留最新方向_20261112.json",
+  "storage_sampled_utc": "2026-11-12T07:33:27.260806+00:00",
+  "categories": [
+    {
+      "category": "代码报告台账及其他",
+      "GiB": 0.7770858556032181
+    },
+    {
+      "category": "仿真输入输出和数值数据",
+      "GiB": 32.620073311030865
+    },
+    {
+      "category": "日志和崩溃证据",
+      "GiB": 0.0033201128244400024
+    },
+    {
+      "category": "构建和缓存",
+      "GiB": 0.37234580516815186
+    },
+    {
+      "category": "ANSYS工程和场网格结果",
+      "GiB": 8.621075205504894
+    },
+    {
+      "category": "Python环境",
+      "GiB": 0.6569603160023689
+    },
+    {
+      "category": "压缩归档",
+      "GiB": 1.3262033462524414e-06
+    }
+  ],
+  "drives": [
+    {
+      "drive": "C:",
+      "scheme_B_GiB": 0.0,
+      "free_GiB": 86.09484481811523
+    },
+    {
+      "drive": "D:",
+      "scheme_B_GiB": 2.126424878835678,
+      "free_GiB": 130.18349838256836
+    },
+    {
+      "drive": "E:",
+      "scheme_B_GiB": 40.924437053501606,
+      "free_GiB": 403.2745132446289
+    }
+  ],
+  "allocation_scan_errors": 0,
+  "C_owned_experiment_directories_absent": true,
+  "C_project_writes": false,
+  "historical_frozen_manifests_preserved_as_pre_cleanup_records": true,
+  "older_raw_data_not_recoverable_from_deleted_archives_or_shared_directories": true
+}

@@ -1,0 +1,156 @@
+{
+  "status": "FINAL_SOURCE_CALIBRATION_METRICS_TOLERANCES_AND_TASKS_FROZEN_BEFORE_VALIDATION",
+  "frozen_utc": "2026-11-08T18:49:09.127892+00:00",
+  "primary_tasks": 80,
+  "heavy_tasks": 20,
+  "variants": [
+    "window_cost",
+    "blade_handoff"
+  ],
+  "original_gate_thresholds_unchanged": true,
+  "additional_numeric_floors_preregistered": true,
+  "calibration_not_used_for_gain_selection": true,
+  "unseen_outcomes_accessed": false,
+  "files": [
+    {
+      "path": "config/descriptive_statistics_plan.json",
+      "sha256": "af21a26dd82617a299cef959ff59abf4c62e1a3f1d658e8bf9e94895950fc77b"
+    },
+    {
+      "path": "config/frozen_algorithm.json",
+      "sha256": "be89549337fb96194cf06c28f32c9689680b1c0e9ca6e9180eabaf948ce8e86b"
+    },
+    {
+      "path": "config/frozen_empirical_calibration.json",
+      "sha256": "aeb4cd2c5b532259b8a03183b38f13a1c8d76ccc628e1a2a33aa04683f0339ce"
+    },
+    {
+      "path": "config/frozen_numerical_tolerances.json",
+      "sha256": "071f2fd6b830a198a2c7b31fa7cb58029022f988a7acbebc1be991aaab00b39e"
+    },
+    {
+      "path": "config/reporting_scope.json",
+      "sha256": "f0faa54c93108d05be08da588451593c4196051dceea54771a65595da16ba43e"
+    },
+    {
+      "path": "config/split_registry.json",
+      "sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679"
+    },
+    {
+      "path": "config/stress_spec.json",
+      "sha256": "92de690623c6628b59ecad2f528e7a6ea259e8722ecfeb21549ce8f18d091b6f"
+    },
+    {
+      "path": "config/stress_stage.json",
+      "sha256": "d5c3b37e0c2eb868f1f043df3a45f7c6865550f21ca8ea58ea655a17982b59d8"
+    },
+    {
+      "path": "config/validation_stage.json",
+      "sha256": "1b31965d80a16a1845a5d052860275e3be2d4ba893a790c406abf964f125bbbe"
+    },
+    {
+      "path": "evidence/algorithm_frozen.json",
+      "sha256": "674a08180afec5955a5ac14ab730bf46716d6e3b92e329b8c891a9c9edf64bd0"
+    },
+    {
+      "path": "evidence/algorithm_frozen_producerfix01.json",
+      "sha256": "fecc326dd1c34d768f746858995ef2a7b65c24b245bc2f5ab02162ceda94648d"
+    },
+    {
+      "path": "evidence/calibration_frozen.json",
+      "sha256": "46c1df3c01cc4ca6bc750933fe7ce65b3182ec4304a850eca833c2d0948abdde"
+    },
+    {
+      "path": "evidence/development_lineage.json",
+      "sha256": "cd139d9b3a43a2cc205a104c8f42af6116d2466fe9d6746c0b0720b4be9730e8"
+    },
+    {
+      "path": "evidence/empirical_known_answer02_process.json",
+      "sha256": "1777dec4fa2c90648ed69a043bc675aa92188d1eddb1fdbf95b6baf97fb88ae4"
+    },
+    {
+      "path": "evidence/producer_fix01.json",
+      "sha256": "e5cd79f1c96dd33f323883dda0cf5dd027d4862c591e1498b363594e8f3a86c9"
+    },
+    {
+      "path": "src/+g1audit/domain_features.m",
+      "sha256": "fd009bc3af9f57b937a93bdef4fdd07d91307b6fd96873af8fa4a28f938fd03a"
+    },
+    {
+      "path": "src/+g1audit/held_error.m",
+      "sha256": "855fa47d19f5db2f7330608d18c130f7e85b0712b5ea5a4359f0fa7a0dc7294d"
+    },
+    {
+      "path": "src/+g1final/run_cases.m",
+      "sha256": "88f3018fddaed31ea4b1af3be6ef23be900f9398de7450bbe2dd0106553e4ccd"
+    },
+    {
+      "path": "src/+g1final/run_refinement.m",
+      "sha256": "35ba1218638205ee779ef75e07947b61b8cea8e9727b68cb4788f17f405f32e9"
+    },
+    {
+      "path": "src/+g1final/run_windows.m",
+      "sha256": "b300de0a306ec5aa5f05a7396bf1796aaa81b45c3f62e6e4f038f0e2fd36bf77"
+    },
+    {
+      "path": "src/+g1final/stress_case.m",
+      "sha256": "a8e5274a002c054d35539a9190d72645fab5b48e133cf95e4770358817b480f9"
+    },
+    {
+      "path": "src/+g1final/verify_manifest.m",
+      "sha256": "8b8612e77330294ce03b5ae4034a7a19c52acae00e40c1f4520dc3a1a33a39e2"
+    },
+    {
+      "path": "tests/test_empirical_audit.py",
+      "sha256": "ef668ec0d6b6f6b4d845e0ec5f616497b462dbe33a40304d3b5193fbfb3648a9"
+    },
+    {
+      "path": "tools/apply_calibration_audit.py",
+      "sha256": "8c6ca1d04bd49e07dbd5c57a57f521b0a5a4fc9890514bf37044fcb3e4b4a81e"
+    },
+    {
+      "path": "tools/audit_development_lineage.py",
+      "sha256": "6054c74e0255a393c2560149f760d67174068527a4a74de3560f69184472d2db"
+    },
+    {
+      "path": "tools/audit_held_window_artifacts.py",
+      "sha256": "bbc7cec353789357d358a60d157e3e451c6e50bd33157f413a3fe0e9968ef3b0"
+    },
+    {
+      "path": "tools/descriptive_statistics.py",
+      "sha256": "989d4d3497cf36d409553b16704fcde11d509cd8de8bec0a129edc88fe314e69"
+    },
+    {
+      "path": "tools/evaluate_gates.py",
+      "sha256": "6147a04932d08de4581bf7beb23b906ed4744a112a7fbd7c49001a2500548fe4"
+    },
+    {
+      "path": "tools/final_acceptance_freeze.py",
+      "sha256": "44e3793653a6159fe34a5028ed2ef104ad47907a07feefc14bd4c755e62427ee"
+    },
+    {
+      "path": "tools/freeze_calibration.py",
+      "sha256": "37a891d1d1d4996e272a4ef23702ae280bfea721af7934d9eb37101cd4f9fd4e"
+    },
+    {
+      "path": "tools/independent_validation.py",
+      "sha256": "52d07b8b0ffb597ba2f0307f120d7461797243ef09649397ac3b16760f0a2f27"
+    },
+    {
+      "path": "tools/run_matlab_script.ps1",
+      "sha256": "06cbd4f294e096c2a9ece96a06b686b3e8c152c5cadd1248729a878dd1721507"
+    },
+    {
+      "path": "tools/run_python_script.ps1",
+      "sha256": "e0f934a1b68e66b41fea0c4512669ea7a08069c51cce206f4445cc026580daaf"
+    },
+    {
+      "path": "tools/stress_frozen_entry.m",
+      "sha256": "f2dd579d11e62b079c96dc6cc9b1a0c6a853bbb3901db9006807bf82d5ce306e"
+    },
+    {
+      "path": "tools/validation_frozen_entry.m",
+      "sha256": "68e8fda3e398fa7f5be39b49967aaf5341a69afc4025d7df6e7d4c5f9e1d5cbe"
+    }
+  ]
+}

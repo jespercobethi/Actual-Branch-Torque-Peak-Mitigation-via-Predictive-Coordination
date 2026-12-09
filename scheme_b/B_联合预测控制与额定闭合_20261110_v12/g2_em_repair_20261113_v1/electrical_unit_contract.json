@@ -1,0 +1,50 @@
+{
+  "utc": "2026-11-12T18:12:01.756882+00:00",
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "Park_transform": "amplitude invariant,2/3Clarke; dqcurrent norm equals balanced sinusoidal phase peak",
+  "current_limit_dq_A": 80,
+  "rotating_phase_peak_A": 80,
+  "rotating_phase_RMS_A": 56.5685424949238,
+  "connection": "star",
+  "parallel_paths": 1,
+  "DC_bus_V": 200,
+  "maximum_phase_voltage_vector_peak_V": 115.47005383792516,
+  "line_voltage_fundamental_RMS_from_phase_peak_factor": 1.224744871391589,
+  "mechanical_speed_rpm": 200,
+  "mechanical_speed_rad_s": 20.943951023931955,
+  "pole_pairs": 3,
+  "electrical_frequency_Hz": 10,
+  "phase_series_turns": 36,
+  "physical_turns_per_coil": 3,
+  "sector_half_side_equivalent_turns": 1.5,
+  "sector_multiplier": 6,
+  "physical_wire_area_mm2": 13.199999999999998,
+  "phase_wire_length_m": 25.56,
+  "phase_R20_ohm": 0.03338557993730408,
+  "phase_R120_ohm": 0.04650611285266459,
+  "copper_temperature_coefficient_per_K": 0.00393,
+  "homogeneous_stranded_region_conductivity": "bulkCuConductivity(T)*0.5fill; not bulk conductivity over the entire coil-side region",
+  "copper_loss_rotating80A_20C_W": 320.50156739811916,
+  "copper_loss_rotating80A_120C_W": 446.45868338558,
+  "holding_Id0_Iq80_phase_DC_and_RMS_A": [
+    -79.99998014046771,
+    40.04880752181655,
+    39.951172618651164
+  ],
+  "holding_phase_copper_20C_W": [
+    213.66760551523885,
+    53.54736482364509,
+    53.286597059235255
+  ],
+  "holding_total_copper20C_W": 320.50156739811916,
+  "holding_thermal_note": "At standstill the actual phase currents are DC and phase-specific; do not assign56.5685A RMS to every phase or reuse balanced rotating heat distribution",
+  "end_turn_length_per_turn_m": 0.35,
+  "end_turn_inductance_H_assumed": 0,
+  "legacy_not_calibration_targets": {
+    "current128p29A": "Original peak/RMS/branch meaning unresolved; not used",
+    "copper790p919W": "Not forced to match a different geometry/current/temperature",
+    "backemf136p189": "Original speed/line/phase/peak/RMS source unresolved; not forced"
+  },
+  "G1_Mf_parameter_backfill": false,
+  "real_inverter_PWM_DC_regeneration_or_protection_validated": false
+}

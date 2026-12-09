@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "utc": "2026-11-13T03:00:51.482291+00:00",
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "evidence": "CONDITIONAL_AH_THERMAL_NUMERICAL_MODEL_NOT_MEASURED_RATING",
+  "G3_numerical_finite_domain_pass": true,
+  "G3_real_thermal_rating_pass": false,
+  "G4_joint_validation_pass": false,
+  "ambient_C": 40.0,
+  "assumed_temperature_limit_C": 120.0,
+  "current_phase_peak_limit_A": 80.0,
+  "continuous_rotation_rpm": 200.0,
+  "continuous_rotation_Iq_A": 80.0,
+  "continuous_rotation_cold_upper_C": 116.21323724893239,
+  "zero_speed_canonical_pose_continuous_Iq_A": 76.08209941476544,
+  "zero_speed_unknown_electrical_angle_continuous_Iq_conservative_A": 76.08209941476528,
+  "zero_speed80A_continuous_all_cooling_pass": false,
+  "named_cycle": {
+    "on_s": 6.0,
+    "rest_s": 54.0,
+    "current_phase_abs_peak_A": 80.0,
+    "hot_start_C": 100.0,
+    "worst_hot_start_upper_C": 107.26793620474207,
+    "admissible_uniform_start_C_with1C_margin": 111.73206379525793
+  },
+  "sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal.py",
+      "sha256": "5bfe47d75e54be5cc3150a4f2595aded5170754dc42e4642d0bc77f9d09d0149"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_model_v2.py",
+      "sha256": "b8786451bfb8509ecfe8e3a0c8ffe68a3a5d679ed4116d64d8d4b13f0c81ab0f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelopes.py",
+      "sha256": "96ac92fc89fb0b16075ec81762cd903801d5b1daacba33c51d738b2027fcef6e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_protocol_v1.json",
+      "sha256": "cfd29b6b3e4fd2a1c0cfbdcd11f3ff5c3d49842f43a8f761004cc238833d2318"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelope_protocol_v1.json",
+      "sha256": "b6e86159872853a97e2bcac5db2c0fa2167c0d3adeff4354d8c8e4c68e3eaaf2"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_thermal_v1.json",
+      "sha256": "0960712946acdcccbe821b3131b70a068dda303b0e45dfd573e6926d4226e8ad"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_envelopes_v1.json",
+      "sha256": "0e789637d1fe9e0ff7fdda482436037aae0c3a61f009df77ba0f21bc93f1d096"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\G2_N38AH_verified_model.json",
+      "sha256": "20d7790cde1eefebb8173174b375ad5b44fff2823fa006c10a498061a27bfd91"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\A4_T20_Q80_Space3_waveforms.csv",
+      "sha256": "dbac9ac78fc2d34b98ff03d1e2e897ec279592f5411ef42dae6e8ef76d4432f6"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\A4_T120_Q80_Space3_waveforms.csv",
+      "sha256": "df8b1688e8a4f35e773bd6ecc6c74ec1768398ca0b516655f764bef2fcf36fa8"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_balanced_hold_angle_protocol_v2.json",
+      "sha256": "31fb828403a3528488988fd826f09c821a26d2170903e638bcf0d72006319c5e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_balanced_hold_angle_v2.json",
+      "sha256": "4e6583956fdbc176a4189dfe721997581ba23dcb0f6e7fc4a9ee0790cbaba58b"
+    }
+  ],
+  "ratings": [
+    {
+      "cooling": 0.5,
+      "mode": "canonical_hold",
+      "current_dq_limit_A": 76.08209941476544,
+      "thermal_source_upper_at80_C": 127.3458125290852,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 0.5,
+      "mode": "unknown_angle_hold",
+      "current_dq_limit_A": 60.81374007757966,
+      "thermal_source_upper_at80_C": 176.71105605511684,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 0.5,
+      "mode": "rotate200rpm",
+      "current_dq_limit_A": 80.0,
+      "thermal_source_upper_at80_C": 116.21323724893239,
+      "maximum20Hz_amplitude_C": 0.0007367969484258579,
+      "phase_cancellation_external_amplitude_C": 2.1050550164954495e-23,
+      "below_assumed_limit": true,
+      "source_assumption": "Frozen120C copper and native loss envelope"
+    },
+    {
+      "cooling": 1.0,
+      "mode": "canonical_hold",
+      "current_dq_limit_A": 80.0,
+      "thermal_source_upper_at80_C": 108.74336738805353,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 1.0,
+      "mode": "unknown_angle_hold",
+      "current_dq_limit_A": 71.28178008614313,
+      "thermal_source_upper_at80_C": 139.5061657730534,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 1.0,
+      "mode": "rotate200rpm",
+      "current_dq_limit_A": 80.0,
+      "thermal_source_upper_at80_C": 94.47290071409789,
+      "maximum20Hz_amplitude_C": 0.0007367969484258579,
+      "phase_cancellation_external_amplitude_C": 2.1050550164954492e-23,
+      "below_assumed_limit": true,
+      "source_assumption": "Frozen120C copper and native loss envelope"
+    },
+    {
+      "cooling": 2.0,
+      "mode": "canonical_hold",
+      "current_dq_limit_A": 80.0,
+      "thermal_source_upper_at80_C": 99.44214481753349,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 2.0,
+      "mode": "unknown_angle_hold",
+      "current_dq_limit_A": 79.0531692171549,
+      "thermal_source_upper_at80_C": 120.90372063201326,
+      "reserve_C": 1.0,
+      "limit_is_conditional_not_hardware": true
+    },
+    {
+      "cooling": 2.0,
+      "mode": "rotate200rpm",
+      "current_dq_limit_A": 80.0,
+      "thermal_source_upper_at80_C": 83.60273244667574,
+      "maximum20Hz_amplitude_C": 0.0007367969484258579,
+      "phase_cancellation_external_amplitude_C": 2.1050550164954495e-23,
+      "below_assumed_limit": true,
+      "source_assumption": "Frozen120C copper and native loss envelope"
+    }
+  ],
+  "G1_G2_unchanged": true,
+  "open_evidence": [
+    "Actual material batch/insulation limits",
+    "Actual interface and cooling calibration",
+    "Measured thermal holdout",
+    "M_new thermal losses and500rpm loss domain required before G4 release"
+  ],
+  "required_measured_inputs": {
+    "trace_fields": [
+      "time_s",
+      "phase_currents_A",
+      "speed_rpm",
+      "ambient_C",
+      "coolant_C",
+      "winding_sensor_C",
+      "housing_sensor_C",
+      "rotor_or_PM_C_if_available",
+      "duty_and_cooling_state"
+    ],
+    "independent_validation": "Separate calibration and held-out operating runs",
+    "error_gate": "max(5C,10percent measured rise), with sensor uncertainty separately recorded"
+  },
+  "limits": [
+    "Finite80A/200rpm rotation and named6on54off/zero-speed designs only",
+    "40C ambient,100C uniform hot start,120C maximum are named assumptions",
+    "Actual duty cycle and physical thermal limits remain unmeasured",
+    "All-three-phases80A heat is a conservative source envelope, not a physical balanced-current operating point",
+    "1C reserve retained in continuous current limits",
+    "No extrapolation to500rpm,other designs or actual hardware"
+  ],
+  "generic_unbalanced_three_independent_phase_peak_bound_A": 60.81374007757966,
+  "balanced_hold_angle_proof": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_balanced_hold_angle_v2.json",
+  "old_more_conservative_bound_preserved": true,
+  "zero_speed_pose_domain": "Fixed arbitrary angle and physically balanced three-wire currents; current command sign may change but dq amplitude bounded"
+}

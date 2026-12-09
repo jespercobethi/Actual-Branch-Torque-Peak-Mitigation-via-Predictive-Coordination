@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-10T17:25:21.297056+00:00",
+  "actual_exit_code": 0,
+  "path": "E:\\B_joint_prediction_rating_20261110_v12\\build\\b_final_controller_v25_mex.mexw64",
+  "sha256": "85ac81733c6130f9c860495b3f455354f3d80f0d7ccb1cfa2c6e84df71f55cb2",
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DMATLAB_MEX_FILE",
+    "-DV17_UTIL=.625",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=1",
+    "-DV6_BLEND=.75",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-DV18_REVERSE=.2",
+    "-DV18_RECOVERY=1",
+    "-DV21_MARGIN=.003",
+    "-I",
+    "E:/matlab/extern/include",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\final_controller_v25.c",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmex.lib",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmx.lib",
+    "-o",
+    "E:\\B_joint_prediction_rating_20261110_v12\\build\\b_final_controller_v25_mex.mexw64"
+  ],
+  "SDK_library_hashes": [
+    {
+      "path": "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmex.lib",
+      "sha256": "18b8a70fde8ee1d065f792edc3a22a3d1a96139625c040681fb0b29094bd3bc5"
+    },
+    {
+      "path": "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmx.lib",
+      "sha256": "d7306204ac19a84757dad1398e7c8321ca5bdb9de2d2e2b1f18b52c3269f150d"
+    }
+  ],
+  "actor_source_sha256": "97041ef87a7f8e92270d25c052ae3a6900e782a073496992f6a8b1bec55a969c"
+}

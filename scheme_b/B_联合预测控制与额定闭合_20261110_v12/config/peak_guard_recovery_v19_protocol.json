@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-10T17:00:46.100363+00:00",
+  "before_outcomes": true,
+  "prior_failure": "V18unprotected recovery helped retiredS012 but raised observed oldheavy peaks; retained",
+  "activation": "Only asymmetric CURRENT received capacities: min(report)<.999*max(report). All balanced-capacity tasks follow exactwindowcost.",
+  "recovery": "Same reverse-speed request asV18, now a convex movement toward higher admissible common torque, constrained not to increase the CURRENT originalplan maximum absolute predicted shaft torque and original5percent nominalshare guard.",
+  "no_true_state_future_schedule_or_offline_baseline": true,
+  "prediction_scope": "Nominal held-current5nodes and current nominaltorqueestimate; not a nonlinear safety theorem",
+  "reverse_fraction": [
+    0.25,
+    0.4
+  ],
+  "maximum_blend": [
+    0.5,
+    1.0
+  ],
+  "original_box_slew_PI_ledger_reference_and_acceptance_unchanged": true,
+  "new_holdout_not_opened": true,
+  "failed_v17_cases_observed_regression_only": true,
+  "old96extension_selection": "Only best pilot+explicit observedcounterexample qualified candidate by representative stress reduction; maxone96extension in this round",
+  "maximum_pilot": 24,
+  "maximum_observed_counterexample_runs": 8,
+  "maximum_old96extension": 96
+}

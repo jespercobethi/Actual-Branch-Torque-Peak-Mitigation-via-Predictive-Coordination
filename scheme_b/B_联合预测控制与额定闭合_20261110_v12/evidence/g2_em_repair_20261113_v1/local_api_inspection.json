@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-12T16:16:54.158142+00:00",
+  "Maxwell2d_methods": {
+    "assign_vector_potential": "(self, assignment: 'list', vector_value: 'float | None' = 0, boundary: 'str | None' = None) -> 'BoundaryObject | bool'",
+    "assign_symmetry": "(self, assignment: 'list', symmetry_name: 'str | None' = None, is_odd: 'bool | None' = True) -> 'bool'",
+    "assign_master_slave": "(self, independent: 'int', dependent: 'int', reverse_master: 'bool | None' = False, reverse_slave: 'bool | None' = False, same_as_master: 'bool | None' = True, boundary: 'str | None' = None) -> 'tuple[BoundaryObject, BoundaryObject] | bool'"
+  },
+  "Material_signature": "(materiallib, name: str, props=None, material_update: bool = True) -> None",
+  "Material_source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\modules\\material.py",
+  "MatProperty_source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\modules\\material.py",
+  "temporary_root": "E:\\B_G2_em_20261113_v1\\_temp",
+  "bytecode_cache_root": "E:\\B_G2_em_20261113_v1\\_temp\\pycache"
+}

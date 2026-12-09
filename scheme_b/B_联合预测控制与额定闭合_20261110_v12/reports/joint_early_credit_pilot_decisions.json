@@ -1,0 +1,1720 @@
+{
+  "status": "ALL12_EARLY_CREDIT_POLICIES_OBSERVED_PILOT_COMPLETE",
+  "decisions": [
+    {
+      "variant": "early_u55_c0_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 7.237192968236794,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 7.227146610852997,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": -4.8409923342779155,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 5.450880134768843,
+        "RMSE_harm_pct_case": "S005",
+        "current_harm_pct": 0.01029793619911068,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -0.49621090103021404,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": 0.010600000000000054,
+        "reverse_speed_worsening_deg_s": 0.14166637978379626
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 77252.69665493337,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9515900766572208,
+          "raw_RMSE_ratio": 1.0056830757530835,
+          "share_RMS_ratio": 0.9816928436680933,
+          "reverse_extra_s": 0.002100000000000102
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9348377778263398,
+          "raw_RMSE_ratio": 1.0545088013476884,
+          "share_RMS_ratio": 0.9331212561353168,
+          "reverse_extra_s": -0.3135
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9251964236631709,
+          "raw_RMSE_ratio": 1.0518155609206594,
+          "share_RMS_ratio": 0.9950378909896979,
+          "reverse_extra_s": 0.010600000000000054
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9451138594212668,
+          "raw_RMSE_ratio": 0.9842194315760292,
+          "share_RMS_ratio": 0.9325849857548945,
+          "reverse_extra_s": -0.19290000000000007
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9248145321253757,
+          "raw_RMSE_ratio": 1.0201998517569975,
+          "share_RMS_ratio": 0.8710411318328821,
+          "reverse_extra_s": -0.5525999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9306425356575644,
+          "raw_RMSE_ratio": 1.034500922914658,
+          "share_RMS_ratio": 0.9309876949455458,
+          "reverse_extra_s": -0.6260999999999999
+        }
+      ],
+      "pilot_eligible": false,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 6.075997548296607
+    },
+    {
+      "variant": "early_u55_c0_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 7.786345741825995,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 7.7911757196268585,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": -4.4543660786787616,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 9.900938276866643,
+        "RMSE_harm_pct_case": "S005",
+        "current_harm_pct": 0.010077046558487623,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -0.38326656801903614,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": 0.017200000000000104,
+        "reverse_speed_worsening_deg_s": 0.20028397630330952
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 77076.32575328473,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9554563392132124,
+          "raw_RMSE_ratio": 0.9942324537805448,
+          "share_RMS_ratio": 0.984271213166223,
+          "reverse_extra_s": 0.0013000000000000789
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9248479748383178,
+          "raw_RMSE_ratio": 1.0990093827686664,
+          "share_RMS_ratio": 0.9241927647106146,
+          "reverse_extra_s": -0.30689999999999995
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9219178866555854,
+          "raw_RMSE_ratio": 1.0706382472108602,
+          "share_RMS_ratio": 0.9961673343198096,
+          "reverse_extra_s": 0.017200000000000104
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9528430800980834,
+          "raw_RMSE_ratio": 0.9666614688715465,
+          "share_RMS_ratio": 0.9378325797142029,
+          "reverse_extra_s": -0.19430000000000003
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9234892046951166,
+          "raw_RMSE_ratio": 1.0064998088463337,
+          "share_RMS_ratio": 0.8593857979986825,
+          "reverse_extra_s": -0.5483999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9206872809123462,
+          "raw_RMSE_ratio": 1.0195308982098188,
+          "share_RMS_ratio": 0.9100036883645107,
+          "reverse_extra_s": -0.6268999999999999
+        }
+      ],
+      "pilot_eligible": false,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 6.119490103168368
+    },
+    {
+      "variant": "early_u55_c10_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.1539549973570695,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.150279752383369,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": -3.9644441809844166,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 5.221192959334853,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.010236530381213527,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -0.2600294347384513,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": 0.010800000000000143,
+        "reverse_speed_worsening_deg_s": 0.14402595487062086
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 77906.30242012373,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9603555581901558,
+          "raw_RMSE_ratio": 0.9808256755394121,
+          "share_RMS_ratio": 0.9829151550538362,
+          "reverse_extra_s": 0.0007000000000000339
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9429562026803848,
+          "raw_RMSE_ratio": 1.0128837980564012,
+          "share_RMS_ratio": 0.94630472592355,
+          "reverse_extra_s": -0.31779999999999997
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9251948910866664,
+          "raw_RMSE_ratio": 1.0522119295933485,
+          "share_RMS_ratio": 0.9973997056526155,
+          "reverse_extra_s": 0.010800000000000143
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9539390684173318,
+          "raw_RMSE_ratio": 0.955778503154293,
+          "share_RMS_ratio": 0.9383764786174652,
+          "reverse_extra_s": -0.19569999999999999
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9374311772557754,
+          "raw_RMSE_ratio": 1.0027629298943117,
+          "share_RMS_ratio": 0.8674261089559095,
+          "reverse_extra_s": -0.5475999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9395632276965572,
+          "raw_RMSE_ratio": 1.0106285235341124,
+          "share_RMS_ratio": 0.939399562127213,
+          "reverse_extra_s": -0.6272
+        }
+      ],
+      "pilot_eligible": false,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 5.432539155280713
+    },
+    {
+      "variant": "early_u55_c10_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.78316950190383,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.795561869746598,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": -3.6569091828639766,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 7.0992684592984245,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.010226817403236055,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -0.0007422970467074741,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": 0.017400000000000082,
+        "reverse_speed_worsening_deg_s": 0.16114751222347667
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 77702.60623788864,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9634309081713602,
+          "raw_RMSE_ratio": 0.9757562079133388,
+          "share_RMS_ratio": 0.9839894887658527,
+          "reverse_extra_s": 0.00010000000000010001
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9322513032974149,
+          "raw_RMSE_ratio": 1.0152562114190415,
+          "share_RMS_ratio": 0.9238550356868998,
+          "reverse_extra_s": -0.31779999999999997
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.921912902637575,
+          "raw_RMSE_ratio": 1.0709926845929842,
+          "share_RMS_ratio": 0.9999925770295329,
+          "reverse_extra_s": 0.017400000000000082
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9628513026726764,
+          "raw_RMSE_ratio": 0.9468856537991929,
+          "share_RMS_ratio": 0.9380987062171389,
+          "reverse_extra_s": -0.1955
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9356388564342095,
+          "raw_RMSE_ratio": 1.0003340469930828,
+          "share_RMS_ratio": 0.8599688739527104,
+          "reverse_extra_s": -0.5468999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9284499061708585,
+          "raw_RMSE_ratio": 1.0170776816226228,
+          "share_RMS_ratio": 0.9185249730380138,
+          "reverse_extra_s": -0.6267999999999999
+        }
+      ],
+      "pilot_eligible": false,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 5.485313040426487
+    },
+    {
+      "variant": "early_u70_c0_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.61182977034086,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.572869586979923,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.4719111516640977,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.0687276779982167,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.000545737331147933,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 0.8600626306291659,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0015999999999999348,
+        "reverse_speed_worsening_deg_s": 0.024385864543504443
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78341.12219120796,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.962166379284876,
+          "raw_RMSE_ratio": 0.968395067635198,
+          "share_RMS_ratio": 1.0086006263062917,
+          "reverse_extra_s": -0.0021999999999998687
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.965280888483359,
+          "raw_RMSE_ratio": 0.9551149516581985,
+          "share_RMS_ratio": 0.9679162192407763,
+          "reverse_extra_s": -0.32319999999999993
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.951938602720851,
+          "raw_RMSE_ratio": 0.9786102550627456,
+          "share_RMS_ratio": 0.9802099862114458,
+          "reverse_extra_s": -0.0015999999999999348
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9438916648075162,
+          "raw_RMSE_ratio": 0.9702161939052686,
+          "share_RMS_ratio": 0.9586366406900283,
+          "reverse_extra_s": -0.19700000000000006
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9229706865248202,
+          "raw_RMSE_ratio": 1.0206872767799822,
+          "share_RMS_ratio": 0.8790046471758783,
+          "reverse_extra_s": -0.5524999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9455719217355814,
+          "raw_RMSE_ratio": 0.9619291141606539,
+          "share_RMS_ratio": 0.9396832338607217,
+          "reverse_extra_s": -0.6317999999999999
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 4.407340760318911
+    },
+    {
+      "variant": "early_u70_c0_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.624941007246221,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.5776484452161,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.235346717608467,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 0.061090166913424504,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0005878588656527128,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 0.7485346179597174,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0027999999999999137,
+        "reverse_speed_worsening_deg_s": -0.009381298726800491
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78509.27164605357,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9599220922281675,
+          "raw_RMSE_ratio": 0.9606029067095904,
+          "share_RMS_ratio": 1.0074853461795972,
+          "reverse_extra_s": -0.0027999999999999137
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9676465328239153,
+          "raw_RMSE_ratio": 0.9430667104900929,
+          "share_RMS_ratio": 0.9722426908189314,
+          "reverse_extra_s": -0.32399999999999995
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9580716175800537,
+          "raw_RMSE_ratio": 0.964406423833543,
+          "share_RMS_ratio": 0.9863150851268274,
+          "reverse_extra_s": -0.0027999999999999137
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9503856420419771,
+          "raw_RMSE_ratio": 0.9584912415904915,
+          "share_RMS_ratio": 0.9573893825813596,
+          "reverse_extra_s": -0.19800000000000006
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9205060452235868,
+          "raw_RMSE_ratio": 1.0006109016691342,
+          "share_RMS_ratio": 0.8702262270008386,
+          "reverse_extra_s": -0.5465999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9479409858720912,
+          "raw_RMSE_ratio": 0.9482079720808143,
+          "share_RMS_ratio": 0.9440335931342066,
+          "reverse_extra_s": -0.6325999999999999
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 4.093957754561462
+    },
+    {
+      "variant": "early_u70_c10_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.20731835838062,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.198213023225568,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.662286364166145,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 1.2106891949492438,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0006150450817976605,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 0.8756542067569262,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0010999999999998789,
+        "reverse_speed_worsening_deg_s": 0.018831070759592006
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78436.79316622649,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9633771363583385,
+          "raw_RMSE_ratio": 0.9530412129972419,
+          "share_RMS_ratio": 1.0087565420675693,
+          "reverse_extra_s": -0.0032999999999998586
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9564814757193731,
+          "raw_RMSE_ratio": 0.9521301883127337,
+          "share_RMS_ratio": 0.9565493730817373,
+          "reverse_extra_s": -0.3232999999999999
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9471483147637401,
+          "raw_RMSE_ratio": 0.9831297462423604,
+          "share_RMS_ratio": 0.9935955915098171,
+          "reverse_extra_s": -0.0010999999999998789
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9552548513674396,
+          "raw_RMSE_ratio": 0.950152631259544,
+          "share_RMS_ratio": 0.9609529228683233,
+          "reverse_extra_s": -0.1985
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9353768167264149,
+          "raw_RMSE_ratio": 1.0121068919494924,
+          "share_RMS_ratio": 0.8782429102596275,
+          "reverse_extra_s": -0.5498999999999998
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9406589228090737,
+          "raw_RMSE_ratio": 0.9697403519032031,
+          "share_RMS_ratio": 0.9472069881358905,
+          "reverse_extra_s": -0.6312
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 4.437774835928154
+    },
+    {
+      "variant": "early_u70_c10_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.729188909427153,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.726423373147111,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.5610020682470878,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 0.7773256165440889,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0005596788952288989,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 0.7556167335671438,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0018999999999999018,
+        "reverse_speed_worsening_deg_s": 0.010789827737407442
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78405.79530662617,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9643899793175291,
+          "raw_RMSE_ratio": 0.9449518701916949,
+          "share_RMS_ratio": 1.0075561673356714,
+          "reverse_extra_s": -0.0038999999999999035
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9557295029147597,
+          "raw_RMSE_ratio": 0.9495206780713048,
+          "share_RMS_ratio": 0.9584608137132613,
+          "reverse_extra_s": -0.3235
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9462739444918712,
+          "raw_RMSE_ratio": 0.9733903256236364,
+          "share_RMS_ratio": 0.9852155829567902,
+          "reverse_extra_s": -0.0018999999999999018
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9643495128528884,
+          "raw_RMSE_ratio": 0.9356739657420966,
+          "share_RMS_ratio": 0.9550601004322893,
+          "reverse_extra_s": -0.19989999999999997
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9319336071081058,
+          "raw_RMSE_ratio": 1.007773256165441,
+          "share_RMS_ratio": 0.8683356476592026,
+          "reverse_extra_s": -0.5486999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.933537925428952,
+          "raw_RMSE_ratio": 0.9550481391749811,
+          "share_RMS_ratio": 0.9327314646126195,
+          "reverse_extra_s": -0.6320999999999999
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 4.229899898902212
+    },
+    {
+      "variant": "early_u85_c0_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.055798969468052,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 5.993018086670182,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -2.5249519093648365,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 1.7774674518581168,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0004625479104181096,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.170883212171403,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0019999999999998908,
+        "reverse_speed_worsening_deg_s": 0.015179378463655357
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78918.8596876104,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9691061241156129,
+          "raw_RMSE_ratio": 0.9715213539812426,
+          "share_RMS_ratio": 1.011708832121714,
+          "reverse_extra_s": -0.0020999999999998797
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9747504809063516,
+          "raw_RMSE_ratio": 0.9586590416537851,
+          "share_RMS_ratio": 0.9763576204705813,
+          "reverse_extra_s": -0.32309999999999994
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.966534816459493,
+          "raw_RMSE_ratio": 0.9755499794383855,
+          "share_RMS_ratio": 0.9912402485390741,
+          "reverse_extra_s": -0.0019999999999998908
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9436471903995276,
+          "raw_RMSE_ratio": 0.9809540265469748,
+          "share_RMS_ratio": 0.9746223363865181,
+          "reverse_extra_s": -0.19689999999999996
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9218598753336439,
+          "raw_RMSE_ratio": 1.0177746745185812,
+          "share_RMS_ratio": 0.8767142327361421,
+          "reverse_extra_s": -0.5513999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9582797629329525,
+          "raw_RMSE_ratio": 0.9639480670206481,
+          "share_RMS_ratio": 0.9522248854887749,
+          "reverse_extra_s": -0.6317999999999999
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 3.6351564886878407
+    },
+    {
+      "variant": "early_u85_c0_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.042821172540558,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 5.969598333252968,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -2.2612832018435114,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 0.07362364379457365,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0005263500509666841,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.1891162023695445,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0024999999999999467,
+        "reverse_speed_worsening_deg_s": -0.013999991938355105
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 79078.43747366407,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.967079624261268,
+          "raw_RMSE_ratio": 0.9651944939948572,
+          "share_RMS_ratio": 1.0118911620236954,
+          "reverse_extra_s": -0.0024999999999999467
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9773871679815649,
+          "raw_RMSE_ratio": 0.9472271127701899,
+          "share_RMS_ratio": 0.981261442933672,
+          "reverse_extra_s": -0.3238
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.97312132504137,
+          "raw_RMSE_ratio": 0.9633516309424497,
+          "share_RMS_ratio": 0.9974769930685276,
+          "reverse_extra_s": -0.0030999999999998806
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9479952356425952,
+          "raw_RMSE_ratio": 0.9728068182579416,
+          "share_RMS_ratio": 0.9722092692086611,
+          "reverse_extra_s": -0.1976
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9190653253835201,
+          "raw_RMSE_ratio": 1.0007362364379457,
+          "share_RMS_ratio": 0.8703060724811965,
+          "reverse_extra_s": -0.5465999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9615427079514205,
+          "raw_RMSE_ratio": 0.9516307232598696,
+          "share_RMS_ratio": 0.9584823774206842,
+          "reverse_extra_s": -0.6325
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 3.3506288000867746
+    },
+    {
+      "variant": "early_u85_c10_f1",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.343913141626533,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.3353027265994175,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.210909677445428,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 1.8156681634156735,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0005709163187317401,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.0858472372810013,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0012999999999998568,
+        "reverse_speed_worsening_deg_s": 0.025227305466990035
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78563.13107123064,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9678909032255457,
+          "raw_RMSE_ratio": 0.9596988072899773,
+          "share_RMS_ratio": 1.01085847237281,
+          "reverse_extra_s": -0.0028999999999999027
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9632423385369471,
+          "raw_RMSE_ratio": 0.958463318969565,
+          "share_RMS_ratio": 0.9639527671302088,
+          "reverse_extra_s": -0.32299999999999995
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9489946643781353,
+          "raw_RMSE_ratio": 0.9815624963783646,
+          "share_RMS_ratio": 0.9843340363525158,
+          "reverse_extra_s": -0.0012999999999998568
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9539863355969964,
+          "raw_RMSE_ratio": 0.9666862578209627,
+          "share_RMS_ratio": 0.9716865441581727,
+          "reverse_extra_s": -0.19810000000000005
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9341494740250358,
+          "raw_RMSE_ratio": 1.0181566816341567,
+          "share_RMS_ratio": 0.8840483362391046,
+          "reverse_extra_s": -0.5516999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9391444714429759,
+          "raw_RMSE_ratio": 0.9698191924048507,
+          "share_RMS_ratio": 0.9437120149089973,
+          "reverse_extra_s": -0.6313
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 4.138098169725845
+    },
+    {
+      "variant": "early_u85_c10_f4",
+      "paired_tasks": 6,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.256111159191491,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.229566134976661,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.2641726108182056,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 1.2232792873619225,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0005283738777395186,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.0388141143961915,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0019999999999998908,
+        "reverse_speed_worsening_deg_s": 0.013374771089143422
+      },
+      "mean_baseline_peak_Nm": 82593.60820923184,
+      "mean_candidate_peak_Nm": 78722.59400451371,
+      "baseline_completion_count": 6,
+      "candidate_completion_count": 6,
+      "baseline_tail_settled_count": 6,
+      "candidate_tail_settled_count": 6,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9673582738918179,
+          "raw_RMSE_ratio": 0.9525537885222185,
+          "share_RMS_ratio": 1.010388141143962,
+          "reverse_extra_s": -0.0033999999999999586
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9634330014142751,
+          "raw_RMSE_ratio": 0.9541517428777635,
+          "share_RMS_ratio": 0.9674537484384638,
+          "reverse_extra_s": -0.3232999999999999
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.9517745923552176,
+          "raw_RMSE_ratio": 0.9740109224508644,
+          "share_RMS_ratio": 0.9850444802650382,
+          "reverse_extra_s": -0.0019999999999998908
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9615892063662894,
+          "raw_RMSE_ratio": 0.9521874041888184,
+          "share_RMS_ratio": 0.9659556622688804,
+          "reverse_extra_s": -0.19930000000000003
+        },
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.9300048069206684,
+          "raw_RMSE_ratio": 1.0122327928736192,
+          "share_RMS_ratio": 0.8747606157457058,
+          "reverse_extra_s": -0.5498999999999998
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9454038703797983,
+          "raw_RMSE_ratio": 0.9592751746945645,
+          "share_RMS_ratio": 0.9457857884503291,
+          "reverse_extra_s": -0.6318999999999999
+        }
+      ],
+      "pilot_eligible": true,
+      "stress_representatives_not_formal_heavy": true,
+      "representative_stress_gain_percent": 3.8916919364655245
+    }
+  ],
+  "processes": [
+    {
+      "case_id": "S001",
+      "variant": "early_off",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u55_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u55_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u55_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u55_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u70_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u70_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u70_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u70_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u85_c0_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u85_c0_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u85_c10_f1",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S001",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S005",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S009",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "S013",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V039",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    },
+    {
+      "case_id": "V067",
+      "variant": "early_u85_c10_f4",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=0\r\n",
+      "stderr": ""
+    }
+  ],
+  "new_independent_control_units": 0,
+  "controller_adopted": false
+}

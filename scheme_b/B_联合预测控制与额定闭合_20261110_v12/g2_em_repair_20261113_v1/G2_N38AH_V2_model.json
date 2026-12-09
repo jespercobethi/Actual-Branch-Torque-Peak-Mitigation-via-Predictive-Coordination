@@ -1,0 +1,1814 @@
+{
+  "schema_version": 1,
+  "utc": "2026-11-13T01:15:37.148090+00:00",
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "evidence": "HYPOTHETICAL_G2_NUMERICAL_REFERENCE_NOT_REAL_MACHINE_IDENTIFICATION",
+  "status": "NUMERICAL_INPUT_GATES_PASS_ROOT_FINAL_AUDIT_PENDING",
+  "material_passport": {
+    "material_type": "numerical model and raw-data recalculation",
+    "source_authority": "frozen local Maxwell records",
+    "permitted_use": "conditional G2 numerical reference"
+  },
+  "G2_final_pass": false,
+  "G2_numerical_input_gates_pass": true,
+  "G3_real_thermal_rating_pass": false,
+  "G4_joint_control_design_pass": false,
+  "G1_backfill_permitted": false,
+  "actual_material_batch_verified": false,
+  "definition": {
+    "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+    "evidence": "HYPOTHETICAL_NEW_REFERENCE_NOT_SENIOR_ORIGINAL_MACHINE",
+    "route": "R_proto_80A_peak_200rpm_200V_design_simulation",
+    "units": {
+      "length": "mm",
+      "current": "phase peak A = dq amplitude for balanced sinusoidal source",
+      "voltage": "phase peak V unless explicitly suffixed",
+      "resistance": "phase ohm at 20 C",
+      "turns": "series turns per coil, single parallel path"
+    },
+    "geometry": {
+      "stator_outer_radius_mm": 155,
+      "stator_bore_radius_mm": 105,
+      "rotor_outer_radius_mm": 104,
+      "rotor_shaft_radius_mm": 37.5,
+      "stack_length_mm": 180,
+      "slots": 36,
+      "poles": 6,
+      "slot_inner_radius_mm": 107,
+      "slot_outer_radius_mm": 137,
+      "slot_width_mm": 7.0,
+      "slot_opening_width_mm": 3.0,
+      "slot_opening_outer_radius_mm": 108,
+      "magnet_length_mm": 42,
+      "magnet_thickness_mm": 5.5,
+      "magnet_pair_tilt_deg": 20,
+      "magnet_inner_joint_radius_mm": 76,
+      "bridge_minimum_mm": 1.5,
+      "coil_radial_inner_clearance_mm": 2.0,
+      "coil_radial_outer_clearance_mm": 2.0,
+      "coil_interlayer_gap_mm": 2.0,
+      "coil_side_margin_mm": 0.2
+    },
+    "winding": {
+      "layers": 2,
+      "coil_pitch_slots": 5,
+      "turns_per_coil": 3,
+      "parallel_paths": 1,
+      "connection": "star",
+      "strands_parallel_per_turn": 1,
+      "fill_factor_assumed": 0.5,
+      "end_turn_extra_length_per_turn_m": 0.35
+    },
+    "materials": {
+      "steel": {
+        "name": "DW465_50_library",
+        "density_kg_m3": 7700,
+        "nonlinear_BH_available": true,
+        "BH_source": "em/material_library_receipt.json"
+      },
+      "magnet": {
+        "name": "Arnold_Magnetics_N38AH_temperature_library",
+        "curve_temperatures_C": [
+          20,
+          80,
+          120
+        ],
+        "manufacturer_grade_selected_for_new_reference_only": true,
+        "physical_batch_identified": false,
+        "source": "E:/AnsysEM/v242/Win64/syslib/ArnoldMagnetics.amat",
+        "density_kg_m3": 7500,
+        "conductivity_axial_S_m": 555555.5555555556,
+        "conductivity_basis": "N38AH manufacturer datasheet180 microohm cm; no reuse of N38UH anisotropic resistivity",
+        "specific_heat_J_kgK": 460,
+        "grade": "N38AH",
+        "manufacturer_datasheet": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N38AH-151021.pdf",
+        "temperature_curve_available": true
+      },
+      "copper": {
+        "conductivity_S_m": 58000000,
+        "density_kg_m3": 8960,
+        "alpha_R_per_K": 0.00393
+      }
+    },
+    "field": {
+      "solution": "Magnetostatic",
+      "rotor_angle_deg": 0,
+      "current_phase_peak_A": 80,
+      "load_angle_electrical_deg": 90,
+      "mesh_max_lengths_mm": [
+        5,
+        3,
+        2
+      ],
+      "max_passes": 8,
+      "relative_energy_error_percent": 1,
+      "operating_points": [
+        "open-circuit flux to define dq",
+        "80 A phase-peak q-axis load with three mesh levels"
+      ]
+    },
+    "unknowns": [
+      "Actual manufactured geometry and tolerances",
+      "Physical material batch identification",
+      "Temperature-dependent steel/loss curves beyond the named installed library",
+      "Real cooling,duty and thermal limits",
+      "Real mechanical strength and protection limits"
+    ],
+    "prohibited_claims": [
+      "replication of senior original machine",
+      "actual manufactured material identification",
+      "real thermal rating",
+      "G1 Mf replacement",
+      "full joint control design validation"
+    ],
+    "scope_addendum": "Same hypothetical geometry; nonlinear installed-library steel, still hypothetical PM and unverified real cooling/rating"
+  },
+  "electrical_units": {
+    "utc": "2026-11-12T18:12:01.756882+00:00",
+    "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+    "Park_transform": "amplitude invariant,2/3Clarke; dqcurrent norm equals balanced sinusoidal phase peak",
+    "current_limit_dq_A": 80,
+    "rotating_phase_peak_A": 80,
+    "rotating_phase_RMS_A": 56.5685424949238,
+    "connection": "star",
+    "parallel_paths": 1,
+    "DC_bus_V": 200,
+    "maximum_phase_voltage_vector_peak_V": 115.47005383792516,
+    "line_voltage_fundamental_RMS_from_phase_peak_factor": 1.224744871391589,
+    "mechanical_speed_rpm": 200,
+    "mechanical_speed_rad_s": 20.943951023931955,
+    "pole_pairs": 3,
+    "electrical_frequency_Hz": 10,
+    "phase_series_turns": 36,
+    "physical_turns_per_coil": 3,
+    "sector_half_side_equivalent_turns": 1.5,
+    "sector_multiplier": 6,
+    "physical_wire_area_mm2": 13.199999999999998,
+    "phase_wire_length_m": 25.56,
+    "phase_R20_ohm": 0.03338557993730408,
+    "phase_R120_ohm": 0.04650611285266459,
+    "copper_temperature_coefficient_per_K": 0.00393,
+    "homogeneous_stranded_region_conductivity": "bulkCuConductivity(T)*0.5fill; not bulk conductivity over the entire coil-side region",
+    "copper_loss_rotating80A_20C_W": 320.50156739811916,
+    "copper_loss_rotating80A_120C_W": 446.45868338558,
+    "holding_Id0_Iq80_phase_DC_and_RMS_A": [
+      -79.99998014046771,
+      40.04880752181655,
+      39.951172618651164
+    ],
+    "holding_phase_copper_20C_W": [
+      213.66760551523885,
+      53.54736482364509,
+      53.286597059235255
+    ],
+    "holding_total_copper20C_W": 320.50156739811916,
+    "holding_thermal_note": "At standstill the actual phase currents are DC and phase-specific; do not assign56.5685A RMS to every phase or reuse balanced rotating heat distribution",
+    "end_turn_length_per_turn_m": 0.35,
+    "end_turn_inductance_H_assumed": 0,
+    "legacy_not_calibration_targets": {
+      "current128p29A": "Original peak/RMS/branch meaning unresolved; not used",
+      "copper790p919W": "Not forced to match a different geometry/current/temperature",
+      "backemf136p189": "Original speed/line/phase/peak/RMS source unresolved; not forced"
+    },
+    "G1_Mf_parameter_backfill": false,
+    "real_inverter_PWM_DC_regeneration_or_protection_validated": false
+  },
+  "resolved_material_sources": {
+    "steel": {
+      "curve_json": "E:\\B_G2_em_20261113_v1\\materials\\DW465_50_source.json",
+      "curve_sha256": "422dcd1e2738f0b6ead17cf1ca9ec100434531f41d2df4e434f2c74d85c89737",
+      "installed_library": "E:\\AnsysEM\\v242\\Win64\\syslib\\RMxprt.amat",
+      "installed_library_sha256": "910544df5e06be1550857e7e0f575e941458b882a6aeef18bc2840ea1aafcb74",
+      "BH_coordinate_order": "H_A_per_m,B_T",
+      "points": 39
+    },
+    "PM_20C": {
+      "curve_json": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_20C.json",
+      "curve_sha256": "b99a85746d2fbe8cb2085d7954ec1b4d87297a8380df974336cc58f783ef8690",
+      "installed_library": "E:\\AnsysEM\\v242\\Win64\\syslib\\ArnoldMagnetics.amat",
+      "installed_library_sha256": "f6a515cea6a10a6d0500768536dc602e90c227615fab6526e366ad9dd116dcf8",
+      "BH_coordinate_order": "H_A_per_m,B_T",
+      "points": 87
+    },
+    "PM_80C": {
+      "curve_json": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_80C.json",
+      "curve_sha256": "86fe4925726cd826d2f61c582f13d980fdd4ed561e18910d90b43b971a422720",
+      "installed_library": "E:\\AnsysEM\\v242\\Win64\\syslib\\ArnoldMagnetics.amat",
+      "installed_library_sha256": "f6a515cea6a10a6d0500768536dc602e90c227615fab6526e366ad9dd116dcf8",
+      "BH_coordinate_order": "H_A_per_m,B_T",
+      "points": 87
+    },
+    "PM_120C": {
+      "curve_json": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_120C.json",
+      "curve_sha256": "a78284ef715f2e0400ae859567c19ed118a3405ed7989331fa91cc6012b3618e",
+      "installed_library": "E:\\AnsysEM\\v242\\Win64\\syslib\\ArnoldMagnetics.amat",
+      "installed_library_sha256": "f6a515cea6a10a6d0500768536dc602e90c227615fab6526e366ad9dd116dcf8",
+      "BH_coordinate_order": "H_A_per_m,B_T",
+      "points": 87
+    },
+    "legacy_steel_alias": {
+      "alias": "em/material_library_receipt.json",
+      "resolved_receipt": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\em\\material_library_receipt.json",
+      "receipt_sha256": "422dcd1e2738f0b6ead17cf1ca9ec100434531f41d2df4e434f2c74d85c89737",
+      "numerical_source": "E:\\B_G2_em_20261113_v1\\materials\\DW465_50_source.json",
+      "original_executed_definition_unchanged": true
+    },
+    "AH_manufacturer_datasheet": {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\Arnold_N38AH_datasheet.pdf",
+      "sha256": "d0f31363580fc8a9969baa4652d6f4094b74fee733a68f809db9780bc0848c97",
+      "source_url": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N38AH-151021.pdf",
+      "source_type": "grade-level datasheet; not a real material batch certificate"
+    }
+  },
+  "geometric_export": {
+    "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+    "evidence": "CONDITIONAL_GEOMETRIC_CALCULATION_NOT_FE_PARAMETER_EXPORT",
+    "phase_series_turns": 36,
+    "parallel_paths": 1,
+    "wire_area_m2": 1.3199999999999997e-05,
+    "phase_wire_length_m": 25.56,
+    "Rs_phase_20C_ohm": 0.03338557993730408,
+    "copper_mass_kg": 9.069096959999996,
+    "stator_steel_mass_kg": 45.8271458160144,
+    "rotor_steel_mass_kg": 37.13038764035356,
+    "magnet_mass_kg": 3.742199999999999,
+    "rotor_inertia_kg_m2": 0.24963034630483427,
+    "winding_factor": {
+      "A": 0.9330127018922193,
+      "B": 0.9330127018922193,
+      "C": 0.9330127018922193
+    },
+    "Ld_H": null,
+    "Lq_H": null,
+    "psi_Wb": null,
+    "loss_maps": null,
+    "eligible_for_controller_parameter_replacement": false
+  },
+  "Rs_phase_20C_ohm": 0.03338557993730408,
+  "resistance_law": "Rs(T)=Rs20*(1+0.00393*(T-20)); phase resistance including assumed end turns",
+  "temperature_parameter_groups": [
+    {
+      "temperature_C": 20,
+      "OC_lambda_d_Wb": 0.37067240119239364,
+      "OC_lambda_q_Wb": -1.0681076310511289e-05,
+      "incremental_matrix_H": [
+        [
+          0.0010794905818117956,
+          -0.0004726849272607414
+        ],
+        [
+          -0.0004711794983688067,
+          0.0028038673333346115
+        ]
+      ],
+      "incremental_operating_point": {
+        "id_A": 0,
+        "iq_A": 60,
+        "perturbation_A": 2,
+        "row_order": [
+          "lambda_d",
+          "lambda_q"
+        ],
+        "column_order": [
+          "Id",
+          "Iq"
+        ],
+        "rotor_angle_mechanical_deg": 0
+      },
+      "incremental_symmetric_eigenvalues_H": [
+        0.0009587807895057562,
+        0.002924577125640651
+      ],
+      "incremental_reciprocity_relative_error": 0.0006917432494465679,
+      "apparent_inductances": [
+        {
+          "point": "Q80",
+          "id_A": 0,
+          "iq_A": 80,
+          "Lq_apparent_H": 0.003615584207853428,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60minus",
+          "id_A": 0,
+          "iq_A": 58,
+          "Lq_apparent_H": 0.004043246943985893,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60plus",
+          "id_A": 0,
+          "iq_A": 62,
+          "Lq_apparent_H": 0.003963286969105166,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60",
+          "id_A": 0,
+          "iq_A": 60,
+          "Lq_apparent_H": 0.004002924922647754,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q40",
+          "id_A": 0,
+          "iq_A": 40,
+          "Lq_apparent_H": 0.0044075405037023955,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Dneg40",
+          "id_A": -40,
+          "iq_A": 0,
+          "Ld_apparent_H": 0.0014774378466821032,
+          "definition": "(lambda_d(Id,0)-lambda_d(0,0))/Id"
+        },
+        {
+          "point": "Dneg80",
+          "id_A": -80,
+          "iq_A": 0,
+          "Ld_apparent_H": 0.0015319011089911078,
+          "definition": "(lambda_d(Id,0)-lambda_d(0,0))/Id"
+        },
+        {
+          "point": "Qneg80",
+          "id_A": 0,
+          "iq_A": -80,
+          "Lq_apparent_H": 0.00363136923903854,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        }
+      ],
+      "scope": "Local nonlinear operating-point values; no global constant Ld/Lq identification",
+      "Rs_phase_ohm": 0.03338557993730408
+    },
+    {
+      "temperature_C": 80,
+      "OC_lambda_d_Wb": 0.3427951403047006,
+      "OC_lambda_q_Wb": 0.0001038500406164901,
+      "incremental_matrix_H": [
+        [
+          0.0011688017216082563,
+          -0.0004643563531381567
+        ],
+        [
+          -0.00047033046053804317,
+          0.0028822416019336217
+        ]
+      ],
+      "incremental_operating_point": {
+        "id_A": 0,
+        "iq_A": 60,
+        "perturbation_A": 2,
+        "row_order": [
+          "lambda_d",
+          "lambda_q"
+        ],
+        "column_order": [
+          "Id",
+          "Iq"
+        ],
+        "rotor_angle_mechanical_deg": 0
+      },
+      "incremental_symmetric_eigenvalues_H": [
+        0.0010496226322666607,
+        0.0030014206912752175
+      ],
+      "incremental_reciprocity_relative_error": 0.002657094743717358,
+      "apparent_inductances": [
+        {
+          "point": "Q80",
+          "id_A": 0,
+          "iq_A": 80,
+          "Lq_apparent_H": 0.0038056480093429943,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60minus",
+          "id_A": 0,
+          "iq_A": 58,
+          "Lq_apparent_H": 0.004292683085866425,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60plus",
+          "id_A": 0,
+          "iq_A": 62,
+          "Lq_apparent_H": 0.004201686861096567,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        }
+      ],
+      "scope": "Local nonlinear operating-point values; no global constant Ld/Lq identification",
+      "Rs_phase_ohm": 0.04125789968652038
+    },
+    {
+      "temperature_C": 120,
+      "OC_lambda_d_Wb": 0.32229638056610216,
+      "OC_lambda_q_Wb": 0.00015289941031838627,
+      "incremental_matrix_H": [
+        [
+          0.001250226641869412,
+          -0.00044504269471337676
+        ],
+        [
+          -0.0004548309224396141,
+          0.0029602680982328267
+        ]
+      ],
+      "incremental_operating_point": {
+        "id_A": 0,
+        "iq_A": 60,
+        "perturbation_A": 2,
+        "row_order": [
+          "lambda_d",
+          "lambda_q"
+        ],
+        "column_order": [
+          "Id",
+          "Iq"
+        ],
+        "rotor_angle_mechanical_deg": 0
+      },
+      "incremental_symmetric_eigenvalues_H": [
+        0.0011390674813490313,
+        0.003071427258753207
+      ],
+      "incremental_reciprocity_relative_error": 0.004225665932863853,
+      "apparent_inductances": [
+        {
+          "point": "Q80",
+          "id_A": 0,
+          "iq_A": 80,
+          "Lq_apparent_H": 0.003926751296189275,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60minus",
+          "id_A": 0,
+          "iq_A": 58,
+          "Lq_apparent_H": 0.004451182917116816,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60plus",
+          "id_A": 0,
+          "iq_A": 62,
+          "Lq_apparent_H": 0.004354994864285591,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q60",
+          "id_A": 0,
+          "iq_A": 60,
+          "Lq_apparent_H": 0.0044022827290570166,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Q40",
+          "id_A": 0,
+          "iq_A": 40,
+          "Lq_apparent_H": 0.004848736098794995,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        },
+        {
+          "point": "Dneg40",
+          "id_A": -40,
+          "iq_A": 0,
+          "Ld_apparent_H": 0.0016981230558909086,
+          "definition": "(lambda_d(Id,0)-lambda_d(0,0))/Id"
+        },
+        {
+          "point": "Dneg80",
+          "id_A": -80,
+          "iq_A": 0,
+          "Ld_apparent_H": 0.0016755027475321433,
+          "definition": "(lambda_d(Id,0)-lambda_d(0,0))/Id"
+        },
+        {
+          "point": "Qneg80",
+          "id_A": 0,
+          "iq_A": -80,
+          "Lq_apparent_H": 0.003941307934865552,
+          "definition": "lambda_q(0,Iq)/Iq; tiny OC q offset retained in raw points"
+        }
+      ],
+      "scope": "Local nonlinear operating-point values; no global constant Ld/Lq identification",
+      "Rs_phase_ohm": 0.04650611285266459
+    }
+  ],
+  "static_dq_points": [
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.370879112386327,
+        2.876143295698193e-05
+      ],
+      "torque_Nm": 0.027544986658466043,
+      "minimum_recoil_linearity_margin_A_m": 1172957.7900820384
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.34400418824830864,
+        0.28894465565758215
+      ],
+      "torque_Nm": 132.8237227867806,
+      "minimum_recoil_linearity_margin_A_m": 1262984.1715066452
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.35175132944800624,
+        0.24078122280080969
+      ],
+      "torque_Nm": 104.273940678465,
+      "minimum_recoil_linearity_margin_A_m": 1270825.3765310277
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.356064970103716,
+        0.2388844972301023
+      ],
+      "torque_Nm": 100.6383075128862,
+      "minimum_recoil_linearity_margin_A_m": 1277080.6369194183
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.354855285456228,
+        0.2341489716536121
+      ],
+      "torque_Nm": 99.3114627099246,
+      "minimum_recoil_linearity_margin_A_m": 1275192.0371808072
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 1,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.3529615899886278,
+        0.24539799389469402
+      ],
+      "torque_Nm": 105.5723386978968,
+      "minimum_recoil_linearity_margin_A_m": 1272714.6110932361
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.3707360747612112,
+        -1.5383419793121832e-05
+      ],
+      "torque_Nm": -0.003699469876506882,
+      "minimum_recoil_linearity_margin_A_m": 1172849.2076269067
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.3439804046745487,
+        0.2890733514535089
+      ],
+      "torque_Nm": 132.8142956002176,
+      "minimum_recoil_linearity_margin_A_m": 1263241.9601223671
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3517119564121353,
+        0.24092194806569267
+      ],
+      "torque_Nm": 104.28399560215921,
+      "minimum_recoil_linearity_margin_A_m": 1271039.4221218824
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3560267988271986,
+        0.23902164609403112
+      ],
+      "torque_Nm": 100.6505492208504,
+      "minimum_recoil_linearity_margin_A_m": 1277322.191202222
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.3548252347077565,
+        0.23435655108048625
+      ],
+      "torque_Nm": 99.34604449219859,
+      "minimum_recoil_linearity_margin_A_m": 1275423.2116273125
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 2,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.35292813519427824,
+        0.2455385975345874
+      ],
+      "torque_Nm": 105.58244345205,
+      "minimum_recoil_linearity_margin_A_m": 1272946.0213006875
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.37067240119239364,
+        -1.0681076310511289e-05
+      ],
+      "torque_Nm": -0.00075563628884829,
+      "minimum_recoil_linearity_margin_A_m": 1172948.5067707533
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.3439591217537786,
+        0.2892467366282742
+      ],
+      "torque_Nm": 132.832833765456,
+      "minimum_recoil_linearity_margin_A_m": 1089609.3377598955
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.35167933122431677,
+        0.24110288811221575
+      ],
+      "torque_Nm": 104.3057196137076,
+      "minimum_recoil_linearity_margin_A_m": 1099265.5986737888
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.35599729355156395,
+        0.23921817011874053
+      ],
+      "torque_Nm": 100.6775339454354,
+      "minimum_recoil_linearity_margin_A_m": 1105268.20849634
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.35478633895834366,
+        0.23450832275118183
+      ],
+      "torque_Nm": 99.358797982164,
+      "minimum_recoil_linearity_margin_A_m": 1103739.6960433256
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.3528955992493007,
+        0.24572379208452028
+      ],
+      "torque_Nm": 105.6053371700214,
+      "minimum_recoil_linearity_margin_A_m": 1100841.8446036633
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Q60",
+      "id_A": 0,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.35384646193371194,
+        0.24017549535886523
+      ],
+      "torque_Nm": 102.4853891425626,
+      "minimum_recoil_linearity_margin_A_m": 1102286.5541092374
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Q40",
+      "id_A": 0,
+      "iq_A": 40,
+      "lambda_dq_Wb": [
+        0.36247271306995144,
+        0.1763016201480958
+      ],
+      "torque_Nm": 70.4249753037288,
+      "minimum_recoil_linearity_margin_A_m": 1118554.966927166
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Dneg40",
+      "id_A": -40,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.3115748873251095,
+        0.00028444224252508447
+      ],
+      "torque_Nm": 0.0693981305939382,
+      "minimum_recoil_linearity_margin_A_m": 1116558.8382624437
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Dneg80",
+      "id_A": -80,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.248120312473105,
+        0.0003886186997281529
+      ],
+      "torque_Nm": 0.167726368052454,
+      "minimum_recoil_linearity_margin_A_m": 1015449.7338526167
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Cross",
+      "id_A": -40,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3083606456703991,
+        0.255841812068058
+      ],
+      "torque_Nm": 141.69205742633642,
+      "minimum_recoil_linearity_margin_A_m": 1050143.3334861738
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 20,
+      "mesh_level": 3,
+      "point": "Qneg80",
+      "id_A": 0,
+      "iq_A": -80,
+      "lambda_dq_Wb": [
+        0.34447276095980384,
+        -0.2905095391230832
+      ],
+      "torque_Nm": -132.5898710825694,
+      "minimum_recoil_linearity_margin_A_m": 1093443.1048390365
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.32244974735491494,
+        0.0001599009253310068
+      ],
+      "torque_Nm": 0.002656351707309234,
+      "minimum_recoil_linearity_margin_A_m": 555994.7841445948
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.30216827608003294,
+        0.31385367902809386
+      ],
+      "torque_Nm": 117.37030832157481,
+      "minimum_recoil_linearity_margin_A_m": 671427.728893269
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3090464932852942,
+        0.2646682740106413
+      ],
+      "torque_Nm": 93.020449581948,
+      "minimum_recoil_linearity_margin_A_m": 674250.5239363249
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.31391289059807354,
+        0.2631154827630287
+      ],
+      "torque_Nm": 89.1023552153154,
+      "minimum_recoil_linearity_margin_A_m": 458648.8723334351
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.31243581964288414,
+        0.2577638843120626
+      ],
+      "torque_Nm": 88.3052262570654,
+      "minimum_recoil_linearity_margin_A_m": 680476.1016643894
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 1,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.31067286953819173,
+        0.269723410031286
+      ],
+      "torque_Nm": 93.8059473186912,
+      "minimum_recoil_linearity_margin_A_m": 678747.7855163832
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.32228935906420586,
+        0.0001533915827485095
+      ],
+      "torque_Nm": -0.0003836789851077696,
+      "minimum_recoil_linearity_margin_A_m": 371158.40963923954
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.302135961975072,
+        0.3139662274818897
+      ],
+      "torque_Nm": 117.3489670842936,
+      "minimum_recoil_linearity_margin_A_m": 671717.8754731978
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3090064210761918,
+        0.26485738291623656
+      ],
+      "torque_Nm": 93.0327468533016,
+      "minimum_recoil_linearity_margin_A_m": 674548.2440639199
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3140092238793233,
+        0.26305938448086286
+      ],
+      "torque_Nm": 89.134432330422,
+      "minimum_recoil_linearity_margin_A_m": 685340.6306329295
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.3123901724108164,
+        0.257928663932126
+      ],
+      "torque_Nm": 88.3128762317958,
+      "minimum_recoil_linearity_margin_A_m": 680799.617828856
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 2,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.31062036466596943,
+        0.2698310997667215
+      ],
+      "torque_Nm": 93.8189488930884,
+      "minimum_recoil_linearity_margin_A_m": 679028.0416028475
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.32229638056610216,
+        0.00015289941031838627
+      ],
+      "torque_Nm": -4.964415270629568e-05,
+      "minimum_recoil_linearity_margin_A_m": 555719.2630963656
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.3020938159265363,
+        0.314140103695142
+      ],
+      "torque_Nm": 117.3370957885926,
+      "minimum_recoil_linearity_margin_A_m": 500531.6826129486
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.30895278106943197,
+        0.2650470865330099
+      ],
+      "torque_Nm": 93.0323583648192,
+      "minimum_recoil_linearity_margin_A_m": 503739.5413459297
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3139536876369096,
+        0.26322776284325144
+      ],
+      "torque_Nm": 89.1277273583022,
+      "minimum_recoil_linearity_margin_A_m": 513484.1011301307
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.3123460248784714,
+        0.25816860919277534
+      ],
+      "torque_Nm": 88.3263993207504,
+      "minimum_recoil_linearity_margin_A_m": 509488.0626929932
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.3105658540996179,
+        0.27000968158570665
+      ],
+      "torque_Nm": 93.813189418512,
+      "minimum_recoil_linearity_margin_A_m": 507684.9726455348
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Q60",
+      "id_A": 0,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.31145927397763085,
+        0.264136963743421
+      ],
+      "torque_Nm": 91.0663366987188,
+      "minimum_recoil_linearity_margin_A_m": 508570.93171891663
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Q40",
+      "id_A": 0,
+      "iq_A": 40,
+      "lambda_dq_Wb": [
+        0.31849628512444284,
+        0.1939494439517998
+      ],
+      "torque_Nm": 62.6196013630356,
+      "minimum_recoil_linearity_margin_A_m": 516832.7108563562
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Dneg40",
+      "id_A": -40,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.2543714583304658,
+        0.00028894961912455337
+      ],
+      "torque_Nm": 0.0624122846029104,
+      "minimum_recoil_linearity_margin_A_m": 471397.4193491258
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Dneg80",
+      "id_A": -80,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.1882561607635307,
+        0.00035685192644400456
+      ],
+      "torque_Nm": 0.1552519884590568,
+      "minimum_recoil_linearity_margin_A_m": 369745.69470869354
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Cross",
+      "id_A": -40,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.25799712563731364,
+        0.2761266459982291
+      ],
+      "torque_Nm": 132.5254322683572,
+      "minimum_recoil_linearity_margin_A_m": 424026.04693763494
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 120,
+      "mesh_level": 3,
+      "point": "Qneg80",
+      "id_A": 0,
+      "iq_A": -80,
+      "lambda_dq_Wb": [
+        0.30219588708088785,
+        -0.31530463478924414
+      ],
+      "torque_Nm": -117.50859898936321,
+      "minimum_recoil_linearity_margin_A_m": 502849.2858331201
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "OC",
+      "id_A": 0,
+      "iq_A": 0,
+      "lambda_dq_Wb": [
+        0.3427951403047006,
+        0.0001038500406164901
+      ],
+      "torque_Nm": -0.0005358528570734208,
+      "minimum_recoil_linearity_margin_A_m": 843471.7337422847
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "Q80",
+      "id_A": 0,
+      "iq_A": 80,
+      "lambda_dq_Wb": [
+        0.31940923177551306,
+        0.30445184074743953
+      ],
+      "torque_Nm": 123.7553728384344,
+      "minimum_recoil_linearity_margin_A_m": 772789.7166050598
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "Cross",
+      "id_A": -40,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.27888114785718865,
+        0.26847999951953605
+      ],
+      "torque_Nm": 136.5381124395984,
+      "minimum_recoil_linearity_margin_A_m": 712441.5119326471
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "D60minus",
+      "id_A": -2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.32671368744651946,
+        0.255702537071826
+      ],
+      "torque_Nm": 97.8078317183562,
+      "minimum_recoil_linearity_margin_A_m": 779000.7137503226
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "D60plus",
+      "id_A": 2,
+      "iq_A": 60,
+      "lambda_dq_Wb": [
+        0.3313888943329525,
+        0.2538212152296738
+      ],
+      "torque_Nm": 94.0331995359852,
+      "minimum_recoil_linearity_margin_A_m": 786858.4554151692
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "Q60minus",
+      "id_A": 0,
+      "iq_A": 58,
+      "lambda_dq_Wb": [
+        0.3299857340623922,
+        0.24897561898025267
+      ],
+      "torque_Nm": 93.03752779751221,
+      "minimum_recoil_linearity_margin_A_m": 784088.774079364
+    },
+    {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "temperature_C": 80,
+      "mesh_level": 3,
+      "point": "Q60plus",
+      "id_A": 0,
+      "iq_A": 62,
+      "lambda_dq_Wb": [
+        0.32812830864983955,
+        0.26050458538798715
+      ],
+      "torque_Nm": 98.79829840536601,
+      "minimum_recoil_linearity_margin_A_m": 781762.2606767532
+    }
+  ],
+  "rotating_sampled_capabilities": [
+    {
+      "temperature_C": 20,
+      "accepted_dt_s": 0.000125,
+      "accepted_spatial_level": 3,
+      "temporal_changes": {
+        "torque_average_Nm": 5.124299815289445e-05,
+        "mean_lambda_d_Wb": 1.666769309059346e-06,
+        "mean_lambda_q_Wb": 2.3578997626068755e-06,
+        "core_auxiliary_W": 0.00035418798159723275,
+        "PM_resolved_eddy_W": 0.03904806142246385,
+        "copper_active_native_W": 1.7489439249531364e-16
+      },
+      "spatial_changes": {
+        "torque_average_Nm": 0.0002649347518110621,
+        "mean_lambda_d_Wb": 0.000228438083096784,
+        "mean_lambda_q_Wb": 0.0005360163928639328,
+        "core_auxiliary_W": 0.0018448568599463441,
+        "PM_resolved_eddy_W": 0.0033643790797030213,
+        "copper_active_native_W": 8.74471962476569e-16
+      },
+      "rated": {
+        "name": "A4_T20_Q80_Space3",
+        "temperature_C": 20,
+        "stop_s": 0.2,
+        "dt_s": 0.000125,
+        "spatial_level": 3,
+        "current_dq_A": 80.0,
+        "raw_csv": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\A4_T20_Q80_Space3_waveforms.csv",
+        "raw_csv_sha256": "dbac9ac78fc2d34b98ff03d1e2e897ec279592f5411ef42dae6e8ef76d4432f6",
+        "audited_prefix_points": 1601,
+        "periodicity": {
+          "Moving1.Torque_mean_relative": 5.253184576515982e-07,
+          "Moving1.Torque_wave_RMS_relative": 7.377487722460024e-06,
+          "CoreLoss_mean_relative": 1.4846141619849968e-05,
+          "SolidLoss_mean_relative": 1.5342278598487802e-05,
+          "StrandedLoss_mean_relative": 3.4978878499062753e-16,
+          "lambda_d_Wb_mean_relative": 9.3761856722808e-08,
+          "lambda_d_Wb_wave_RMS_relative": 5.156241374460599e-07,
+          "lambda_q_Wb_mean_relative": 1.808500847117683e-07,
+          "lambda_q_Wb_wave_RMS_relative": 6.968935019691472e-07
+        },
+        "periodicity_pass": true,
+        "independently_recomputed": {
+          "torque_average_Nm": 123.62525544721247,
+          "torque_min_Nm": 105.979313913393,
+          "torque_max_Nm": 133.591937864056,
+          "core_auxiliary_W": 37.21209830188298,
+          "PM_resolved_eddy_W": 3.3259145423021157,
+          "copper_active_native_W": 162.50783701464616,
+          "copper_total_geometric_W": 320.50156739811916,
+          "mean_lambda_d_Wb": 0.3438234105941594,
+          "mean_lambda_q_Wb": 0.2900712840104283,
+          "mean_flux_dq_torque_Nm": 123.77642781382526,
+          "phase_R_atT_ohm": 0.03338557993730408,
+          "phase_R_active_atT_ohm": 0.01692789968652038,
+          "full_terminal_voltage_vector_peak_V": 33.4601679002841,
+          "field_electrical_power_W": 2600.9294476171735,
+          "field_mechanical_power_W": 2589.2012954074953,
+          "field_power_balance_relative_error": 0.0032304750423252635,
+          "phase_backEMF_fundamental_peak_V": 28.26321005540207,
+          "phase_flux_fundamental_Wb": 0.4498241088193497,
+          "emf_vs_flux_derivative_relative_error": 2.5566128788118744e-06,
+          "active_copper_R_relative_error": 1.4799611317829186e-10,
+          "mean_torque_flux_relative_error": 0.00122282753686481
+        },
+        "source_quantity_original_time_axes_checked": true,
+        "original_axis_scope": "Every original native quantity axis validated before export, and separately reopened"
+      },
+      "no_load": {
+        "name": "A4_T20_NoLoad",
+        "temperature_C": 20,
+        "stop_s": 0.2,
+        "dt_s": 0.000125,
+        "spatial_level": 3,
+        "current_dq_A": 0.0,
+        "raw_csv": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_NoLoad_stop_000200000us\\A4_T20_NoLoad_waveforms.csv",
+        "raw_csv_sha256": "5e97919671ab55fcca9e0c530d02452c15d88113396f01dcf55ca79c65315f31",
+        "audited_prefix_points": 1601,
+        "periodicity": {
+          "Moving1.Torque_mean_relative": 4.370729040052491e-07,
+          "Moving1.Torque_wave_RMS_relative": 5.305326124546462e-06,
+          "CoreLoss_mean_relative": 1.375214536841292e-06,
+          "SolidLoss_mean_relative": 9.59223811380773e-06,
+          "StrandedLoss_mean_relative": 0.0,
+          "lambda_d_Wb_mean_relative": 2.1520824033567808e-08,
+          "lambda_d_Wb_wave_RMS_relative": 4.0757949656099503e-07,
+          "lambda_q_Wb_mean_relative": 5.6187670558131126e-05,
+          "lambda_q_Wb_wave_RMS_relative": 0.00013784774732340945
+        },
+        "periodicity_pass": true,
+        "independently_recomputed": {
+          "torque_average_Nm": -0.018010040047625422,
+          "torque_min_Nm": -5.78393900627449,
+          "torque_max_Nm": 5.77904782104168,
+          "core_auxiliary_W": 24.154440528596606,
+          "PM_resolved_eddy_W": 0.4357573763702131,
+          "copper_active_native_W": 0.0,
+          "copper_total_geometric_W": 0.0,
+          "mean_lambda_d_Wb": 0.3707968235718249,
+          "mean_lambda_q_Wb": 3.779693744226225e-05,
+          "mean_flux_dq_torque_Nm": 0.0,
+          "phase_R_atT_ohm": 0.03338557993730408,
+          "phase_R_active_atT_ohm": 0.01692789968652038,
+          "full_terminal_voltage_vector_peak_V": 25.08604005359529,
+          "field_electrical_power_W": 0.0,
+          "field_mechanical_power_W": -0.3772013966965199,
+          "field_power_balance_relative_error": 0.05855597967369319,
+          "phase_backEMF_fundamental_peak_V": 23.297045898478135,
+          "phase_flux_fundamental_Wb": 0.370784953744697,
+          "emf_vs_flux_derivative_relative_error": 2.5684132465697265e-06,
+          "backEMF_vs_static_OC_flux_relative_error": 0.0003009844689513589
+        },
+        "source_quantity_original_time_axes_checked": true,
+        "original_axis_scope": "Every original native quantity axis validated before export, and separately reopened"
+      }
+    },
+    {
+      "temperature_C": 120,
+      "accepted_dt_s": 0.000125,
+      "accepted_spatial_level": 3,
+      "temporal_changes": {
+        "torque_average_Nm": 1.7733032717169154e-05,
+        "mean_lambda_d_Wb": 8.106494422050818e-07,
+        "mean_lambda_q_Wb": 1.2462420775377678e-06,
+        "core_auxiliary_W": 0.0002856550664026306,
+        "PM_resolved_eddy_W": 0.03972099381783542,
+        "copper_active_native_W": 0.0
+      },
+      "spatial_changes": {
+        "torque_average_Nm": 0.0004934219424294206,
+        "mean_lambda_d_Wb": 0.0004512930666577513,
+        "mean_lambda_q_Wb": 0.00043696424395761016,
+        "core_auxiliary_W": 0.0016670534750836865,
+        "PM_resolved_eddy_W": 0.005978304138235329,
+        "copper_active_native_W": 8.788662939463003e-16
+      },
+      "rated": {
+        "name": "A4_T120_Q80_Space3",
+        "temperature_C": 120,
+        "stop_s": 0.2,
+        "dt_s": 0.000125,
+        "spatial_level": 3,
+        "current_dq_A": 80.0,
+        "raw_csv": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\A4_T120_Q80_Space3_waveforms.csv",
+        "raw_csv_sha256": "df8b1688e8a4f35e773bd6ecc6c74ec1768398ca0b516655f764bef2fcf36fa8",
+        "audited_prefix_points": 1601,
+        "periodicity": {
+          "Moving1.Torque_mean_relative": 4.264869015095078e-07,
+          "Moving1.Torque_wave_RMS_relative": 7.186884724900664e-06,
+          "CoreLoss_mean_relative": 1.220320571571104e-06,
+          "SolidLoss_mean_relative": 2.0648525189682365e-05,
+          "StrandedLoss_mean_relative": 1.2555232770661435e-16,
+          "lambda_d_Wb_mean_relative": 9.920469234712309e-08,
+          "lambda_d_Wb_wave_RMS_relative": 5.806838568798459e-07,
+          "lambda_q_Wb_mean_relative": 1.6120596538099767e-07,
+          "lambda_q_Wb_wave_RMS_relative": 5.932152902515405e-07
+        },
+        "periodicity_pass": true,
+        "independently_recomputed": {
+          "torque_average_Nm": 108.70239575514476,
+          "torque_min_Nm": 89.3615104712057,
+          "torque_max_Nm": 119.220644183963,
+          "core_auxiliary_W": 34.67852424450051,
+          "PM_resolved_eddy_W": 1.0056180808544728,
+          "copper_active_native_W": 226.3734169614021,
+          "copper_total_geometric_W": 446.45868338558,
+          "mean_lambda_d_Wb": 0.302061076117087,
+          "mean_lambda_q_Wb": 0.3152851738261271,
+          "mean_flux_dq_torque_Nm": 108.74198740207298,
+          "phase_R_atT_ohm": 0.04650611285266459,
+          "phase_R_active_atT_ohm": 0.02358056426332289,
+          "full_terminal_voltage_vector_peak_V": 33.08942291947396,
+          "field_electrical_power_W": 2286.7986157852306,
+          "field_mechanical_power_W": 2276.6576528798205,
+          "field_power_balance_relative_error": 0.003994818241316269,
+          "phase_backEMF_fundamental_peak_V": 27.433308015717184,
+          "phase_flux_fundamental_Wb": 0.43661577975640303,
+          "emf_vs_flux_derivative_relative_error": 2.570115301962698e-06,
+          "active_copper_R_relative_error": 1.4799603240302474e-10,
+          "mean_torque_flux_relative_error": 0.00036422055515130416
+        },
+        "source_quantity_original_time_axes_checked": true,
+        "original_axis_scope": "Every original native quantity axis validated before export, and separately reopened"
+      },
+      "no_load": {
+        "name": "A4_T120_NoLoad",
+        "temperature_C": 120,
+        "stop_s": 0.2,
+        "dt_s": 0.000125,
+        "spatial_level": 3,
+        "current_dq_A": 0.0,
+        "raw_csv": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_NoLoad_stop_000200000us\\A4_T120_NoLoad_waveforms.csv",
+        "raw_csv_sha256": "ca30d13b0925beb50c48ee58cd9c0c69f9b41539297008eabcfe0cc3996fd7c1",
+        "audited_prefix_points": 1601,
+        "periodicity": {
+          "Moving1.Torque_mean_relative": 2.3180390568004358e-07,
+          "Moving1.Torque_wave_RMS_relative": 4.641726592438836e-06,
+          "CoreLoss_mean_relative": 6.609740619466987e-07,
+          "SolidLoss_mean_relative": 7.157628665396193e-05,
+          "StrandedLoss_mean_relative": 0.0,
+          "lambda_d_Wb_mean_relative": 1.768072132394816e-08,
+          "lambda_d_Wb_wave_RMS_relative": 4.4509674572067414e-07,
+          "lambda_q_Wb_mean_relative": 1.741986607115077e-05,
+          "lambda_q_Wb_wave_RMS_relative": 9.275433463646044e-05
+        },
+        "periodicity_pass": true,
+        "independently_recomputed": {
+          "torque_average_Nm": 0.0008810900517351901,
+          "torque_min_Nm": -6.83893417283644,
+          "torque_max_Nm": 6.86484044909387,
+          "core_auxiliary_W": 19.031614247088985,
+          "PM_resolved_eddy_W": 0.025994441955699023,
+          "copper_active_native_W": 0.0,
+          "copper_total_geometric_W": 0.0,
+          "mean_lambda_d_Wb": 0.3244109343289764,
+          "mean_lambda_q_Wb": 0.00016300761209686533,
+          "mean_flux_dq_torque_Nm": 0.0,
+          "phase_R_atT_ohm": 0.04650611285266459,
+          "phase_R_active_atT_ohm": 0.02358056426332289,
+          "full_terminal_voltage_vector_peak_V": 22.633804265807214,
+          "field_electrical_power_W": 0.0,
+          "field_mechanical_power_W": 0.018453506891215492,
+          "field_power_balance_relative_error": 0.04444794884691451,
+          "phase_backEMF_fundamental_peak_V": 20.382921466086778,
+          "phase_flux_fundamental_Wb": 0.324405097859916,
+          "emf_vs_flux_derivative_relative_error": 2.5500951426676114e-06,
+          "backEMF_vs_static_OC_flux_relative_error": 0.006497725902844777
+        },
+        "source_quantity_original_time_axes_checked": true,
+        "original_axis_scope": "Every original native quantity axis validated before export, and separately reopened"
+      }
+    }
+  ],
+  "rotor_inertia_geometric_kg_m2": 0.24963034630483427,
+  "modeled_component_masses_kg": {
+    "copper_mass_kg": 9.069096959999996,
+    "stator_steel_mass_kg": 45.8271458160144,
+    "rotor_steel_mass_kg": 37.13038764035356,
+    "magnet_mass_kg": 3.742199999999999
+  },
+  "preserved_UH120_failure": {
+    "project": "E:\\B_G2_em_20261113_v1\\models\\Sector120Preview\\Sector120Preview.aedt",
+    "minimum_H_parallel_A_m": -984781.8394322894,
+    "linearity_boundary_H_A_m": -802000.0,
+    "minimum_recoil_linearity_margin_A_m": -182781.83943228936,
+    "nominal_recoil_linearity_check_pass": false,
+    "scope": "Finite saved-field minimum with sharp rectangular magnet corners; numerical risk screen, not irreversible-history or real-batch certification"
+  },
+  "AH_selection": {
+    "utc": "2026-11-12T17:40:00.429641+00:00",
+    "before_AH_field_outcomes": true,
+    "new_design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+    "reason": "N38UH120C80A minimum projected H falls182781.84A/m beyond the selected1% recoil-linearity boundary; use a higher coercivity design grade instead of relabelling the risk point safe",
+    "alternatives": [
+      {
+        "grade": "N38UH",
+        "temperature_C": 20,
+        "Br_T": 1.26,
+        "Hcj_A_m": -2087800.8981645342,
+        "linearity_boundary_1percent_Br_H_A_m": -1769000.0
+      },
+      {
+        "grade": "N38UH",
+        "temperature_C": 80,
+        "Br_T": 1.1693,
+        "Hcj_A_m": -1405611.5107491903,
+        "linearity_boundary_1percent_Br_H_A_m": -1175000.0
+      },
+      {
+        "grade": "N38UH",
+        "temperature_C": 120,
+        "Br_T": 1.1088,
+        "Hcj_A_m": -1017786.6495671005,
+        "linearity_boundary_1percent_Br_H_A_m": -802000.0
+      },
+      {
+        "grade": "N38EH",
+        "temperature_C": 20,
+        "Br_T": 1.235,
+        "Hcj_A_m": -2505267.36462487,
+        "linearity_boundary_1percent_Br_H_A_m": -2153000.0
+      },
+      {
+        "grade": "N38EH",
+        "temperature_C": 80,
+        "Br_T": 1.1461,
+        "Hcj_A_m": -1797246.3159157238,
+        "linearity_boundary_1percent_Br_H_A_m": -1269000.0
+      },
+      {
+        "grade": "N38EH",
+        "temperature_C": 120,
+        "Br_T": 1.0868,
+        "Hcj_A_m": -1367705.8443896861,
+        "linearity_boundary_1percent_Br_H_A_m": -1223000.0
+      },
+      {
+        "grade": "N38AH",
+        "temperature_C": 20,
+        "Br_T": 1.24,
+        "Hcj_A_m": -2755092.273958289,
+        "linearity_boundary_1percent_Br_H_A_m": -2238000.0
+      },
+      {
+        "grade": "N38AH",
+        "temperature_C": 80,
+        "Br_T": 1.1507,
+        "Hcj_A_m": -2179937.4212622577,
+        "linearity_boundary_1percent_Br_H_A_m": -1847000.0
+      },
+      {
+        "grade": "N38AH",
+        "temperature_C": 120,
+        "Br_T": 1.0912,
+        "Hcj_A_m": -1774618.1644325585,
+        "linearity_boundary_1percent_Br_H_A_m": -1525000.0
+      }
+    ],
+    "selected": "N38AH",
+    "geometry_turns_bus_and_current_unchanged": true,
+    "N38UH_failed_boundary_preserved": true,
+    "manufacturer_pdf": "E:\\B_G2_em_20261113_v1\\materials\\Arnold_N38AH_datasheet.pdf",
+    "manufacturer_pdf_sha256": "d0f31363580fc8a9969baa4652d6f4094b74fee733a68f809db9780bc0848c97",
+    "density_and_resistivity_updated_as_a_group": true,
+    "G1_Mf_backfill": false,
+    "actual_material_batch_verified": false
+  },
+  "limits": [
+    "Finite static dq points and rotating 200rpm/Id0/Iq0,80A at20/120C only",
+    "80C is a static held-out check, not a rotating loss map",
+    "Ideal sinusoidal prescribed currents; no PWM or inverter/controller validation",
+    "Steel/loss coefficients and PM resistivity are not identified temperature-dependent functions",
+    "Terminal e+Rs*i includes end-turn resistance but assumes zero external/end-turn leakage inductance",
+    "Convergence of mean quantities only; no proven peak/ripple convergence",
+    "Core loss auxiliary; PM eddy resolved in field; no PM double subtraction",
+    "Geometry-based J/masses and assumed cooling/mechanical loss are not manufactured measurements",
+    "Finite saved-snapshot H-parallel sufficient norm bound is not continuous-time or real-batch demagnetization certification",
+    "Root final review, hash/storage/retention audit and independent G2 configuration review pending"
+  ],
+  "completed_native_dynamic_H_audits": {
+    "native_reopen_audit": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\native_reopen_audit_root_v4_tight.json",
+    "dynamic_H_screen": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\dynamic_H_screen_root_v4_tight.json",
+    "independent_csv_audit": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\independent_csv_audit_root_v4_tight.json",
+    "numerical_gate_audit": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\G2_numerical_gate_audit_root_v4_tight.json"
+  },
+  "source_inputs": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g2_em_repair_20261113_v1\\protected_G1.json",
+      "sha256": "322036cd0a2ede168bf18e1fdcc5c352bc580698ee9e1ec5c6bb9cc2b0017cd6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\AH_material_selection_protocol.json",
+      "sha256": "2c0870da67be90f664590d3c6906a9e89861ed784fae453398b353ef91f9281a"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\electrical_unit_contract.json",
+      "sha256": "4da3f0b5410be1b3484fe4dfb094a27fc219b4cf4981b36b273df947d8fba93a"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\frozen_dq_axis_AH.json",
+      "sha256": "f11994404207312cb5d4da58b19e0e3513eb1b18dc4aee28dd677bfdd3e17772"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\geometric_export_AH.json",
+      "sha256": "7efa36aa285fe76b36d7381d084c564222671f457b8caf518e9907c5b4ae7ff9"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\motor_definition_v2_AH.json",
+      "sha256": "18051a03fb851e504ff8b74dc9f58547a9714ee4e36bec4188f8618bd79fed11"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\AH_anchor.json",
+      "sha256": "e40d96ad4c9ad104e94f4e882ce7df244677179e64504a25e1db3d9ca041ad11"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\AH_static_study.json",
+      "sha256": "e7ce65e6efbe2f2b533d654d247b0644e752c85fc886f527c162059c1b5edd36"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\G2_numerical_gate_audit_root_v4_tight.json",
+      "sha256": "e893418819653625e51068746bf026bd533a2b493ad9ef71621c04732187e77e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\current_transient_result.json",
+      "sha256": "35b18e52d4741684eafd1f0051b735cfe1c990d8aa7c6599d74f04aa5acaf330"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\dynamic_H_screen_root_v4_tight.json",
+      "sha256": "1a89bde30fbfba1977114ac2298dc43cd31cd1c98bfdb16fc96f889fb69333f7"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\hot_boundary_preview.json",
+      "sha256": "1788d3a6103b2576a32ca8a7a6721d702a3be2936b64a16a133dfc13ca8a074c"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\independent_csv_audit_root_v4_tight.json",
+      "sha256": "ea1324f0f2366ae805c13378985a89fb41a7803a4386eda2908c8e731c7d7eee"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\independent_stress.json",
+      "sha256": "c91c74d07bddc0f54365d8b30625533a9a692f4053edf5c8edcc202fa395d656"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\material_coupon_AH.json",
+      "sha256": "3df1b644ed583af811f085608ec609e9792ea83347adc5700b71bf6aedf84479"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\material_grade_comparison.json",
+      "sha256": "a86fcefab85c80debde806d6a7f3e660d2e73caea9bf4513ef7209dd30beb39a"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\motion_preflight_v2.json",
+      "sha256": "4b6e280f0da5328250b3eb00c7c562b014c485bcf7917f8fa1e377ebc293f406"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\native_reopen_audit_root_v4_tight.json",
+      "sha256": "b607b93da37e135cf09f01ccd731070df620ce3ce7f89d9b7a3603d3d2819e23"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\root_AH_geometry_crosscheck_v2.json",
+      "sha256": "0f379a98dcd624d3b35708cd2944523bb46306159e29b5ab6e988057c8ea8a83"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\sector_validation.json",
+      "sha256": "ba3ee6ae37c0241656ae5b8f07104351e8d3f7d6bc7b0d8c5d001d1e9aceb5ac"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1\\transient_study_agent_v4_tight.json",
+      "sha256": "bd5b07e36d1144d5dfdb9b84b9af475254466c3bb340ecf98fffd66cfef26c2d"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\em\\material_library_receipt.json",
+      "sha256": "422dcd1e2738f0b6ead17cf1ca9ec100434531f41d2df4e434f2c74d85c89737"
+    },
+    {
+      "path": "E:\\AnsysEM\\v242\\Win64\\syslib\\ArnoldMagnetics.amat",
+      "sha256": "f6a515cea6a10a6d0500768536dc602e90c227615fab6526e366ad9dd116dcf8"
+    },
+    {
+      "path": "E:\\AnsysEM\\v242\\Win64\\syslib\\RMxprt.amat",
+      "sha256": "910544df5e06be1550857e7e0f575e941458b882a6aeef18bc2840ea1aafcb74"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\Arnold_N38AH_datasheet.pdf",
+      "sha256": "d0f31363580fc8a9969baa4652d6f4094b74fee733a68f809db9780bc0848c97"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\DW465_50_source.json",
+      "sha256": "422dcd1e2738f0b6ead17cf1ca9ec100434531f41d2df4e434f2c74d85c89737"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_120C.json",
+      "sha256": "a78284ef715f2e0400ae859567c19ed118a3405ed7989331fa91cc6012b3618e"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_20C.json",
+      "sha256": "b99a85746d2fbe8cb2085d7954ec1b4d87297a8380df974336cc58f783ef8690"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\materials\\N38AH_80C.json",
+      "sha256": "86fe4925726cd826d2f61c582f13d980fdd4ed561e18910d90b43b971a422720"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_NoLoad_stop_000200000us\\A4_T120_NoLoad_waveforms.csv",
+      "sha256": "ca30d13b0925beb50c48ee58cd9c0c69f9b41539297008eabcfe0cc3996fd7c1"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_NoLoad_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "aac855a3ce5316d6b4a7f76431aa74caa5745ee50f44bec8f1088ef7814edb95"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space1_stop_000200000us\\A4_T120_Q80_Space1_waveforms.csv",
+      "sha256": "6c6b616aebed1fe2ca599758329d83a961761591f9636a8aa1111e8134254e06"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space1_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "5cb402cd60c32a639191b3e404ef36ea3e3452d12ed400bcb45ee2f3550b2c38"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\A4_T120_Q80_Space3_waveforms.csv",
+      "sha256": "df8b1688e8a4f35e773bd6ecc6c74ec1768398ca0b516655f764bef2fcf36fa8"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "4b43b73657817e2f2876ab80879ca9623411a3b8633e44ad94552cad43684a3a"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Time_01_stop_000200000us\\A4_T120_Q80_Time_01_waveforms.csv",
+      "sha256": "234821507b678b1da7b8dfec535b3f8b70412e582e70488112026f8bf28855a1"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Time_01_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "5de15b79d039efebbd80f3bce7382d8605cf84e8159fff9bcc7058c59a91f888"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Time_02_stop_000200000us\\A4_T120_Q80_Time_02_waveforms.csv",
+      "sha256": "8c0c37f33148331b16c4bb7cf4b74bb8182cf7b84ea7760bc9a109c571a29122"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Time_02_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "e4f94a5f8735a087f3f96f10b69f96594b8867257f1f6ac94589b5b5351ac85b"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_NoLoad_stop_000200000us\\A4_T20_NoLoad_waveforms.csv",
+      "sha256": "5e97919671ab55fcca9e0c530d02452c15d88113396f01dcf55ca79c65315f31"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_NoLoad_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "22dc094f2642be86c3bfb43c6963a370e5764cbc2786bccf8581bc7df7d85330"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space1_stop_000200000us\\A4_T20_Q80_Space1_waveforms.csv",
+      "sha256": "ef6b0006823e9fa47d49749e0692a701a041b8339689e6a912a51ebe7e356adc"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space1_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "214b14b1632ee50c4cb67d23ca127f28e9c80eaee4b9c6bcf12b78e49938881b"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\A4_T20_Q80_Space3_waveforms.csv",
+      "sha256": "dbac9ac78fc2d34b98ff03d1e2e897ec279592f5411ef42dae6e8ef76d4432f6"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "6a0dc5496f4ee6c3e9e56c5a44c93896e7106dbd0a511808d9263e30b0778b69"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Time_01_stop_000200000us\\A4_T20_Q80_Time_01_waveforms.csv",
+      "sha256": "32f04ba44369c213067d14a13533cd3bddd77c7b279185c7da4a5204615b1bca"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Time_01_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "d41129169cd7f6e27b5dbb552b446effb6e06553b84ed79a1ce472846c5da935"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Time_02_stop_000200000us\\Tight125us_waveforms.csv",
+      "sha256": "01e01526f380e12d279f3c43c3f77f2481d615670818fa688144892eda70bdb6"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Time_02_stop_000200000us\\native_quantity_axes.json",
+      "sha256": "c4c0784e9bb8e4179894fd6a271f482608bc300bf6aca568e2aa21aaa81ca041"
+    }
+  ]
+}

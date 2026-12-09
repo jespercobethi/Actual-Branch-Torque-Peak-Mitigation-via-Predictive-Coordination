@@ -1,0 +1,225 @@
+{
+  "error": "Exception: D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\run_repair_pipeline.ps1:81\r\nLine |\r\n  81 |  … us='FAILED';throw \"MATLAB phase $phase worker $($i.row.worker) failed …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | MATLAB phase validation worker 1 failed; see\r\n     | D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\validation_1.log\r\n\r\n",
+  "status": "FAILED",
+  "records": [
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:14:00.7197980+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\preflight_1.log",
+      "pid": 12992,
+      "exit_code": 0,
+      "phase": "preflight",
+      "worker": 1,
+      "end": "2026-11-06T11:14:15.7976016+09:00",
+      "command": "prepare_g0_run('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/week3_20261026_v2');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:14:16.5323308+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\observed_baselines_1.log",
+      "pid": 5584,
+      "exit_code": 0,
+      "phase": "observed_baselines",
+      "worker": 1,
+      "end": "2026-11-06T11:17:35.0489990+09:00",
+      "command": "run_week4_batch('observed_baselines',1,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:14:16.5461774+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\observed_baselines_2.log",
+      "pid": 10412,
+      "exit_code": 0,
+      "phase": "observed_baselines",
+      "worker": 2,
+      "end": "2026-11-06T11:17:35.0515739+09:00",
+      "command": "run_week4_batch('observed_baselines',2,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:17:35.0687918+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\observed_baselines_verify_1.log",
+      "pid": 16500,
+      "exit_code": 0,
+      "phase": "observed_baselines_verify",
+      "worker": 1,
+      "end": "2026-11-06T11:17:59.1397893+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','observed_baselines');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:17:59.4504661+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\checks_1.log",
+      "pid": 21236,
+      "exit_code": 0,
+      "phase": "checks",
+      "worker": 1,
+      "end": "2026-11-06T11:18:29.5560708+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','observed_baselines');check_week4;"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:18:29.8629842+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\observed_dependency_1.log",
+      "pid": 12636,
+      "exit_code": 0,
+      "phase": "observed_dependency",
+      "worker": 1,
+      "end": "2026-11-06T11:18:53.9115661+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','observed_baselines');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:18:53.9258369+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\ablations_1.log",
+      "pid": 32328,
+      "exit_code": 0,
+      "phase": "ablations",
+      "worker": 1,
+      "end": "2026-11-06T11:24:45.8324199+09:00",
+      "command": "run_week4_batch('ablations',1,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:18:53.9373940+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\ablations_2.log",
+      "pid": 16604,
+      "exit_code": 0,
+      "phase": "ablations",
+      "worker": 2,
+      "end": "2026-11-06T11:24:45.8334969+09:00",
+      "command": "run_week4_batch('ablations',2,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:24:45.8500169+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\ablations_verify_1.log",
+      "pid": 11616,
+      "exit_code": 0,
+      "phase": "ablations_verify",
+      "worker": 1,
+      "end": "2026-11-06T11:25:21.9335674+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','ablations');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:25:22.2597985+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\development_1.log",
+      "pid": 20520,
+      "exit_code": 0,
+      "phase": "development",
+      "worker": 1,
+      "end": "2026-11-06T11:30:07.9994710+09:00",
+      "command": "run_week4_batch('development',1,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:25:22.2719825+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\development_2.log",
+      "pid": 7296,
+      "exit_code": 0,
+      "phase": "development",
+      "worker": 2,
+      "end": "2026-11-06T11:30:08.0006306+09:00",
+      "command": "run_week4_batch('development',2,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:30:08.0189086+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\development_verify_1.log",
+      "pid": 20140,
+      "exit_code": 0,
+      "phase": "development_verify",
+      "worker": 1,
+      "end": "2026-11-06T11:30:47.1307286+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','development');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:30:47.4537622+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\calibration_1.log",
+      "pid": 19092,
+      "exit_code": 0,
+      "phase": "calibration",
+      "worker": 1,
+      "end": "2026-11-06T11:32:26.6919873+09:00",
+      "command": "run_week4_batch('calibration',1,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:30:47.4665682+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\calibration_2.log",
+      "pid": 19764,
+      "exit_code": 0,
+      "phase": "calibration",
+      "worker": 2,
+      "end": "2026-11-06T11:32:26.6929905+09:00",
+      "command": "run_week4_batch('calibration',2,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:32:26.7089955+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\calibration_verify_1.log",
+      "pid": 28244,
+      "exit_code": 0,
+      "phase": "calibration_verify",
+      "worker": 1,
+      "end": "2026-11-06T11:32:50.7674332+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','calibration');"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:32:51.0389017+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\context_development_1.log",
+      "pid": 7428,
+      "exit_code": 0,
+      "phase": "context_development",
+      "worker": 1,
+      "end": "2026-11-06T11:38:33.9901542+09:00",
+      "command": "run_week4_batch('context_development',1,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:32:51.0517076+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\context_development_2.log",
+      "pid": 25788,
+      "exit_code": 0,
+      "phase": "context_development",
+      "worker": 2,
+      "end": "2026-11-06T11:38:33.9909468+09:00",
+      "command": "run_week4_batch('context_development',2,2);"
+    },
+    {
+      "status": "DONE",
+      "start": "2026-11-06T11:38:34.0022604+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\context_development_verify_1.log",
+      "pid": 32904,
+      "exit_code": 0,
+      "phase": "context_development_verify",
+      "worker": 1,
+      "end": "2026-11-06T11:39:13.0810261+09:00",
+      "command": "g0.validate_stage('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v1','context_development');"
+    },
+    {
+      "status": "FAILED",
+      "start": "2026-11-06T11:39:13.3543118+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\validation_1.log",
+      "pid": 14828,
+      "exit_code": -1073740940,
+      "phase": "validation",
+      "worker": 1,
+      "end": "2026-11-06T11:56:37.1253544+09:00",
+      "command": "run_week4_batch('validation',1,2);"
+    },
+    {
+      "status": "RUNNING",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v1\\logs\\validation_2.log",
+      "start": "2026-11-06T11:39:13.3657590+09:00",
+      "phase": "validation",
+      "worker": 2,
+      "pid": 14328,
+      "command": "run_week4_batch('validation',2,2);"
+    }
+  ],
+  "requested_stage": "all"
+}

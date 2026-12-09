@@ -1,0 +1,72 @@
+{
+  "utc": "2026-11-13T09:41:30.634416+00:00",
+  "schema": "B_G4_RECOVERY_SIGNED_MAP_V2",
+  "prior_candidate_protocol_sha256": "06d189036db323009aa0737067d0857af893b77d02d9bd0af140f6f1dad51c2b",
+  "previous_screen_status": "PROVISIONAL_ONLY_PENDING_MANDATORY24ANGLE_ALL4",
+  "trigger": [
+    {
+      "tilt_deg": 21,
+      "mean6_vs12_relative": 0.0222038179401544
+    }
+  ],
+  "candidate_pool_deg": [
+    18,
+    19,
+    21
+  ],
+  "reference_only_deg": 20,
+  "added_selection_angles_deg": [
+    0.8333333333333334,
+    2.5,
+    4.166666666666667,
+    5.833333333333333,
+    7.5,
+    9.166666666666666,
+    10.833333333333334,
+    12.5,
+    14.166666666666666,
+    15.833333333333334,
+    17.5,
+    19.166666666666668
+  ],
+  "final_selection": "Use all4 24-angle means after12-to24 convergence<=2percent; among18/19/21 use original1percent tie and closest20/lower-angle rule. Keep negative gains.",
+  "map_Id_A": [
+    -2,
+    0,
+    2
+  ],
+  "map_Iq_A": [
+    -82,
+    -80,
+    -60,
+    -40,
+    -20,
+    0,
+    20,
+    40,
+    60,
+    80,
+    82
+  ],
+  "map_temperatures_C": [
+    20,
+    120
+  ],
+  "map_angle_count": 12,
+  "map_points_per_motor": 792,
+  "negative_expansion": "Directnative samples; no assumed symmetry and no limit change",
+  "phi0": "Originalfrozen AH dq axis retained including its numerical offset",
+  "reuse": "Only validated old native-axis/value hashes and complete rawCSV/H files; old342 points remain read-only",
+  "max_points_per_native_project": 8,
+  "max_concurrent_workers": 2,
+  "requested_cores_each": 1,
+  "external_watchdog": {
+    "stage_RPC_s": 150,
+    "build_s": 360,
+    "total_chunk_s": 1200,
+    "owned_private_GiB": 2.5
+  },
+  "formal_G4_tasks": 0,
+  "G4_pass": false,
+  "real_thermal_rating_pass": false
+}

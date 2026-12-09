@@ -1,0 +1,48 @@
+{
+  "status": "FAST_MONITOR_SOURCE_FROZEN_BEFORE_OUTPUT",
+  "utc": "2026-11-10T04:01:04.663161+00:00",
+  "source_sha256": "6bdcbcc79c473d6fa8c359eb18b77124fe66a40c1756baf21263b0b53a08e10a",
+  "exe": "E:\\B_five_optimization_20261110_v6\\build\\fast_monitor.exe",
+  "exe_sha256": "99af53a4ad8d634c801a2db500e74b8acfa300e14a2adf5e6e81e6b88898c100",
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DV6_BLEND=0",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\runtime",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_五项联合优化_20261110_v6\\csim\\fast_monitor_simulator.c",
+    "-o",
+    "E:\\B_five_optimization_20261110_v6\\build\\fast_monitor.exe"
+  ],
+  "mathematical_policy_changed": false,
+  "equivalence_tasks": 96,
+  "maximum_forecast_difference_Nm": 0.0001,
+  "physical_arrays_exact": true,
+  "paired_timing_cases": [
+    "W001",
+    "T001",
+    "R001",
+    "Q001",
+    "W003",
+    "T003"
+  ],
+  "order_per_case": [
+    "baseline",
+    "fast",
+    "fast",
+    "baseline"
+  ],
+  "all_samples_retained": true,
+  "first_periods_included": true,
+  "maximum_ms": 1,
+  "p99_ms": 0.8,
+  "IO_allocation_and_profile_generation_outside_period": true,
+  "plant_and_protected_numeric_checksum_inside_period": true,
+  "cold_MATLAB_JIT_initialization_not_in_this_C_scope": true,
+  "hardware_WCET": false
+}

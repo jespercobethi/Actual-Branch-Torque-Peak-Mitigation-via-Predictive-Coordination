@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-12T18:15:24.064022+00:00",
+  "before_stress_results": true,
+  "equation": "Tz = stack_length*r^2/mu0 * integral(Br*Btheta,dtheta),air contour",
+  "radial_positions_mm": [
+    104.25,
+    104.5,
+    104.75
+  ],
+  "angular_intervals": [
+    360,
+    720
+  ],
+  "sector_multiplier": 6,
+  "comparison": "Native rotor torque versus independently coded airgap stress quadrature",
+  "relative_target": 0.05,
+  "numerical_scope": "Independent postprocessing method, not an independent physical experiment or a second FEM solver"
+}

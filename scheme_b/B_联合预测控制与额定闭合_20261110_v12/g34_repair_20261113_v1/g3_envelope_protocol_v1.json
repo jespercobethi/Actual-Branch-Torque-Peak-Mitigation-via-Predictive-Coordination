@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-13T02:53:58.627960+00:00",
+  "before_outcomes": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "thermal_limit_C": 120.0,
+  "numerical_design_reserve_C": 1.0,
+  "ambient_C": 40.0,
+  "hot_start_C": 100.0,
+  "cold_source_comparison": "Local copper frozen at120C; before first exit, actual copper source <= this source",
+  "rotation": "200rpm/80A phasepeak sinusoid; native sampled per-object loss envelope including5percent named padding",
+  "continuous_hold": "Report both canonical80,-40,-40DC and all-three-phases80A conservative envelope for unknown electrical angle",
+  "switched_duty": "6s ON +54s zero-loss REST; all phase absolute current<=80A during ON; prescribed instantaneous noncu source envelope",
+  "symmetry_reduction": "Exact replication of equal-temperature/equal-source phase groups; aggregate all24-side phase packs to72-side groups",
+  "spatial_spacing_m": [
+    0.0006,
+    0.0003
+  ],
+  "time_steps_s": [
+    2.0,
+    1.0,
+    0.5
+  ],
+  "period_s": 60.0,
+  "periodic_solution": "Independent symmetric C^(-1/2) K C^(-1/2) eigendecomposition; exact affine ON/OFF exponential",
+  "numerical_time_crosscheck": "Backward Euler periodic orbit using same modal eigenvalues; compare1s/.5s and exact orbit <=1C",
+  "intersample_maximum_padding": "max(Q_i/C_i)*dt; thermal maximum principle bounds maximum growth between samples",
+  "hot_start_bound": "periodic global upper + max(0,max(initial_temperature-periodic_start)); positive substochastic thermal semigroup",
+  "current_limit": "Cap80A due G2 finite domain; conditional continuous hold values use1C numerical reserve",
+  "real_material_limits_or_cooling_identified": false,
+  "real_thermal_rating_pass": false
+}

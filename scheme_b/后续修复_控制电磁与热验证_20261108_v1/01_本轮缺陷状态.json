@@ -1,0 +1,136 @@
+{
+  "status": "REMAINING_REPAIR_EXECUTED_WITH_OPEN_GATES",
+  "date_jst": "2026-11-08",
+  "G0_pass_preserved": true,
+  "G1_pass": false,
+  "G2_full_pass": false,
+  "G3_real_rating_pass": false,
+  "all_defects_fixed": false,
+  "control_development": {
+    "status": "DEVELOPMENT_DIAGNOSTIC_ONLY_NOT_UNSEEN_VALIDATION",
+    "new_trajectories": 72,
+    "independent_metric_checks": 432,
+    "variants": [
+      {
+        "variant": "fixed_total_minimax",
+        "paired_tasks": 4,
+        "heavy_tasks": 1,
+        "heavy_mean_peak_reduction_percent": -1.2474883919378454,
+        "overall_mean_paired_peak_reduction_percent": 1.9053177233828986,
+        "worst_peak_worsening_percent": 1.2474883919378454,
+        "worst_RMSE_worsening_percent": 0.012188460877182727,
+        "worst_current_worsening_percent": 4.2564014205795475,
+        "worst_share_worsening_percent": 428.8666517547357,
+        "new_completion_losses": 0,
+        "new_tail_settling_losses": 0,
+        "new_failures": 0,
+        "numeric_failures": 0,
+        "actual_vector_updates": 9688,
+        "same_state_total_residual_max_Nm": 2.546585164964199e-11,
+        "heavy_5_percent_target_met": false
+      },
+      {
+        "variant": "task_first_minimax",
+        "paired_tasks": 32,
+        "heavy_tasks": 8,
+        "heavy_mean_peak_reduction_percent": 0.886242661763445,
+        "overall_mean_paired_peak_reduction_percent": 0.22156066544086125,
+        "worst_peak_worsening_percent": 0.0,
+        "worst_RMSE_worsening_percent": 0.08475171412463123,
+        "worst_current_worsening_percent": 0.000579481134455051,
+        "worst_share_worsening_percent": 5.204242058195252,
+        "new_completion_losses": 0,
+        "new_tail_settling_losses": 0,
+        "new_failures": 0,
+        "numeric_failures": 0,
+        "actual_vector_updates": 254,
+        "same_state_total_residual_max_Nm": 2.1827872842550278e-11,
+        "heavy_5_percent_target_met": false
+      }
+    ],
+    "G1_pass": false,
+    "calibration_accessed": false,
+    "final_validation_accessed": false,
+    "latency_10000_acceptance_benchmark_complete": false,
+    "energy_efficiency_claim": false,
+    "unique_development_tasks": 32,
+    "repeated_baseline_exact_array_comparisons": 44
+  },
+  "conditional_ANSYS_models_saved_and_reopened": true,
+  "nonlinear_static_mesh_target_met": true,
+  "thermal_numerical_checks_passed": 7,
+  "legacy_native_short_MATLAB_route_fixed": false,
+  "short_client_bridge_status": "PASS_DECLARED_SHORT_CLIENT_BRIDGE",
+  "issues": [
+    {
+      "id": "B06",
+      "status": "LEGACY_NATIVE_EXIT_OPEN_SHORT_CLIENT_BRIDGE_SMOKE_PASS",
+      "scope": "Original per-MATLAB-start/exit failure not repaired; four short clients and one worker exited as declared"
+    },
+    {
+      "id": "B07",
+      "status": "TASK_SUPPLY_PRESERVING_CANDIDATE_IMPLEMENTED_G1_FAIL",
+      "scope": "Nominal static feasibility module and same-state total preservation implemented; original G1 target not achieved"
+    },
+    {
+      "id": "B08",
+      "status": "NONZERO_VECTOR_INTERVENTION_VERIFIED_G1_FAIL",
+      "scope": "Actual candidate intervention exists; do not equate intervention count with a comprehensive gain"
+    },
+    {
+      "id": "B09",
+      "status": "REGISTERED_CALIBRATION_NOT_RUN",
+      "scope": "24 calibration tasks remain untouched because method selection has not passed"
+    },
+    {
+      "id": "B10",
+      "status": "LATENCY_TARGET_FAIL_NO_1MS_CLAIM",
+      "scope": "10000 warmed representative updates; every timing outlier retained"
+    },
+    {
+      "id": "B11",
+      "status": "CONDITIONAL_PROTECTION_MODULE_TESTED_FULL_LOOP_PENDING",
+      "scope": "Controlled-zero-current model and event/task failure separation tested; not a DC-link/inverter model"
+    },
+    {
+      "id": "B12",
+      "status": "NEW_CONDITIONAL_INPUT_CONTRACT_EXPLICIT_OLD_REFERENCE_UNRESOLVED",
+      "scope": "Single parallel path, three turns per coil, phase peak/RMS/resistance temperature explicit; original ambiguous reference not relabeled"
+    },
+    {
+      "id": "B13",
+      "status": "REAL_CONDITIONAL_ANSYS_STATIC_MODEL_AND_FIELDS_COMPLETE_FULL_G2_OPEN",
+      "scope": "36 slots, 6 poles, 72 coil sides, 12 magnets, library B-H, actual field solves and mesh study; transient/loss/dq-map gates remain"
+    },
+    {
+      "id": "B14",
+      "status": "GROUPED_MAPPING_MODULE_TESTED_ACCEPTED_EXPORT_OPEN",
+      "scope": "Grouped Rs/Ld/Lq/psi/J and dependent matrices mapped in explicitly conditional mode; unaccepted FE model refused by default"
+    },
+    {
+      "id": "B15",
+      "status": "CONDITIONAL_LPTN_NUMERICS_PASS_REAL_RATING_OPEN",
+      "scope": "Geometry-linked mass/Rs(T), energy, periodic fixed point and independent ODE checks; losses/cooling/limits still assumptions"
+    },
+    {
+      "id": "B16",
+      "status": "NOT_STARTED_ENTRY_GATES_NOT_MET",
+      "scope": "No four-combination or resource-fairness claims"
+    },
+    {
+      "id": "B17",
+      "status": "DISJOINT_SEEDS_REGISTERED_32_DEVELOPMENT_TASKS_COMPLETE",
+      "scope": "32 development, 24 calibration, 80 validation, 16 stress registered; calibration/validation/stress not executed"
+    },
+    {
+      "id": "B18",
+      "status": "SIGNED_ENERGY_LEDGER_COMPLETE_EFFICIENCY_OPEN",
+      "scope": "AC draw/return/loss/storage/load separated; no DC-link/system-efficiency claim"
+    },
+    {
+      "id": "B20",
+      "status": "G0_LONG_ROUTE_PRESERVED_LEGACY_NATIVE_FAULT_OPEN",
+      "scope": "G0 frozen artifacts unchanged; no vendor native corruption root-cause claim"
+    }
+  ]
+}

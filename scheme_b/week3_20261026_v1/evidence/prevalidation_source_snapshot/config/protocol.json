@@ -1,0 +1,62 @@
+{
+  "version": "B_week3_v1",
+  "date": "2026-10-26",
+  "scope": "Fixed protocol: minimax soft recovery, feasible-total governance and an empirical horizon envelope on the hypothetical M_f model. No motor design, field solve or deterministic safety claim.",
+  "week2_root": "D:\\三电机设计与实际支路峰值约束\\week2_20261025_v1",
+  "nodes_s": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "main_limit_Nm": 80000,
+  "sensitivity_limit_Nm": 60000,
+  "limits_status": "Continued week-2 numerical study inputs, not mechanical allowable ratings.",
+  "development_cases": [
+    "R001",
+    "R003",
+    "R046",
+    "R047"
+  ],
+  "calibration_n": 8,
+  "validation_n": 8,
+  "seed_bases": {
+    "calibration": 3360100,
+    "validation": 3360200
+  },
+  "noise_seed_rule": "base*1000+index (<2^32); disjoint from the earlier declared seeds.",
+  "event_time_rule": "Draw primary load in [1.2,1.8], capacity in [1.8,2.2], heavy start in [2.55,2.85], heavy duration in [.45,.65], late unloading in [4.1,4.5], reference start in [.15,.35]; round to 1ms.",
+  "variants": [
+    "terminal_frozen",
+    "window_cost",
+    "w2_peak80",
+    "recover_nominal",
+    "govern_nominal",
+    "recover_empirical",
+    "govern_empirical"
+  ],
+  "recovery_objective": "Stage 1 minimizes a single uniform maximum output-constraint slack. Stage 2 minimizes original window objective at that minimum slack level. This is L-infinity slack, not sum of per-node slacks.",
+  "governor": "If requested-sum hard set is infeasible, drop sum equality for phase 1, then solve feasible total interval at the minimum slack, choose total closest to original base total, and optimize allocation. Existing authority feedback uses achieved total.",
+  "slack_budget_tolerance_normalized": 1e-07,
+  "input_feasibility_tolerance_normalized": 2e-07,
+  "calibration_policy": "window_cost",
+  "calibration_snapshots": "Uniform 0.25:0.25:5.75 s plus offsets [-.01,0,.025,.05,.075,.10] from each declared offline external event, clipped to [0,5.97], round to control grid; truth only selects offline diagnostics.",
+  "margin_rule": "For each horizon take 1.10 times the maximum absolute error over all branches and all calibration held-input/scheduled-external windows. Freeze before held-out validation. No probability or deterministic coverage guarantee.",
+  "margin_inflation": 1.1,
+  "validation_use": "No retuning or selecting a better rule after validation. Evaluate held-input windows on validation window-cost policy and executed 1ms errors on all policies; policy-shift caveat retained.",
+  "tuning": "None; frozen common-loop and allocation weights. This is a mechanism/development and small held-out validation, not a final confirmation.",
+  "sensitivity_variants": [
+    "w2_peak60",
+    "recover60",
+    "govern60"
+  ],
+  "sensitivity_cases": [
+    "R003",
+    "R047"
+  ],
+  "completion": "Keep old diagnostic first 0.2s band entry for traceability; additionally compute final-in-record settled band after last departure, censored unless at least 0.2s remains before 6s.",
+  "workers": 2,
+  "stage_timeout_minutes": 45,
+  "maxwell": "No repeat probe; week2 interface failure retained as unresolved external condition."
+}

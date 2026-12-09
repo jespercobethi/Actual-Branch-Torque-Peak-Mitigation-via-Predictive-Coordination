@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-13T02:52:36.921033+00:00",
+  "status": "FROZEN_BEFORE_NEW_METHOD_OUTCOMES",
+  "same_AH_physical_motor": true,
+  "source_project": "E:\\B_G2_em_20261113_v1\\models\\MotionAH20\\MotionAH20.aedt",
+  "source_sha256": "2a8a8bfe7e690b5ab616a3a5a29fcab53222f33dbdfb700c39e1713a2673201c",
+  "mechanical_angles_deg": [
+    0,
+    2.5,
+    5
+  ],
+  "Id_A": 0,
+  "Iq_A": 80,
+  "temperature_C": 20,
+  "sector_speed_rpm": 0,
+  "transient_dt_s": 0.000125,
+  "transient_stop_s": 0.0005,
+  "expected_times": 5,
+  "nonlinear_residual": 1e-07,
+  "steel_mesh_mm": 5,
+  "airgap_mesh_mm": 0.5,
+  "acceptance": {
+    "full_sector_flux_relative_max": 0.02,
+    "full_sector_torque_relative_max": 0.02,
+    "initial_final_flux_relative_max": 0.02,
+    "initial_final_torque_relative_max": 0.02,
+    "position_error_rad_max": 1e-08,
+    "current_dq_error_A_max": 0.001,
+    "PM_eddy_absolute_W_max": 0.01
+  },
+  "outputs": "Independentnative projects and every original quantity axis per point",
+  "scope": "Methodcompatibility test only; does not replace G2/G3 on new motor or release G4"
+}

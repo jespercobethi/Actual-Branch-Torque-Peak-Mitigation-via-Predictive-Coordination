@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-10T17:47:27.243975+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_joint_forward_QP_20261111_v27_v2",
+  "structural_change": "Replaceall-upperrecoverythenlinebackwithconstrainedjointforwardtorquemaximization. Optimize3actualcommands; twofixedzero variables reuse verified5Dactive-setsolver.",
+  "objective": ".005||u-u_original||^2 - sum(u), u=U/nominalscale",
+  "constraints": [
+    "originalreportedboxandslew",
+    "sumU>=currentoriginalactiontotal",
+    "originalexecutedimpulseaccountupper",
+    "all15heldnominalshaftpeaks<=currentoriginalforecastmax*(1+margin)",
+    "all15nominalsharecomponentmagnitudes<=max(1Nm,1.05*originalmagnitude)"
+  ],
+  "util_start": [
+    0.625,
+    0.65
+  ],
+  "nominal_peak_margin": [
+    0.0,
+    0.0025
+  ],
+  "reverse_start_max_rate_fraction": 0.2,
+  "recovery_blend": 1.0,
+  "current_reference_only_no_future_or_trueplant_or_offline_baseline": true,
+  "balanced_capacity_exactwindowcost": true,
+  "solver": "qp5_feasible.h verified200convexcases+capturedcounterexample; exactblockingstep",
+  "numeric_failure": "Hardretainedfailure, never silentlyuseanotherpassedtrajectory",
+  "max_iterations": 200,
+  "primal_tolerance": 2e-10,
+  "KKT_tolerance": 1e-07,
+  "maximum_pilot": 24,
+  "maximum_named_observed_failure_regression": 12,
+  "maximum_old96extension": 384,
+  "next_new_control_bases_still_locked": [
+    3398100,
+    3398200,
+    3398300
+  ],
+  "original_actual_gates_and_physics_unchanged": true
+}

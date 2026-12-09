@@ -1,0 +1,21 @@
+function report=test_allocator()
+root=setup_repair();tmp=pitch.parameters();P=coord.defaults(tmp.controller);
+nodes=struct('node_count',1,'Btau',eye(3),'Bvel',zeros(3));
+f=struct('lower',zeros(3,1),'upper',100*ones(3,1),'total',150,'rho',ones(3,1)/3);
+base=struct('scale',100,'feasible',f,'fallback',false,'failure','','solver',struct());
+o=struct('secondary_headroom_Nm',1e-5,'limit_Nm',120);
+[U,a]=allocate_fixed_total([50;50;50],base,P,[50;50;50],[100;50;0],zeros(3,1),nodes,o);
+assert(max(abs(U-[0;50;100]))<1e-3);assert(a.minimax_admitted&&~a.minimax_numeric_failure);
+assert(a.fixed_total_residual_Nm<1e-8&&max(abs(a.node_predictions))<100.001);
+[V,b]=allocate_fixed_total([50;50;50],base,P,[50;50;50],zeros(3,1),zeros(3,1),nodes,o);
+assert(max(abs(V-[50;50;50]))<1e-3&&~b.minimax_admitted);
+base.feasible.lower=[10;20;30];base.feasible.upper=base.feasible.lower;base.feasible.total=60;
+[W,c]=allocate_fixed_total([10;20;30],base,P,[10;20;30],[200;0;0],zeros(3,1),nodes,o);
+assert(max(abs(W-[10;20;30]))<1e-6&&c.output_infeasible&&~c.minimax_numeric_failure);
+report=struct('status','PASS','checks',5,'unequal_load_peak_before_Nm',150,...
+ 'unequal_load_peak_after_Nm',max(a.node_predictions),'fixed_total_exact',true,...
+ 'symmetric_no_fake_intervention',true,'singleton_feasible',true,'output_conflict_retained',true);
+bweek2.write_json(fullfile(root,'evidence/allocator_checks.json'),report);
+save(fullfile(root,'evidence/allocator_independent_inputs.mat'),'U','V','W','a','b','c','-v7');
+disp(report);
+end

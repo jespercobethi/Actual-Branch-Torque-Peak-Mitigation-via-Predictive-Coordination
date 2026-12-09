@@ -1,0 +1,27 @@
+{
+  "user_confirmed_manual_interruption": true,
+  "acceptance_sources_after": [
+    {
+      "sha256": "ab56b01f87e09804b999a207f7346d3106b8c5a01348f66cb4083678af8c5e57",
+      "path": "tools/build_g0_report.py"
+    },
+    {
+      "sha256": "00377955c6e07c6532eba0dc41dc2a9272b0f562a8372d6a5887ecbb17fc5509",
+      "path": "tools/verify_execution_provenance.py"
+    },
+    {
+      "sha256": "98d128cb597088446a951dc20377e1ef2bb7c6f92503f8e8dba1608ccf0a2022",
+      "path": "tools/run_original_guarded.ps1"
+    },
+    {
+      "sha256": "1f20131c6bc0ace79a53fb88e8d30435d6232142495efbc13032e446a5094fa8",
+      "path": "tools/package_g0.py"
+    }
+  ],
+  "producer_and_numerical_gate_unchanged": true,
+  "review": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v9_original_guarded_jvm_20261107\\evidence\\resume_review_20261107T043518Z.json",
+  "reason": "Accept independently verified same-manifest skip/recovery provenance after authorized user interruption, while retaining exact signal/metric/diagnostic gates",
+  "created_utc": "2026-11-07T04:39:01.8231773Z",
+  "manifest_id": "5b694334a134e26d2f1a7b2a7db5655892d576523b9c45e79d5815edcc087b9c",
+  "user_requested_resume": true
+}

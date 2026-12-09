@@ -1,0 +1,567 @@
+{
+  "status": "INDEPENDENT_ANALYTIC_PDE_VALIDATION_COMPLETE",
+  "utc": "2026-11-10T16:34:55.505193+00:00",
+  "checks": {
+    "analytic_mean_rise_within10percent": true,
+    "analytic_hotspot_rise_within10percent": true,
+    "spectral_refinement_below1C": true,
+    "FVM_refinement_below1C": true,
+    "FVM_hotR120_periodic_upper_below120": true
+  },
+  "all_checks_pass": true,
+  "results": [
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 100.06894888714842,
+      "analytic_hotspot_C": 109.0712935461562,
+      "external_C": [
+        90.74604865432696,
+        85.88112295680813,
+        78.43510143543736
+      ],
+      "FVM_winding_mean_C": 100.07042097430366,
+      "FVM_hotspot_C": 109.0721609127763,
+      "mean_rise_relative_difference": 2.4506624179511183e-05,
+      "hotspot_rise_relative_difference": 1.2557555759680542e-05,
+      "mean_difference_C": 0.001472087155235613,
+      "hotspot_difference_C": 0.0008673666200991192
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 101.31664969058593,
+      "analytic_hotspot_C": 110.35257132467387,
+      "external_C": [
+        91.95897687343785,
+        87.08910720608756,
+        79.39663024377177
+      ],
+      "FVM_winding_mean_C": 101.3181272683369,
+      "FVM_hotspot_C": 110.35344192640149,
+      "mean_rise_relative_difference": 2.4097496494302112e-05,
+      "hotspot_rise_relative_difference": 1.2374838775895842e-05,
+      "mean_difference_C": 0.0014775777509612453,
+      "hotspot_difference_C": 0.0008706017276125522
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 102.56435049402344,
+      "analytic_hotspot_C": 111.6338491031916,
+      "external_C": [
+        93.1719050925488,
+        88.29709145536701,
+        80.35815905210617
+      ],
+      "FVM_winding_mean_C": 102.56583356237027,
+      "FVM_hotspot_C": 111.63472294002669,
+      "mean_rise_relative_difference": 2.3704687016141224e-05,
+      "hotspot_rise_relative_difference": 1.2198658120950117e-05,
+      "mean_difference_C": 0.0014830683468289863,
+      "hotspot_difference_C": 0.0008738368350975634
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 78.36256978038074,
+      "analytic_hotspot_C": 86.7807723531281,
+      "external_C": [
+        69.6446117707554,
+        65.09883855309872,
+        58.07835367154412
+      ],
+      "FVM_winding_mean_C": 78.36386474524832,
+      "FVM_hotspot_C": 86.78149964058647,
+      "mean_rise_relative_difference": 3.375594687728962e-05,
+      "hotspot_rise_relative_difference": 1.5546717631868508e-05,
+      "mean_difference_C": 0.0012949648675828485,
+      "hotspot_difference_C": 0.0007272874583748035
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 79.06724329739767,
+      "analytic_hotspot_C": 87.50440939493828,
+      "external_C": [
+        70.32964650960879,
+        65.78691354207004,
+        58.530618846169645
+      ],
+      "FVM_winding_mean_C": 79.06854117940809,
+      "FVM_hotspot_C": 87.50513832074361,
+      "mean_rise_relative_difference": 3.322174540290446e-05,
+      "hotspot_rise_relative_difference": 1.5344382018798784e-05,
+      "mean_difference_C": 0.001297882010419471,
+      "hotspot_difference_C": 0.0007289258053333469
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 79.77191681441461,
+      "analytic_hotspot_C": 88.22804643674846,
+      "external_C": [
+        71.01468124846218,
+        66.47498853104139,
+        58.98288402079517
+      ],
+      "FVM_winding_mean_C": 79.77321761356791,
+      "FVM_hotspot_C": 88.22877700090078,
+      "mean_rise_relative_difference": 3.2706473750525275e-05,
+      "hotspot_rise_relative_difference": 1.5148118290017282e-05,
+      "mean_difference_C": 0.0013007991532987262,
+      "hotspot_difference_C": 0.0007305641523203121
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 68.44664925931082,
+      "analytic_hotspot_C": 76.59800371004393,
+      "external_C": [
+        60.005041302153785,
+        55.6050635029245,
+        48.778972512606465
+      ],
+      "FVM_winding_mean_C": 68.44786707943322,
+      "FVM_hotspot_C": 76.59867087622254,
+      "mean_rise_relative_difference": 4.2810670294130115e-05,
+      "hotspot_rise_relative_difference": 1.8229578419126548e-05,
+      "mean_difference_C": 0.0012178201224131158,
+      "hotspot_difference_C": 0.0006671661786157301
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 68.90325674069678,
+      "analytic_hotspot_C": 77.06689899150317,
+      "external_C": [
+        60.448923439365174,
+        56.05563324617863,
+        48.99859558274787
+      ],
+      "FVM_winding_mean_C": 68.90447639662833,
+      "FVM_hotspot_C": 77.06756716340502,
+      "mean_rise_relative_difference": 4.219787211162467e-05,
+      "hotspot_rise_relative_difference": 1.8026107390215193e-05,
+      "mean_difference_C": 0.0012196559315533761,
+      "hotspot_difference_C": 0.0006681719018430954
+    },
+    {
+      "even_modes_per_axis": 20,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 69.35986422208273,
+      "analytic_hotspot_C": 77.53579427296242,
+      "external_C": [
+        60.89280557657655,
+        56.50620298943277,
+        49.21821865288928
+      ],
+      "FVM_winding_mean_C": 69.36108571382341,
+      "FVM_hotspot_C": 77.53646345058749,
+      "mean_rise_relative_difference": 4.160413452323436e-05,
+      "hotspot_rise_relative_difference": 1.782771986131859e-05,
+      "mean_difference_C": 0.0012214917406794257,
+      "hotspot_difference_C": 0.0006691776250704606
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 100.06894897274235,
+      "analytic_hotspot_C": 109.07129419235056,
+      "external_C": [
+        90.74604866624775,
+        85.8811229674704,
+        78.43510144442165
+      ],
+      "FVM_winding_mean_C": 100.07042097430366,
+      "FVM_hotspot_C": 109.0721609127763,
+      "mean_rise_relative_difference": 2.450519921663238e-05,
+      "hotspot_rise_relative_difference": 1.2548200172996521e-05,
+      "mean_difference_C": 0.0014720015613107762,
+      "hotspot_difference_C": 0.000866720425733547
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 101.31664977649913,
+      "analytic_hotspot_C": 110.35257197327844,
+      "external_C": [
+        91.95897688540315,
+        87.08910721678964,
+        79.39663025278958
+      ],
+      "FVM_winding_mean_C": 101.3181272683369,
+      "FVM_hotspot_C": 110.35344192640149,
+      "mean_rise_relative_difference": 2.4096095320710344e-05,
+      "hotspot_rise_relative_difference": 1.2365619317710464e-05,
+      "mean_difference_C": 0.0014774918377611357,
+      "hotspot_difference_C": 0.0008699531230433877
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 102.56435058025589,
+      "analytic_hotspot_C": 111.63384975420631,
+      "external_C": [
+        93.17190510455852,
+        88.29709146610884,
+        80.3581590611575
+      ],
+      "FVM_winding_mean_C": 102.56583356237027,
+      "FVM_hotspot_C": 111.63472294002669,
+      "mean_rise_relative_difference": 2.3703308683428197e-05,
+      "hotspot_rise_relative_difference": 1.2189569922289105e-05,
+      "mean_difference_C": 0.0014829821143820254,
+      "hotspot_difference_C": 0.00087318582038165
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 78.36256985567599,
+      "analytic_hotspot_C": 86.78077295251998,
+      "external_C": [
+        69.64461177729024,
+        65.09883855852645,
+        58.07835367549578
+      ],
+      "FVM_winding_mean_C": 78.36386474524832,
+      "FVM_hotspot_C": 86.78149964058647,
+      "mean_rise_relative_difference": 3.375398408414735e-05,
+      "hotspot_rise_relative_difference": 1.5533904649896395e-05,
+      "mean_difference_C": 0.001294889572335478,
+      "hotspot_difference_C": 0.0007266880664928976
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 79.06724337286255,
+      "analytic_hotspot_C": 87.5044099956804,
+      "external_C": [
+        70.32964651615836,
+        65.78691354751004,
+        58.5306188501302
+      ],
+      "FVM_winding_mean_C": 79.06854117940809,
+      "FVM_hotspot_C": 87.50513832074361,
+      "mean_rise_relative_difference": 3.321981367230607e-05,
+      "hotspot_rise_relative_difference": 1.5331735796177814e-05,
+      "mean_difference_C": 0.001297806545537128,
+      "hotspot_difference_C": 0.0007283250632070803
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 79.7719168900491,
+      "analytic_hotspot_C": 88.22804703884083,
+      "external_C": [
+        71.01468125502646,
+        66.4749885364936,
+        58.98288402476463
+      ],
+      "FVM_winding_mean_C": 79.77321761356791,
+      "FVM_hotspot_C": 88.22877700090078,
+      "mean_rise_relative_difference": 3.270457198242994e-05,
+      "hotspot_rise_relative_difference": 1.5135633822553705e-05,
+      "mean_difference_C": 0.001300723518809832,
+      "hotspot_difference_C": 0.0007299620599567902
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 68.44664933012051,
+      "analytic_hotspot_C": 76.59800428828046,
+      "external_C": [
+        60.0050413064412,
+        55.60506350617079,
+        48.778972514464584
+      ],
+      "FVM_winding_mean_C": 68.44786707943322,
+      "FVM_hotspot_C": 76.59867087622254,
+      "mean_rise_relative_difference": 4.280818097695949e-05,
+      "hotspot_rise_relative_difference": 1.8213778457078997e-05,
+      "mean_difference_C": 0.0012177493127119021,
+      "hotspot_difference_C": 0.0006665879420779675
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 68.90325681161322,
+      "analytic_hotspot_C": 77.06689957061138,
+      "external_C": [
+        60.448923443659055,
+        56.05563324942983,
+        48.99859558460879
+      ],
+      "FVM_winding_mean_C": 68.90447639662833,
+      "FVM_hotspot_C": 77.06756716340502,
+      "mean_rise_relative_difference": 4.219541842820114e-05,
+      "hotspot_rise_relative_difference": 1.801048378381568e-05,
+      "mean_difference_C": 0.0012195850151037746,
+      "hotspot_difference_C": 0.0006675927936328208
+    },
+    {
+      "even_modes_per_axis": 40,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 69.35986429310594,
+      "analytic_hotspot_C": 77.5357948529423,
+      "external_C": [
+        60.892805580876896,
+        56.50620299268886,
+        49.218218654753
+      ],
+      "FVM_winding_mean_C": 69.36108571382341,
+      "FVM_hotspot_C": 77.53646345058749,
+      "mean_rise_relative_difference": 4.160171536491521e-05,
+      "hotspot_rise_relative_difference": 1.7812268204446053e-05,
+      "mean_difference_C": 0.0012214207174743308,
+      "hotspot_difference_C": 0.0006685976451876741
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 100.06894897529561,
+      "analytic_hotspot_C": 109.07129423050863,
+      "external_C": [
+        90.74604866660331,
+        85.88112296778846,
+        78.43510144468964
+      ],
+      "FVM_winding_mean_C": 100.07042097430366,
+      "FVM_hotspot_C": 109.0721609127763,
+      "mean_rise_relative_difference": 2.4505156710031575e-05,
+      "hotspot_rise_relative_difference": 1.254764772146632e-05,
+      "mean_difference_C": 0.0014719990080465095,
+      "hotspot_difference_C": 0.0008666822676701713
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 101.31664977906189,
+      "analytic_hotspot_C": 110.35257201157881,
+      "external_C": [
+        91.95897688576002,
+        87.08910721710885,
+        79.39663025305856
+      ],
+      "FVM_winding_mean_C": 101.3181272683369,
+      "FVM_hotspot_C": 110.35344192640149,
+      "mean_rise_relative_difference": 2.4096053524134944e-05,
+      "hotspot_rise_relative_difference": 1.2365074904856925e-05,
+      "mean_difference_C": 0.0014774892749969126,
+      "hotspot_difference_C": 0.0008699148226725129
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 102.56435058282818,
+      "analytic_hotspot_C": 111.633849792649,
+      "external_C": [
+        93.17190510491673,
+        88.29709146642924,
+        80.35815906142747
+      ],
+      "FVM_winding_mean_C": 102.56583356237027,
+      "FVM_hotspot_C": 111.63472294002669,
+      "mean_rise_relative_difference": 2.370326756810375e-05,
+      "hotspot_rise_relative_difference": 1.2189033260343726e-05,
+      "mean_difference_C": 0.0014829795420894243,
+      "hotspot_difference_C": 0.0008731473776890653
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 78.36256985792205,
+      "analytic_hotspot_C": 86.78077298805673,
+      "external_C": [
+        69.64461177748517,
+        65.09883855868836,
+        58.07835367561364
+      ],
+      "FVM_winding_mean_C": 78.36386474524832,
+      "FVM_hotspot_C": 86.78149964058647,
+      "mean_rise_relative_difference": 3.375392553374151e-05,
+      "hotspot_rise_relative_difference": 1.553314499388645e-05,
+      "mean_difference_C": 0.0012948873262672578,
+      "hotspot_difference_C": 0.0007266525297495718
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 79.06724337511366,
+      "analytic_hotspot_C": 87.5044100312972,
+      "external_C": [
+        70.32964651635372,
+        65.78691354767228,
+        58.53061885024834
+      ],
+      "FVM_winding_mean_C": 79.06854117940809,
+      "FVM_hotspot_C": 87.50513832074361,
+      "mean_rise_relative_difference": 3.321975604889421e-05,
+      "hotspot_rise_relative_difference": 1.533098602706976e-05,
+      "mean_difference_C": 0.0012978042944240542,
+      "hotspot_difference_C": 0.0007282894464140099
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 79.77191689230528,
+      "analytic_hotspot_C": 88.22804707453767,
+      "external_C": [
+        71.01468125522227,
+        66.47498853665621,
+        58.982884024883035
+      ],
+      "FVM_winding_mean_C": 79.77321761356791,
+      "FVM_hotspot_C": 88.22877700090078,
+      "mean_rise_relative_difference": 3.270451525244777e-05,
+      "hotspot_rise_relative_difference": 1.513489364350064e-05,
+      "mean_difference_C": 0.0013007212626234832,
+      "hotspot_difference_C": 0.0007299263631068698
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "analytic_winding_mean_C": 68.44664933223278,
+      "analytic_hotspot_C": 76.59800432262645,
+      "external_C": [
+        60.0050413065691,
+        55.605063506267626,
+        48.778972514520014
+      ],
+      "FVM_winding_mean_C": 68.44786707943322,
+      "FVM_hotspot_C": 76.59867087622254,
+      "mean_rise_relative_difference": 4.2808106720063065e-05,
+      "hotspot_rise_relative_difference": 1.8212839974052727e-05,
+      "mean_difference_C": 0.0012177472004424317,
+      "hotspot_difference_C": 0.0006665535960976854
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "analytic_winding_mean_C": 68.90325681372866,
+      "analytic_hotspot_C": 77.06689960500914,
+      "external_C": [
+        60.44892344378713,
+        56.05563324952679,
+        48.9985955846643
+      ],
+      "FVM_winding_mean_C": 68.90447639662833,
+      "FVM_hotspot_C": 77.06756716340502,
+      "mean_rise_relative_difference": 4.219534523455129e-05,
+      "hotspot_rise_relative_difference": 1.8009555775878193e-05,
+      "mean_difference_C": 0.0012195828996581781,
+      "hotspot_difference_C": 0.0006675583958752895
+    },
+    {
+      "even_modes_per_axis": 80,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "analytic_winding_mean_C": 69.35986429522457,
+      "analytic_hotspot_C": 77.53579488739183,
+      "external_C": [
+        60.89280558100517,
+        56.50620299278597,
+        49.218218654808595
+      ],
+      "FVM_winding_mean_C": 69.36108571382341,
+      "FVM_hotspot_C": 77.53646345058749,
+      "mean_rise_relative_difference": 4.160164320119724e-05,
+      "hotspot_rise_relative_difference": 1.7811350410073976e-05,
+      "mean_difference_C": 0.0012214185988455029,
+      "hotspot_difference_C": 0.0006685631956599991
+    }
+  ],
+  "mode_refinements": [
+    {
+      "cooling": 0.5,
+      "scale": 0.8,
+      "delta_mean_C": 2.553264266680344e-09,
+      "delta_hotspot_C": 3.815806337570393e-08
+    },
+    {
+      "cooling": 0.5,
+      "scale": 1.0,
+      "delta_mean_C": 2.562757117630099e-09,
+      "delta_hotspot_C": 3.8300370874821965e-08
+    },
+    {
+      "cooling": 0.5,
+      "scale": 1.2,
+      "delta_mean_C": 2.5722926011439995e-09,
+      "delta_hotspot_C": 3.844269258479471e-08
+    },
+    {
+      "cooling": 1.0,
+      "scale": 0.8,
+      "delta_mean_C": 2.2460682203018223e-09,
+      "delta_hotspot_C": 3.5536743325792486e-08
+    },
+    {
+      "cooling": 1.0,
+      "scale": 1.0,
+      "delta_mean_C": 2.251113073725719e-09,
+      "delta_hotspot_C": 3.561679307040322e-08
+    },
+    {
+      "cooling": 1.0,
+      "scale": 1.2,
+      "delta_mean_C": 2.256186348859046e-09,
+      "delta_hotspot_C": 3.569684281501395e-08
+    },
+    {
+      "cooling": 2.0,
+      "scale": 0.8,
+      "delta_mean_C": 2.1122730231581954e-09,
+      "delta_hotspot_C": 3.434598738749628e-08
+    },
+    {
+      "cooling": 2.0,
+      "scale": 1.0,
+      "delta_mean_C": 2.1154420437596855e-09,
+      "delta_hotspot_C": 3.439775753122376e-08
+    },
+    {
+      "cooling": 2.0,
+      "scale": 1.2,
+      "delta_mean_C": 2.1186252752158907e-09,
+      "delta_hotspot_C": 3.444952767495124e-08
+    }
+  ],
+  "maximum_relative_mean_difference": 4.2808106720063065e-05,
+  "maximum_relative_hotspot_difference": 1.8212839974052727e-05,
+  "source_hashes": {
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\spatial_thermal_protocol.json": "7f25f1730731a7c940d62621cae540fd5c7b3b59586d43db70826a88f08e43e5",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\analytic_thermal_validation_protocol.json": "959e29f06b191ad6680aece5b6598b7783c8b08bf5cf8eda46ac8c74040baaa6",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\thermal\\analytic_robin_validation.py": "250c55f917e7ffb844fcec14b028a498d7cdf23b42e58b741e9ebaafb89aff84"
+  },
+  "scope": "Same declared continuum thermal design independently solved by FVM and analytic Robin eigenfunctions. Does not identify actual conductivities/interfaces, insulation or magnet temperature limits.",
+  "original4lump_comparison_pass": false,
+  "original4lump_comparison_retained": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\spatial_thermal_rating_receipt.json",
+  "measured_thermal_rating_pass": false
+}

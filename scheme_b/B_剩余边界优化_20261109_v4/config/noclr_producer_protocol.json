@@ -1,0 +1,16 @@
+{
+  "status": "SOFTWARE_ONLY_REPLAY_PREDECLARED",
+  "utc": "2026-11-09T09:13:58.818611+00:00",
+  "prior_native_heap_exit_failures_preserved": true,
+  "claimed_root_cause": false,
+  "hypothesis": "Isolate CLR hashing from native MEX/trajectory production. All hashes are independently verified outside MATLAB before launch and while producer waits for audit.",
+  "mathematical_changes": false,
+  "controller_or_monitor_changes": false,
+  "task_or_seeds_changed": false,
+  "numerical_regression_tasks": 56,
+  "new_statistical_units": 0,
+  "success_requires_actual_natural_exit_zero": true,
+  "exit_requires_independent_array_and_window_audit": true,
+  "hash_records_in_MATLAB_marked_pending_not_fabricated": true,
+  "schema_hash_pinned_and_checked_externally": "59ee76dd1e6de7e52963bea6cd8f7bedb64fcf610dabef86a6e898b0ee66005c"
+}

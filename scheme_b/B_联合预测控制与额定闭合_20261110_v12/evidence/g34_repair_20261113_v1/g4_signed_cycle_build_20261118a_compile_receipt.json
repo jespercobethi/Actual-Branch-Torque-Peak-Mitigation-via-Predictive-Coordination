@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-18T04:14:31.825926+00:00",
+  "command": [
+    "E:/B_G1_toolchain_20261108_v2/zig-windows-x86_64-0.13.0/zig.exe",
+    "c++",
+    "-std=c++17",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-nostdlib++",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp",
+    "-I",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_cycle_build_20261118a\\g4_signed_cycle.cpp",
+    "-o",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_cycle_build_20261118a\\g4_signed_cycle.dll"
+  ],
+  "actual_exit_code": 0,
+  "elapsed_s": 1.3599999999996726,
+  "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_cycle_build_20261118a\\g4_signed_cycle.dll",
+  "dll_sha256": "a3635d5202aba264e5cf6841d1b60e51946e491d41ee04fe7563b553ca895d94",
+  "source_signed_receipt": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g34_repair_20261113_v1\\g4_signed_build_20261118a_compile_receipt.json",
+    "sha256": "9ad7790f965a550b84697daf9b372f9c686422747fa6f67df161293be6326b33"
+  },
+  "generated": {
+    "path": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_cycle_build_20261118a\\g4_signed_cycle.cpp",
+    "sha256": "8d6318c31df51d2f71d347616b09fe9934c1d009bb08f3649e79cf24f4c26ab0"
+  },
+  "compile_log": {
+    "path": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_cycle_build_20261118a\\compile.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timer": "QPC: frame sampling + outer actor + inverse + 10 current PI/actuator/physical RK4 steps + in-cycle trace writes",
+  "all_first_cycles_included": true,
+  "outliers_removed": 0,
+  "formal_timing_pass": false,
+  "hardware_WCET": false,
+  "G4_pass": false
+}

@@ -1,0 +1,209 @@
+{
+  "utc": "2026-11-10T17:02:18.054615+00:00",
+  "status": "OBSERVED_FAILED_CASE_REGRESSION_ONLY",
+  "decisions": [
+    {
+      "variant": "scoped_r10",
+      "paired_tasks": 2,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 3.9505466152858215,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 3.183925805353538,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": 0.0,
+        "peak_harm_pct_case": "V049",
+        "RMSE_harm_pct": 0.315211363119694,
+        "RMSE_harm_pct_case": "S012",
+        "current_harm_pct": 0.0,
+        "current_harm_pct_case": "V049",
+        "share_harm_pct": 0.0,
+        "share_harm_pct_case": "V049",
+        "reverse_extra_s": 0.0039000000000000146,
+        "reverse_speed_worsening_deg_s": 0.06573381952626889
+      },
+      "mean_baseline_peak_Nm": 66202.62658672826,
+      "mean_candidate_peak_Nm": 63587.26096287596,
+      "baseline_completion_count": 2,
+      "candidate_completion_count": 2,
+      "baseline_tail_settled_count": 2,
+      "candidate_tail_settled_count": 2,
+      "case_details": [
+        {
+          "case": "V049",
+          "new_failure": false,
+          "peak_ratio": 1.0,
+          "raw_RMSE_ratio": 1.0,
+          "share_RMS_ratio": 1.0,
+          "reverse_extra_s": 0.0
+        },
+        {
+          "case": "S012",
+          "new_failure": false,
+          "peak_ratio": 0.9363214838929292,
+          "raw_RMSE_ratio": 1.003152113631197,
+          "share_RMS_ratio": 0.9700606670114241,
+          "reverse_extra_s": 0.0039000000000000146
+        }
+      ],
+      "regression_only_non_degradation_pass": false,
+      "temporary_class_label_only_for_evaluator_no_heavy_gain_claim": true
+    },
+    {
+      "variant": "scoped_r15",
+      "paired_tasks": 2,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 3.9504416338464243,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 3.1838411960205706,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": 0.0,
+        "peak_harm_pct_case": "V049",
+        "RMSE_harm_pct": 0.2993489242135716,
+        "RMSE_harm_pct_case": "S012",
+        "current_harm_pct": 0.0,
+        "current_harm_pct_case": "V049",
+        "share_harm_pct": 0.0,
+        "share_harm_pct_case": "V049",
+        "reverse_extra_s": 0.0042000000000000925,
+        "reverse_speed_worsening_deg_s": 0.06519757317149377
+      },
+      "mean_baseline_peak_Nm": 66202.62658672826,
+      "mean_candidate_peak_Nm": 63587.33046334627,
+      "baseline_completion_count": 2,
+      "candidate_completion_count": 2,
+      "baseline_tail_settled_count": 2,
+      "candidate_tail_settled_count": 2,
+      "case_details": [
+        {
+          "case": "V049",
+          "new_failure": false,
+          "peak_ratio": 1.0,
+          "raw_RMSE_ratio": 1.0,
+          "share_RMS_ratio": 1.0,
+          "reverse_extra_s": 0.0
+        },
+        {
+          "case": "S012",
+          "new_failure": false,
+          "peak_ratio": 0.9363231760795886,
+          "raw_RMSE_ratio": 1.0029934892421357,
+          "share_RMS_ratio": 0.9722381901228824,
+          "reverse_extra_s": 0.0042000000000000925
+        }
+      ],
+      "regression_only_non_degradation_pass": false,
+      "temporary_class_label_only_for_evaluator_no_heavy_gain_claim": true
+    },
+    {
+      "variant": "scoped_r20",
+      "paired_tasks": 2,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 3.950457577089306,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 3.1838540454076023,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": false,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": 0.0,
+        "peak_harm_pct_case": "V049",
+        "RMSE_harm_pct": 0.2945151067370366,
+        "RMSE_harm_pct_case": "S012",
+        "current_harm_pct": 0.0,
+        "current_harm_pct_case": "V049",
+        "share_harm_pct": 0.0,
+        "share_harm_pct_case": "V049",
+        "reverse_extra_s": 0.0046000000000000485,
+        "reverse_speed_worsening_deg_s": 0.06502243834884158
+      },
+      "mean_baseline_peak_Nm": 66202.62658672826,
+      "mean_candidate_peak_Nm": 63587.319908500715,
+      "baseline_completion_count": 2,
+      "candidate_completion_count": 2,
+      "baseline_tail_settled_count": 2,
+      "candidate_tail_settled_count": 2,
+      "case_details": [
+        {
+          "case": "V049",
+          "new_failure": false,
+          "peak_ratio": 1.0,
+          "raw_RMSE_ratio": 1.0,
+          "share_RMS_ratio": 1.0,
+          "reverse_extra_s": 0.0
+        },
+        {
+          "case": "S012",
+          "new_failure": false,
+          "peak_ratio": 0.936322919091848,
+          "raw_RMSE_ratio": 1.0029451510673704,
+          "share_RMS_ratio": 0.9774400970469131,
+          "reverse_extra_s": 0.0046000000000000485
+        }
+      ],
+      "regression_only_non_degradation_pass": false,
+      "temporary_class_label_only_for_evaluator_no_heavy_gain_claim": true
+    }
+  ],
+  "new_independent_tasks": 0,
+  "original_V17_failure_retained": true
+}

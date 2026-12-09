@@ -1,0 +1,17 @@
+{
+  "reason": "Close only client processes after their native desktop was cleanly stopped",
+  "clients": [
+    {
+      "ProcessId": 71048,
+      "ParentProcessId": 73152,
+      "Name": "python.exe"
+    },
+    {
+      "ProcessId": 69568,
+      "ParentProcessId": 71048,
+      "Name": "python.exe"
+    }
+  ],
+  "utc": "2026-11-12T18:58:29.0988678+00:00",
+  "native_solver_kill": false
+}

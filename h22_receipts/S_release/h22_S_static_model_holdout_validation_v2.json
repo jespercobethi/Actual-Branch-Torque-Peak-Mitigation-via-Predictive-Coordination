@@ -1,0 +1,262 @@
+{
+  "schema": "B_H22_S_STATIC_MAP_BLIND_VALIDATION_V2",
+  "utc": "2026-11-20T10:59:23.780784+00:00",
+  "law": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_endpoints_sealed_v2.json",
+    "sha256": "d9c73c671d6768bea1820ffd52cc1b20e6f993e7b1520a64bd1911ed882c7bd8"
+  },
+  "native_points": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_holdout_all141_v2.json",
+    "sha256": "db8ccc6fd89541777ac80a5587a2adca1ea10f8929d3e8c61dbe5fdbc8c088cb"
+  },
+  "tested_static": 141,
+  "tested_holdouts": {
+    "held_angles": {
+      "metrics": {
+        "sample_count": 96,
+        "maximum_flux_vector_relative": 0.00805513204674703,
+        "maximum_torque_absolute_Nm": 0.8974492616081801,
+        "maximum_torque_on_training_peak_normalized": 0.00650602120833285,
+        "maximum_torque_local_floor_normalized": 0.8974492616081801,
+        "torque_sample_means": [
+          {
+            "temperature_C": 20,
+            "id_A": 0,
+            "iq_A": -82,
+            "count": 12,
+            "native_sample_mean_Nm": -126.93113069990058,
+            "predicted_mean_difference_Nm": 0.10805132593199811,
+            "mean_torque_relative": 0.0008512594612227995
+          },
+          {
+            "temperature_C": 120,
+            "id_A": 0,
+            "iq_A": -82,
+            "count": 12,
+            "native_sample_mean_Nm": -111.55459971296038,
+            "predicted_mean_difference_Nm": 0.06515543187631441,
+            "mean_torque_relative": 0.0005840676408141391
+          },
+          {
+            "temperature_C": 20,
+            "id_A": 0,
+            "iq_A": 0,
+            "count": 12,
+            "native_sample_mean_Nm": 0.0008500199278685764,
+            "predicted_mean_difference_Nm": -0.0008500199278685394,
+            "mean_torque_relative": 0.0008500199278685394
+          },
+          {
+            "temperature_C": 120,
+            "id_A": 0,
+            "iq_A": 0,
+            "count": 12,
+            "native_sample_mean_Nm": -0.00158967657687161,
+            "predicted_mean_difference_Nm": 0.0015896765768715418,
+            "mean_torque_relative": 0.0015896765768715418
+          },
+          {
+            "temperature_C": 20,
+            "id_A": 0,
+            "iq_A": 70,
+            "count": 12,
+            "native_sample_mean_Nm": 110.25956217621912,
+            "predicted_mean_difference_Nm": -0.0451099185074888,
+            "mean_torque_relative": 0.00040912477446076914
+          },
+          {
+            "temperature_C": 120,
+            "id_A": 0,
+            "iq_A": 80,
+            "count": 12,
+            "native_sample_mean_Nm": 109.05171655054794,
+            "predicted_mean_difference_Nm": -0.1143859352240592,
+            "mean_torque_relative": 0.0010489145778006964
+          },
+          {
+            "temperature_C": 20,
+            "id_A": 0,
+            "iq_A": 82,
+            "count": 12,
+            "native_sample_mean_Nm": 126.86178881836899,
+            "predicted_mean_difference_Nm": -0.24564426926293592,
+            "mean_torque_relative": 0.0019363140907198667
+          },
+          {
+            "temperature_C": 120,
+            "id_A": 0,
+            "iq_A": 82,
+            "count": 12,
+            "native_sample_mean_Nm": 111.54912039362928,
+            "predicted_mean_difference_Nm": -0.243028223741702,
+            "mean_torque_relative": 0.0021786655321361158
+          }
+        ],
+        "maximum_all_angle_mean_torque_relative": 0.0021786655321361158
+      },
+      "floors": {
+        "flux": true,
+        "torque_pointwise": true,
+        "torque_angular_mean": true
+      },
+      "passed": true
+    },
+    "held_T80": {
+      "metrics": {
+        "sample_count": 45,
+        "maximum_flux_vector_relative": 0.00783678513684234,
+        "maximum_torque_absolute_Nm": 0.7979612635014348,
+        "maximum_torque_on_training_peak_normalized": 0.005784787091434488,
+        "maximum_torque_local_floor_normalized": 0.12537569637061635,
+        "torque_sample_means": [
+          {
+            "temperature_C": 80,
+            "id_A": -1.25,
+            "iq_A": -70,
+            "count": 3,
+            "native_sample_mean_Nm": -104.14597245032003,
+            "predicted_mean_difference_Nm": 0.33615016494054356,
+            "mean_torque_relative": 0.0032276828093462254
+          },
+          {
+            "temperature_C": 80,
+            "id_A": -1.25,
+            "iq_A": -31,
+            "count": 3,
+            "native_sample_mean_Nm": -48.77195755332007,
+            "predicted_mean_difference_Nm": 0.35437107702932974,
+            "mean_torque_relative": 0.0072658776642687065
+          },
+          {
+            "temperature_C": 80,
+            "id_A": -1.25,
+            "iq_A": 0,
+            "count": 3,
+            "native_sample_mean_Nm": -0.4695591667625834,
+            "predicted_mean_difference_Nm": -0.03441194574942097,
+            "mean_torque_relative": 0.03441194574942097
+          },
+          {
+            "temperature_C": 80,
+            "id_A": -1.25,
+            "iq_A": 33,
+            "count": 3,
+            "native_sample_mean_Nm": 50.492742232132706,
+            "predicted_mean_difference_Nm": -0.19401353913726402,
+            "mean_torque_relative": 0.0038424044835060904
+          },
+          {
+            "temperature_C": 80,
+            "id_A": -1.25,
+            "iq_A": 70,
+            "count": 3,
+            "native_sample_mean_Nm": 103.83083433565098,
+            "predicted_mean_difference_Nm": -0.26486926994703214,
+            "mean_torque_relative": 0.002550969291942669
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 0,
+            "iq_A": -70,
+            "count": 3,
+            "native_sample_mean_Nm": -102.9418835738244,
+            "predicted_mean_difference_Nm": 0.3384408179985125,
+            "mean_torque_relative": 0.0032876882202743153
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 0,
+            "iq_A": -31,
+            "count": 3,
+            "native_sample_mean_Nm": -48.10282037004577,
+            "predicted_mean_difference_Nm": 0.34946439289807546,
+            "mean_torque_relative": 0.00726494600960428
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 0,
+            "iq_A": 0,
+            "count": 3,
+            "native_sample_mean_Nm": -0.43726661933486,
+            "predicted_mean_difference_Nm": -0.03839101183382376,
+            "mean_torque_relative": 0.03839101183382376
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 0,
+            "iq_A": 33,
+            "count": 3,
+            "native_sample_mean_Nm": 49.85620395783127,
+            "predicted_mean_difference_Nm": -0.20361457597180768,
+            "mean_torque_relative": 0.0040840368862424085
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 0,
+            "iq_A": 70,
+            "count": 3,
+            "native_sample_mean_Nm": 102.65574756104358,
+            "predicted_mean_difference_Nm": -0.25602912084331325,
+            "mean_torque_relative": 0.002494055393158256
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 1.25,
+            "iq_A": -70,
+            "count": 3,
+            "native_sample_mean_Nm": -101.74499769542126,
+            "predicted_mean_difference_Nm": 0.3418800032499689,
+            "mean_torque_relative": 0.0033601652267308884
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 1.25,
+            "iq_A": -31,
+            "count": 3,
+            "native_sample_mean_Nm": -47.43665252213864,
+            "predicted_mean_difference_Nm": 0.34312930955088444,
+            "mean_torque_relative": 0.007233421654083756
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 1.25,
+            "iq_A": 0,
+            "count": 3,
+            "native_sample_mean_Nm": -0.40676535416996334,
+            "predicted_mean_difference_Nm": -0.040277980137692536,
+            "mean_torque_relative": 0.040277980137692536
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 1.25,
+            "iq_A": 33,
+            "count": 3,
+            "native_sample_mean_Nm": 49.22201564225207,
+            "predicted_mean_difference_Nm": -0.2105764182843141,
+            "mean_torque_relative": 0.004278094172631886
+          },
+          {
+            "temperature_C": 80,
+            "id_A": 1.25,
+            "iq_A": 70,
+            "count": 3,
+            "native_sample_mean_Nm": 101.48814454783928,
+            "predicted_mean_difference_Nm": -0.2467088631508195,
+            "mean_torque_relative": 0.0024309131302969714
+          }
+        ],
+        "maximum_all_angle_mean_torque_relative": null
+      },
+      "floors": {
+        "flux": true,
+        "torque_pointwise": true,
+        "torque_angular_mean": true
+      },
+      "passed": true
+    }
+  },
+  "static_map_accepted_inside_original_task_current_domain": true,
+  "rotor_speed_current_thermal_dissipation_map_release": false,
+  "S_trajectories_run": 0,
+  "G4_pass": false
+}

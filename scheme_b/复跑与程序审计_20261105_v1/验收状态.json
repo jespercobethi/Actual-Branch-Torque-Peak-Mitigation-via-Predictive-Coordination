@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-05",
+  "rerun_trajectories": 176,
+  "physical_signal_exact_checks": 2992,
+  "physical_max_difference": 0,
+  "metric_checks": 17776,
+  "metric_mismatches": 0,
+  "source_files_equal": true,
+  "comprehensive_performance_improved": false,
+  "all_pilot_gates_failed": true,
+  "electromagnetic_geometry_design_complete": false,
+  "thermal_rating_validation_complete": false,
+  "ansys_motor_model_complete": false,
+  "ansys_ascii_empty_design_create_save_reopen_pass": true,
+  "ansys_current_B_path_save_failed": true,
+  "guard_diagnostic_audit": {
+    "guard_trajectories": 64,
+    "false_hard_feasible_vs_tight_updates": 9974,
+    "false_hard_feasible_vs_nominal_updates": 840,
+    "stored_nominal_excess_peak_Nm": 0,
+    "actual_recomputed_nominal_excess_peak_Nm": 6949.23434891479,
+    "context_configuration_test": {
+      "raw_error_deg": 0.08,
+      "current_context_id": 2,
+      "alternative_guard_raw_error_deg": 0.1,
+      "context_still_stress_even_when_configured_error_limit_would_adm": true,
+      "scope": "Configuration-consistency counterexample only; frozen .05 degree run is unchanged"
+    }
+  },
+  "scope": "Frozen Week4 current protocol. No retuning, no new independent validation, no motor electromagnetic/thermal solve."
+}

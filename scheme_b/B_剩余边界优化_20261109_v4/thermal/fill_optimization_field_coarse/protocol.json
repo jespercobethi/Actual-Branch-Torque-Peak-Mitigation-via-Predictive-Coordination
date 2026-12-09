@@ -1,0 +1,56 @@
+{
+  "status": "PREDECLARED_BEFORE_THERMAL_OPTIMIZATION",
+  "source": {
+    "kind": "ACTUAL_CONDITIONAL_MAXWELL_ROTATING_FIELD_POSTPROCESSED_LOSSES",
+    "field_extracted": true,
+    "receipt_sha256": "697e5034ce4b083ea2f463a075616bbe54b095e339c5687cc31b6700e33fb1cc",
+    "immutable_input_snapshot": "field_loss_input_snapshot.json",
+    "loaded_point": "B6_Q80_TimeCoarse",
+    "off_point": "B4_NoLoad",
+    "coarse_source_not_converged": true,
+    "on_allocation": "FIELD_PER_OBJECT_REPORTS",
+    "off_allocation": "FIELD_PER_OBJECT_REPORTS",
+    "mechanical_housing_loss_W": 10,
+    "mechanical_loss_evidence": "NAMED_ASSUMPTION_NOT_FIELD",
+    "copper_loss_source": "Geometry-derived total phase resistance including end turns, withRs(T); FE active copper independently checked",
+    "all_material_temperature_curves_verified": false
+  },
+  "ambient_C": 40,
+  "conditional_limit_C": 120,
+  "limit_is_material_rating": false,
+  "coil_region_copper_fractions": [
+    0.4,
+    0.5,
+    0.6
+  ],
+  "gross_slot_area_mm2": 216,
+  "two_coil_region_area_mm2": 158.4,
+  "cooling_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "non_copper_loss_multipliers": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "unchanged_conductance_network": true,
+  "duty": {
+    "period_s": 60,
+    "on_s": 10,
+    "phase_peak_on_A": 80,
+    "phase_peak_off_A": 0,
+    "rotor_speed_rpm": "not modeled",
+    "off_loss_source": "No-load200rpm field point; constant-speed numerical bench, not identified wind-pitch duty"
+  },
+  "loss_limit_extrapolation": "Continuous-current envelope capped at mapped80A. Non-copper losses held at80A snapshot for this conditional sensitivity; not a demonstrated physical upper bound at intermediate currents",
+  "independent_checks": [
+    "separate graph-RHS Radau",
+    "exact affine step refinement",
+    "periodic fixed point",
+    "energy balance",
+    "eigenvalue stability"
+  ],
+  "real_thermal_rating_or_experiment_complete": false
+}

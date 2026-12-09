@@ -1,0 +1,187 @@
+{
+  "status": "NOT_ALL_CONDITIONAL_DESIGN_CHECKS_PASS",
+  "utc": "2026-11-10T17:13:15.958683+00:00",
+  "checks": {
+    "native_static_geometry36slot6pole72coil": true,
+    "three_static_mesh_flux_torque": true,
+    "three_mesh_incremental_inductance": true,
+    "native_rotating_time_mesh_losses": true,
+    "new_local_angle_flux": true,
+    "new_local_angle_torque": true,
+    "new_native_fields_reopened": true,
+    "native_derivative_fields_reopened": true,
+    "thermal_spatial_and_independent_analytic": true,
+    "hotR120_voltage_at200VDC": true,
+    "balanced_phase_peak80A": false,
+    "rectangular_conductor_and_liner_fit": true
+  },
+  "all_design_simulation_checks_pass": false,
+  "G2_conditional_numerical_pass": false,
+  "G3_conditional_numerical_pass": true,
+  "basis": {
+    "current": "80A phasepeak =56.5685A phaseRMS for sinusoid; dqvector80A",
+    "speed_rpm": 200,
+    "DC_bus_V": 200,
+    "ambient_C": 40,
+    "geometry": {
+      "stator_outer_radius_mm": 155,
+      "stator_bore_radius_mm": 105,
+      "rotor_outer_radius_mm": 104,
+      "rotor_shaft_radius_mm": 37.5,
+      "stack_length_mm": 180,
+      "slots": 36,
+      "poles": 6,
+      "slot_inner_radius_mm": 107,
+      "slot_outer_radius_mm": 137,
+      "slot_width_mm": 7.0,
+      "slot_opening_width_mm": 3.0,
+      "slot_opening_outer_radius_mm": 108,
+      "magnet_length_mm": 42,
+      "magnet_thickness_mm": 5.5,
+      "magnet_pair_tilt_deg": 20,
+      "magnet_inner_joint_radius_mm": 76,
+      "bridge_minimum_mm": 1.5
+    },
+    "winding": {
+      "layers": 2,
+      "coil_pitch_slots": 5,
+      "turns_per_coil": 3,
+      "parallel_paths": 1,
+      "connection": "star",
+      "strands_parallel_per_turn": 1,
+      "fill_factor_assumed": 0.5,
+      "end_turn_extra_length_per_turn_m": 0.35
+    },
+    "conditional_material_definition": {
+      "steel": {
+        "name": "DW465_50_library",
+        "density_kg_m3": 7700,
+        "nonlinear_BH_available": true,
+        "BH_source": "em/material_library_receipt.json"
+      },
+      "magnet": {
+        "name": "HYP_PM_Br1p22_mu1p05",
+        "Br_T": 1.22,
+        "relative_permeability": 1.05,
+        "density_kg_m3": 7500,
+        "temperature_curve_available": false
+      },
+      "copper": {
+        "conductivity_S_m": 58000000,
+        "density_kg_m3": 8960,
+        "alpha_R_per_K": 0.00393
+      }
+    }
+  },
+  "winding_pack": {
+    "wire_area_mm2": 13.199999999999998,
+    "proposed_bare_bar_width_mm": 6.0,
+    "proposed_bare_bar_height_mm": 2.1999999999999997,
+    "enamel_per_side_mm": 0.05,
+    "liner_mm": 0.15,
+    "packwidth_mm": 6.6,
+    "packheight_mm": 12,
+    "turns": 3,
+    "fill": 0.5,
+    "geometric_fit_pass": true,
+    "R20_phase_ohm": 0.03338557993730408,
+    "R120_phase_ohm": 0.04650611285266459,
+    "current_density_phase_RMS_A_mm2": 4.2854956435548335,
+    "thermal_liner_k_W_mK": 0.12,
+    "extra_area_contact_resistance_m2K_W": 0.0008333333333333333,
+    "total_area_interface_resistance_m2K_W": 0.0020833333333333333,
+    "liner_contact_basis": "Named design inputs, physical0.15mmliner fits7mmslot; same h480 as thermal model, no temperature-output refit"
+  },
+  "electromagnetic": {
+    "static_torque_at_original_angle_Nm": 130.577653737123,
+    "rotating_average_field_torque_Nm": 121.55813115121546,
+    "rotating_torque_min_Nm": 103.330325482112,
+    "rotating_torque_max_Nm": 130.731148059593,
+    "field_torque_power_W": 2545.907545391754,
+    "auxiliary_coreloss_W": 36.91276091606864,
+    "PM_eddy_loss_W": 2.921127843184761,
+    "nominal_mechanical_loss_assumed_W": 10.0,
+    "conservative_nominal_available_power_W": 2496.0736566325004,
+    "conservative_plus20percent_noncu_available_power_W": 2486.1068788806497,
+    "power_scope": "Approximately2.5kW. All named noncopper losses conservatively subtracted, including possible overlap in native torque. Neither measured shaft power nor measured efficiency.",
+    "hotR120_voltage_vector_peak_V": 34.04212953546958,
+    "voltage_vector_limit_V": 115.47005383792516,
+    "minimum_DC_bus_from_voltage_only_V": 58.96269795327441,
+    "hotR120_copperloss_W": 446.45868338558,
+    "last_L_mesh_relative_change": 0.0009514679406337466,
+    "maximum_new_angle_flux_relative_error": 0.004700341445866868,
+    "maximum_new_angle_torque_difference_Nm": 2.244364831770241
+  },
+  "thermal": {
+    "conditional_temperature_limit_C": 120,
+    "maximum_all27_hotR120_periodic_upper_C": 114.59295310713611,
+    "last_mesh_max_temperature_difference_C": 0.0024774016627873152,
+    "maximum_analytic_FVM_mean_rise_relative_difference": 4.2808106720063065e-05,
+    "maximum_analytic_FVM_hotspot_rise_relative_difference": 1.8212839974052727e-05,
+    "four_lump_original_independent_comparison_pass": false,
+    "final_thermal_model": "DistributedcoilFVM verified against independent Robin eigenfunction continuum solution; original4lump mismatch retained",
+    "continuous80A_and_on_off_scope": "Continuous balanced200rpm sinusoidal source and on/off subsets from40C. Positive-system hotR120 periodic comparison solution bounds all temperatures under stated fixed loss and interface assumptions."
+  },
+  "boundaries": {
+    "real_material_temperature_demagnetization_curves_verified": false,
+    "temperature_independent_field_materials_assumed": true,
+    "actual_cooling_or_duty_measured": false,
+    "material_120C_limit_documented_as_real_rating": false,
+    "measured_thermal_holdout_complete": false,
+    "manufacturability_or_mechanical_strength_validated": false,
+    "physical_motor_rating_complete": false,
+    "original_control_Mf_parameter_replacement": false,
+    "new_design_grouped_export_eligible_for_Mf_original_gates": false,
+    "control_and_design_simulation_are_separate_evidence_tracks": true
+  },
+  "source_hashes": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\selected_rating_basis_20261111.json",
+      "sha256": "c685bc0978075a2e85b54b432402a83a7627e2a608bcedb6daf1336b9ef1943f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\config\\conditional_motor_library_v2.json",
+      "sha256": "334bb369b20b325d155ed65b51a18be8ef5122a72d8c21ca39cc3aa5b7c7ef34"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\em\\nonlinear_library_receipt.json",
+      "sha256": "7734b96410e07b69474b3103c1a2f4dc2893a0d5b4047d1870be471816269c89"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\dq_map_receipt.json",
+      "sha256": "cf1aa3a3b9b0b5e871cbd8e4244d50c71bb1e34a8471b8757add974c65d72c5f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\verified_joint_refinement_receipt.json",
+      "sha256": "02df61678d5617dab3c99b57d6145d006d74d0b62edce9c4e77ebf4ec3736fd6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\B8_Q80_dt0125_MeshFine_verified_waveforms.csv",
+      "sha256": "1dd88a83a76e460c97c0ae64f4145ef16477ff2ca1f96f48a4f596e4af5b6a1a"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\em\\incremental_mesh_receipt_v2.json",
+      "sha256": "ef5ac6d810a97225e0ff1ab95aa181ed54a47acfa40b50cbabad951d2375293e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\em\\local_angle_validation_receipt.json",
+      "sha256": "b9d1823fa479449e8912e828cee54a84aaa879b3ef2fdaa943f0cde9dd4aa003"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\rating_motor_F50.json",
+      "sha256": "d337532fc3d51040cee51664650ed24b7724777141b2736b08b50f61a260f4ff"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\spatial_thermal_protocol.json",
+      "sha256": "7f25f1730731a7c940d62621cae540fd5c7b3b59586d43db70826a88f08e43e5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\spatial_thermal_rating_receipt.json",
+      "sha256": "6556abdc9712c3c5632d890bf4cde3f582013be640d2f328a79d92286562b8ab"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\thermal_independent_analytic_receipt.json",
+      "sha256": "cc84884142c5b8f4b96cc21575799b9fe9eaeb52c0d71d7a2c1040c11f4fc620"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "status": "VERIFIED_CURRENT_CONDITIONAL_ROTATING_FIELD_STUDY_COMPLETE",
+  "plan": {
+    "status": "DECLARED_BEFORE_TRANSIENT_SOLVES",
+    "rpm": 200,
+    "electrical_Hz": 10,
+    "pole_pairs": 3,
+    "points": [
+      {
+        "name": "B7_Q80_dt0250",
+        "current": 80.0,
+        "dt": 0.00025,
+        "steel": 3.0,
+        "gap": 0.33,
+        "band_segments": 600,
+        "stop_s": 0.2
+      },
+      {
+        "name": "B7_Q80_dt0125",
+        "current": 80.0,
+        "dt": 0.000125,
+        "steel": 3.0,
+        "gap": 0.33,
+        "band_segments": 600,
+        "stop_s": 0.2
+      },
+      {
+        "name": "B8_Q80_dt0125_MeshFine",
+        "current": 80.0,
+        "dt": 0.000125,
+        "steel": 2.0,
+        "gap": 0.2,
+        "band_segments": 1200,
+        "stop_s": 0.2
+      }
+    ],
+    "copper_bulk_conductivity_S_m": 58000000.0,
+    "slot_fill_assumed": 0.4,
+    "effective_stranded_conductivity_S_m": 23200000.0,
+    "PM_conductivity_assumed_S_m": 555555.5556,
+    "PM_conductivity_scope": "Generic numerical hypothesis from a different-grade official PyAEDT example; not material identification",
+    "steel_loss_coefficients_source": "910544df5e06be1550857e7e0f575e941458b882a6aeef18bc2840ea1aafcb74",
+    "kh": 190,
+    "kc": 0.822,
+    "ke": 0,
+    "core_loss_equivalent_manufacturing_cut_depth": "0mm",
+    "physical_lamination_thickness_verified": false,
+    "phase_R20_total_ohm": 0.0417319749216301,
+    "phase_R20_active_ohm": 0.02115987460815047,
+    "phase_R20_end_ohm": 0.020572100313479627,
+    "source_urls": [
+      "https://examples.aedt.docs.pyansys.com/version/dev/examples/low_frequency/motor/aedt_motor/pm_synchronous.html",
+      "https://aedt.docs.pyansys.com/version/stable/API/_autosummary/ansys.aedt.core.maxwell.Maxwell2d.assign_rotate_motion.html"
+    ],
+    "time_and_mesh_torque_relative_target": 0.02,
+    "loss_relative_target": 0.05,
+    "resistance_relative_target": 0.05,
+    "physical_rating_claim": false,
+    "numerical_resource_revision": "After retained1800segment full-model probe, refine600->1200motion interfaces and3mm/.33mm->2mm/.2mm spatial meshes. Physical materials/geometry/current/speed and convergence targets unchanged.",
+    "dispatch": "single_core_asynchronous_verified_current",
+    "cores": 1,
+    "per_point_solver_budget_s": 2700,
+    "postprocessing_primary_sweep": "Time",
+    "no_load_recovered_without_resimulation": true,
+    "source_project_sha256": "67eba9a222609cf938263d8600ac84fdd4f9bfc6c92abd1a59f828dd238a7804",
+    "solver_interface_revision": "3ms diagnostic normally completed27seconds; correct explicit Time sweep restores its already solved data. Parallel probe and post failures preserved.",
+    "excitation_q_angle_rad": 3.1409666204397886,
+    "per_invocation_solver_budget_s": 28800,
+    "steady_rule": "Start with2electrical periods. Compare the final two60mechanical-degree half-periods of global torque/rotating-dq flux and total losses; all must repeat within1%. Otherwise extend to3periods and recheck. This is fixed before the first real80A full-period results.",
+    "analysis_window": "Final complete0.1s electrical period AFTER the stated periodicity check; original torque2%,loss5%,resistance5%targets unchanged",
+    "physical_half_period_symmetry": "36slots,6alternating identical poles and balanced currents imply global torque/loss and rotating-dq flux repeat after60mechanical degrees (0.05s at200rpm)",
+    "direct_winding_current_binding": true,
+    "external_winding_resistance_ohm": 0,
+    "external_end_inductance_H": 0,
+    "purpose": "Matched0.125ms spatial point isolated for computation; combine only with v7complete temporal points. Same1core/physical model/currents/mesh/endcycle rule; original failed tests preserved",
+    "compute_lease_hours": 8,
+    "physical_or_acceptance_threshold_changes": false,
+    "shorter1point5cycle_diagnostic_rejected": true,
+    "four_core_strict_equivalence_not_accepted": true,
+    "original_3period_runtime_failures_preserved": true,
+    "actual_current_max_error_target_A": 1e-05,
+    "full_G2_real_acceptance": false
+  },
+  "points": [
+    {
+      "name": "B4_NoLoad",
+      "current": 0.0,
+      "dt": 0.001,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600,
+      "torque_expression": "Moving1.Torque",
+      "saved_time_points": 301,
+      "max_solved_time_s": 0.30000000000000004,
+      "last_cycle_average_torque_Nm": -0.1629318157383586,
+      "torque_min_Nm": -6.6020425974048,
+      "torque_max_Nm": 6.25104671671973,
+      "missing_optional_expressions": [],
+      "analytical_total_copper_W": 0.0,
+      "analytical_end_copper_W": 0.0,
+      "CoreLoss_last_cycle_W": 23.40257873211907,
+      "SolidLoss_last_cycle_W": 0.24562142389346384,
+      "StrandedLoss_last_cycle_W": 0.0,
+      "object_loss_average_W": {
+        "CoreLoss(RotorSteel)": 0.2162941633253239,
+        "CoreLoss(Stator)": 23.186284568793756,
+        "SolidLoss(PM0_L)": 0.024084807277981193,
+        "SolidLoss(PM0_R)": 0.016885607850652597,
+        "SolidLoss(PM1_L)": 0.024066352935309256,
+        "SolidLoss(PM1_R)": 0.01689072480581893,
+        "SolidLoss(PM2_L)": 0.024112036463284182,
+        "SolidLoss(PM2_R)": 0.016829758541940944,
+        "SolidLoss(PM3_L)": 0.02399513879228911,
+        "SolidLoss(PM3_R)": 0.01684562030966774,
+        "SolidLoss(PM4_L)": 0.024049000517711822,
+        "SolidLoss(PM4_R)": 0.016903496129816082,
+        "SolidLoss(PM5_L)": 0.024090008020722364,
+        "SolidLoss(PM5_R)": 0.016868872248269665
+      },
+      "full_winding_voltage_vector_peak_V": 24.881302611366337,
+      "assumed_200V_bus_voltage_feasible": true,
+      "voltage_basis": "FEinduced voltage plus complete geometry-derived phase resistance, including end turns",
+      "mean_lambda_d_Wb": 0.3649920736365558,
+      "mean_lambda_q_Wb": 3.954073095028503e-05,
+      "mean_id_A": 0.0,
+      "mean_iq_A": 0.0,
+      "mean_flux_dq_torque_Nm": 0.0,
+      "phase_back_emf_fundamental_peak_V": 22.929342125057005,
+      "derived_PM_flux_Wb": 0.36493181410480463,
+      "new_solver_elapsed_s": 0.0,
+      "recovered_previously_completed_solve": true
+    },
+    {
+      "name": "B7_Q80_dt0250",
+      "current": 80.0,
+      "dt": 0.00025,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600,
+      "stop_s": 0.2,
+      "torque_expression": "Moving1.Torque",
+      "saved_time_points": 801,
+      "max_solved_time_s": 0.2,
+      "last_cycle_average_torque_Nm": 121.53499739392836,
+      "torque_min_Nm": 102.972872281678,
+      "torque_max_Nm": 130.791703604303,
+      "missing_optional_expressions": [],
+      "analytical_total_copper_W": 400.62695924764887,
+      "analytical_end_copper_W": 197.4921630094044,
+      "CoreLoss_last_cycle_W": 36.82168222736608,
+      "SolidLoss_last_cycle_W": 2.802656333998284,
+      "StrandedLoss_last_cycle_W": 203.13479622568585,
+      "object_loss_average_W": {
+        "CoreLoss(RotorSteel)": 0.6361253882377965,
+        "CoreLoss(Stator)": 36.18555683912829,
+        "SolidLoss(PM0_L)": 0.36870612855137125,
+        "SolidLoss(PM0_R)": 0.09847720301530863,
+        "SolidLoss(PM1_L)": 0.36867361662236126,
+        "SolidLoss(PM1_R)": 0.09844411566077786,
+        "SolidLoss(PM2_L)": 0.3688337380695002,
+        "SolidLoss(PM2_R)": 0.09850057418597293,
+        "SolidLoss(PM3_L)": 0.3681590378918646,
+        "SolidLoss(PM3_R)": 0.09854373173446634,
+        "SolidLoss(PM4_L)": 0.36857827342642097,
+        "SolidLoss(PM4_R)": 0.09843581250630175,
+        "SolidLoss(PM5_L)": 0.3688266442307934,
+        "SolidLoss(PM5_R)": 0.09847745810314461
+      },
+      "actual_current_reference_max_difference_A": {
+        "A": 9.237055564881302e-13,
+        "B": 7.460698725481052e-13,
+        "C": 9.734435479913373e-13
+      },
+      "active_copper_resistance_relative_difference": 6.182423862978305e-11,
+      "full_winding_voltage_vector_peak_V": 33.766733137304854,
+      "assumed_200V_bus_voltage_feasible": true,
+      "voltage_basis": "FEinduced voltage plus complete geometry-derived phase resistance, including end turns",
+      "mean_lambda_d_Wb": 0.3383382257477922,
+      "mean_lambda_q_Wb": 0.2933841392683956,
+      "mean_id_A": 8.081147123001359e-13,
+      "mean_iq_A": 80.0,
+      "mean_flux_dq_torque_Nm": 121.8017612692041,
+      "mean_torque_flux_relative_difference": 0.002194955206285869,
+      "phase_back_emf_fundamental_peak_V": 28.138767829388723,
+      "periodicity_check": {
+        "metrics": {
+          "Moving1.Torque_mean_relative": 2.46343657035517e-06,
+          "Moving1.Torque_wave_RMS_relative": 5.199864719807511e-05,
+          "CoreLoss_mean_relative": 4.2165535956173124e-06,
+          "SolidLoss_mean_relative": 2.0477629230718573e-05,
+          "StrandedLoss_mean_relative": 1.3991551402560816e-16,
+          "verified_lambda_d_Wb_mean_relative": 2.592946460922244e-07,
+          "verified_lambda_d_Wb_wave_RMS_relative": 2.8540752708587226e-06,
+          "verified_lambda_q_Wb_mean_relative": 3.283268804141531e-07,
+          "verified_lambda_q_Wb_wave_RMS_relative": 3.802006063311495e-06
+        },
+        "passed": true
+      },
+      "actual_winding_bindings": {
+        "PhaseA": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseB": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseC": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        }
+      },
+      "solver_elapsed_s": 5035.518504619598,
+      "verified_actual_load": true
+    },
+    {
+      "name": "B7_Q80_dt0125",
+      "current": 80.0,
+      "dt": 0.000125,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600,
+      "stop_s": 0.2,
+      "torque_expression": "Moving1.Torque",
+      "saved_time_points": 1601,
+      "max_solved_time_s": 0.2,
+      "last_cycle_average_torque_Nm": 121.5093738929157,
+      "torque_min_Nm": 102.955310642749,
+      "torque_max_Nm": 130.775490894732,
+      "missing_optional_expressions": [],
+      "analytical_total_copper_W": 400.62695924764887,
+      "analytical_end_copper_W": 197.4921630094044,
+      "CoreLoss_last_cycle_W": 36.82859729693013,
+      "SolidLoss_last_cycle_W": 2.9144452131423524,
+      "StrandedLoss_last_cycle_W": 203.13479622568588,
+      "object_loss_average_W": {
+        "CoreLoss(RotorSteel)": 0.6426197877718918,
+        "CoreLoss(Stator)": 36.18597750915824,
+        "SolidLoss(PM0_L)": 0.38132432550137024,
+        "SolidLoss(PM0_R)": 0.10449937246406076,
+        "SolidLoss(PM1_L)": 0.3812874443095782,
+        "SolidLoss(PM1_R)": 0.10446188063334909,
+        "SolidLoss(PM2_L)": 0.3814474152489221,
+        "SolidLoss(PM2_R)": 0.10452072435567429,
+        "SolidLoss(PM3_L)": 0.3807573344949941,
+        "SolidLoss(PM3_R)": 0.1045691681019334,
+        "SolidLoss(PM4_L)": 0.381187639181359,
+        "SolidLoss(PM4_R)": 0.10445264144132135,
+        "SolidLoss(PM5_L)": 0.381442043992944,
+        "SolidLoss(PM5_R)": 0.10449522341684561
+      },
+      "actual_current_reference_max_difference_A": {
+        "A": 2.5561774918969604e-12,
+        "B": 2.703171020357331e-12,
+        "C": 2.7888802378583932e-12
+      },
+      "active_copper_resistance_relative_difference": 6.182407466629007e-11,
+      "full_winding_voltage_vector_peak_V": 33.7742903076136,
+      "assumed_200V_bus_voltage_feasible": true,
+      "voltage_basis": "FEinduced voltage plus complete geometry-derived phase resistance, including end turns",
+      "mean_lambda_d_Wb": 0.3383386841046236,
+      "mean_lambda_q_Wb": 0.29337025622576857,
+      "mean_id_A": 1.0905584031322743e-12,
+      "mean_iq_A": 80.0,
+      "mean_flux_dq_torque_Nm": 121.80192627766306,
+      "mean_torque_flux_relative_difference": 0.002407652803850134,
+      "phase_back_emf_fundamental_peak_V": 28.138442898537622,
+      "periodicity_check": {
+        "metrics": {
+          "Moving1.Torque_mean_relative": 2.6943302141511356e-06,
+          "Moving1.Torque_wave_RMS_relative": 4.948502360953689e-05,
+          "CoreLoss_mean_relative": 4.040692889754787e-06,
+          "SolidLoss_mean_relative": 2.8093052187482675e-05,
+          "StrandedLoss_mean_relative": 4.1974654207682434e-16,
+          "verified_lambda_d_Wb_mean_relative": 2.7313617604089694e-07,
+          "verified_lambda_d_Wb_wave_RMS_relative": 2.7773404474954033e-06,
+          "verified_lambda_q_Wb_mean_relative": 3.578644827981236e-07,
+          "verified_lambda_q_Wb_wave_RMS_relative": 3.7134140112358178e-06
+        },
+        "passed": true
+      },
+      "actual_winding_bindings": {
+        "PhaseA": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseB": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseC": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        }
+      },
+      "solver_elapsed_s": 10006.532019853592,
+      "verified_actual_load": true
+    },
+    {
+      "name": "B8_Q80_dt0125_MeshFine",
+      "current": 80.0,
+      "dt": 0.000125,
+      "steel": 2.0,
+      "gap": 0.2,
+      "band_segments": 1200,
+      "stop_s": 0.2,
+      "torque_expression": "Moving1.Torque",
+      "saved_time_points": 1601,
+      "max_solved_time_s": 0.2,
+      "last_cycle_average_torque_Nm": 121.55813115121546,
+      "torque_min_Nm": 103.330325482112,
+      "torque_max_Nm": 130.731148059593,
+      "missing_optional_expressions": [],
+      "analytical_total_copper_W": 400.62695924764887,
+      "analytical_end_copper_W": 197.4921630094044,
+      "CoreLoss_last_cycle_W": 36.91276091606864,
+      "SolidLoss_last_cycle_W": 2.921127843184761,
+      "StrandedLoss_last_cycle_W": 203.13479622564347,
+      "object_loss_average_W": {
+        "CoreLoss(RotorSteel)": 0.6768243743613819,
+        "CoreLoss(Stator)": 36.23593654170726,
+        "SolidLoss(PM0_L)": 0.38235659400431166,
+        "SolidLoss(PM0_R)": 0.10482697677285692,
+        "SolidLoss(PM1_L)": 0.3819162066555992,
+        "SolidLoss(PM1_R)": 0.10471487356158869,
+        "SolidLoss(PM2_L)": 0.3819970719436902,
+        "SolidLoss(PM2_R)": 0.1047508233980979,
+        "SolidLoss(PM3_L)": 0.3823577078687801,
+        "SolidLoss(PM3_R)": 0.10482694847361393,
+        "SolidLoss(PM4_L)": 0.38191741375447913,
+        "SolidLoss(PM4_R)": 0.10471501545693936,
+        "SolidLoss(PM5_L)": 0.38199719056839837,
+        "SolidLoss(PM5_R)": 0.10475102072640605
+      },
+      "actual_current_reference_max_difference_A": {
+        "A": 2.5561774918969604e-12,
+        "B": 2.703171020357331e-12,
+        "C": 2.7888802378583932e-12
+      },
+      "active_copper_resistance_relative_difference": 6.203296415635757e-11,
+      "full_winding_voltage_vector_peak_V": 33.733887675671944,
+      "assumed_200V_bus_voltage_feasible": true,
+      "voltage_basis": "FEinduced voltage plus complete geometry-derived phase resistance, including end turns",
+      "mean_lambda_d_Wb": 0.33818885999659193,
+      "mean_lambda_q_Wb": 0.2936411450286644,
+      "mean_id_A": 1.0901912705926272e-12,
+      "mean_iq_A": 79.99999999999997,
+      "mean_flux_dq_torque_Nm": 121.74798959877161,
+      "mean_torque_flux_relative_difference": 0.0015618736958037658,
+      "phase_back_emf_fundamental_peak_V": 28.141032580233972,
+      "periodicity_check": {
+        "metrics": {
+          "Moving1.Torque_mean_relative": 1.659207713472499e-06,
+          "Moving1.Torque_wave_RMS_relative": 1.688646460027946e-05,
+          "CoreLoss_mean_relative": 7.93781745705496e-06,
+          "SolidLoss_mean_relative": 1.984064733955855e-05,
+          "StrandedLoss_mean_relative": 5.596620561025493e-16,
+          "verified_lambda_d_Wb_mean_relative": 4.6054269986160974e-08,
+          "verified_lambda_d_Wb_wave_RMS_relative": 7.982608087334891e-07,
+          "verified_lambda_q_Wb_mean_relative": 4.118783972775511e-08,
+          "verified_lambda_q_Wb_wave_RMS_relative": 9.646555659721102e-07
+        },
+        "passed": true
+      },
+      "actual_winding_bindings": {
+        "PhaseA": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseB": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        },
+        "PhaseC": {
+          "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+          "Resistance": "0ohm",
+          "IsSolid": false
+        }
+      },
+      "solver_elapsed_s": 20136.87379837036,
+      "verified_actual_load": true
+    }
+  ],
+  "time_torque_relative_change": 0.00021087674301771802,
+  "mesh_torque_relative_change": 0.0004011024012791522,
+  "loss_relative_changes": {
+    "CoreLoss_last_cycle_W": {
+      "time": 0.00018776358785244692,
+      "mesh": 0.0022800683842068635
+    },
+    "SolidLoss_last_cycle_W": {
+      "time": 0.038356829848771715,
+      "mesh": 0.0022876883180582754
+    },
+    "StrandedLoss_last_cycle_W": {
+      "time": 1.3991551402560816e-16,
+      "mesh": 2.0875394692625094e-13
+    }
+  },
+  "conditional_EM_subgates": {
+    "time_torque": true,
+    "mesh_torque": true,
+    "each_time_mesh_loss": true,
+    "local_dq_positive_definite": true,
+    "local_dq_step": true,
+    "local_dq_reciprocity": true,
+    "geometric_R": true,
+    "flux_torque": true,
+    "assumed_200V_bus": true
+  },
+  "all_listed_conditional_EM_subgates_pass": true,
+  "independent_CSV_checks": [
+    {
+      "case": "B7_Q80_dt0250",
+      "points": 801,
+      "current_errors_A": {
+        "A": 9.237055564881302e-13,
+        "B": 7.460698725481052e-13,
+        "C": 9.734435479913373e-13
+      },
+      "reported_means_match": true,
+      "BE_flux_voltage_identity_A_max_V": 1.269739868803299e-11,
+      "BE_flux_voltage_identity_B_max_V": 1.163158458439284e-11,
+      "BE_flux_voltage_identity_C_max_V": 1.807620719773695e-11,
+      "active_R_relative_difference": 6.182432343848632e-11,
+      "per_object_loss_sums_match": true,
+      "mean_flux_torque_relative_difference": 0.002194955206285869,
+      "cold_voltage_vector_peak_V": 33.766733137304854,
+      "independent_periodicity": {
+        "Moving1.Torque_mean": 2.46343657035517e-06,
+        "Moving1.Torque_wave": 5.199864719807511e-05,
+        "CoreLoss_mean": 4.2165535956173124e-06,
+        "SolidLoss_mean": 2.0477629230718573e-05,
+        "StrandedLoss_mean": 1.3991551402560816e-16,
+        "verified_lambda_d_Wb_mean": 2.592946460922244e-07,
+        "verified_lambda_d_Wb_wave": 2.8540752708587226e-06,
+        "verified_lambda_q_Wb_mean": 3.283268804141531e-07,
+        "verified_lambda_q_Wb_wave": 3.802006063311495e-06
+      }
+    },
+    {
+      "case": "B7_Q80_dt0125",
+      "points": 1601,
+      "current_errors_A": {
+        "A": 2.5561774918969604e-12,
+        "B": 2.703171020357331e-12,
+        "C": 2.7888802378583932e-12
+      },
+      "reported_means_match": true,
+      "BE_flux_voltage_identity_A_max_V": 2.736868509600754e-10,
+      "BE_flux_voltage_identity_B_max_V": 2.624958028718538e-10,
+      "BE_flux_voltage_identity_C_max_V": 2.4868995751603507e-10,
+      "active_R_relative_difference": 6.182421241618385e-11,
+      "per_object_loss_sums_match": true,
+      "mean_flux_torque_relative_difference": 0.002407652803850134,
+      "cold_voltage_vector_peak_V": 33.7742903076136,
+      "independent_periodicity": {
+        "Moving1.Torque_mean": 2.6943302141511356e-06,
+        "Moving1.Torque_wave": 4.948502360953689e-05,
+        "CoreLoss_mean": 4.040692889754787e-06,
+        "SolidLoss_mean": 2.8093052187482675e-05,
+        "StrandedLoss_mean": 4.1974654207682434e-16,
+        "verified_lambda_d_Wb_mean": 2.7313617604089694e-07,
+        "verified_lambda_d_Wb_wave": 2.7773404474954033e-06,
+        "verified_lambda_q_Wb_mean": 3.578644827981236e-07,
+        "verified_lambda_q_Wb_wave": 3.7134140112358178e-06
+      }
+    },
+    {
+      "case": "B8_Q80_dt0125_MeshFine",
+      "points": 1601,
+      "current_errors_A": {
+        "A": 2.5561774918969604e-12,
+        "B": 2.703171020357331e-12,
+        "C": 2.7888802378583932e-12
+      },
+      "reported_means_match": true,
+      "BE_flux_voltage_identity_A_max_V": 2.6925306428893236e-10,
+      "BE_flux_voltage_identity_B_max_V": 2.6291502308595227e-10,
+      "BE_flux_voltage_identity_C_max_V": 2.4941471110651037e-10,
+      "active_R_relative_difference": 6.203293434481338e-11,
+      "per_object_loss_sums_match": true,
+      "mean_flux_torque_relative_difference": 0.0015618736958037658,
+      "cold_voltage_vector_peak_V": 33.733887675671944,
+      "independent_periodicity": {
+        "Moving1.Torque_mean": 1.659207713472499e-06,
+        "Moving1.Torque_wave": 1.688646460027946e-05,
+        "CoreLoss_mean": 7.93781745705496e-06,
+        "SolidLoss_mean": 1.984064733955855e-05,
+        "StrandedLoss_mean": 5.596620561025493e-16,
+        "verified_lambda_d_Wb_mean": 4.6054269986160974e-08,
+        "verified_lambda_d_Wb_wave": 7.982608087334891e-07,
+        "verified_lambda_q_Wb_mean": 4.118783972775511e-08,
+        "verified_lambda_q_Wb_wave": 9.646555659721102e-07
+      }
+    }
+  ],
+  "raw_files": [
+    {
+      "path": "em\\B7_Q80_dt0250_verified_waveforms.csv",
+      "sha256": "7618000f2042804ed784aee7750c54df34048afb344ddbacf7e5f094085ac59f"
+    },
+    {
+      "path": "em\\B7_Q80_dt0125_verified_waveforms.csv",
+      "sha256": "62de534624de6c0ac4c46aa2d6d5f8cf7496071a59c1b5f407e92bff27fe342b"
+    },
+    {
+      "path": "em\\B8_Q80_dt0125_MeshFine_verified_waveforms.csv",
+      "sha256": "1dd88a83a76e460c97c0ae64f4145ef16477ff2ca1f96f48a4f596e4af5b6a1a"
+    }
+  ],
+  "source_receipts": [
+    {
+      "path": "evidence/v7_temporal_points_retained_before_duplicate_stop.json",
+      "sha256": "13b15f97028d8a65b968a8a354eeb4489b2e7f0cd82ad416c133266ee19b61c5"
+    },
+    {
+      "path": "em/long_fine_receipt_v8.json",
+      "sha256": "633624b234c978004c93d7e37e0d413aacf754f72c1879d81e36d9c4679cf007"
+    },
+    {
+      "path": "evidence/v7_duplicate_clean_stop_requested.json",
+      "sha256": "fadc0e5d48ecf91838b478ce08898ff040123e06a91f07c354831bd93f0d778d"
+    }
+  ],
+  "temporal_whole_process_not_called_pass": true,
+  "duplicate_cancelled_point_not_used": true,
+  "original_failed_coarse_time_level_preserved": true,
+  "physical_G2_rating_complete": false,
+  "material_temperature_curves_or_real_machine_identified": false
+}

@@ -1,0 +1,50 @@
+{
+  "status": "DEVELOPMENT_DIAGNOSTIC_ONLY_NOT_UNSEEN_VALIDATION",
+  "new_trajectories": 72,
+  "independent_metric_checks": 432,
+  "variants": [
+    {
+      "variant": "fixed_total_minimax",
+      "paired_tasks": 4,
+      "heavy_tasks": 1,
+      "heavy_mean_peak_reduction_percent": -1.2474883919378454,
+      "overall_mean_paired_peak_reduction_percent": 1.9053177233828986,
+      "worst_peak_worsening_percent": 1.2474883919378454,
+      "worst_RMSE_worsening_percent": 0.012188460877182727,
+      "worst_current_worsening_percent": 4.2564014205795475,
+      "worst_share_worsening_percent": 428.8666517547357,
+      "new_completion_losses": 0,
+      "new_tail_settling_losses": 0,
+      "new_failures": 0,
+      "numeric_failures": 0,
+      "actual_vector_updates": 9688,
+      "same_state_total_residual_max_Nm": 2.546585164964199e-11,
+      "heavy_5_percent_target_met": false
+    },
+    {
+      "variant": "task_first_minimax",
+      "paired_tasks": 32,
+      "heavy_tasks": 8,
+      "heavy_mean_peak_reduction_percent": 0.886242661763445,
+      "overall_mean_paired_peak_reduction_percent": 0.22156066544086125,
+      "worst_peak_worsening_percent": 0.0,
+      "worst_RMSE_worsening_percent": 0.08475171412463123,
+      "worst_current_worsening_percent": 0.000579481134455051,
+      "worst_share_worsening_percent": 5.204242058195252,
+      "new_completion_losses": 0,
+      "new_tail_settling_losses": 0,
+      "new_failures": 0,
+      "numeric_failures": 0,
+      "actual_vector_updates": 254,
+      "same_state_total_residual_max_Nm": 2.1827872842550278e-11,
+      "heavy_5_percent_target_met": false
+    }
+  ],
+  "G1_pass": false,
+  "calibration_accessed": false,
+  "final_validation_accessed": false,
+  "latency_10000_acceptance_benchmark_complete": false,
+  "energy_efficiency_claim": false,
+  "unique_development_tasks": 32,
+  "repeated_baseline_exact_array_comparisons": 44
+}

@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-12T18:04:29.374178+00:00",
+  "status": "FAILED_OR_PARTIAL",
+  "source_project": "E:\\B_G2_em_20261113_v1\\models\\AHAnchorSector\\AHAnchorSector.aedt",
+  "source_sha256": "7e20b6756358553cf07c46da4ef767e2f7917f62c240b10aedcebbdea12d1080",
+  "validation": 1,
+  "PM_frames": [
+    {
+      "object": "PM0_R",
+      "body_coordinate_system": "G2_CS_PM0_R",
+      "initial_global_axis": [
+        0.9396926207859551,
+        -0.3420201433255402,
+        0.0
+      ],
+      "dot_desired": 0.9999999999999999
+    },
+    {
+      "object": "PM1_L",
+      "body_coordinate_system": "G2_CS_PM1_L",
+      "initial_global_axis": [
+        -0.1736481776667916,
+        -0.9848077530122326,
+        0.0
+      ],
+      "dot_desired": 1.0000000000000002
+    }
+  ],
+  "bindings": {
+    "PhaseA": {
+      "ID": 0,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "G2_Ipk*cos(2*pi*G2_fe*time+G2_thetaq)",
+      "Resistance": "0ohm",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1",
+      "Inductance": "0H"
+    },
+    "PhaseB": {
+      "ID": 1,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "G2_Ipk*cos(2*pi*G2_fe*time+G2_thetaq-120deg)",
+      "Resistance": "0ohm",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1",
+      "Inductance": "0H"
+    },
+    "PhaseC": {
+      "ID": 2,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "G2_Ipk*cos(2*pi*G2_fe*time+G2_thetaq+120deg)",
+      "Resistance": "0ohm",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1",
+      "Inductance": "0H"
+    }
+  },
+  "periodic_radial_intervals_mm": [
+    [
+      0.0,
+      104.5
+    ],
+    [
+      104.5,
+      105.0
+    ],
+    [
+      105.0,
+      109.0
+    ],
+    [
+      109.0,
+      121.0
+    ],
+    [
+      121.0,
+      123.0
+    ],
+    [
+      123.0,
+      135.0
+    ],
+    [
+      135.0,
+      137.0
+    ],
+    [
+      137.0,
+      155.0
+    ],
+    [
+      155.0,
+      200.0
+    ]
+  ],
+  "symmetry_multiplier": 6,
+  "error": "MotionSetup1.Position",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\tools\\g2_motion_preflight.py\", line 66, in <module>\n    data=app.post.get_solution_data(expressions=q,setup_sweep_name='BindingMotionProbe : Transient',report_category='Transient',primary_sweep_variable='Time',domain='Sweep');assert data,q\n                                                                                                                                                                                     ^^^^\nAssertionError: MotionSetup1.Position\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 51934.\n",
+    "Project: *Global - Messages, [error]  No trace data for quantity: MotionSetup1.Position",
+    "Project: MotionAH20, Design: G2Sector (Transient, XY), [info]  Normal completion of simulation on server: Local Machine. (03:05:23 AM  Nov 13, 2026)"
+  ],
+  "project_sha256": "2a8a8bfe7e690b5ab616a3a5a29fcab53222f33dbdfb700c39e1713a2673201c",
+  "G1_unchanged": true
+}

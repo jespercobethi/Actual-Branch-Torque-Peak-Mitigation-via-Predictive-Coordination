@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-11T12:18:40.223582+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_causal_credit_reserve_20261111_v32",
+  "hypothesis": "Latepositiveforcecannotreplaceoverloadlostmomentumwhenallcurrentsarealreadycapped. Causallyprechargeafterreceivedcapacityasymmetrywhileloadutilization<.65, rawtasklagsandmovesforward; retainatighterimpulsereserve.",
+  "reserve_equivalent_speed_deg_s": [
+    0.15,
+    0.2
+  ],
+  "charge_rate_s_inverse": 2.0,
+  "charge_total_cap": "0.01*originalnominaltorquescale",
+  "charge_target": "min(2*newreserve,Jeq*positivecurrentrawtaskvelocityheadroom,originalJeq*maxRate)",
+  "current_ceiling": "98percentofperbranchmeasuredpastvectorpeak, frozenwhenasymmetricreportfirstarrives; originalactionisneverclampedbythisextra-onlyceiling",
+  "disable_charge_after_first_observed_utilization_ge_p8": true,
+  "overload_recovery_enabled": [
+    false,
+    true
+  ],
+  "util_start": 0.625,
+  "original_PG_reserve_parameter_unchanged": true,
+  "internal_spending_floor_tightened": true,
+  "original_hard_ledger_bounds": "[0,Jeq*maxRate] unchanged",
+  "hardwarecurrent_voltage_slew_PI_model_reference_and_actual_gates_unchanged": true,
+  "no_trueplant_or_future_schedule_or_offlinebaseline": true,
+  "maximum_screen": 84,
+  "maximum_old96extension": 96,
+  "next_independent_bases_locked": [
+    3398100,
+    3398200,
+    3398300
+  ]
+}

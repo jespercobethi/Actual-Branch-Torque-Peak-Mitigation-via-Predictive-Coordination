@@ -1,0 +1,34 @@
+{
+  "processes": [
+    {
+      "pid": 42804,
+      "exit_code": 0,
+      "isolated_preference_directory": "E:\\G0_MATLAB_Preferences_Validation_v7_20261106\\smoke_bdc799f1bf6f48919a0ca2af18a5e882",
+      "name": "smoke",
+      "finished_utc": "2026-11-06T11:58:22.7149374Z",
+      "expected_exit_code": 0,
+      "timeout": false,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_isolated_runtime_20261106\\smoke.log"
+    },
+    {
+      "pid": 41500,
+      "exit_code": 1,
+      "isolated_preference_directory": "E:\\G0_MATLAB_Preferences_Validation_v7_20261106\\intentional_error_f790f52ba1684147871504f90079bd98",
+      "name": "intentional_error",
+      "finished_utc": "2026-11-06T11:58:28.7514580Z",
+      "expected_exit_code": 1,
+      "timeout": false,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_isolated_runtime_20261106\\intentional_error.log"
+    }
+  ],
+  "core_checks": 13,
+  "full_G0_pass": false,
+  "actual_version": "9.11.0.1769968 (R2021b)",
+  "actual_root": "E:\\matlab",
+  "status": "RUNTIME_SMOKE_PASS_FULL_REGRESSION_PENDING",
+  "preference_isolation_mode": "fresh_per_process",
+  "optimization_license": 1,
+  "core_passed": 13,
+  "expected_error_exit": 1,
+  "preference_isolation_root": "E:\\G0_MATLAB_Preferences_Validation_v7_20261106"
+}

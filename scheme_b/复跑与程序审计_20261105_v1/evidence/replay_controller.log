@@ -1,0 +1,24 @@
+START observed_baselines worker=1 PID=13504
+START observed_baselines worker=2 PID=30840
+COMPLETE observed_baselines done=8 failed=0
+START ablations worker=1 PID=29800
+START ablations worker=2 PID=7088
+COMPLETE ablations done=16 failed=0
+START development worker=1 PID=32772
+START development worker=2 PID=36560
+COMPLETE development done=24 failed=0
+START calibration worker=1 PID=38788
+START calibration worker=2 PID=22808
+COMPLETE calibration done=8 failed=0
+START context_development worker=1 PID=39244
+START context_development worker=2 PID=31096
+COMPLETE context_development done=24 failed=0
+START validation worker=1 PID=15004
+START validation worker=2 PID=16016
+COMPLETE validation done=96 failed=0
+START window_audits worker=1 PID=39900
+START window_audits worker=2 PID=37036
+COMPLETE window_audits
+START postprocess worker=1 PID=38520
+START postprocess worker=2 PID=12776
+COMPLETE postprocess

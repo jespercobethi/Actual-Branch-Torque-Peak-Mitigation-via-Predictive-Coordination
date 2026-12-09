@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-13T10:05:48.384003+00:00",
+  "stage": "calibration",
+  "tag": "g4_dc_calibration_plan_v2_20261113a",
+  "command": [
+    "E:\\matlab\\bin\\matlab.exe",
+    "-wait",
+    "-batch",
+    "addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/B_联合预测控制与额定闭合_20261110_v12/g34_repair_20261113_v1/g4_cpp');g4_export_dc_v2('calibration','g4_dc_calibration_plan_v2_20261113a');",
+    "-logfile",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\g4_dc_calibration_plan_v2_20261113a.matlab.log"
+  ],
+  "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v2.m",
+  "source_sha256": "89a8e3c0a03b7a911479c40dbd803cdfcc72b8c6fe8217e02fa28491b9e98aa7",
+  "protocol_sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427",
+  "seed_registration_sha256": "04c7787fdeb18cb5ffd6cb2b71a210ddda41ca8fc0b416204ff6669725ca52ad",
+  "count": 24,
+  "seed_base": 3402100,
+  "destination": "E:\\B_G34_20261113_v1\\g4_cpp\\tasks\\calibration_g4_dc_calibration_plan_v2_20261113a",
+  "preferences": "E:\\B_G34_20261113_v1\\g4_cpp\\_matlabprefs\\g4_dc_calibration_plan_v2_20261113a",
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "MATLAB_PREFDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_matlabprefs\\g4_dc_calibration_plan_v2_20261113a",
+    "ZIG_GLOBAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_global_cache",
+    "ZIG_LOCAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_local_cache"
+  },
+  "formal_V_S_generation_permitted": false,
+  "executed": false,
+  "actual_exit_code": null
+}

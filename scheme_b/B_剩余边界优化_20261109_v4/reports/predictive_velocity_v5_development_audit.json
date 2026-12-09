@@ -1,0 +1,137 @@
+{
+  "status": "V5_PREDICTIVE_VELOCITY_DEVELOPMENT_AUDITED",
+  "candidates": [
+    {
+      "candidate": "predictive_v5_050",
+      "stress_representative_gain_percent": -4.411059138000262,
+      "per_case_original_gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": 8.157627091286246,
+        "peak_harm_pct_case": "V039",
+        "RMSE_harm_pct": -24.842589719861795,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.005281314987515273,
+        "current_harm_pct_case": "V039",
+        "share_harm_pct": 3.1676796700665477,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": -0.01979999999999993,
+        "reverse_speed_worsening_deg_s": -0.5112122457906798
+      },
+      "eligible_for_full_observed_stress": false,
+      "guard_active_updates": 10297,
+      "nominal_projected_velocity_floor_still_unmet_updates": 4219
+    },
+    {
+      "candidate": "predictive_v5_100",
+      "stress_representative_gain_percent": -4.417493678972306,
+      "per_case_original_gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": 8.157627091286246,
+        "peak_harm_pct_case": "V039",
+        "RMSE_harm_pct": -24.842589719861795,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.005756417638402844,
+        "current_harm_pct_case": "V039",
+        "share_harm_pct": 3.1676796700665477,
+        "share_harm_pct_case": "S009",
+        "reverse_extra_s": -0.01979999999999993,
+        "reverse_speed_worsening_deg_s": -0.516125918388
+      },
+      "eligible_for_full_observed_stress": false,
+      "guard_active_updates": 10297,
+      "nominal_projected_velocity_floor_still_unmet_updates": 4209
+    }
+  ],
+  "changed_controller_trajectories": 12,
+  "zero_gain_regression_trajectories": 1,
+  "independent_raw_metric_checks": 192,
+  "independent_nominal_velocity_checks": 20594,
+  "maximum_nominal_velocity_reconstruction_error_rad_s": 7.91033905045424e-16,
+  "source_frozen_before_v5_runs": true,
+  "old_new40_interval_tasks_used_for_control_development": false,
+  "eligible_candidates": [],
+  "new_actor_adopted": false,
+  "new_independent_control_validation": false,
+  "original_stress_5percent_target_still_unmet": true,
+  "interpretation": "Finite tested families only. Tracking/reversal benefits cannot substitute for failed actual-branch peak/excess gates; no global infeasibility theorem.",
+  "artifacts": [
+    {
+      "path": "results\\predictive_v5_050\\S001__predictive_v5_050.mat",
+      "sha256": "3e4ae6a8c2e0fb8b5af0e89f48a2b2e2e76b77f17862deca1ddbc657b28bbea9"
+    },
+    {
+      "path": "results\\predictive_v5_050\\S005__predictive_v5_050.mat",
+      "sha256": "c2d275c5635ad69ed713b98518961c258752fc37bbe19ab4f6f3bdc6617248eb"
+    },
+    {
+      "path": "results\\predictive_v5_050\\S009__predictive_v5_050.mat",
+      "sha256": "3d0efb8567eee17995d44217dc977b7d684c0657a6b3133b8942dff48bbc952f"
+    },
+    {
+      "path": "results\\predictive_v5_050\\S013__predictive_v5_050.mat",
+      "sha256": "2b9a3667077f714595f67ff6430cef167f5c3269dcab07f892a81543e4689343"
+    },
+    {
+      "path": "results\\predictive_v5_050\\V039__predictive_v5_050.mat",
+      "sha256": "ef1e1f4ce68e50ca8188495110ff374c43da20b747381773369fb6caf932aa8f"
+    },
+    {
+      "path": "results\\predictive_v5_050\\V067__predictive_v5_050.mat",
+      "sha256": "0c7211d6f81d020fe8235d97a47f5886f99de02177b145a08e716a0fef0b2f0e"
+    },
+    {
+      "path": "results\\predictive_v5_100\\S001__predictive_v5_100.mat",
+      "sha256": "6f4142d562005031182233ffb30bf257c1173c0cea1268ee628387809131f67f"
+    },
+    {
+      "path": "results\\predictive_v5_100\\S005__predictive_v5_100.mat",
+      "sha256": "1eca8943d5ad9515ffca34f39efb5f8cf9768090990a7b96a204ddd6caf21e12"
+    },
+    {
+      "path": "results\\predictive_v5_100\\S009__predictive_v5_100.mat",
+      "sha256": "14195de21778eddfa50dc4e3a1a4cc07ca72413d9a5730d9c1e864a5dc6e7523"
+    },
+    {
+      "path": "results\\predictive_v5_100\\S013__predictive_v5_100.mat",
+      "sha256": "6aa8718e14c52329fbb2bcf983aef897a4d7fb615e7c605286939eb34b046242"
+    },
+    {
+      "path": "results\\predictive_v5_100\\V039__predictive_v5_100.mat",
+      "sha256": "2fa1d17f59abfcc8784115e4fe8d4b5e46daf862aa8cf14c12c63ee3f01e58d8"
+    },
+    {
+      "path": "results\\predictive_v5_100\\V067__predictive_v5_100.mat",
+      "sha256": "b65d095fabb12d4b596f47cb1edc83b3b753c94c3cfc44109a665c437c4bffbc"
+    }
+  ]
+}

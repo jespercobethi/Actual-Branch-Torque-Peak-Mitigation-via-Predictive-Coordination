@@ -1,0 +1,52 @@
+{
+  "decisions": [
+    {
+      "checkpoint_id": "conditional_model_scope",
+      "answer": "暂无，先完成条件性仿真模型"
+    }
+  ],
+  "steps": [
+    {
+      "step": "execute_72_development_trajectories",
+      "status": "passed"
+    },
+    {
+      "step": "test_short_client_bridge",
+      "status": "passed"
+    },
+    {
+      "step": "solve_conditional_nonlinear_motor",
+      "status": "passed"
+    },
+    {
+      "step": "check_conditional_thermal_network",
+      "status": "passed"
+    },
+    {
+      "step": "test_protection_and_mapping_modules",
+      "status": "passed"
+    },
+    {
+      "step": "measure_10000_update_latency",
+      "status": "passed"
+    },
+    {
+      "step": "restore_real_ANSYS_models_and_fields",
+      "status": "passed"
+    },
+    {
+      "step": "verify_final_delivery_integrity",
+      "status": "passed"
+    }
+  ],
+  "expected_steps": [
+    "execute_72_development_trajectories",
+    "test_short_client_bridge",
+    "solve_conditional_nonlinear_motor",
+    "check_conditional_thermal_network",
+    "test_protection_and_mapping_modules",
+    "measure_10000_update_latency",
+    "restore_real_ANSYS_models_and_fields",
+    "verify_final_delivery_integrity"
+  ]
+}

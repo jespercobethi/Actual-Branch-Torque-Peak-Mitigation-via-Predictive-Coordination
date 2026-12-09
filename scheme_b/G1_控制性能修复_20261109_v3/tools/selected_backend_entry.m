@@ -1,0 +1,1 @@
+addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261108_v2/src');setup_g1();test_fast_backend('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261108_v2','protocol_blade_support.json','blade_5');benchmark_final_controller('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261108_v2','protocol_blade_support.json','blade_5');

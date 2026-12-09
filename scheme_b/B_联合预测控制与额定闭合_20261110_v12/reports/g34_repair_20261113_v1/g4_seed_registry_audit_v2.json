@@ -1,0 +1,3420 @@
+{
+  "material_passport": {
+    "origin_skill": "academic-research-suite/experiment-agent",
+    "mode": "validate/read-only seed registry",
+    "status": "ANALYZED",
+    "version_label": "g4_seed_registry_audit_v2",
+    "permitted_use": "reserve seed identifiers only; no controller, profile or acceptance freeze"
+  },
+  "utc": "2026-11-13T09:41:30.282266+00:00",
+  "status": "SEED_IDENTIFIERS_RESERVED_WITH_HISTORICAL_INDEX_WARNING",
+  "allocations": [
+    {
+      "prefix": "D",
+      "stage": "development",
+      "count": 32,
+      "base": 3401100,
+      "index_first": 1,
+      "index_last": 32,
+      "plant_seed_interval": [
+        3401101,
+        3401132
+      ],
+      "noise_seed_interval": [
+        3401100001,
+        3401100032
+      ],
+      "plant_formula": "base + i",
+      "noise_formula": "base * 1000 + i",
+      "i_inclusive": [
+        1,
+        32
+      ],
+      "exact_prior_seed_intersection": [],
+      "conservative_old_base_1_to999_block_intersections": [],
+      "earlier_new_group_intersection": [],
+      "all_plant_and_noise_in_uint32_range": true,
+      "maximum_allowed_base_for_this_count": 4294967,
+      "uint32_noise_headroom": 893867263,
+      "available_and_reserved_in_this_report": true
+    },
+    {
+      "prefix": "C",
+      "stage": "calibration",
+      "count": 24,
+      "base": 3402100,
+      "index_first": 1,
+      "index_last": 24,
+      "plant_seed_interval": [
+        3402101,
+        3402124
+      ],
+      "noise_seed_interval": [
+        3402100001,
+        3402100024
+      ],
+      "plant_formula": "base + i",
+      "noise_formula": "base * 1000 + i",
+      "i_inclusive": [
+        1,
+        24
+      ],
+      "exact_prior_seed_intersection": [],
+      "conservative_old_base_1_to999_block_intersections": [],
+      "earlier_new_group_intersection": [],
+      "all_plant_and_noise_in_uint32_range": true,
+      "maximum_allowed_base_for_this_count": 4294967,
+      "uint32_noise_headroom": 892867271,
+      "available_and_reserved_in_this_report": true
+    },
+    {
+      "prefix": "V",
+      "stage": "formal_validation",
+      "count": 80,
+      "base": 3403100,
+      "index_first": 1,
+      "index_last": 80,
+      "plant_seed_interval": [
+        3403101,
+        3403180
+      ],
+      "noise_seed_interval": [
+        3403100001,
+        3403100080
+      ],
+      "plant_formula": "base + i",
+      "noise_formula": "base * 1000 + i",
+      "i_inclusive": [
+        1,
+        80
+      ],
+      "exact_prior_seed_intersection": [],
+      "conservative_old_base_1_to999_block_intersections": [],
+      "earlier_new_group_intersection": [],
+      "all_plant_and_noise_in_uint32_range": true,
+      "maximum_allowed_base_for_this_count": 4294967,
+      "uint32_noise_headroom": 891867215,
+      "available_and_reserved_in_this_report": true
+    },
+    {
+      "prefix": "S",
+      "stage": "named_stress",
+      "count": 16,
+      "base": 3404100,
+      "index_first": 1,
+      "index_last": 16,
+      "plant_seed_interval": [
+        3404101,
+        3404116
+      ],
+      "noise_seed_interval": [
+        3404100001,
+        3404100016
+      ],
+      "plant_formula": "base + i",
+      "noise_formula": "base * 1000 + i",
+      "i_inclusive": [
+        1,
+        16
+      ],
+      "exact_prior_seed_intersection": [],
+      "conservative_old_base_1_to999_block_intersections": [],
+      "earlier_new_group_intersection": [],
+      "all_plant_and_noise_in_uint32_range": true,
+      "maximum_allowed_base_for_this_count": 4294967,
+      "uint32_noise_headroom": 890867279,
+      "available_and_reserved_in_this_report": true
+    }
+  ],
+  "generator_rule": {
+    "verified_in_export_source": true,
+    "verified_uint32_assert_in_sample_source": true,
+    "plant": "plant_seed = base + i; i=1..N",
+    "noise": "noise_seed = base * 1000 + i; integer arithmetic before any cast",
+    "uint32_required_integer_interval": [
+      0,
+      4294967295
+    ],
+    "source_guard": "assert(cfg.measurement.seed<2^32)",
+    "derived_base_guard": "base <= floor((2^32-1-N)/1000); also verify nonnegative plant/noise identifiers",
+    "maximum_base_with_N80": 4294967,
+    "no_modulo_wrap_or_cast_permitted": true,
+    "default_base_declarations_from_sample_source": [
+      3360100,
+      3360200
+    ],
+    "recorded_pair_rows_checked": 1192,
+    "unique_recorded_pairs_checked": 464,
+    "pair_failures": [
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/32",
+        "plant_seed": 3381201,
+        "noise_seed": 3381200001,
+        "index": 33,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/33",
+        "plant_seed": 3381202,
+        "noise_seed": 3381200002,
+        "index": 34,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/34",
+        "plant_seed": 3381203,
+        "noise_seed": 3381200003,
+        "index": 35,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/35",
+        "plant_seed": 3381204,
+        "noise_seed": 3381200004,
+        "index": 36,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/36",
+        "plant_seed": 3381205,
+        "noise_seed": 3381200005,
+        "index": 37,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/37",
+        "plant_seed": 3381206,
+        "noise_seed": 3381200006,
+        "index": 38,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/38",
+        "plant_seed": 3381207,
+        "noise_seed": 3381200007,
+        "index": 39,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/39",
+        "plant_seed": 3381208,
+        "noise_seed": 3381200008,
+        "index": 40,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/40",
+        "plant_seed": 3381209,
+        "noise_seed": 3381200009,
+        "index": 41,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/41",
+        "plant_seed": 3381210,
+        "noise_seed": 3381200010,
+        "index": 42,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/42",
+        "plant_seed": 3381211,
+        "noise_seed": 3381200011,
+        "index": 43,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/43",
+        "plant_seed": 3381212,
+        "noise_seed": 3381200012,
+        "index": 44,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/44",
+        "plant_seed": 3381213,
+        "noise_seed": 3381200013,
+        "index": 45,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/45",
+        "plant_seed": 3381214,
+        "noise_seed": 3381200014,
+        "index": 46,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/46",
+        "plant_seed": 3381215,
+        "noise_seed": 3381200015,
+        "index": 47,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/47",
+        "plant_seed": 3381216,
+        "noise_seed": 3381200016,
+        "index": 48,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/48",
+        "plant_seed": 3381217,
+        "noise_seed": 3381200017,
+        "index": 49,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/49",
+        "plant_seed": 3381218,
+        "noise_seed": 3381200018,
+        "index": 50,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/50",
+        "plant_seed": 3381219,
+        "noise_seed": 3381200019,
+        "index": 51,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/51",
+        "plant_seed": 3381220,
+        "noise_seed": 3381200020,
+        "index": 52,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/52",
+        "plant_seed": 3381221,
+        "noise_seed": 3381200021,
+        "index": 53,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/53",
+        "plant_seed": 3381222,
+        "noise_seed": 3381200022,
+        "index": 54,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/54",
+        "plant_seed": 3381223,
+        "noise_seed": 3381200023,
+        "index": 55,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+        "pointer": "/rows/55",
+        "plant_seed": 3381224,
+        "noise_seed": 3381200024,
+        "index": 56,
+        "base": 3381200,
+        "index_origin": "explicit_index",
+        "stage": "development",
+        "matches_generation_rule": false
+      }
+    ],
+    "recorded_pair_uint32_violations": [],
+    "raw_index_recipe_warnings_count": 24,
+    "historical_index_warning_blocks_new_disjoint_identifiers": false
+  },
+  "existing_inventory": {
+    "json_sources_scanned": 90,
+    "parse_failures": [],
+    "unique_explicit_plant_seed_count": 464,
+    "explicit_plant_seed_intervals": [
+      [
+        3381101,
+        3381132
+      ],
+      [
+        3381201,
+        3381224
+      ],
+      [
+        3381301,
+        3381380
+      ],
+      [
+        3381401,
+        3381416
+      ],
+      [
+        3382201,
+        3382224
+      ],
+      [
+        3396101,
+        3396124
+      ],
+      [
+        3397101,
+        3397124
+      ],
+      [
+        3398101,
+        3398124
+      ],
+      [
+        3398201,
+        3398280
+      ],
+      [
+        3398301,
+        3398316
+      ],
+      [
+        3399101,
+        3399124
+      ],
+      [
+        3399201,
+        3399280
+      ],
+      [
+        3399301,
+        3399316
+      ]
+    ],
+    "unique_explicit_noise_seed_count": 464,
+    "explicit_noise_seed_intervals": [
+      [
+        3381100001,
+        3381100032
+      ],
+      [
+        3381200001,
+        3381200024
+      ],
+      [
+        3381300001,
+        3381300080
+      ],
+      [
+        3381400001,
+        3381400016
+      ],
+      [
+        3382200001,
+        3382200024
+      ],
+      [
+        3396100001,
+        3396100024
+      ],
+      [
+        3397100001,
+        3397100024
+      ],
+      [
+        3398100001,
+        3398100024
+      ],
+      [
+        3398200001,
+        3398200080
+      ],
+      [
+        3398300001,
+        3398300016
+      ],
+      [
+        3399100001,
+        3399100024
+      ],
+      [
+        3399200001,
+        3399200080
+      ],
+      [
+        3399300001,
+        3399300016
+      ]
+    ],
+    "all_seed_references_including_declared_bases_count": 1332,
+    "declared_or_conservatively_excluded_bases": [
+      3360100,
+      3360200,
+      3381100,
+      3381200,
+      3381300,
+      3381400,
+      3382200,
+      3396100,
+      3396200,
+      3396300,
+      3397100,
+      3397200,
+      3397300,
+      3398100,
+      3398200,
+      3398300,
+      3399100,
+      3399200,
+      3399300
+    ],
+    "historical_planned_reservations": [
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_acceptance_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "V",
+        "count": 80,
+        "stage": "primary",
+        "base": 3396200,
+        "plant_interval": [
+          3396201,
+          3396280
+        ],
+        "noise_interval": [
+          3396200001,
+          3396200080
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_acceptance_execution_freeze.json",
+        "pointer": "/planned/1",
+        "prefix": "S",
+        "count": 16,
+        "stage": "stress",
+        "base": 3396300,
+        "plant_interval": [
+          3396301,
+          3396316
+        ],
+        "noise_interval": [
+          3396300001,
+          3396300016
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_calibration_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "K",
+        "count": 24,
+        "stage": "calibration",
+        "base": 3396100,
+        "plant_interval": [
+          3396101,
+          3396124
+        ],
+        "noise_interval": [
+          3396100001,
+          3396100024
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_acceptance_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "V",
+        "count": 80,
+        "stage": "primary",
+        "base": 3397200,
+        "plant_interval": [
+          3397201,
+          3397280
+        ],
+        "noise_interval": [
+          3397200001,
+          3397200080
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_acceptance_execution_freeze.json",
+        "pointer": "/planned/1",
+        "prefix": "S",
+        "count": 16,
+        "stage": "stress",
+        "base": 3397300,
+        "plant_interval": [
+          3397301,
+          3397316
+        ],
+        "noise_interval": [
+          3397300001,
+          3397300016
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_calibration_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "K",
+        "count": 24,
+        "stage": "calibration",
+        "base": 3397100,
+        "plant_interval": [
+          3397101,
+          3397124
+        ],
+        "noise_interval": [
+          3397100001,
+          3397100024
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\acceptance_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "V",
+        "count": 80,
+        "stage": "primary",
+        "base": 3398200,
+        "plant_interval": [
+          3398201,
+          3398280
+        ],
+        "noise_interval": [
+          3398200001,
+          3398200080
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\acceptance_execution_freeze.json",
+        "pointer": "/planned/1",
+        "prefix": "S",
+        "count": 16,
+        "stage": "stress",
+        "base": 3398300,
+        "plant_interval": [
+          3398301,
+          3398316
+        ],
+        "noise_interval": [
+          3398300001,
+          3398300016
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      },
+      {
+        "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\calibration_execution_freeze.json",
+        "pointer": "/planned/0",
+        "prefix": "K",
+        "count": 24,
+        "stage": "calibration",
+        "base": 3398100,
+        "plant_interval": [
+          3398101,
+          3398124
+        ],
+        "noise_interval": [
+          3398100001,
+          3398100024
+        ],
+        "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+      }
+    ],
+    "exclusion_rule": "Also exclude complete i=1..999 plant/noise blocks around retained declared seed bases. This intentionally overexcludes identifiers and does not assert all such tasks were executed.",
+    "source_input_changes_during_audit": []
+  },
+  "source_evidence": [
+    {
+      "role": "export_inputs",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\src\\+g1v37\\export_inputs.m",
+      "sha256": "a39143c7defb9910133f99c9c3abbdd738504f4d697ae11368109b360b333057",
+      "matched_lines": [
+        {
+          "line": 6,
+          "text": "assert(startsWith(which('bweek3.sample'),fullfile(g1,'source_g0')));"
+        },
+        {
+          "line": 12,
+          "text": "if strcmp(stage,'calibration'),stages={'calibration'};counts=24;seedbases=3399100;prefixes={'K'};"
+        },
+        {
+          "line": 15,
+          "text": " stages={'primary','stress'};counts=[80 16];seedbases=[3399200 3399300];prefixes={'V','S'};"
+        },
+        {
+          "line": 22,
+          "text": "  cfg=bweek3.sample('validation',index,base.controller,seedbases(group));cfg.b_case_id=casename;cfg.scenario.name=casename;cfg.sample.split=stages{group};cfg.w3_split=stages{group};"
+        },
+        {
+          "line": 23,
+          "text": "  if strcmp(stages{group},'stress'),cfg=g1final.stress_case(cfg,index,g1);end"
+        },
+        {
+          "line": 24,
+          "text": "  job=struct('case_id',casename,'stage',stages{group},'index',index,'base',seedbases(group),'plant_seed',seedbases(group)+index,'noise_seed',seedbases(group)*1000+index,'new_independent_task',true);"
+        },
+        {
+          "line": 25,
+          "text": "  assert(cfg.sample.seed==job.plant_seed&&cfg.measurement.seed==job.noise_seed);"
+        },
+        {
+          "line": 40,
+          "text": "  stream=RandStream('mt19937ar','Seed',cfg.measurement.seed);noise=randn(stream,count+1,14).*cfg.measurement.std;initial=zeros(14,1);if isfield(cfg,'initial_state'),initial=cfg.initial_state;end"
+        },
+        {
+          "line": 49,
+          "text": "  receipts{end+1}=struct('case_id',casename,'stage',stages{group},'plant_seed',job.plant_seed,'noise_seed',job.noise_seed,'sha256',bweek4.sha256_file(path),'vector_export_reference_max_difference',maximum_reference_difference); %#ok<AGROW>"
+        },
+        {
+          "line": 53,
+          "text": "bweek2.write_json(fullfile(root,'evidence',['g1_reverse_repair_20261112_v36_input_' stage '_receipt.json']),struct('cases',{receipts},'count',numel(receipts),'new_exogenous_profiles',true,'MATLAB_RandStream',true,'controller_true_or_future_information_added',false));"
+        }
+      ]
+    },
+    {
+      "role": "sample",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\sample.m",
+      "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028",
+      "matched_lines": [
+        {
+          "line": 3,
+          "text": "seeds=struct('calibration',3360100,'validation',3360200);"
+        },
+        {
+          "line": 5,
+          "text": "assert(isfield(seeds,split));stream=RandStream('mt19937ar','Seed',seeds.(split)+index);"
+        },
+        {
+          "line": 16,
+          "text": "cls=mod(index-1,4)+1;load=60000+40000*rand(stream);"
+        },
+        {
+          "line": 24,
+          "text": "if cls==3,s.load_schedule=[0 0;loadtime load;heavytime 180000;heavyend load;unload 18000];end"
+        },
+        {
+          "line": 25,
+          "text": "if cls==4,s.report_delay=round((.005+.02*rand(stream))*1e4)/1e4;end"
+        },
+        {
+          "line": 26,
+          "text": "cfg.measurement.seed=seeds.(split)*1000+index;assert(cfg.measurement.seed<2^32);"
+        },
+        {
+          "line": 28,
+          "text": "if cls==1,cfg.measurement.std=zeros(1,14);end"
+        },
+        {
+          "line": 32,
+          "text": "cfg.scenario=s;cfg.sample=struct('split',split,'index',index,'class',cls,'seed',seeds.(split)+index);"
+        }
+      ]
+    },
+    {
+      "role": "stress_case",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\src\\+g1final\\stress_case.m",
+      "sha256": "a8e5274a002c054d35539a9190d72645fab5b48e133cf95e4770358817b480f9",
+      "matched_lines": [
+        {
+          "line": 3,
+          "text": "spec=jsondecode(fileread(fullfile(root,'config/stress_spec.json')));group=floor((index-1)/4)+1;"
+        },
+        {
+          "line": 6,
+          "text": "if group==1"
+        },
+        {
+          "line": 8,
+          "text": "elseif group==2"
+        },
+        {
+          "line": 9,
+          "text": " cfg.scenario.report_delay=spec.maximum_report_delay_s;cfg.measurement.std=cfg.measurement.std*1.5;"
+        },
+        {
+          "line": 10,
+          "text": "elseif group==3"
+        },
+        {
+          "line": 15,
+          "text": "loadtime=cfg.scenario.load_schedule(2,1);cfg.scenario.load_schedule=[0 0;loadtime spec.base_load_Nm;2.55 180000;3.20 spec.base_load_Nm;4.1 18000];"
+        },
+        {
+          "line": 18,
+          "text": "cfg.sample.stress_group=group;cfg.sample.stress_evidence='HYPOTHETICAL_NAMED_BOUNDARY_CASE';pitch.validate_config(cfg);"
+        }
+      ]
+    }
+  ],
+  "json_sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\acceptance_disk_scheduling_v25.json",
+      "sha256": "0039bdb7f05bbf094daceb0d811c15edc9c2b34f980f282eba88c0a660d6646d",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\active_controller_current.json",
+      "sha256": "24dd3359525d2b3b4de15c36c95c0918cedae8beac153e18d0f5d871f6fbeb71",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\active_G2_design_current.json",
+      "sha256": "51202e753829f752a8470fae53d5cd3eb36bfc30ecee07d58c895b1cf0f0e4c4",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\active_G3_conditional_current.json",
+      "sha256": "c13e1322db7b41abf8403a63a5566d116dddc0f6884e21d6e4ce5578ea6465b2",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\active_storage_no_C_20261111.json",
+      "sha256": "06ff8acb9bf05ded06d8c46b2732a56288f89871d12039e4bf576571e94c1f03",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\analytic_thermal_validation_protocol.json",
+      "sha256": "959e29f06b191ad6680aece5b6598b7783c8b08bf5cf8eda46ac8c74040baaa6",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\angle_field_execution_freeze.json",
+      "sha256": "10a252f1d293dfd8edbbb5f03619d358a1de313dda44da8e1cac8535d30040a5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\archive_retention_20261112.json",
+      "sha256": "019548994b0b21d1226bb8c4313b66bd69b1c04e8c4f847d39a6d319254bb603",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\bounded_counterexample_regression_freeze.json",
+      "sha256": "257f4c0574ad0e2764ed43e3167b090ad35392fbd9760a89e38f79b0d503831d",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\bounded_extension_selection.json",
+      "sha256": "00364b2dab602ffdb1604a00093c292b917a0b58be15f9dd040e22fe10fc9253",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\bounded_margin_recovery_v21_protocol.json",
+      "sha256": "adb256471eb3a956afba3b1b56729f87cfb083ec0dc10541817aa0806d4f7823",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\capacity_prearm_v30_protocol.json",
+      "sha256": "0056dbb394e96bc79be1e71320362f32c4d41b75ff6967ecc4cef5da88452503",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\causal_credit_reserve_v32_protocol.json",
+      "sha256": "426ba0c0d4e0e9ff63720b0225063635f3a5cfaa9cdbea263ff0c8be6c3ea7b2",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\data_cleanup_20261111.json",
+      "sha256": "1a08029878a626037c7909a6d1deaf8c48b0c963d618b3d5ac56951e1c82a056",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\data_retention_current_20261112.json",
+      "sha256": "a2c805a601c9884f749845edaa1943e2b8f16a6c3930355330cef710d3a77696",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\delay_trim_v34_protocol.json",
+      "sha256": "4d47c96d558187f5f1a4f14b493615cc2d5cafadc6f6331fdc4ecda1324840d5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\early_credit_v16_protocol.json",
+      "sha256": "c67b3a1df45492c64be5bad15428b77842156449010976d50e743c313a381772",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\early_refined_v17_protocol.json",
+      "sha256": "11a6105e728f4e2049353b619bdbbc4a5c0bbe04dff21dc487e66ac37e0f89cd",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\experiment_pause_20261111.json",
+      "sha256": "96b270b0386e454bc0a6388d36c37ea6da3cdef1428a7444f177b82e11d5d200",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3399100,
+        3399200,
+        3399300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\extended_lead_v15_protocol.json",
+      "sha256": "8a4e8770bf74b2423caa982ab040a0da37775547e24a93e8ac5e00824c6cd6ea",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\fast_load_v33_protocol.json",
+      "sha256": "74e302b78f40b67645cd025de329e8165737839a306ec9ae497f383744bea047",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\fast_load_v33_protocol_erratum.json",
+      "sha256": "1bbc1945bdc4f342712d5216727b9cdc325be319ae97f982c3f330ba1777917e",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\final_full_pipeline.json",
+      "sha256": "c7e9e9de9473129925099675da9f6f91524131274395bb4333a435c653cc62a0",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\final_MATLAB_interface.json",
+      "sha256": "d25433be4c9165bd537a0d61c8d64180b10b3ebbc5584260699ec63328f5eeac",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\frozen_local_angle_model.json",
+      "sha256": "34aa27bd5b82a300633e4fa0778d06d89264807f60c4200b499dbcb2dfc071f3",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\frozen_selected_control_v17.json",
+      "sha256": "00d2c9f840916b542561296bf7f89d64f6575a4c9fdc5ce42c0ce322e3b0490b",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3396100,
+        3396200,
+        3396300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\frozen_selected_control_v25.json",
+      "sha256": "26d0a630f9ad5dd2d6e6ed32f7f78501e0553b337b3c87a2ae7612d019bd5b41",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\frozen_v17_calibration.json",
+      "sha256": "e269f8274becddd86704a3426b0d0fa928fae94d8902baa6f56493fc92e0340b",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 24,
+      "plant_intervals": [
+        [
+          3396101,
+          3396124
+        ]
+      ],
+      "noise_seed_count": 24,
+      "noise_intervals": [
+        [
+          3396100001,
+          3396100024
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3396100
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 24,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\frozen_v25_calibration.json",
+      "sha256": "6bad976936c20cd448e223600f11b569605c811559eb68e8958d78f087bde191",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 24,
+      "plant_intervals": [
+        [
+          3397101,
+          3397124
+        ]
+      ],
+      "noise_seed_count": 24,
+      "noise_intervals": [
+        [
+          3397100001,
+          3397100024
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3397100
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 24,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\full_allocation_v29_protocol.json",
+      "sha256": "bf2f5a2c86287ea9d086d4a30dc5ffb53b6736d972217ffffcce8bb6e9e5940c",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\g1_v36_protocol.json",
+      "sha256": "7263b789f7a94910f04f9be326b4f406d6931b80b6d021af2904d95b1b3d2d1d",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3399100,
+        3399200,
+        3399300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\g1_v36_refinement_protocol.json",
+      "sha256": "97f9f4c6172055bcfbefc408ebbec6bdcb8b2f670f95a397ac83dea1965718c5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\g1_v37_risk_protocol.json",
+      "sha256": "30363f4462a85d30a5f9232033f26a2e30d5ddfa424ee30211eedb6c99676d18",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\g1_v37_validation_protocol.json",
+      "sha256": "d1d6083a8a95c0b585e02cdc71618a54be97eeb33588bd28fcfddbfc7953ef55",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3399100,
+        3399200,
+        3399300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\governor_feedback_v28_protocol.json",
+      "sha256": "a63365f3e286f6a37b1e24880fcd4469f82918465dfafc6daeab63c143f56f04",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\holding_v13_protocol.json",
+      "sha256": "6d437edfdf1e9796300831cb4659bf01312b4a996bd790c57c4bde8856b780b8",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\incremental_mesh_protocol.json",
+      "sha256": "3077a68407af3f44f15de4d8dfc7c539ca5e167f46877aabc2fb1e683c2dc373",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\incremental_mesh_protocol_v2.json",
+      "sha256": "cd2673713840e76516f5ca1e4b17e782e035c907924dc0fbda760043a5b9d36f",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\joint_activation_recovery_v22_protocol.json",
+      "sha256": "1dd0416a3d2f70fdc326612777db3433aea2571cb5c8d30173270e4d9f0f66fc",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\joint_corner_v24_protocol.json",
+      "sha256": "19bed644b54793e9ce2a497680955d57d76f0534b9f7098a496f6a506f7eb93c",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\joint_diagnostic_layout.json",
+      "sha256": "d24cf23d704b202c339ae007fad9f1df3041872a1058dff25de01232afa6780e",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\joint_forward_qp_v27_protocol.json",
+      "sha256": "5e819acee6b592a501f7cc8893e3330d7d6750b5345f305799bed65fccf58cce",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\joint_forward_qp_v27_v2_protocol.json",
+      "sha256": "8141457f6550de97295b3beaca7222533c6c05ff566fe0f5af5074eeaae9f85f",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\jointcorner_counterexample_regression_freeze.json",
+      "sha256": "70329e1f2f136b42a97842853c3f389cbb0a67d49648724ca9da44252d6a6b6f",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\jointrecovery_counterexample_regression_freeze.json",
+      "sha256": "b08aa702ecc2f4a9d7cccc5595a003fb7654b4989d6912ec49409636c069cbfa",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\jointrecovery_extension_selection.json",
+      "sha256": "2ab9abb856291d3f38df12518dd0024531f84935f55cf5a420a7d0c18e619ff5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\jointrecovery_u650_followup_protocol.json",
+      "sha256": "b4934a5a512c423c0d95b3dd124848215e18253fbe9e1dc47722cf20231bf0dc",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\latest_G1_status_20261112_v37.json",
+      "sha256": "3420aa1e1c43aa659b53dae03a611e655d41f6b2a58904c72a8f8617d3f1093d",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\lead_modal_damping_v31_protocol.json",
+      "sha256": "0a4b413efdfbb903000df37e7a385855b3852a6d361b7a468611b1c35199350b",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\local_angle_protocol.json",
+      "sha256": "3999ff3f3e1b81a81852b78f357b94d9dff02a96484fbb6f194f471ed50f4581",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\midpoint_counterexample_regression_freeze.json",
+      "sha256": "29e6efbc5230ddfccd36302f66d2fd362994f0644e547126cd4e4ef4e05b429b",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\midpoint_v23_protocol.json",
+      "sha256": "0580d2541e982d6e3339d62ff53202c3ece32e8be871e0adbd9569f621a254af",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\mpc_nominal_provenance.json",
+      "sha256": "7550d3cea1be7e36403576c0633c971d36faadd29649e1213554c5b88cb845d0",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_acceptance_execution_freeze.json",
+      "sha256": "e2516b477a53f1675dbc52617ca223044d56304b4e85d4ab17e638486487f13d",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3396200,
+        3396300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_acceptance_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "V",
+          "count": 80,
+          "stage": "primary",
+          "base": 3396200,
+          "plant_interval": [
+            3396201,
+            3396280
+          ],
+          "noise_interval": [
+            3396200001,
+            3396200080
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        },
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_acceptance_execution_freeze.json",
+          "pointer": "/planned/1",
+          "prefix": "S",
+          "count": 16,
+          "stage": "stress",
+          "base": 3396300,
+          "plant_interval": [
+            3396301,
+            3396316
+          ],
+          "noise_interval": [
+            3396300001,
+            3396300016
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_calibration_execution_freeze.json",
+      "sha256": "d8af5d2f33b9e53ce90ed0e2a391d6f0c848288a3f0fe3bf51c7361a1f472f7d",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3396100
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_calibration_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "K",
+          "count": 24,
+          "stage": "calibration",
+          "base": 3396100,
+          "plant_interval": [
+            3396101,
+            3396124
+          ],
+          "noise_interval": [
+            3396100001,
+            3396100024
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_acceptance_execution_freeze.json",
+      "sha256": "021bf220cf39fc1acd0b68a28020a8ff5bec42010cc5bb167f572659bda521f6",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_acceptance_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "V",
+          "count": 80,
+          "stage": "primary",
+          "base": 3397200,
+          "plant_interval": [
+            3397201,
+            3397280
+          ],
+          "noise_interval": [
+            3397200001,
+            3397200080
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        },
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_acceptance_execution_freeze.json",
+          "pointer": "/planned/1",
+          "prefix": "S",
+          "count": 16,
+          "stage": "stress",
+          "base": 3397300,
+          "plant_interval": [
+            3397301,
+            3397316
+          ],
+          "noise_interval": [
+            3397300001,
+            3397300016
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_calibration_execution_freeze.json",
+      "sha256": "086980b001d9e141847c14b133cccd7eb784b8791c193aba8f6dceb71ad7e862",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\new_v25_calibration_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "K",
+          "count": 24,
+          "stage": "calibration",
+          "base": 3397100,
+          "plant_interval": [
+            3397101,
+            3397124
+          ],
+          "noise_interval": [
+            3397100001,
+            3397100024
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\peak_guard_recovery_v19_protocol.json",
+      "sha256": "9697d55cbd2b5f5d82b3faf8f2b740319595932897189ce1ccf1bd274aa32b90",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\peakguard_counterexample_regression_freeze.json",
+      "sha256": "4d9a70e5fff9c0f01ec01a9fdacc15f306381b005fd4bb904efa5c6e29a6bf4e",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\post_migration_check_protocol.json",
+      "sha256": "4930359bc4fd9430bcb26fa1c88e0b74908dda0bdb1d1d1544afc3581105b0a2",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\qp5_feasible_test_protocol.json",
+      "sha256": "356f18287142fe6d4bd3b9a0ba9ac4d8386827ede89ba465273cd446ded79cfc",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [
+        3412001
+      ],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\qp5_refined_test_protocol.json",
+      "sha256": "e5f39583341003b62912a7049b89d905e2843b2c9fb448efaaa6d2264f69d4f2",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [
+        3412001
+      ],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\qp5_test_protocol.json",
+      "sha256": "7c1fe12408444ae25208afae6e99182e8124285aec950aeede4e28b86925adac",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [
+        3412001
+      ],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\rating_motor_F50.json",
+      "sha256": "d337532fc3d51040cee51664650ed24b7724777141b2736b08b50f61a260f4ff",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\recovery_counterexample_regression_freeze.json",
+      "sha256": "96f1b9e5851089b31c48d3689dc906780852d96b0d9116e5f9f3142f2748ed7c",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\recovery_guard_v18_protocol.json",
+      "sha256": "ed64fb4f6c508d3368e67d426cbf8e768f2067e3c2e6f27551f65ec67080108e",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\recovery_margin_v25_protocol.json",
+      "sha256": "201b57b628920481367711999674780bb4412dd668c0f47db58f85bdb96196d8",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\recoverymargin_counterexample_regression_freeze.json",
+      "sha256": "98c7c3077de3a105a7dfa2efb3180cc693f704727155c2cb662ec303d9efe963",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\retired_v17_independent_split.json",
+      "sha256": "f08c63164bc8f85b156c9d6cbfcf196a999bc0d23ad629a98750fcb3ffb79b32",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3396100,
+        3396200,
+        3396300,
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\retired_v25_independent_split.json",
+      "sha256": "c9fd5e35f602b48b1b856eb1683f24b82ff12cabf3cee26741bec7d00648d3da",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "untyped_seed_references": [
+        3397100,
+        3397200,
+        3397300
+      ],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\robust_recovery_v26_protocol.json",
+      "sha256": "e5ff17b95f6f0ce2ee83589925f29bcd113bfcadd77ee459ab473fdae4461742",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\round_20261112_r1.json",
+      "sha256": "6359d9e1eb84a4b27bffd538f560229a6555d0c110a5d5f6aa2816ee0c4f59bb",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3398100,
+        3398200,
+        3398300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\scoped_counterexample_regression_freeze.json",
+      "sha256": "e5164beba07dba6c8482ead1cc63a204c8264727d99e67c709cb84455a99a227",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\scoped_recovery_v20_protocol.json",
+      "sha256": "07be23a759a90ffdeb76336210e2fcc4e713afa1881fda4d45a65f64bd218239",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\selected_rating_basis_20261111.json",
+      "sha256": "c685bc0978075a2e85b54b432402a83a7627e2a608bcedb6daf1336b9ef1943f",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\shaft_force_v14_protocol.json",
+      "sha256": "ea7372f5a947fd3b3aa77e8905f2912e9fa2d737dccb41cff1d3c8951fa149c5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\shorter_delay_v35_protocol.json",
+      "sha256": "f028b6bf7b26d42974f2f96dddfea98a7d0e819bbc6675fcf629909cf6f638a4",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\spatial_thermal_protocol.json",
+      "sha256": "7f25f1730731a7c940d62621cae540fd5c7b3b59586d43db70826a88f08e43e5",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\v12_protocol.json",
+      "sha256": "d3db5388e60d1970f9ac0b08b19e0d969b5acaed336e5a9c93dcbcb685e2efed",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3396100,
+        3396200,
+        3396300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g1_reverse_repair_20261112_v36\\seed_registry.json",
+      "sha256": "332b8ca5629f4d9a1c8fb1c01291f991b8fac8e9c0f635f27df27c25a5693888",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 120,
+      "plant_intervals": [
+        [
+          3399101,
+          3399124
+        ],
+        [
+          3399201,
+          3399280
+        ],
+        [
+          3399301,
+          3399316
+        ]
+      ],
+      "noise_seed_count": 120,
+      "noise_intervals": [
+        [
+          3399100001,
+          3399100024
+        ],
+        [
+          3399200001,
+          3399200080
+        ],
+        [
+          3399300001,
+          3399300016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3399100,
+        3399200,
+        3399300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 120,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\acceptance_execution_freeze.json",
+      "sha256": "d71536eeb24d504278847f6d24eb741964c857ce46e1b64d90d9161cd44069dd",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3398200,
+        3398300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\acceptance_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "V",
+          "count": 80,
+          "stage": "primary",
+          "base": 3398200,
+          "plant_interval": [
+            3398201,
+            3398280
+          ],
+          "noise_interval": [
+            3398200001,
+            3398200080
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        },
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\acceptance_execution_freeze.json",
+          "pointer": "/planned/1",
+          "prefix": "S",
+          "count": 16,
+          "stage": "stress",
+          "base": 3398300,
+          "plant_interval": [
+            3398301,
+            3398316
+          ],
+          "noise_interval": [
+            3398300001,
+            3398300016
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\calibration_execution_freeze.json",
+      "sha256": "0ca1b68fd05c2832283894a2251ec90137f2d57af227882cde66674002f87237",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [
+        3398100
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": [
+        {
+          "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\calibration_execution_freeze.json",
+          "pointer": "/planned/0",
+          "prefix": "K",
+          "count": 24,
+          "stage": "calibration",
+          "base": 3398100,
+          "plant_interval": [
+            3398101,
+            3398124
+          ],
+          "noise_interval": [
+            3398100001,
+            3398100024
+          ],
+          "disposition": "historical execution reservation; exclusion does not claim its raw data still exists"
+        }
+      ]
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\seed_registry.json",
+      "sha256": "da26e15400cf8469f59b37e9a204ffdfea0138797327ce4b04795e5dfc991d79",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 120,
+      "plant_intervals": [
+        [
+          3398101,
+          3398124
+        ],
+        [
+          3398201,
+          3398280
+        ],
+        [
+          3398301,
+          3398316
+        ]
+      ],
+      "noise_seed_count": 120,
+      "noise_intervals": [
+        [
+          3398100001,
+          3398100024
+        ],
+        [
+          3398200001,
+          3398200080
+        ],
+        [
+          3398300001,
+          3398300016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3398100,
+        3398200,
+        3398300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 120,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 152,
+      "plant_intervals": [
+        [
+          3381101,
+          3381132
+        ],
+        [
+          3381201,
+          3381224
+        ],
+        [
+          3381301,
+          3381380
+        ],
+        [
+          3381401,
+          3381416
+        ]
+      ],
+      "noise_seed_count": 152,
+      "noise_intervals": [
+        [
+          3381100001,
+          3381100032
+        ],
+        [
+          3381200001,
+          3381200024
+        ],
+        [
+          3381300001,
+          3381300080
+        ],
+        [
+          3381400001,
+          3381400016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3381100,
+        3381200,
+        3381300,
+        3381400
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 152,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 176,
+      "plant_intervals": [
+        [
+          3381101,
+          3381132
+        ],
+        [
+          3381201,
+          3381224
+        ],
+        [
+          3381301,
+          3381380
+        ],
+        [
+          3381401,
+          3381416
+        ],
+        [
+          3382201,
+          3382224
+        ]
+      ],
+      "noise_seed_count": 176,
+      "noise_intervals": [
+        [
+          3381100001,
+          3381100032
+        ],
+        [
+          3381200001,
+          3381200024
+        ],
+        [
+          3381300001,
+          3381300080
+        ],
+        [
+          3381400001,
+          3381400016
+        ],
+        [
+          3382200001,
+          3382200024
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3381100,
+        3381200,
+        3381300,
+        3381400,
+        3382200
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 176,
+      "all_pairs_match_rule": false,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\config\\split_registry.json",
+      "sha256": "0265e8e6e46ecae8cdf5b405ee86d6cfd80a56b7135411999a32ec4783450567",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 152,
+      "plant_intervals": [
+        [
+          3381101,
+          3381132
+        ],
+        [
+          3381201,
+          3381224
+        ],
+        [
+          3381301,
+          3381380
+        ],
+        [
+          3381401,
+          3381416
+        ]
+      ],
+      "noise_seed_count": 152,
+      "noise_intervals": [
+        [
+          3381100001,
+          3381100032
+        ],
+        [
+          3381200001,
+          3381200024
+        ],
+        [
+          3381300001,
+          3381300080
+        ],
+        [
+          3381400001,
+          3381400016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3381100,
+        3381200,
+        3381300,
+        3381400
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 152,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\evidence\\development_round1_source_snapshot\\config\\split_registry.json",
+      "sha256": "0265e8e6e46ecae8cdf5b405ee86d6cfd80a56b7135411999a32ec4783450567",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 152,
+      "plant_intervals": [
+        [
+          3381101,
+          3381132
+        ],
+        [
+          3381201,
+          3381224
+        ],
+        [
+          3381301,
+          3381380
+        ],
+        [
+          3381401,
+          3381416
+        ]
+      ],
+      "noise_seed_count": 152,
+      "noise_intervals": [
+        [
+          3381100001,
+          3381100032
+        ],
+        [
+          3381200001,
+          3381200024
+        ],
+        [
+          3381300001,
+          3381300080
+        ],
+        [
+          3381400001,
+          3381400016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3381100,
+        3381200,
+        3381300,
+        3381400
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 152,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\evidence\\development_round2_source_snapshot\\config\\split_registry.json",
+      "sha256": "0265e8e6e46ecae8cdf5b405ee86d6cfd80a56b7135411999a32ec4783450567",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 152,
+      "plant_intervals": [
+        [
+          3381101,
+          3381132
+        ],
+        [
+          3381201,
+          3381224
+        ],
+        [
+          3381301,
+          3381380
+        ],
+        [
+          3381401,
+          3381416
+        ]
+      ],
+      "noise_seed_count": 152,
+      "noise_intervals": [
+        [
+          3381100001,
+          3381100032
+        ],
+        [
+          3381200001,
+          3381200024
+        ],
+        [
+          3381300001,
+          3381300080
+        ],
+        [
+          3381400001,
+          3381400016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3381100,
+        3381200,
+        3381300,
+        3381400
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 152,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "E:\\B_latest_direction_support_20261112_v1\\LATEST_RETAINED_DATA_MANIFEST.json",
+      "sha256": "0fd291f2f00073fb9aa33bf4a0cc0e637a1cdae8748cb3b4682d39c70014637f",
+      "selected_seed_fields_present": false,
+      "plant_seed_count": 0,
+      "plant_intervals": [],
+      "noise_seed_count": 0,
+      "noise_intervals": [],
+      "declared_or_conservatively_excluded_bases": [],
+      "untyped_seed_references": [],
+      "recorded_pairs": 0,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    },
+    {
+      "path": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\source_snapshot\\evidence\\g1_reverse_repair_20261112_v36\\seed_registry.json",
+      "sha256": "332b8ca5629f4d9a1c8fb1c01291f991b8fac8e9c0f635f27df27c25a5693888",
+      "selected_seed_fields_present": true,
+      "plant_seed_count": 120,
+      "plant_intervals": [
+        [
+          3399101,
+          3399124
+        ],
+        [
+          3399201,
+          3399280
+        ],
+        [
+          3399301,
+          3399316
+        ]
+      ],
+      "noise_seed_count": 120,
+      "noise_intervals": [
+        [
+          3399100001,
+          3399100024
+        ],
+        [
+          3399200001,
+          3399200080
+        ],
+        [
+          3399300001,
+          3399300016
+        ]
+      ],
+      "declared_or_conservatively_excluded_bases": [
+        3399100,
+        3399200,
+        3399300
+      ],
+      "untyped_seed_references": [],
+      "recorded_pairs": 120,
+      "all_pairs_match_rule": true,
+      "planned_reservations": []
+    }
+  ],
+  "heavy_group_source_audit": {
+    "generator_class_rule": "class = mod(index-1,4)+1",
+    "primary_heavy_class": 3,
+    "source_heavy_modification": "sample.m class3 adds a180000 Nm load interval; indices3,7,11,...",
+    "proposed_D32_class3_count": 8,
+    "proposed_C24_class3_count": 6,
+    "proposed_V80_class3_count": 20,
+    "stress_group_rule": "stress_case.m group=floor((index-1)/4)+1; four groups of4 for S16",
+    "stress_source_distinction": "stress_case.m overrides all16 load schedules with180000 Nm at2.55..3.20s while inherited sample.class labels remain modulo4. Therefore four inherited class3 labels and16 physical high-load schedules are different definitions.",
+    "evaluator_metric_mask_status": "NOT_READ_OR_FROZEN_BY_THIS_AUDIT; generator source alone does not establish the statistical heavy-group mask",
+    "optional_config_path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\config.m",
+    "optional_config_exists": false
+  },
+  "fairness_boundaries": [
+    "Only identifiers are reserved; no new development, calibration, validation or stress profile has been generated, imported, viewed or scored by this audit.",
+    "D32/C24/V80/S16 plant and noise identifiers are mutually disjoint and disjoint from the retained sources and conservative old-base exclusions audited here.",
+    "This is a retained-registry bounded collision audit; absent/deleted records are not reconstructed and no absolute historical-completeness claim is made.",
+    "Observed old failed cohorts remain observed; a new integer seed by itself does not prove unbiased evaluation or a newly frozen controller.",
+    "Future baseline/candidate comparisons must pair the same profile and noise identifiers; actual profile, policy, evaluator and calibration freezes remain separate later artifacts.",
+    "This report grants no G3 real thermal rating, G4 release, or controller-selection freeze.",
+    "Historical raw-index consistency remains false/warning. The supported role-change explanation does not rewrite that gate, and actual old plant/noise pairs remain occupied."
+  ],
+  "execution_scope": {
+    "random_generators_instantiated": false,
+    "formal_profiles_generated": false,
+    "formal_profiles_viewed": false,
+    "controller_selection_frozen": false,
+    "acceptance_gate_modified": false,
+    "ANSYS_started": false,
+    "MATLAB_started": false,
+    "control_simulation_started": false,
+    "old_sources_or_results_modified": false,
+    "temp": "E:\\B_G34_20261113_v1\\_temp",
+    "script": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_audit\\seed_audit_index_disposition_v2.py",
+    "script_sha256": "9676050ddf09491431b3c991599dcd2dbe288e4ad3a38fb1caa57c09330bf115",
+    "prior_scanner_rerun": false,
+    "new_profiles_generated": false
+  },
+  "discovery_scope": {
+    "ROOT_config": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config",
+    "BASE_json_name_patterns": [
+      "*seed*.json",
+      "*registry*.json",
+      "*execution_freeze*.json"
+    ],
+    "retained_E_registry_manifest_roots": [
+      "E:\\B_scheme_workspaces_C_to_E_20261111_v1",
+      "E:\\B_latest_direction_support_20261112_v1"
+    ],
+    "missing_or_deleted_data_restored": false
+  },
+  "new_seed_registration_gates": {
+    "new_candidate_ranges_no_actual_seed_collision": true,
+    "new_candidate_ranges_no_conservative_reserved_block_collision": true,
+    "new_candidate_ranges_uint32": true,
+    "source_generator_recipe": true,
+    "retained_sources_parsed_and_stable": true,
+    "prior_actual_pairs_uint32": true
+  },
+  "new_seed_registration_pass": true,
+  "historical_registry_internal_index_consistency": false,
+  "historical_raw_index_anomalies_retained": [
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/32",
+      "plant_seed": 3381201,
+      "noise_seed": 3381200001,
+      "index": 33,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/33",
+      "plant_seed": 3381202,
+      "noise_seed": 3381200002,
+      "index": 34,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/34",
+      "plant_seed": 3381203,
+      "noise_seed": 3381200003,
+      "index": 35,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/35",
+      "plant_seed": 3381204,
+      "noise_seed": 3381200004,
+      "index": 36,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/36",
+      "plant_seed": 3381205,
+      "noise_seed": 3381200005,
+      "index": 37,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/37",
+      "plant_seed": 3381206,
+      "noise_seed": 3381200006,
+      "index": 38,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/38",
+      "plant_seed": 3381207,
+      "noise_seed": 3381200007,
+      "index": 39,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/39",
+      "plant_seed": 3381208,
+      "noise_seed": 3381200008,
+      "index": 40,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/40",
+      "plant_seed": 3381209,
+      "noise_seed": 3381200009,
+      "index": 41,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/41",
+      "plant_seed": 3381210,
+      "noise_seed": 3381200010,
+      "index": 42,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/42",
+      "plant_seed": 3381211,
+      "noise_seed": 3381200011,
+      "index": 43,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/43",
+      "plant_seed": 3381212,
+      "noise_seed": 3381200012,
+      "index": 44,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/44",
+      "plant_seed": 3381213,
+      "noise_seed": 3381200013,
+      "index": 45,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/45",
+      "plant_seed": 3381214,
+      "noise_seed": 3381200014,
+      "index": 46,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/46",
+      "plant_seed": 3381215,
+      "noise_seed": 3381200015,
+      "index": 47,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/47",
+      "plant_seed": 3381216,
+      "noise_seed": 3381200016,
+      "index": 48,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/48",
+      "plant_seed": 3381217,
+      "noise_seed": 3381200017,
+      "index": 49,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/49",
+      "plant_seed": 3381218,
+      "noise_seed": 3381200018,
+      "index": 50,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/50",
+      "plant_seed": 3381219,
+      "noise_seed": 3381200019,
+      "index": 51,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/51",
+      "plant_seed": 3381220,
+      "noise_seed": 3381200020,
+      "index": 52,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/52",
+      "plant_seed": 3381221,
+      "noise_seed": 3381200021,
+      "index": 53,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/53",
+      "plant_seed": 3381222,
+      "noise_seed": 3381200022,
+      "index": 54,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/54",
+      "plant_seed": 3381223,
+      "noise_seed": 3381200023,
+      "index": 55,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    },
+    {
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/55",
+      "plant_seed": 3381224,
+      "noise_seed": 3381200024,
+      "index": 56,
+      "base": 3381200,
+      "index_origin": "explicit_index",
+      "stage": "development",
+      "matches_generation_rule": false
+    }
+  ],
+  "historical_index_semantics_dispositions": [
+    {
+      "case_id": "C001",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/32",
+      "displayed_development_index": 33,
+      "original_generator_index": 1,
+      "base": 3381200,
+      "plant_seed": 3381201,
+      "noise_seed": 3381200001,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C002",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/33",
+      "displayed_development_index": 34,
+      "original_generator_index": 2,
+      "base": 3381200,
+      "plant_seed": 3381202,
+      "noise_seed": 3381200002,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C003",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/34",
+      "displayed_development_index": 35,
+      "original_generator_index": 3,
+      "base": 3381200,
+      "plant_seed": 3381203,
+      "noise_seed": 3381200003,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C004",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/35",
+      "displayed_development_index": 36,
+      "original_generator_index": 4,
+      "base": 3381200,
+      "plant_seed": 3381204,
+      "noise_seed": 3381200004,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C005",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/36",
+      "displayed_development_index": 37,
+      "original_generator_index": 5,
+      "base": 3381200,
+      "plant_seed": 3381205,
+      "noise_seed": 3381200005,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C006",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/37",
+      "displayed_development_index": 38,
+      "original_generator_index": 6,
+      "base": 3381200,
+      "plant_seed": 3381206,
+      "noise_seed": 3381200006,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C007",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/38",
+      "displayed_development_index": 39,
+      "original_generator_index": 7,
+      "base": 3381200,
+      "plant_seed": 3381207,
+      "noise_seed": 3381200007,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C008",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/39",
+      "displayed_development_index": 40,
+      "original_generator_index": 8,
+      "base": 3381200,
+      "plant_seed": 3381208,
+      "noise_seed": 3381200008,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C009",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/40",
+      "displayed_development_index": 41,
+      "original_generator_index": 9,
+      "base": 3381200,
+      "plant_seed": 3381209,
+      "noise_seed": 3381200009,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C010",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/41",
+      "displayed_development_index": 42,
+      "original_generator_index": 10,
+      "base": 3381200,
+      "plant_seed": 3381210,
+      "noise_seed": 3381200010,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C011",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/42",
+      "displayed_development_index": 43,
+      "original_generator_index": 11,
+      "base": 3381200,
+      "plant_seed": 3381211,
+      "noise_seed": 3381200011,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C012",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/43",
+      "displayed_development_index": 44,
+      "original_generator_index": 12,
+      "base": 3381200,
+      "plant_seed": 3381212,
+      "noise_seed": 3381200012,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C013",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/44",
+      "displayed_development_index": 45,
+      "original_generator_index": 13,
+      "base": 3381200,
+      "plant_seed": 3381213,
+      "noise_seed": 3381200013,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C014",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/45",
+      "displayed_development_index": 46,
+      "original_generator_index": 14,
+      "base": 3381200,
+      "plant_seed": 3381214,
+      "noise_seed": 3381200014,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C015",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/46",
+      "displayed_development_index": 47,
+      "original_generator_index": 15,
+      "base": 3381200,
+      "plant_seed": 3381215,
+      "noise_seed": 3381200015,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C016",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/47",
+      "displayed_development_index": 48,
+      "original_generator_index": 16,
+      "base": 3381200,
+      "plant_seed": 3381216,
+      "noise_seed": 3381200016,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C017",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/48",
+      "displayed_development_index": 49,
+      "original_generator_index": 17,
+      "base": 3381200,
+      "plant_seed": 3381217,
+      "noise_seed": 3381200017,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C018",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/49",
+      "displayed_development_index": 50,
+      "original_generator_index": 18,
+      "base": 3381200,
+      "plant_seed": 3381218,
+      "noise_seed": 3381200018,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C019",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/50",
+      "displayed_development_index": 51,
+      "original_generator_index": 19,
+      "base": 3381200,
+      "plant_seed": 3381219,
+      "noise_seed": 3381200019,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C020",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/51",
+      "displayed_development_index": 52,
+      "original_generator_index": 20,
+      "base": 3381200,
+      "plant_seed": 3381220,
+      "noise_seed": 3381200020,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C021",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/52",
+      "displayed_development_index": 53,
+      "original_generator_index": 21,
+      "base": 3381200,
+      "plant_seed": 3381221,
+      "noise_seed": 3381200021,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C022",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/53",
+      "displayed_development_index": 54,
+      "original_generator_index": 22,
+      "base": 3381200,
+      "plant_seed": 3381222,
+      "noise_seed": 3381200022,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C023",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/54",
+      "displayed_development_index": 55,
+      "original_generator_index": 23,
+      "base": 3381200,
+      "plant_seed": 3381223,
+      "noise_seed": 3381200023,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    },
+    {
+      "case_id": "C024",
+      "source": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+      "pointer": "/rows/55",
+      "displayed_development_index": 56,
+      "original_generator_index": 24,
+      "base": 3381200,
+      "plant_seed": 3381224,
+      "noise_seed": 3381200024,
+      "original_role": "calibration",
+      "current_role": "development",
+      "original_registry": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261108_v2\\config\\split_registry.json",
+      "original_registry_sha256": "f48482c541ee05488c9e72b4023a6cf28323317e6e401c83c74487367370f254",
+      "current_registry_sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+      "original_pair_and_32_offset_supported_by_both_registries": true,
+      "disposition": "Retain as historical raw-index consistency warning. Occupancy uses actual plant/noise integers; no old registry is corrected or reclassified as internally uniform."
+    }
+  ],
+  "historical_index_semantics_explanation_supported": true,
+  "unresolved_historical_explanation_items": [],
+  "historical_role_change_source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\config\\split_registry.json",
+    "sha256": "4362f44ceda16fbf6b7efb379633c2ef7649d8fa87ac8182484577364710c679",
+    "field": "/old_calibration_role_change",
+    "text": "C001-C024 remain calibration for v2, but are observed diagnostics/development for this new version. New K001-K024 seeds are disjoint. V001-V080 remain never-executed."
+  },
+  "source_input_changes_during_disposition": [],
+  "prior_audit": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g4_seed_registry_audit_v1.json",
+    "sha256": "7a157e44fa237d7c13c8ebb203efb50e7dc35ade2f22de93728c92463afb2870",
+    "status": "SEED_AUDIT_NEEDS_ATTENTION_RETAINED",
+    "original_exit_code": 1,
+    "original_source_script": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_audit\\seed_audit_registry_v1.py",
+    "preserved": true,
+    "reason_for_prior_warning": "v1 treated each registry index as a generator index, exposing24 old merged-development rows with indices33..56 but original calibration seeds1..24"
+  }
+}

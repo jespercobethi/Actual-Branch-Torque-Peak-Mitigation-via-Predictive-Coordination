@@ -1,0 +1,14 @@
+from common import *
+import subprocess,os
+from control_metrics import row_from_signals
+import evaluate_gates,control_metrics,independent_validation
+decision=read(ROOT/'reports/early_refined_extension_decisions.json');selected=decision['selected'];assert selected and selected['joint_pass'];name=selected['variant'];build=next(v for v in read(ROOT/'evidence/early_refined_build.json')['builds'] if v['name']==name)
+assert name=='early_refined_u675_f10' and sha(build['exe'])==build['sha256']
+for q in read(ROOT/'evidence/early_refined_source_freeze.json')['files']:assert sha(q['path'])==q['sha256']
+sources=[Path(q['path']) for q in read(ROOT/'evidence/early_refined_source_freeze.json')['files']]+[Path(evaluate_gates.__file__),Path(control_metrics.__file__),Path(independent_validation.__file__),ROOT/'config/v12_protocol.json',ROOT/'reports/early_refined_extension_decisions.json',G1/'source_g0/dependency/week3_matlab/+bweek3/sample.m',G1/'src/+g1final/stress_case.m',G1/'config/stress_spec.json']
+write(ROOT/'config/frozen_selected_control_v17.json',dict(utc=utc(),status='POLICY_FROZEN_BEFORE_NEW_CONTROL_TASKS',policy=name,build=build,original_observed_joint_decision=selected,new_control_seed_bases=dict(calibration=3396100,primary=3396200,stress=3396300),task_counts=dict(calibration=24,primary=80,stress=16),sampling='Originalbweek3.sample(validation,index,nominal,stagebase); original stress_case applied only stress16',original_information_physics_resources_reference_gates_and_tolerances_unchanged=True,after_holdout='No policy adaptation or reuse as unseen. Failed original split must be retained.',policy_specific_calibration='Envelope diagnostics only, cannot tune actor or acceptance thresholds',files=[dict(path=str(q),sha256=sha(q)) for q in sources],controller_adopted=False))
+compiler=read(OLD/'evidence/native_compiler.json')['compiler'];env=dict(os.environ,ZIG_GLOBAL_CACHE_DIR='E:/B_G1_native_build_20261108_v2_hardened_v2/zig_global_cache',ZIG_LOCAL_CACHE_DIR=str(WORK/'build/cache_baseline'));exe=WORK/'build/window_cost_equivalent.exe';assert not exe.exists()
+cmd=[compiler,'cc','-target','x86_64-windows-gnu','-O2','-fno-fast-math','-ffp-contract=off','-DV17_UTIL=1e100','-DV17_CHARGE=0','-DV11_LEAD=0','-DV6_BLEND=0','-DV7_SHARE_ALLOW=.05','-DV6_FUSED=0','-I',str(ROOT/'runtime'),str(ROOT/'csim/early_refined_simulator.c'),'-o',str(exe)]
+p=subprocess.run(cmd,capture_output=True,timeout=180,env=env);assert p.returncode==0,p.stderr.decode(errors='replace')
+write(ROOT/'evidence/window_cost_build.json',dict(utc=utc(),exe=str(exe),sha256=sha(exe),command=cmd,actual_exit_code=0,reason='Force all new actions off. The common momentumobserver,ESO,governor and originalwindowQP remain; must pass old96equivalence before new task generation.'))
+print('SELECTED_POLICY_FROZEN '+name,flush=True)

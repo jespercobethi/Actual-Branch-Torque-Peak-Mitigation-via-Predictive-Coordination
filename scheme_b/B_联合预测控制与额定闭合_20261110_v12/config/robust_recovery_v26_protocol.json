@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-10T17:37:45.096857+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_robust_recovery_20261111_v26",
+  "reason": "Secondindependent96passedboth5percentandallgatesexceptstressS011reverseworsening0.0625399>0.05. Retainsecondfailedsplit. Increasecausalearlyactivationandrecoverybudgetjointly, notactorinformationorphysicalresources.",
+  "util_start": [
+    0.575,
+    0.6
+  ],
+  "nominal_peak_margin": [
+    0.005,
+    0.0075
+  ],
+  "reverse_fraction": 0.2,
+  "recovery_blend": 1.0,
+  "observed_regression_cases": [
+    "firstfailedV049",
+    "firstfailedS012",
+    "secondfailedS011"
+  ],
+  "new_independent_bases_locked": [
+    3398100,
+    3398200,
+    3398300
+  ],
+  "maximum_old6pilot": 24,
+  "maximum_named_observed_regression": 12,
+  "maximum_old96extension": 384,
+  "selection": "Hardjointgates+namedregressions first, then maxminimum normalizedslack across peakgain,track,current,share,reversevelocityandduration; tiehigherstressgain",
+  "controller_equations_and_original_actual_gates_unchanged": true,
+  "work_on_C_to_keep_D_E_free": true
+}

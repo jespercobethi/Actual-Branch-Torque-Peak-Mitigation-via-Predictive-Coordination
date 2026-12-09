@@ -1,0 +1,309 @@
+{
+  "version": "B_repair_plan_20261105_v1",
+  "status": "G0_PASS_DECLARED_LONG_SESSION_WORKFLOW_OTHER_GATES_PENDING",
+  "scope": "all currently registered issues; new issues added as discovered",
+  "count": 20,
+  "issues": [
+    {
+      "id": "B01",
+      "type": "已证实程序缺陷",
+      "priority": "P1",
+      "title": "准入执行后的可行性字段误报",
+      "action": "最终U确定后统一重算名义超限、含裕度超限、约束检查结果与是否强制约束；不再从无限输出界基线继承。",
+      "acceptance": "独立重算与每个日志字段一致；原64条guard的9974个收紧约束误报、840个裸界误报被正确标识；修复后物理信号保持原值。",
+      "stage": "S1",
+      "depends_on": [],
+      "artifact": "diagnostic_schema.json; corrected_diagnostic_audit.csv",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B02",
+      "type": "已证实复现缺陷",
+      "priority": "P1",
+      "title": "旧目录路径与复跑入口不完整",
+      "action": "统一入口接收ProjectRoot、RunRoot、ReferenceRoot；迁移助手接入preflight；重定位字符串时断言全部数值不变；补齐汇总与校验。",
+      "acceptance": "中文归档目录和另一新目录均可从零启动；外部依赖缺失在计算前报错；176条回执及全部派生输出齐全。",
+      "stage": "S1",
+      "depends_on": [],
+      "artifact": "run_repair_pipeline.ps1; dependency_manifest.json",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B03",
+      "type": "已证实配置隐患",
+      "priority": "P2",
+      "title": "上下文阈值硬编码",
+      "action": "分类、准入、校准、日志共用版本化配置；配置哈希不同则禁止复用旧校准。",
+      "acceptance": "0.08°误差/0.10°配置反例分类正确；边界等号与单位测试通过；旧配置产生完全相同U。",
+      "stage": "S1",
+      "depends_on": [],
+      "artifact": "guard_contract.json; config_contract_checks.json",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B04",
+      "type": "已证实计数隐患",
+      "priority": "P2",
+      "title": "介入只统计总量变化",
+      "action": "分别记录max|U-Ub|的向量介入、|sum(U-Ub)|的总量介入、blend、拒绝原因及容差。",
+      "acceptance": "(+1,-1,0) N·m被记为向量介入而总量不介入；全部零变化不误报；当前四guard仍按全轨迹判零介入。",
+      "stage": "S1",
+      "depends_on": [],
+      "artifact": "intervention_schema.json; intervention_checks.json",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B05",
+      "type": "已复现工具路径问题",
+      "priority": "P1",
+      "title": "ANSYS当前B路径保存失败",
+      "action": "场求解统一使用纯英文短工作路径，中文B目录作归档；记录两路径映射；保存后关闭并重开核验，连同results归档再核验。",
+      "acceptance": "空设计连续3次独立创建/保存/重开通过；后续真实电机工程对象、材料、绕组、setup和结果回读一致；场求解许可另行实测。",
+      "stage": "S1/S4",
+      "depends_on": [],
+      "artifact": "ansys_runtime.json; save_reopen_receipts.json",
+      "status": "G0_PATH_PASS_REAL_MOTOR_PENDING",
+      "verified_fix": true
+    },
+    {
+      "id": "B06",
+      "type": "已观察环境异常",
+      "priority": "P2",
+      "title": "MATLAB退出Settings错误",
+      "action": "记录which exit/finish/startup和偏好路径，在隔离用户设置中定位退出钩子；禁止直接删除用户设置或改写安装文件。",
+      "acceptance": "找到可重复触发/消除差异；独立干净批次退出码0且无Settings错误；若未定位则单独OPEN，仿真完成由回执核对。",
+      "stage": "S1",
+      "depends_on": [],
+      "artifact": "matlab_exit_diagnosis.md",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B07",
+      "type": "控制方法缺陷",
+      "priority": "P1",
+      "title": "总量治理损害共同任务供给",
+      "action": "建立实现供给预测与任务可行性预检；在满足原始β/ν任务的可行域内优化支路差模；目标冲突显式分类。",
+      "acceptance": "新独立验证满足G1全部门槛；已知名义不可行持载反例被正确识别；不能通过降低原始参考掩盖任务损失。",
+      "stage": "S2/S3",
+      "depends_on": [
+        "B01",
+        "B03"
+      ],
+      "artifact": "task_feasibility.m; task_first_allocate.m",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B08",
+      "type": "控制方法失效",
+      "priority": "P1",
+      "title": "保守准入全部拒绝且无降峰",
+      "action": "用可行域/任务余量判断可介入区间；保留基线回退，给出每次拒绝和实际向量变化；先检验固定总量差模方案。",
+      "acceptance": "预先构造的可行降峰用例出现实际向量介入与配对收益；全零介入直接判降峰目标未达；不过度追求介入次数。",
+      "stage": "S2/S3",
+      "depends_on": [
+        "B07"
+      ],
+      "artifact": "admission_domain.csv; mechanism_cases.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B09",
+      "type": "方法验证缺口",
+      "priority": "P1",
+      "title": "经验误差包络不能跨策略保证覆盖",
+      "action": "仅用新校准样本，覆盖基线及合法开发候选的状态分布；校准后冻结；各策略保持输入窗口分别审计并报告域外状态。",
+      "acceptance": "不再迁移基线覆盖作候选保证；新验证逐轨迹/节点/支路报告覆盖与最大残差；域外失败保留；不宣称概率或确定安全界。",
+      "stage": "S3",
+      "depends_on": [
+        "B03",
+        "B07"
+      ],
+      "artifact": "calibration_manifest.json; policy_window_coverage.csv",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B10",
+      "type": "计算性能不足",
+      "priority": "P2",
+      "title": "全控制耗时超1ms周期",
+      "action": "名义矩阵/映射预计算，轻量任务筛查前置，候选按需计算，记录迭代上界；必要时明确多速率并重新验证。",
+      "acceptance": "同机暖机后10000次代表更新，项目目标p99≤0.8ms、最大≤1ms；完整计时含必要在线诊断；达不到则不保留1ms实时声明。",
+      "stage": "S3",
+      "depends_on": [
+        "B07"
+      ],
+      "artifact": "latency_benchmark.csv; runtime_scope.md",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B11",
+      "type": "物理模型缺口",
+      "priority": "P1",
+      "title": "实际过流/速度/限位和母线保护缺失",
+      "action": "建立独立保护模型配置：限流参考、电流动态、跳闸/关断、速度/角限位、母线再生分别定义；所有策略同保护。",
+      "acceptance": "电气状态按动力学积分而非硬截断；保护事件与任务失败分开计数；保护后的停机或任务未完成仍判任务失败。",
+      "stage": "S2/S5",
+      "depends_on": [
+        "B12"
+      ],
+      "artifact": "protection_contract.json; protection_event_tests.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B12",
+      "type": "设计输入未闭合",
+      "priority": "P1",
+      "title": "匝数/电流/反电势/额定路线缺口",
+      "action": "逐项核对源定义和新几何计算；建立线/相、峰值/RMS、温度和侧别台账；额定路线保留R_ref/R_task待决。",
+      "acceptance": "128.29A、790.919W、136.189反电势等无冲突定义或明确不再用作标定；T_feather/冷却/机械限值按来源冻结。",
+      "stage": "S2",
+      "depends_on": [
+        "B02"
+      ],
+      "artifact": "motor_input_contract.json; missing_inputs.md",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B13",
+      "type": "电磁模型缺口",
+      "priority": "P1",
+      "title": "M_ref电机几何和场结果未完成",
+      "action": "建立36槽6极参考拓扑的完整尺寸/绕组/材料/边界/运动/网格模型，验证有效模型而非要求复制师兄未知原工程。",
+      "acceptance": "G2基准工程进入条件通过；真实对象与绕组回读、非零场求解、三网格和瞬态步长研究及参数导出齐全。",
+      "stage": "S4",
+      "depends_on": [
+        "B05",
+        "B12"
+      ],
+      "artifact": "M_ref.aedt; geometry.json; em_maps/",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B14",
+      "type": "设计回填缺口",
+      "priority": "P1",
+      "title": "几何参数与对象控制器没有闭环映射",
+      "action": "实现motor_model_export，将Rs/Ld/Lq/ψ/J/损耗/能力按成组映射回填；区分工作点及表观/增量电感。",
+      "acceptance": "同一design_id贯穿对象、观测器、预测器、能力和热模型；参数变更后矩阵/惯量重建，不允许独立乱调成组参数。",
+      "stage": "S4",
+      "depends_on": [
+        "B13"
+      ],
+      "artifact": "motor_model_export.m; design_mapping_checks.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B15",
+      "type": "热额定验证缺口",
+      "priority": "P1",
+      "title": "无温升和连续/短时额定证据",
+      "action": "建立绕组/铁心/转子磁体/机壳热网络或已可用热工具，输入几何质量、损耗、冷却和环境；验证稳态与工作制瞬态。",
+      "acceptance": "G3达到与证据等级一致的数值/实验要求；无冷却或材料依据时保持OPEN；不由6s RMS确定连续额定。",
+      "stage": "S5",
+      "depends_on": [
+        "B12",
+        "B14"
+      ],
+      "artifact": "thermal_model/; rating_envelope.csv; thermal_validation.md",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B16",
+      "type": "公平比较缺口",
+      "priority": "P1",
+      "title": "M_new及电机控制四组合尚未建立",
+      "action": "在相同资源约束下建立新几何候选，等预算整定4组合，分别估计电机、控制及交互作用。",
+      "acceptance": "M_ref/K0、M_ref/K1、M_new/K0、M_new/K1同任务/边界/保护比较；扩容方案另列Pareto，不能归为控制收益。",
+      "stage": "S6",
+      "depends_on": [
+        "B14",
+        "B15"
+      ],
+      "artifact": "four_combination_results/; resource_ledger.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B17",
+      "type": "独立验证需更新",
+      "priority": "P1",
+      "title": "旧F样本已全部观察",
+      "action": "旧R/W/D/F仅用于回归/诊断；新增开发、校准、封存验证和应力任务，运行前冻结样本和算法。",
+      "acceptance": "32开发、24校准、80验证、16应力任务的种子无交叉；最终验证只跑冻结候选，任何后改需另新验证。",
+      "stage": "S2/S3",
+      "depends_on": [
+        "B02"
+      ],
+      "artifact": "split_registry.json; frozen_validation_manifest.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B18",
+      "type": "解释与评价缺口",
+      "priority": "P2",
+      "title": "负输入能量可能被误解为节能",
+      "action": "保留带符号交流端能量，另列正向取能、回馈、损耗和储能差；仅在同任务完成且能量链闭合时比较效率。",
+      "acceptance": "倒退失败不能被排名为节能；能量离散残差先做步长检查；无变流器/电源模型不报告整机效率。",
+      "stage": "S2/S5",
+      "depends_on": [
+        "B11"
+      ],
+      "artifact": "energy_ledger.csv; energy_balance_checks.json",
+      "status": "PLANNED",
+      "verified_fix": false
+    },
+    {
+      "id": "B19",
+      "type": "待验证健壮性风险",
+      "priority": "P2",
+      "title": "窗口审计和批次恢复可能只看文件存在",
+      "action": "对save后csv前中断、写一半、缺失summary、重复任务等做故障注入；临时写入+校验+DONE提交，manifest控制恢复。",
+      "acceptance": "人为中断后恢复不漏CSV、不重复记样本、不把半成品当完成；此项当前为预防性检查，未判已发生数据丢失。",
+      "stage": "S1",
+      "depends_on": [
+        "B02"
+      ],
+      "artifact": "resume_fault_injection.json",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    },
+    {
+      "id": "B20",
+      "title": "MATLAB原生进程稳定性",
+      "status": "PASS_DECLARED_LONG_SESSION_WORKFLOW",
+      "verified_fix": true,
+      "numerical_workaround": "Persistent original MATLAB session completed all 176 and independent numerical audits",
+      "verification_scope": "Declared original-MATLAB single-long-batch production and whole-data readback workflow only",
+      "evidence": "reports/G0验收报告_长会话入口_20261107.md"
+    }
+  ],
+  "full_G0_pass": true,
+  "legacy_short_process_route_supported": false
+}

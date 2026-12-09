@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-11T11:55:26.857053+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_capacity_prearm_20261111_v30",
+  "hypothesis": "Allowcoordinationsoonafterreceivedcapacityasymmetryundermoderateobservedload, ratherthanwaitingforoverload. Existingcausalshaper/impulseaccountcanretainforwardmomentumbeforeunpredictableloadchanges. No eventtime/futurescheduleinactor.",
+  "util_start": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "util_off": "start-.1",
+  "additional_recovery_margin": [
+    null,
+    0.003
+  ],
+  "recovery_blend": "0ifmarginNoneelse1",
+  "balancedcapacity_exactwindowcost": true,
+  "all_original_currentPI_resources_ledgerbounds_externalreference_nominalgains_and_actualgates_unchanged": true,
+  "screening": "AlloldS16+oldV039/V067+threeexplicitfailedcases perpolicy, thenmaxoneold96extension, choosemaxminnormalizedslack amonghardqualified",
+  "maximum_screen_executions": 126,
+  "maximum_old96extension": 96,
+  "next_independent_bases_still_locked": [
+    3398100,
+    3398200,
+    3398300
+  ],
+  "start_only_after_cleanup_main_smoke_passed": true
+}

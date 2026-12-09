@@ -1,0 +1,14 @@
+{
+  "schema": "G0_v1",
+  "quantity_scope": "final executed nominal prediction; actual branch torque audited separately",
+  "b_output_limit_Nm": "finite study evaluation bound, not machine allowable rating",
+  "w4_allocator_limit_Nm": "original allocator input bound, possibly Infinity for window baseline",
+  "b_output_infeasible": "legacy initial output-allocation problem status, not final-output guarantee",
+  "w3_final_tight_hard_feasible": "compatibility field: final nominal tightened output check and no numerical failure",
+  "w4_nominal_output_satisfied": "max(max(abs(pred)-limit),0) <= configured tolerance",
+  "w4_tightened_output_satisfied": "max(max(abs(pred)+margin-limit),0) <= configured tolerance",
+  "w4_output_constraints_requested": "candidate includes finite output objective/constraints",
+  "w4_output_constraints_enforced": "full candidate path with no numerical fallback and minimum uniform slack within numerical tolerance; false for arbitrary baseline blends",
+  "w4_constraint_mode": ["checked_not_enforced", "candidate_uniform_slack"],
+  "new_fields_are_proof_of_real_torque_safety": false
+}

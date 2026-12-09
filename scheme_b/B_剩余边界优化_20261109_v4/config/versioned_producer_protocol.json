@@ -1,0 +1,27 @@
+{
+  "status": "SOURCE_AND_NATIVE_API_BUILD_FROZEN_BEFORE_FULL_REPLAY",
+  "utc": "2026-11-09T09:45:44.226508+00:00",
+  "change": "Unmodified equation sources rebuilt with installed R2021b c_mexapi_version.c, explicitR2017b separate-complex64bit API and matching MinGW import libraries",
+  "old_module_export_names": [
+    "mexFunction"
+  ],
+  "new_module_export_names": [
+    "mexFunction",
+    "mexfilerequiredapiversion"
+  ],
+  "compiler": "PinnedZig0.13, still not a MathWorks-supportedcompiler",
+  "compatible_compiler_download_attempt": "OfficialMathWorks-linkedMinGW6.3 SourceForgepublicmirrors returnedHTTP403; preserved",
+  "single_trace_preflight": {
+    "outer": 6000,
+    "current": 60000,
+    "all_numeric_max_differences": 0,
+    "actual_natural_exit": 0
+  },
+  "root_cause_component_proven": false,
+  "mathematical_change": false,
+  "new_statistical_units": 0,
+  "required_tasks": 56,
+  "required_windows": 2808,
+  "required_actual_exit": 0,
+  "original_producer_failures_reclassified": false
+}

@@ -1,0 +1,101 @@
+{
+  "utc": "2026-11-12T16:36:16.113346+00:00",
+  "before_motor_outcomes": true,
+  "temperatures_C": [
+    20,
+    120
+  ],
+  "mesh_levels": [
+    {
+      "steel_mm": 5,
+      "gap_mm": 0.5
+    },
+    {
+      "steel_mm": 3,
+      "gap_mm": 0.33
+    },
+    {
+      "steel_mm": 2,
+      "gap_mm": 0.2
+    }
+  ],
+  "core_points": [
+    [
+      "OC",
+      0,
+      0
+    ],
+    [
+      "Q80",
+      0,
+      80
+    ],
+    [
+      "D60minus",
+      -2,
+      60
+    ],
+    [
+      "D60plus",
+      2,
+      60
+    ],
+    [
+      "Q60minus",
+      0,
+      58
+    ],
+    [
+      "Q60plus",
+      0,
+      62
+    ]
+  ],
+  "extra_fine_points": [
+    [
+      "Q60",
+      0,
+      60
+    ],
+    [
+      "Q40",
+      0,
+      40
+    ],
+    [
+      "Dneg40",
+      -40,
+      0
+    ],
+    [
+      "Dneg80",
+      -80,
+      0
+    ],
+    [
+      "Cross",
+      -40,
+      60
+    ],
+    [
+      "Qneg80",
+      0,
+      -80
+    ]
+  ],
+  "point_current_norm_max_A": 80,
+  "dq_axis": "First cold open-circuit flux fixes one axis for every later mesh and temperature",
+  "incremental_point_A": [
+    0,
+    60
+  ],
+  "central_difference_step_A": 2,
+  "all_incremental_probes_stay_within_80A": true,
+  "adaptive_energy_target_percent": 0.1,
+  "max_passes": 16,
+  "max_seconds_per_point": 900,
+  "flux_and_torque_last_mesh_relative_limit": 0.02,
+  "inductance_last_mesh_relative_limit": 0.03,
+  "pass_definition": "Verified numerical model and explicit operating-point capability; demag risks are reported and cannot be relabelled safe",
+  "new_design_Md_separate_from_G1_Mf": true
+}

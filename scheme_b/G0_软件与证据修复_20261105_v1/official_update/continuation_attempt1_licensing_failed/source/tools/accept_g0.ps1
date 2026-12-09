@@ -1,0 +1,59 @@
+param([string]$RunRoot=(Join-Path (Split-Path $PSScriptRoot -Parent) 'runs/full_regression_v4'),[string]$MatlabExe,[string]$PythonExe,[ValidateRange(1,120)][int]$TimeoutMinutes=30)
+$ErrorActionPreference='Stop'
+$base=Split-Path $PSScriptRoot -Parent
+$RunRoot=[IO.Path]::GetFullPath($RunRoot)
+if(-not(Test-Path -LiteralPath (Join-Path $RunRoot 'evidence/PIPELINE_DONE.json'))){throw 'Compute pipeline has not completed; G0 acceptance cannot start'}
+$acceptLease=[IO.File]::Open((Join-Path $RunRoot 'evidence/independent_acceptance_owner.lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
+try {
+$runManifest=Get-Content -LiteralPath (Join-Path $RunRoot 'evidence/run_manifest.json') -Raw|ConvertFrom-Json
+if($runManifest.schema -ne 'g0_run_manifest_v5' -or -not $runManifest.runtime_identity){throw 'Independent acceptance requires a runtime-bound v5 manifest; historical attempts are preserved'}
+if(-not $MatlabExe){$MatlabExe=$runManifest.runtime_identity.matlab_executable}
+if(-not $PythonExe){$PythonExe=$runManifest.runtime_identity.python_executable}
+. (Join-Path $PSScriptRoot 'runtime_identity.ps1')
+if((Get-FileHash -LiteralPath (Join-Path $PSScriptRoot 'runtime_identity.ps1') -Algorithm SHA256).Hash.ToLowerInvariant() -ne $runManifest.runtime_helper_sha256){throw 'Runtime identity helper does not match the compute manifest'}
+$acceptRuntime=Get-G0RuntimeIdentity -MatlabExe $MatlabExe -PythonExe $PythonExe
+if(($acceptRuntime|ConvertTo-Json -Depth 8 -Compress) -cne ($runManifest.runtime_identity|ConvertTo-Json -Depth 8 -Compress)){throw 'Acceptance runtime differs from compute runtime'}
+$safeRoot=$RunRoot.Replace('\','/').Replace("'","''")
+$safeTests=(Join-Path $base 'tests').Replace('\','/').Replace("'","''")
+$expectedRoot=$acceptRuntime.matlab_root.Replace('\','/').Replace("'","''")
+$expectedVersion=$acceptRuntime.version
+$records=@()
+for($first=1;$first -le 22;$first+=2){
+ $jobs=@()
+ try {
+ foreach($part in $first..([Math]::Min(22,$first+1))){
+  $batch="g0_settings=settings;assert(~usejava('jvm'));assert(strcmpi(strrep(matlabroot,'\','/'),'$expectedRoot'),'g0:runtime','Acceptance MATLAB root differs');assert(strcmp(strtok(version),'$expectedVersion'),'g0:runtime','Acceptance MATLAB version differs');addpath('$safeTests');verify_g0_regression('$safeRoot',$part,22);"
+  $log=Join-Path $RunRoot ('logs/regression_part_'+$part+'.log')
+  $proc=Start-Process -FilePath $MatlabExe -ArgumentList @('-wait','-nojvm','-batch',('"'+$batch+'"'),'-logfile',('"'+$log+'"')) -WindowStyle Hidden -PassThru
+  $jobs+=@{process=$proc;part=$part;log=$log};Write-Output "G0_ACCEPT_PART $part PID=$($proc.Id)"
+ }
+ } catch {
+  foreach($j in $jobs){if(-not $j.process.HasExited){Stop-Process -Id $j.process.Id -Force};$j.process.WaitForExit()}
+  throw
+ }
+ $deadline=(Get-Date).AddMinutes($TimeoutMinutes)
+ $timedOut=$false
+ while(@($jobs|Where-Object {-not $_.process.HasExited}).Count -gt 0){
+  if((Get-Date) -gt $deadline){$timedOut=$true;foreach($j in $jobs){if(-not $j.process.HasExited){Stop-Process -Id $j.process.Id -Force}};break}
+  Start-Sleep -Seconds 3
+ }
+ $failures=@()
+ foreach($j in $jobs){
+  $j.process.WaitForExit();$records+=@{part=$j.part;pid=$j.process.Id;exit_code=$j.process.ExitCode;log=$j.log;batch_timeout=$timedOut;end=(Get-Date).ToString('o')}
+  $records|ConvertTo-Json -Depth 6|Set-Content -LiteralPath (Join-Path $base 'evidence/regression_process_receipts.json') -Encoding utf8
+  if($j.process.ExitCode -ne 0){$failures+="part $($j.part) exit=$($j.process.ExitCode) log=$($j.log)"}
+ }
+ if($timedOut){throw 'Independent comparison batch timed out; all owned workers stopped and receipts retained'}
+ if($failures.Count){throw "Regression comparison failed; both worker outcomes retained: $($failures -join '; ')"}
+}
+$python=$PythonExe
+& $python (Join-Path $base 'tests/merge_regression_parts.py') $RunRoot
+if($LASTEXITCODE -ne 0){throw 'Bounded signal regression merge failed'}
+& $python (Join-Path $base 'tests/compare_g0_metrics.py') $RunRoot
+if($LASTEXITCODE -ne 0){throw 'Metric regression failed'}
+& $python (Join-Path $PSScriptRoot 'verify_derived_outputs.py') $RunRoot
+if($LASTEXITCODE -ne 0){throw 'Independent artifact/summary validation failed'}
+& $python (Join-Path $PSScriptRoot 'build_g0_report.py') $RunRoot
+if($LASTEXITCODE -ne 0){throw 'G0 report/closure failed'}
+Write-Output 'G0_ACCEPTANCE_COMPLETED'
+} finally { $acceptLease.Dispose() }

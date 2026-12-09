@@ -1,0 +1,168 @@
+{
+  "design_id": "B4_CONDITIONAL_GROUPED_DQ_GRID_THETA0",
+  "parent_design_id": "H36P6_DW465lib_20261108_v2",
+  "evidence": "CONDITIONAL_GEOMETRY_AND_INSTALLED_LIBRARY_NONLINEAR_FEA_NOT_REAL_MACHINE_IDENTIFICATION",
+  "units": {
+    "current": "phase peakA=dq amplitude for balanced sinusoidal excitation",
+    "resistance": "complete phaseohm at20C including assumed endturns",
+    "flux": "Wb",
+    "incremental_inductance": "H",
+    "rotor_angle": "mechanicaldeg"
+  },
+  "geometry_and_winding": {
+    "stator_outer_radius_mm": 155,
+    "stator_bore_radius_mm": 105,
+    "rotor_outer_radius_mm": 104,
+    "rotor_shaft_radius_mm": 37.5,
+    "stack_length_mm": 180,
+    "slots": 36,
+    "poles": 6,
+    "slot_inner_radius_mm": 107,
+    "slot_outer_radius_mm": 137,
+    "slot_width_mm": 7.0,
+    "slot_opening_width_mm": 3.0,
+    "slot_opening_outer_radius_mm": 108,
+    "magnet_length_mm": 42,
+    "magnet_thickness_mm": 5.5,
+    "magnet_pair_tilt_deg": 20,
+    "magnet_inner_joint_radius_mm": 76,
+    "bridge_minimum_mm": 1.5,
+    "turns_per_coil": 3,
+    "phase_series_turns": 36,
+    "parallel_paths": 1,
+    "connection": "star"
+  },
+  "Rs_phase_20C_ohm": 0.0417319749216301,
+  "rotor_inertia_kg_m2": 0.24963034630483427,
+  "copper_mass_kg": 7.255277567999999,
+  "stator_steel_mass_kg": 45.8276804323809,
+  "rotor_steel_mass_kg": 37.13038764035356,
+  "magnet_mass_kg": 3.742199999999999,
+  "local_no_load_Clarke_flux_norm_Wb": 0.3640054924482826,
+  "local_d_axis": [
+    0.0006260331091124035,
+    0.999999804041254
+  ],
+  "local_q_axis": [
+    -0.999999804041254,
+    0.0006260331091124035
+  ],
+  "rotor_angle_mechanical_deg": 0,
+  "grid": [
+    {
+      "id_phase_peak_A": -40,
+      "iq_phase_peak_A": 0,
+      "lambda_d_Wb": 0.3029786169794974,
+      "lambda_q_Wb": 0.00024710758246867317,
+      "instantaneous_torque_Nm": 0.0596591688911046,
+      "apparent_Ld_PM_subtracted_H": 0.0015256718867196304,
+      "apparent_Lq_H": null
+    },
+    {
+      "id_phase_peak_A": -40,
+      "iq_phase_peak_A": 40,
+      "lambda_d_Wb": 0.3040457861227768,
+      "lambda_q_Wb": 0.18718146324290272,
+      "instantaneous_torque_Nm": 98.2220042833336,
+      "apparent_Ld_PM_subtracted_H": 0.0014989926581376462,
+      "apparent_Lq_H": 0.004679536581072568
+    },
+    {
+      "id_phase_peak_A": -40,
+      "iq_phase_peak_A": 80,
+      "lambda_d_Wb": 0.2943908024482581,
+      "lambda_q_Wb": 0.31069792913004984,
+      "instantaneous_torque_Nm": 176.534310152936,
+      "apparent_Ld_PM_subtracted_H": 0.001740367250000613,
+      "apparent_Lq_H": 0.003883724114125623
+    },
+    {
+      "id_phase_peak_A": 0,
+      "iq_phase_peak_A": 0,
+      "lambda_d_Wb": 0.3640054924482826,
+      "lambda_q_Wb": -1.3921658219339912e-20,
+      "instantaneous_torque_Nm": 0.00016552556938491,
+      "apparent_Ld_PM_subtracted_H": null,
+      "apparent_Lq_H": null
+    },
+    {
+      "id_phase_peak_A": 0,
+      "iq_phase_peak_A": 40,
+      "lambda_d_Wb": 0.35639632089588064,
+      "lambda_q_Wb": 0.17947890871448074,
+      "instantaneous_torque_Nm": 69.514353561103,
+      "apparent_Ld_PM_subtracted_H": null,
+      "apparent_Lq_H": 0.004486972717862019
+    },
+    {
+      "id_phase_peak_A": 0,
+      "iq_phase_peak_A": 80,
+      "lambda_d_Wb": 0.3378586459809984,
+      "lambda_q_Wb": 0.29318136146258217,
+      "instantaneous_torque_Nm": 130.577653737148,
+      "apparent_Ld_PM_subtracted_H": null,
+      "apparent_Lq_H": 0.003664767018282277
+    },
+    {
+      "id_phase_peak_A": 40,
+      "iq_phase_peak_A": 0,
+      "lambda_d_Wb": 0.41278159040403656,
+      "lambda_q_Wb": -0.0004221239879136646,
+      "instantaneous_torque_Nm": -0.0229293639522176,
+      "apparent_Ld_PM_subtracted_H": 0.0012194024488938484,
+      "apparent_Lq_H": null
+    },
+    {
+      "id_phase_peak_A": 40,
+      "iq_phase_peak_A": 40,
+      "lambda_d_Wb": 0.400530886612054,
+      "lambda_q_Wb": 0.16096602048690145,
+      "instantaneous_torque_Nm": 44.1689035105546,
+      "apparent_Ld_PM_subtracted_H": 0.0009131348540942844,
+      "apparent_Lq_H": 0.004024150512172536
+    },
+    {
+      "id_phase_peak_A": 40,
+      "iq_phase_peak_A": 80,
+      "lambda_d_Wb": 0.3772748775237098,
+      "lambda_q_Wb": 0.27115592946833816,
+      "instantaneous_torque_Nm": 92.9496322321625,
+      "apparent_Ld_PM_subtracted_H": 0.0003317346268856797,
+      "apparent_Lq_H": 0.003389449118354227
+    }
+  ],
+  "incremental_matrix_at_id0_iq80A_H": [
+    [
+      0.0010434485827561235,
+      -0.0005034029138902274
+    ],
+    [
+      -0.0005029178815615098,
+      0.0020893213422819856
+    ]
+  ],
+  "incremental_central_difference_steps_A": [
+    2,
+    1
+  ],
+  "finite_difference_step_relative_change": 0.0003507467354276865,
+  "cross_reciprocity_relative_residual": 0.0001986704913076661,
+  "positive_definite": true,
+  "transient_excitation_preflight_actual_current_error_A": 1.7763568394002505e-13,
+  "independently_computed_geometric_active_R_matches_field_relative": 3.333999742949345e-11,
+  "source_library_BH_temperature_verified": false,
+  "magnet_demagnetization_temperature_curve_verified": false,
+  "eligible_for_automatic_original_Mf_parameter_replacement": false,
+  "replacement_rejection_reasons": [
+    "OriginalMf physical geometry was never identified",
+    "A coupled local differential matrix cannot be substituted as two global constantLd/Lq values",
+    "Full operating angle/current/speed/temperature/loss envelope is incomplete",
+    "G4fair four-combination control/design evaluation has not run"
+  ],
+  "original_control_parameters_changed": false,
+  "complete_physical_G2_or_G3_acceptance": false,
+  "source_hashes": {
+    "em/dq_map_receipt.json": "cf1aa3a3b9b0b5e871cbd8e4244d50c71bb1e34a8471b8757add974c65d72c5f",
+    "em/excitation_preflight_receipt.json": "fd1d5a5d2fefca2a0a71b230b9379f370406e9e48d076c521148329dc4e255ef"
+  }
+}

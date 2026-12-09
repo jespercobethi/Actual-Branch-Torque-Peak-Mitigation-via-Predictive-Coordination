@@ -1,0 +1,1 @@
+addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261109_v3/src');setup_g1();test_handoff_native('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261109_v3');g1switch.run_development('handoff_probe',{'C011','D003','D001'});

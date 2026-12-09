@@ -1,0 +1,70 @@
+{
+  "utc": "2026-11-11T13:24:40.230397+00:00",
+  "status": "ESTIMATE_ONLY_NO_EXPERIMENT_STARTED",
+  "current_selected_observed_policy": "shortdelay_s900",
+  "current_policy_not_yet_old96_or_unseen_accepted": true,
+  "empirical_file_samples_bytes": {
+    "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_shorter_delay_20261111_v35\\screen\\S003__shortdelay_s900.bin": 35088328,
+    "D:\\B_fresh_calibration_20261111_v25\\K001__window_cost.bin": 35281608,
+    "E:\\B_joint_prediction_rating_20261110_v12\\new_acceptance_v25\\V003__recoverymargin_u625_m30.bin": 35507784,
+    "D:\\B_fresh_inputs_20261111_v25\\V003.bin": 12533248
+  },
+  "one_6second_development_trajectory_MiB": 33.46283721923828,
+  "one_100trajectory_batch_GiB": 3.2678551971912384,
+  "stages": [
+    {
+      "stage": "选定候选旧主验证补齐",
+      "assumption": "复用已完成S16与V039/V067，仅补78条旧任务；baseline冻结结果复用",
+      "minimum_GiB": 2.548927053809166,
+      "upper_GiB": 3.137140989303589
+    },
+    {
+      "stage": "新独立24校准",
+      "assumption": "24输入，baseline+candidate共48条完整输出",
+      "minimum_GiB": 1.8624061346054077,
+      "upper_GiB": 2.062406134605408
+    },
+    {
+      "stage": "新独立80+16验收",
+      "assumption": "96新输入、96诊断校准副本、两方法192条完整输出",
+      "minimum_GiB": 8.570184230804443,
+      "upper_GiB": 8.870184230804444
+    },
+    {
+      "stage": "程序一致性与完整链路时延复核",
+      "assumption": "96条完整链路数值复核+12时延重放；保守上限另保留两个MATLAB96任务完整复跑",
+      "minimum_GiB": 3.7645927369594574,
+      "upper_GiB": 10.457202047109604
+    },
+    {
+      "stage": "代码日志图表与条件设计证据复核",
+      "assumption": "当前电机条件设计已完成，不重新扫电磁几何/温度/损耗图",
+      "minimum_GiB": 0.25,
+      "upper_GiB": 1.0
+    }
+  ],
+  "one_successful_full_round_estimate_GiB": [
+    16.996110156178474,
+    25.526933401823044
+  ],
+  "recommended_E_reserve_GiB": 30,
+  "each_additional_failed_policy_full_independent_round_plus_development_GiB": [
+    10,
+    15
+  ],
+  "recommended_reserve_if_two_or_three_more_rounds_GiB": [
+    50,
+    60
+  ],
+  "C_new_experiment_allocation_GiB": 0,
+  "D_new_code_reports_target_GiB_less_than": 1,
+  "new_raw_and_temp_location": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments",
+  "assumptions": [
+    "Keepfullrawresultsandallfailedvalidationevidence.",
+    "NoN200retuningorrereplay.",
+    "NoreinstallationofMATLABorANSYS.",
+    "NomassivenewFEMgeometry-angle-temperaturestudyincluded.",
+    "Unseenseedbases3398100/3398200/3398300notopened.",
+    "Actualnumberofadditionaloptimizationroundsisunknown; cannotpromiseonepass."
+  ]
+}

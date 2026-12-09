@@ -1,0 +1,30 @@
+{
+  "schema": "B_G4_PROSPECTIVE_COENERGY_FIT_PROTOCOL_V3",
+  "status": "Frozen before remaining signed training, 80 C, and new 24-angle FE results; known cold +80 A geometry-selection midpoints were previously observed",
+  "shared_methods_and_budget": true,
+  "training_roles": ["map_train"],
+  "validation_roles": ["map_holdout_angle", "map_holdout_T80", "static_mesh_anchor"],
+  "basis_id_degree": 2,
+  "basis_candidates_q_degree_max_electrical_harmonic": [[3, 12], [3, 18], [3, 24], [5, 12], [5, 18], [5, 24], [5, 30], [7, 12], [7, 18], [7, 24]],
+  "harmonic_step_electrical": 6,
+  "current_center_A": [0, 0],
+  "current_scale_A": [2, 82],
+  "flux_RMS_scale_Wb": 0.002,
+  "torque_RMS_scale_Nm": 0.75,
+  "cross_validation_current_folds_A": [[-80, -20, 40], [-60, 0, 60], [-40, 20, 80]],
+  "cross_validation_endpoint_training_always_A": [-82, 82],
+  "ranking": "Use pooled training-only CV error over the four design/temperature planes; within 1% of best prefer fewer basis terms; apply full-domain feasibility to these ranked candidates before opening any holdout",
+  "temperature_interpolation": "Linear interpolation of the two coefficient planes only; the independently sampled 80 C winding/PM scene does not participate in fitting",
+  "choices_are_locked_before_holdout_evaluation": true,
+  "fit_diagnostic_gates": {
+    "flux_vector_max_relative": 0.02,
+    "torque_pointwise_on_motor_native_peak_scale_max_relative": 0.02,
+    "torque_angular_mean_on_same_signed_condition_max_relative": 0.02,
+    "torque_angular_mean_denominator_floor_Nm": 1,
+    "anchor_differential_H_frobenius_relative": 0.03,
+    "min_eigenvalue_H_strict": 0.000001,
+    "Te_Iq_derivative_min_Nm_A_strict": 0
+  },
+  "torque_metric_scope": "Pointwise error divides by the fixed per-design training native torque peak. Near-zero torque is always reported as an absolute error and a separate local-floor relative diagnostic. Angular mean evaluates 12 interleaved held angles per signed state with a 1 Nm normalization floor.",
+  "formal_G4_release": false
+}

@@ -1,0 +1,17 @@
+--- frozen/matlab/freeze_week4_calibration.m
++++ repair/matlab/freeze_week4_calibration.m
+@@ -17,9 +17,12 @@
+  v=R.consistency_Nm(R.context==c);if isempty(v),v=R.consistency_Nm;end
+  threshold(c)=p.guard.monitor_inflation*max(v);
+ end
+-report=struct('status','FROZEN_FROM_CALIBRATION_ONLY','nodes_s',h,'margin_Nm',1.10*mx,'global_margin_Nm',1.10*globalmax,...
++report=struct('status','FROZEN_FROM_CALIBRATION_ONLY','nodes_s',h,'margin_Nm',p.empirical_margin_inflation*mx,'global_margin_Nm',p.empirical_margin_inflation*globalmax,...
+  'consistency_threshold_Nm',threshold,'node_window_rows_per_context',counts,'calibration_trajectories',8,...
+  'scope','Empirical context envelopes and observable consistency thresholds only. No safety or probability guarantee; future validation does not update these values.');
+ writetable(T,fullfile(root,'results/calibration_window_errors.csv'));writetable(R,fullfile(root,'results/calibration_observable_residuals.csv'));
+-bweek2.write_json(out,report);disp(report);
++bweek2.write_json(out,report);
++binding=struct('guard_signature',bweek4.contract_signature(p),'context_sha256',bweek4.sha256_file(out),...
++ 'week3_margin_sha256',bweek4.sha256_file(fullfile(root,'config/week3_margin.json')),'provenance','EXPLICIT_NEW_CALIBRATION');
++bweek2.write_json(fullfile(root,'config/calibration_contract.json'),binding);disp(report);
+ end

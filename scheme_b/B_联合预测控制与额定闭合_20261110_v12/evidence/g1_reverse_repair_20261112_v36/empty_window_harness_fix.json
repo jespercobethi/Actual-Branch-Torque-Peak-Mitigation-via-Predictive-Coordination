@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-12T10:35:03.277798+00:00",
+  "reason": "Original observed96 inputs legitimately contain no held windows; empty reduction was a harness error after a successful native run",
+  "failed_process_receipt_sha256": "6ec4b969beafc2997732aae7b105048783f2269327d3b55026c03ac3950b870d",
+  "helper_before_sha256": "26cbeee1cdcc2f49669ef60f6f7733577b58d36b22c0bf06f4a71b6ca32c9667",
+  "helper_after_sha256": "4e9ec6eba56636a1fece0b86a8f7e16a0fc606a843f0d9c89d647f820276da08",
+  "change": "Assert the number of read check entries equals declared window count; evaluate maximum only when count is nonzero",
+  "actor_or_gates_changed": false,
+  "failed_output_preserved": true,
+  "no_timing_best_run_selection": true
+}

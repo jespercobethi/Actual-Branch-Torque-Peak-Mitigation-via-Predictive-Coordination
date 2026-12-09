@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-12T17:12:09.245510+00:00",
+  "status": "PASS_FRACTIONAL_COIL_EXACT_AMPERE_TURNS",
+  "purpose": "Verify exact half-coil ampere-turn representation before60degree periodic motor reduction",
+  "native_validation": 1,
+  "native_coil_boundaries": [
+    {
+      "name": "Exc_Outgoing",
+      "props": {
+        "Objects": [
+          "Outgoing"
+        ],
+        "Conductor number": "1.5",
+        "PolarityType": "positive"
+      }
+    },
+    {
+      "name": "Exc_Return",
+      "props": {
+        "Objects": [
+          "Return"
+        ],
+        "Conductor number": "1.5",
+        "PolarityType": "negative"
+      }
+    }
+  ],
+  "integrated_J_A": {
+    "Outgoing": 120.0,
+    "Return": -120.0
+  },
+  "expected_magnitude_A": 120,
+  "turns": 1.5,
+  "winding_current_A": 80,
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 58223.\n",
+    "Project: FractionalCoilProbe, Design: HalfCoil (Magnetostatic, XY), [info]  Normal completion of simulation on server: Local Machine. (02:12:28 AM  Nov 13, 2026)"
+  ],
+  "G1_unchanged": true
+}

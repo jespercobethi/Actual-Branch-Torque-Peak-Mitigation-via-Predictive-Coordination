@@ -1,0 +1,48 @@
+{
+  "status": "CONDITIONAL_TEMPERATURE_MARGIN_AND_COPPER_COST_COMPARISON",
+  "source": "field_coarse",
+  "designs": [
+    {
+      "coil_region_fraction": 0.4,
+      "gross_slot_fraction": 0.2933333333333334,
+      "copper_mass_kg": 7.255277567999999,
+      "phase_R20_ohm": 0.0417319749216301,
+      "nominal_continuous80_max_C": 144.1382675116094,
+      "nominal_margin_to_assumed120_C": -24.1382675116094,
+      "periodic_max_C": 57.11327045925489,
+      "worst_under20percent_non_copper_loss_increase_at_nominal_cooling_C": 145.52335943337624,
+      "assumed120_pass_for_all_declared_loss_multipliers_at_nominal_cooling": false,
+      "worst_under_all_declared_cooling_and_loss_scenarios_C": 235.69645674639466,
+      "assumed120_pass_under_all_cooling_and_loss_cases": false
+    },
+    {
+      "coil_region_fraction": 0.5,
+      "gross_slot_fraction": 0.3666666666666667,
+      "copper_mass_kg": 9.069096959999996,
+      "phase_R20_ohm": 0.03338557993730408,
+      "nominal_continuous80_max_C": 119.09268871374275,
+      "nominal_margin_to_assumed120_C": 0.9073112862572543,
+      "periodic_max_C": 54.2212353022129,
+      "worst_under20percent_non_copper_loss_increase_at_nominal_cooling_C": 120.38615032438689,
+      "assumed120_pass_for_all_declared_loss_multipliers_at_nominal_cooling": false,
+      "worst_under_all_declared_cooling_and_loss_scenarios_C": 181.8435757691121,
+      "assumed120_pass_under_all_cooling_and_loss_cases": false
+    },
+    {
+      "coil_region_fraction": 0.6,
+      "gross_slot_fraction": 0.44,
+      "copper_mass_kg": 10.882916351999997,
+      "phase_R20_ohm": 0.02782131661442007,
+      "nominal_continuous80_max_C": 104.15885306151823,
+      "nominal_margin_to_assumed120_C": 15.84114693848177,
+      "periodic_max_C": 52.35522664477298,
+      "worst_under20percent_non_copper_loss_increase_at_nominal_cooling_C": 105.39767860173605,
+      "assumed120_pass_for_all_declared_loss_multipliers_at_nominal_cooling": true,
+      "worst_under_all_declared_cooling_and_loss_scenarios_C": 152.3093291917506,
+      "assumed120_pass_under_all_cooling_and_loss_cases": false
+    }
+  ],
+  "interpretation": "Nominal feasibility is separate from margin under named uncertainty. Cooling/material limits are assumptions, not measured safety limits. Coil-region copper fraction is not gross-slot fraction.",
+  "conservative_current_envelope_capped_at_mapped80A": true,
+  "actual_rated_current_identified": false
+}

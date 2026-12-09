@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-06",
+  "scope": "G0 B05/B06 environment work only",
+  "B05": {
+    "status": "G0_PATH_WORKFLOW_PASS",
+    "verified": true,
+    "independent_create_save_reopen_cycles": 3,
+    "motor_model_completed": false,
+    "field_solve_executed": false,
+    "S4_motor_model_stage": "PENDING"
+  },
+  "B06": {
+    "status": "WORK_SIDE_WORKAROUND_VERIFIED",
+    "verified": true,
+    "success_cases": 3,
+    "failure_exit_code": 1,
+    "launch_prefix": "g0_runtime_settings=settings;",
+    "exit_route": "natural -batch",
+    "user_preferences_modified": false,
+    "installation_modified": false,
+    "vendor_bare_exit_issue_still_reproducible": true,
+    "rejected_wrapper_native_failures_retained": true,
+    "use_function_wrapper": false
+  },
+  "parent_G0_full_trajectory_regression": "PENDING_PARENT_VERIFICATION"
+}

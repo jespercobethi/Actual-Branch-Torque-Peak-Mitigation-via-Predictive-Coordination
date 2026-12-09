@@ -1,0 +1,223 @@
+{
+  "utc": "2026-11-10T17:30:49.643580+00:00",
+  "status": "FROZEN_BEFORE_ANY_PIPELINE_OR_FORMAL_TIMING_OUTCOME",
+  "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\final_full_pipeline.exe",
+  "sha256": "c0af33cf4feceba99e876749ec2c6ffe1558b85b951b775e5a86e6e52f914af6",
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DV17_UTIL=.625",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=1",
+    "-DV6_BLEND=.75",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-DV18_REVERSE=.2",
+    "-DV18_RECOVERY=1",
+    "-DV21_MARGIN=.003",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\final_full_pipeline.c",
+    "-o",
+    "E:\\B_joint_prediction_rating_20261110_v12\\build\\final_full_pipeline.exe"
+  ],
+  "actual_exit_code": 0,
+  "output_magic": "B27OUT01",
+  "actor_build_sha256": "f52c4cac7ff1e5f5ae253e4be77e1c03a973c304feacd1b2c36f375af095e4c4",
+  "calibration_sha256": "6bad976936c20cd448e223600f11b569605c811559eb68e8958d78f087bde191",
+  "gamma": 0.919035930248224,
+  "domain_raw": [
+    {
+      "min": [
+        0.0,
+        -0.04999785239114713,
+        40.42325655668612,
+        80.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        0.04999367419720934,
+        2.582146043791711,
+        80.0,
+        80.0,
+        0.586061395594324,
+        879.3587691962312,
+        47.16289258470126,
+        38709.11226307827,
+        0.6497710598133739,
+        13528.060191794533
+      ]
+    },
+    {
+      "min": [
+        5.4751190310866426e-06,
+        -4.038535980700784,
+        40.42325655668612,
+        80.0,
+        0.08532463848455396,
+        0.028997101203458442,
+        0.2929723652226828,
+        90.95764937555171,
+        0.049140310548111236,
+        0.4209591054732345
+      ],
+      "max": [
+        1.621002089086009,
+        3.118444982379363,
+        80.0,
+        80.0,
+        1.10170648386761,
+        849.8011507536794,
+        80.34189290268027,
+        76952.14335803625,
+        1.1751825402979317,
+        13636.9964839393
+      ]
+    }
+  ],
+  "domain_min": [
+    [
+      -0.009999367419720934,
+      -0.318212242009433,
+      36.36558221235473,
+      79.9,
+      -0.06360613955943241,
+      -88.93587691962313,
+      -4.816289258470126,
+      -3871.9112263078273,
+      -0.0699771059813374,
+      -1353.8060191794534
+    ],
+    [
+      -0.16709418627766673,
+      -4.759234077008799,
+      36.36558221235473,
+      79.9,
+      -0.021313546053751645,
+      -85.94821826404414,
+      -7.811919688523076,
+      -7596.160921490518,
+      -0.06846391242687083,
+      -1364.2365933779095
+    ]
+  ],
+  "domain_max": [
+    [
+      0.059993041616930275,
+      2.850360433409997,
+      84.05767434433139,
+      80.1,
+      0.6496675351537564,
+      968.2946461158542,
+      51.97918184317139,
+      42581.0234893861,
+      0.7197481657947113,
+      14881.866210973987
+    ],
+    [
+      1.7881017504827068,
+      3.8391430786873775,
+      84.05767434433139,
+      80.1,
+      1.2083446684059156,
+      935.778366118927,
+      88.44678495642603,
+      84639.26192890233,
+      1.2927867632729138,
+      15001.654036422682
+    ]
+  ],
+  "domain_rule": "IndependentK24all6000framespercase, expanded10percentobservedrange+fixedabsoluteinstrumentfloors. NaNinitialconsistency remainsunknown, notinside.",
+  "empirical_not_global_physical_domain": true,
+  "domain_status_codes": {
+    "0": "within_observed_expanded_domain",
+    "1": "confirmed_outside",
+    "2": "unknown"
+  },
+  "timing_cases": [
+    "V003",
+    "V007",
+    "V039",
+    "V067",
+    "S003",
+    "S011"
+  ],
+  "timing_trials_per_case": 2,
+  "total_cyclic_periods": 72000,
+  "all_process_first_cycles_included": true,
+  "cold_IO_allocation_separate_from_cyclic_period": true,
+  "timing_gate": {
+    "p99_ms": 0.8,
+    "max_ms": 1
+  },
+  "timing_environment": "Ownedfieldsolves_and_lossless_archives_complete_before_firsttrial",
+  "timer_scope": "Actor,allnominalpredictions,complementarymonitor,outer+narrowintervals,10domainchecks,10serialcurrentPIupdates,simulationRK4andvolatileconsumptionincluded. FileIOaftertimer.",
+  "all_products_consumed_before_timestamp": true,
+  "outlier_filtering": 0,
+  "retry_to_select_fast_trial": false,
+  "hardware_WCET": false,
+  "files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\final_full_pipeline.c",
+      "sha256": "c5410082fd658e51e988ae9463b5ea34e58b19619205fcc70e892271f05b101c"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\final_monitor_coefficients_v25.h",
+      "sha256": "69a9875d527b1fc17e1eb072e3a0b43250093f19ef71e336a7f9abf31b70d7ce"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\final_controller_v25.c",
+      "sha256": "97041ef87a7f8e92270d25c052ae3a6900e782a073496992f6a8b1bec55a969c"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\recovery_layout.h",
+      "sha256": "67a4587162cfe54cf8eb814ead2f0edcbfcf2cfa5ffc037732f692da9e09bb74"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\minimax_peak.h",
+      "sha256": "438679be0cf651560d630917bbb28855376f41b09a12ababbb5b7c102b6d1dc0"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\share_fraction.h",
+      "sha256": "ebed73d5c9c86bcf9a9f937ae85e91e64e1fddde5c2b8e6c3f01715f2c1104d5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\qp_core.h",
+      "sha256": "3a33783a0d83975521badb7b63d0784a11cfb214453397bae0f156248c9ad1af"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\handoff_layout.h",
+      "sha256": "2d5373e775cf07bc6f1decc8fb54813376332879e8b26b718a769f224253bf72"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\handoff_current_mex.c",
+      "sha256": "25289d788678f35dc4ce33b2ef276b7a77c04986ea0250480e006434304b7dd3"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime\\controller_final_v25.c",
+      "sha256": "4cd52515e2fe24f15a458cdec68a45375352b522dc725c9a1773c1627a9ac69a"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime\\mex.h",
+      "sha256": "c0b14bbe6709d4517a358381e2df925d66ce30d9c125cac1c34714425f352a1e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\final_v25_simulator.c",
+      "sha256": "0d11b29833f8ba398adeed14d9950b900d2fcfd1dfc6a61dc2f15afc85a2239e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\recovery_margin_v25_protocol.json",
+      "sha256": "201b57b628920481367711999674780bb4412dd668c0f47db58f85bdb96196d8"
+    }
+  ]
+}

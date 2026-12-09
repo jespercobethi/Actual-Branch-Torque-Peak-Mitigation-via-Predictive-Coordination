@@ -1,0 +1,29 @@
+{
+  "status": "V7_DECLARED_BEFORE_ANY_V7_OUTPUT",
+  "utc": "2026-11-10T04:07:32.980382+00:00",
+  "reason": "V6maximizes nominal peak relief but full96 exposes capacity-share harm; preserve that complete negative result",
+  "method": "Keep fixed-total minimax direction; cap interpolation by an explicit quadratic bound on the five-node nominal capacity-share RMS relative to the simultaneously computed original allocation",
+  "relative_RMS_allowances": [
+    0,
+    0.02,
+    0.05
+  ],
+  "maximum_blends": [
+    0.6,
+    0.75
+  ],
+  "complementary_initialization_weight": 0,
+  "maximum_pilot_changed_trajectories": 36,
+  "maximum_extension_changed_trajectories": 576,
+  "original_raw_task_resource_and_all_acceptance_thresholds_unchanged": true,
+  "online_offline_baseline_trajectories_forbidden": true,
+  "shadow_allocation": "Original allocator evaluated on CURRENT candidate measurements/state only, not baseline counterfactual true trajectory",
+  "independent_control_seeds_still_locked": {
+    "calibration": 3396100,
+    "primary": 3396200,
+    "stress": 3396300
+  },
+  "new_interval80_not_used_in_control_development": true,
+  "selection": "Same six-case per-task screen then observed16stress+80primary jointly, no more tuning",
+  "nominal_share_guard_not_physical_share_guarantee": true
+}

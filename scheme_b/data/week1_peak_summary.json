@@ -1,0 +1,360 @@
+{
+  "analysis_version": "week1_peak_localization_v1",
+  "generated": "2026-10-25 11:26:36",
+  "matlab": "9.11.0.1769968 (R2021b)",
+  "scope": "Read-only postprocessing of the 400 already observed frozen trajectories. No new simulation, no tuning, no motor design. Paired task (200) is the sample unit; branch records and time samples are not independent samples.",
+  "sampling": "Peaks include the terminal state; tau/Te live on the n+1 grid (0.1 ms).",
+  "definitions": "Te electromagnetic torque (motor side); Uact=N*Te realized equivalent drive torque referred to branch side; tau actual branch torque from the flexible mechanical state.",
+  "counts": {
+    "trajectories": 400,
+    "branch_records": 1200,
+    "paired_tasks": 200
+  },
+  "static_capacity_ladrc": {
+    "case_peak_mean_Nm": 57204.954052692658,
+    "case_peak_median_Nm": 52016.439023781983,
+    "case_peak_p95_Nm": 89915.968176201932,
+    "case_peak_max_Nm": 93164.224121353764,
+    "case_peak_max_case_id": "test_047",
+    "branch_peak_mean_Nm": 53269.340676337619,
+    "branch_crest_factor_mean": 2.657696141242559,
+    "branch_crest_factor_max": 3.6710397651426256,
+    "amplified_branches": 600,
+    "tau_over_Uact_peak_mean": 1.3301539746198723,
+    "tau_over_Uact_peak_p95": 1.4144518584166625,
+    "tau_over_Uact_peak_max": 1.5483457193115859,
+    "tau_over_Uact_at_peak_median": 1.3686607362803906,
+    "tau_initial_abs_mean_Nm": 0,
+    "tau_initial_abs_max_Nm": 0,
+    "prepeak_slope_abs_mean_Nms": 254558.64475149621,
+    "prepeak_slope_abs_p95_Nms": 371267.09904969961,
+    "peak_near_ref_reversal_share": 0,
+    "peak_after_zero_crossing_share": 0.995,
+    "Te_peak_minus_Kt_iq_median": 0.99895462390815126,
+    "branch_at_case_peak_counts": [
+      90,
+      63,
+      47
+    ],
+    "case_peak_time_hist_0p25s": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      150,
+      0,
+      0,
+      0,
+      0,
+      50,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "by_scenario_class": {
+      "class_1": {
+        "label": "normal",
+        "cases": 50,
+        "case_peak_mean_Nm": 47348.92031084175,
+        "case_peak_p95_Nm": 57276.245506668165,
+        "case_peak_max_Nm": 60854.389403462781,
+        "case_peak_time_mean_s": 1.5884980000000002,
+        "case_peak_time_max_s": 1.6036000000000001
+      },
+      "class_2": {
+        "label": "derated",
+        "cases": 50,
+        "case_peak_mean_Nm": 47008.806238217621,
+        "case_peak_p95_Nm": 57443.201447436477,
+        "case_peak_max_Nm": 58728.050610149323,
+        "case_peak_time_mean_s": 1.586594,
+        "case_peak_time_max_s": 1.5997000000000001
+      },
+      "class_3": {
+        "label": "heavy",
+        "cases": 50,
+        "case_peak_mean_Nm": 87380.343271666119,
+        "case_peak_p95_Nm": 91900.020623837714,
+        "case_peak_max_Nm": 93164.224121353764,
+        "case_peak_time_mean_s": 2.7842580000000003,
+        "case_peak_time_max_s": 2.805
+      },
+      "class_4": {
+        "label": "late_report",
+        "cases": 50,
+        "case_peak_mean_Nm": 47081.746390045148,
+        "case_peak_p95_Nm": 57487.072658355821,
+        "case_peak_max_Nm": 60915.282044446132,
+        "case_peak_time_mean_s": 1.588412,
+        "case_peak_time_max_s": 1.6077000000000001
+      }
+    },
+    "top10_cases": [
+      {
+        "case_id": "test_047",
+        "branch": 2,
+        "tau_peak_Nm": 93164.224121353764,
+        "peak_time_s": 2.7901000000000002,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_055",
+        "branch": 1,
+        "tau_peak_Nm": 92240.200319805008,
+        "peak_time_s": 2.782,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_067",
+        "branch": 2,
+        "tau_peak_Nm": 92021.155575579411,
+        "peak_time_s": 2.7816,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_035",
+        "branch": 2,
+        "tau_peak_Nm": 91751.966793931191,
+        "peak_time_s": 2.7934,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_175",
+        "branch": 1,
+        "tau_peak_Nm": 91541.466065000146,
+        "peak_time_s": 2.7856,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_179",
+        "branch": 1,
+        "tau_peak_Nm": 91309.502768138962,
+        "peak_time_s": 2.783,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_059",
+        "branch": 2,
+        "tau_peak_Nm": 90748.099659076761,
+        "peak_time_s": 2.7743,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_063",
+        "branch": 1,
+        "tau_peak_Nm": 90530.38055919591,
+        "peak_time_s": 2.7816,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_143",
+        "branch": 1,
+        "tau_peak_Nm": 90444.184784859317,
+        "peak_time_s": 2.7779000000000003,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_183",
+        "branch": 1,
+        "tau_peak_Nm": 90341.80901720807,
+        "peak_time_s": 2.7768,
+        "scenario_class": 3
+      }
+    ]
+  },
+  "dynamic_capacity_ladrc": {
+    "case_peak_mean_Nm": 58093.027400147541,
+    "case_peak_median_Nm": 53713.096995487671,
+    "case_peak_p95_Nm": 89823.50944864146,
+    "case_peak_max_Nm": 93104.140791463942,
+    "case_peak_max_case_id": "test_047",
+    "branch_peak_mean_Nm": 53228.880616545874,
+    "branch_crest_factor_mean": 2.6584249350618832,
+    "branch_crest_factor_max": 3.7759297879419309,
+    "amplified_branches": 600,
+    "tau_over_Uact_peak_mean": 1.3240695915525464,
+    "tau_over_Uact_peak_p95": 1.405788479995606,
+    "tau_over_Uact_peak_max": 1.5563702871964842,
+    "tau_over_Uact_at_peak_median": 1.3632216013440501,
+    "tau_initial_abs_mean_Nm": 0,
+    "tau_initial_abs_max_Nm": 0,
+    "prepeak_slope_abs_mean_Nms": 254852.82642977283,
+    "prepeak_slope_abs_p95_Nms": 367580.14724267321,
+    "peak_near_ref_reversal_share": 0,
+    "peak_after_zero_crossing_share": 0.995,
+    "Te_peak_minus_Kt_iq_median": 0.99892862494763834,
+    "branch_at_case_peak_counts": [
+      83,
+      59,
+      58
+    ],
+    "case_peak_time_hist_0p25s": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      150,
+      0,
+      0,
+      0,
+      0,
+      50,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "by_scenario_class": {
+      "class_1": {
+        "label": "normal",
+        "cases": 50,
+        "case_peak_mean_Nm": 48256.259798935389,
+        "case_peak_p95_Nm": 58063.903579805279,
+        "case_peak_max_Nm": 62440.251104911709,
+        "case_peak_time_mean_s": 1.589026,
+        "case_peak_time_max_s": 1.5972000000000002
+      },
+      "class_2": {
+        "label": "derated",
+        "cases": 50,
+        "case_peak_mean_Nm": 48436.387116861937,
+        "case_peak_p95_Nm": 58652.857833645772,
+        "case_peak_max_Nm": 61012.670727663994,
+        "case_peak_time_mean_s": 1.5873200000000003,
+        "case_peak_time_max_s": 1.5956000000000001
+      },
+      "class_3": {
+        "label": "heavy",
+        "cases": 50,
+        "case_peak_mean_Nm": 87305.974888252429,
+        "case_peak_p95_Nm": 91881.374160667008,
+        "case_peak_max_Nm": 93104.140791463942,
+        "case_peak_time_mean_s": 2.7843180000000007,
+        "case_peak_time_max_s": 2.8047
+      },
+      "class_4": {
+        "label": "late_report",
+        "cases": 50,
+        "case_peak_mean_Nm": 48373.487796540394,
+        "case_peak_p95_Nm": 59346.720200679752,
+        "case_peak_max_Nm": 61919.702232825919,
+        "case_peak_time_mean_s": 1.588852,
+        "case_peak_time_max_s": 1.5983
+      }
+    },
+    "top10_cases": [
+      {
+        "case_id": "test_047",
+        "branch": 2,
+        "tau_peak_Nm": 93104.140791463942,
+        "peak_time_s": 2.7902,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_067",
+        "branch": 2,
+        "tau_peak_Nm": 92159.269245760166,
+        "peak_time_s": 2.7815000000000003,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_055",
+        "branch": 1,
+        "tau_peak_Nm": 92017.594282884,
+        "peak_time_s": 2.7823,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_035",
+        "branch": 2,
+        "tau_peak_Nm": 91714.882900179582,
+        "peak_time_s": 2.7935000000000003,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_175",
+        "branch": 1,
+        "tau_peak_Nm": 91394.3284994121,
+        "peak_time_s": 2.7857000000000003,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_179",
+        "branch": 1,
+        "tau_peak_Nm": 90972.992954235466,
+        "peak_time_s": 2.7833,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_059",
+        "branch": 2,
+        "tau_peak_Nm": 90711.774591362322,
+        "peak_time_s": 2.7742,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_183",
+        "branch": 1,
+        "tau_peak_Nm": 90529.607389035169,
+        "peak_time_s": 2.7767,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_063",
+        "branch": 1,
+        "tau_peak_Nm": 90481.09031978868,
+        "peak_time_s": 2.7816,
+        "scenario_class": 3
+      },
+      {
+        "case_id": "test_143",
+        "branch": 1,
+        "tau_peak_Nm": 90300.012376190643,
+        "peak_time_s": 2.778,
+        "scenario_class": 3
+      }
+    ]
+  },
+  "paired_comparison": {
+    "dynamic_greater_pairs": 151,
+    "pairs_total": 200,
+    "static_mean_trajectory_peak_Nm": 57204.954052692658,
+    "dynamic_mean_trajectory_peak_Nm": 58093.027400147541,
+    "mean_pct_diff": 1.9126083700066483,
+    "median_pct_diff": 1.5546144307135235,
+    "p95_pct_diff": 5.9465365949919153,
+    "worst_pct_diff": -1.9203167469898257,
+    "pairs_dynamic_lower_by_more_than_5pct": 0
+  },
+  "stage1_reproduction": {
+    "reference_static_mean_trajectory_tau_peak_Nm": 57204.954052692658,
+    "reference_dynamic_mean_trajectory_tau_peak_Nm": 58093.027400147534,
+    "reference_dynamic_greater_pairs": 151,
+    "abs_error_static_mean": 0,
+    "abs_error_dynamic_mean": 7.2759576141834259E-12,
+    "reproduced_dynamic_greater_pairs": 151,
+    "status": "reproduced when all errors are numerically zero"
+  },
+  "cautions": "Rows summarize different records; maxima need not be simultaneous and must not be combined into one rated operating point. Observed peaks are development/regression evidence of the frozen tasks only; they are not ratings, safety limits, field distributions or independent confirmation of any new method."
+}

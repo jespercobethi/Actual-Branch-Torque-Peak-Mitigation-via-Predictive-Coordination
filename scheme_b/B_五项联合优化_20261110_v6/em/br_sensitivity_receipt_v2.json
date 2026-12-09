@@ -1,0 +1,216 @@
+{
+  "status": "COMPLETE_CONDITIONAL_BR_SENSITIVITY_SOLVES",
+  "project": "E:\\B_five_optimization_20261110_v6\\em\\br_sensitivity_v2\\B6_Br_sensitivity_v2.aedt",
+  "plan": {
+    "utc": "2026-11-10T04:08:35.799960+00:00",
+    "Br_multipliers": [
+      1,
+      0.9,
+      0.85
+    ],
+    "id_A": 0,
+    "iq_A": 80,
+    "phase_peak_A": 80,
+    "conditional_PM_only": true,
+    "temperature_C_mapping_unavailable": true,
+    "native_SI_saved_project_readback_required": true,
+    "baseline_torque_relative_tolerance": 0.01,
+    "no_loss_or_demagnetization_rating_claim": true,
+    "steel_mesh_mm": 2,
+    "airgap_mesh_mm": 0.2,
+    "energy_target_percent": 0.5,
+    "solver_timeout_per_point_s": 900,
+    "source_sha256": "fcea4f3dede24bc743ec9f76d4dd3c26e3bac9c8cadb4b8e70290263c0530714"
+  },
+  "points": [
+    {
+      "setup": "B6v2_Br100",
+      "Br_multiplier": 1,
+      "torque_Nm": 130.57765373712,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 194.170999999973
+    },
+    {
+      "setup": "B6v2_Br090",
+      "Br_multiplier": 0.9,
+      "torque_Nm": 117.833814993341,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 191.67199999996228
+    },
+    {
+      "setup": "B6v2_Br085",
+      "Br_multiplier": 0.85,
+      "torque_Nm": 111.218086823874,
+      "actual_phase_peak_A": 80,
+      "actual_binding_checked": true,
+      "energy_converged": true,
+      "solver_elapsed_s": 188.48499999998603
+    }
+  ],
+  "original_native_coercivity_SI": {
+    "hyp_pm0_l": [
+      -924614.431295773,
+      0.939692620785908,
+      0.342020143325669,
+      0.0
+    ],
+    "hyp_pm0_r": [
+      -924614.431295773,
+      0.939692620785908,
+      -0.342020143325669,
+      0.0
+    ],
+    "hyp_pm1_l": [
+      -924614.431295773,
+      -0.173648177666931,
+      -0.984807753012208,
+      0.0
+    ],
+    "hyp_pm1_r": [
+      -924614.431295773,
+      -0.766044443118978,
+      -0.642787609686539,
+      0.0
+    ],
+    "hyp_pm2_l": [
+      -924614.431295773,
+      -0.766044443118978,
+      0.642787609686539,
+      0.0
+    ],
+    "hyp_pm2_r": [
+      -924614.431295773,
+      -0.17364817766693,
+      0.984807753012208,
+      0.0
+    ],
+    "hyp_pm3_l": [
+      -924614.431295773,
+      0.939692620785908,
+      0.342020143325669,
+      0.0
+    ],
+    "hyp_pm3_r": [
+      -924614.431295773,
+      0.939692620785908,
+      -0.342020143325669,
+      0.0
+    ],
+    "hyp_pm4_l": [
+      -924614.431295773,
+      -0.173648177666931,
+      -0.984807753012208,
+      0.0
+    ],
+    "hyp_pm4_r": [
+      -924614.431295773,
+      -0.766044443118978,
+      -0.642787609686539,
+      0.0
+    ],
+    "hyp_pm5_l": [
+      -924614.431295773,
+      -0.766044443118978,
+      0.642787609686539,
+      0.0
+    ],
+    "hyp_pm5_r": [
+      -924614.431295773,
+      -0.173648177666931,
+      0.984807753012208,
+      0.0
+    ]
+  },
+  "actual_current_bindings": {
+    "PhaseA": "I_A",
+    "PhaseB": "I_B",
+    "PhaseC": "I_C"
+  },
+  "actual_phase_current_A": {
+    "A": -79.99998432330032,
+    "B": 40.04336500773828,
+    "C": 39.956619315562044
+  },
+  "last_native_material_SI_readback": {
+    "hyp_pm0_l": [
+      -785922.266601407,
+      0.939692620785908,
+      0.342020143325669,
+      0.0
+    ],
+    "hyp_pm0_r": [
+      -785922.266601407,
+      0.939692620785908,
+      -0.342020143325669,
+      0.0
+    ],
+    "hyp_pm1_l": [
+      -785922.266601407,
+      -0.173648177666931,
+      -0.984807753012208,
+      0.0
+    ],
+    "hyp_pm1_r": [
+      -785922.266601407,
+      -0.766044443118978,
+      -0.642787609686539,
+      0.0
+    ],
+    "hyp_pm2_l": [
+      -785922.266601407,
+      -0.766044443118978,
+      0.642787609686539,
+      0.0
+    ],
+    "hyp_pm2_r": [
+      -785922.266601407,
+      -0.17364817766693,
+      0.984807753012208,
+      0.0
+    ],
+    "hyp_pm3_l": [
+      -785922.266601407,
+      0.939692620785908,
+      0.342020143325669,
+      0.0
+    ],
+    "hyp_pm3_r": [
+      -785922.266601407,
+      0.939692620785908,
+      -0.342020143325669,
+      0.0
+    ],
+    "hyp_pm4_l": [
+      -785922.266601407,
+      -0.173648177666931,
+      -0.984807753012208,
+      0.0
+    ],
+    "hyp_pm4_r": [
+      -785922.266601407,
+      -0.766044443118978,
+      -0.642787609686539,
+      0.0
+    ],
+    "hyp_pm5_l": [
+      -785922.266601407,
+      -0.766044443118978,
+      0.642787609686539,
+      0.0
+    ],
+    "hyp_pm5_r": [
+      -785922.266601407,
+      -0.173648177666931,
+      0.984807753012208,
+      0.0
+    ]
+  },
+  "real_temperature_identification": false,
+  "demagnetization_rating": false,
+  "thermal_loss_curves_verified": false,
+  "elapsed_s": 648.2339999999967
+}

@@ -1,0 +1,147 @@
+{
+  "status": "COMPLETED_MF_WEEK2",
+  "implementation_checks": 605,
+  "frozen_full_trajectory_regressions": 6,
+  "regression_max_errors": {
+    "max_state_difference": 0,
+    "max_tau_difference_Nm": 0,
+    "max_input_voltage_difference_V": 0
+  },
+  "development_tasks": 8,
+  "closed_loop_trajectories": 40,
+  "counterfactual_snapshots": 36,
+  "counterfactual_windows": 108,
+  "snapshot_feasibility_rows": 108,
+  "common_limit_evaluation_rows": 120,
+  "variants": {
+    "terminal_frozen": {
+      "n": 8,
+      "mean_tau_peak_Nm": 63920.473592847535,
+      "mean_raw_angle_rmse_deg": 0.09849180712897541,
+      "mean_share_rms_Nm": 1002.7284123881068,
+      "output_infeasible_steps": 0,
+      "legacy_failure_count": 0,
+      "diagnostic_band_entry_observed": 8
+    },
+    "window_cost": {
+      "n": 8,
+      "mean_tau_peak_Nm": 63949.5881800679,
+      "mean_raw_angle_rmse_deg": 0.09850909982099136,
+      "mean_share_rms_Nm": 1015.019072585925,
+      "output_infeasible_steps": 0,
+      "legacy_failure_count": 0,
+      "diagnostic_band_entry_observed": 8
+    },
+    "peak_nom_60k": {
+      "n": 8,
+      "mean_tau_peak_Nm": 63949.31616003162,
+      "mean_raw_angle_rmse_deg": 0.09850913969063511,
+      "mean_share_rms_Nm": 1015.02098088325,
+      "output_infeasible_steps": 1698,
+      "legacy_failure_count": 0,
+      "diagnostic_band_entry_observed": 8
+    },
+    "peak_nom_80k": {
+      "n": 8,
+      "mean_tau_peak_Nm": 63949.5881800679,
+      "mean_raw_angle_rmse_deg": 0.09850909982099136,
+      "mean_share_rms_Nm": 1015.019072585925,
+      "output_infeasible_steps": 233,
+      "legacy_failure_count": 0,
+      "diagnostic_band_entry_observed": 8
+    },
+    "peak_nom_100k": {
+      "n": 8,
+      "mean_tau_peak_Nm": 63949.5881800679,
+      "mean_raw_angle_rmse_deg": 0.09850909982099136,
+      "mean_share_rms_Nm": 1015.019072585925,
+      "output_infeasible_steps": 0,
+      "legacy_failure_count": 0,
+      "diagnostic_band_entry_observed": 8
+    }
+  },
+  "snapshot_feasibility": {
+    "60000": {
+      "snapshots": 36,
+      "feasible": 34,
+      "max_minimum_uniform_slack_Nm": 24331.6575429709
+    },
+    "80000": {
+      "snapshots": 36,
+      "feasible": 34,
+      "max_minimum_uniform_slack_Nm": 4331.65754297087
+    },
+    "100000": {
+      "snapshots": 36,
+      "feasible": 36,
+      "max_minimum_uniform_slack_Nm": 0.0
+    }
+  },
+  "prediction_30ms": {
+    "deployable_vs_frozen_hold": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 1041.8263054172062,
+      "max_abs_error_Nm": 9305.58356503642
+    },
+    "future_external_change": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 1793.8300166309307,
+      "max_abs_error_Nm": 7978.95953984223
+    },
+    "future_replanning": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 603.4619967302233,
+      "max_abs_error_Nm": 2409.88800771483
+    },
+    "load_oracle_only": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 836.1596563204963,
+      "max_abs_error_Nm": 8025.25164869417
+    },
+    "nominal_fullstate_model_reduction": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 18.904940278795806,
+      "max_abs_error_Nm": 77.7056395200547
+    },
+    "tau_and_load_oracle": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 524.2814185805199,
+      "max_abs_error_Nm": 3866.94826979897
+    },
+    "tau_oracle_only": {
+      "snapshots": 36,
+      "mean_branch_RMS_Nm": 589.8858017341822,
+      "max_abs_error_Nm": 5147.2801861411
+    }
+  },
+  "structural_diagnostics": {
+    "peak_nom_60k": {
+      "control_updates": 48000,
+      "output_infeasible_steps": 1698,
+      "sum_necessary_condition_violations": 541,
+      "actual_next_violation_given_nominal_feasible": 82,
+      "max_nominal_violation_on_feasible_steps_Nm": 0.0,
+      "max_command_difference_vs_window_Nm": 76.2480621163995
+    },
+    "peak_nom_80k": {
+      "control_updates": 48000,
+      "output_infeasible_steps": 233,
+      "sum_necessary_condition_violations": 0,
+      "actual_next_violation_given_nominal_feasible": 4,
+      "max_nominal_violation_on_feasible_steps_Nm": 0.0,
+      "max_command_difference_vs_window_Nm": 0.0
+    },
+    "peak_nom_100k": {
+      "control_updates": 48000,
+      "output_infeasible_steps": 0,
+      "sum_necessary_condition_violations": 0,
+      "actual_next_violation_given_nominal_feasible": 0,
+      "max_nominal_violation_on_feasible_steps_Nm": 0.0,
+      "max_command_difference_vs_window_Nm": 0.0
+    }
+  },
+  "no_independent_confirmation": true,
+  "no_new_motor_design": true,
+  "no_robust_output_guarantee": true,
+  "maxwell_status": "Desktop startup succeeds; Maxwell 2D design creation and diagnostic message read fail; field extraction not completed."
+}

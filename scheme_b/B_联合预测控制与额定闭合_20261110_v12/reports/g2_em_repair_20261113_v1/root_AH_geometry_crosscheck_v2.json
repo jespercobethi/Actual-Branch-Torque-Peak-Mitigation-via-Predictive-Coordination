@@ -1,0 +1,213 @@
+{
+  "utc": "2026-11-12T19:26:09.427326+00:00",
+  "status": "PASS_INDEPENDENT_AH_GEOMETRY_WINDING_ARITHMETIC",
+  "all_pass": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "checks": [
+    {
+      "quantity": "PM0_L_area_mm2",
+      "independent": 230.99999999999991,
+      "stored": 231.0,
+      "absolute_difference": 8.526512829121202e-14,
+      "passed": true
+    },
+    {
+      "quantity": "PM0_R_area_mm2",
+      "independent": 230.99999999999991,
+      "stored": 231.0,
+      "absolute_difference": 8.526512829121202e-14,
+      "passed": true
+    },
+    {
+      "quantity": "PM1_L_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM1_R_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM2_L_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM2_R_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM3_L_area_mm2",
+      "independent": 230.99999999999991,
+      "stored": 231.0,
+      "absolute_difference": 8.526512829121202e-14,
+      "passed": true
+    },
+    {
+      "quantity": "PM3_R_area_mm2",
+      "independent": 230.9999999999999,
+      "stored": 231.0,
+      "absolute_difference": 1.1368683772161603e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM4_L_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM4_R_area_mm2",
+      "independent": 231.00000000000028,
+      "stored": 231.0,
+      "absolute_difference": 2.8421709430404007e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM5_L_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "PM5_R_area_mm2",
+      "independent": 230.99999999999986,
+      "stored": 231.0,
+      "absolute_difference": 1.4210854715202004e-13,
+      "passed": true
+    },
+    {
+      "quantity": "magnet_mass_kg",
+      "independent": 3.742199999999999,
+      "stored": 3.742199999999999,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "rotor_steel_mass_kg",
+      "independent": 37.13038764035356,
+      "stored": 37.13038764035356,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "rotor_inertia_kg_m2",
+      "independent": 0.24963034630483427,
+      "stored": 0.24963034630483427,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "stator_steel_mass_kg",
+      "independent": 45.827145816014394,
+      "stored": 45.8271458160144,
+      "absolute_difference": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "quantity": "wire_area_m2",
+      "independent": 1.3199999999999997e-05,
+      "stored": 1.3199999999999997e-05,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "A_phase_series_turns",
+      "independent": 36.0,
+      "stored": 36.0,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "A_winding_factor",
+      "independent": 0.9330127018922193,
+      "stored": 0.9330127018922193,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "B_phase_series_turns",
+      "independent": 36.0,
+      "stored": 36.0,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "B_winding_factor",
+      "independent": 0.9330127018922192,
+      "stored": 0.9330127018922193,
+      "absolute_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "quantity": "C_phase_series_turns",
+      "independent": 36.0,
+      "stored": 36.0,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "C_winding_factor",
+      "independent": 0.9330127018922193,
+      "stored": 0.9330127018922193,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "phase_wire_length_m",
+      "independent": 25.56,
+      "stored": 25.56,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "Rs_phase_20C_ohm",
+      "independent": 0.03338557993730408,
+      "stored": 0.03338557993730408,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "quantity": "copper_mass_kg",
+      "independent": 9.069096959999996,
+      "stored": 9.069096959999996,
+      "absolute_difference": 0.0,
+      "passed": true
+    }
+  ],
+  "methods": [
+    "rectangle centroid theorem",
+    "32-point Gaussian quadrature of slot-opening union",
+    "actual coil polygon and phase side count",
+    "actual-position winding phasors"
+  ],
+  "G2_overall_pass": false,
+  "G1_unchanged": true,
+  "scope": "Geometric/assumed-copper calculation only; no native field solve, manufacture or thermal validation",
+  "sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\motor_definition_v2_AH.json",
+      "sha256": "18051a03fb851e504ff8b74dc9f58547a9714ee4e36bec4188f8618bd79fed11"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\geometry_AH.json",
+      "sha256": "1aa7c90bb43db3fde3c0e975f81dff988a4c08eae030421fee4180391bbff23c"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\geometric_export_AH.json",
+      "sha256": "7efa36aa285fe76b36d7381d084c564222671f457b8caf518e9907c5b4ae7ff9"
+    }
+  ]
+}

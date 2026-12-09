@@ -1,0 +1,158 @@
+{
+  "status": "DIAGNOSTIC_FROM_EXISTING_B6_WAVEFORMS_NO_NEW_SOLVE",
+  "checks": [
+    {
+      "case": "B6_Q80_TimeCoarse",
+      "end_s": 0.1,
+      "passed": false,
+      "maximum_metric": 0.8097968683019775,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 5.994265268166292e-05,
+        "Moving1.Torque_wave_RMS_relative": 0.0003959809009308232,
+        "CoreLoss_mean_relative": 0.8097968683019775,
+        "SolidLoss_mean_relative": 0.020829060428757238,
+        "StrandedLoss_mean_relative": 1.3991551402560816e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.587886838672947e-05,
+        "verified_lambda_d_Wb_wave_RMS_relative": 9.068455472510293e-05,
+        "verified_lambda_q_Wb_mean_relative": 7.685956620437827e-05,
+        "verified_lambda_q_Wb_wave_RMS_relative": 0.00026556216561338125
+      }
+    },
+    {
+      "case": "B6_Q80_TimeCoarse",
+      "end_s": 0.15,
+      "passed": false,
+      "maximum_metric": 0.2030416247072767,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 5.3403348068981876e-06,
+        "Moving1.Torque_wave_RMS_relative": 5.153922064538503e-05,
+        "CoreLoss_mean_relative": 0.2030416247072767,
+        "SolidLoss_mean_relative": 2.1518934690540206e-05,
+        "StrandedLoss_mean_relative": 1.3991551402560816e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.9454038576621784e-08,
+        "verified_lambda_d_Wb_wave_RMS_relative": 3.050732987756761e-06,
+        "verified_lambda_q_Wb_mean_relative": 2.1044107756316376e-07,
+        "verified_lambda_q_Wb_wave_RMS_relative": 4.081086288299114e-06
+      }
+    },
+    {
+      "case": "B6_Q80_TimeCoarse",
+      "end_s": 0.2,
+      "passed": true,
+      "maximum_metric": 7.508708821080255e-05,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 9.449067666007926e-08,
+        "Moving1.Torque_wave_RMS_relative": 5.272812037625521e-05,
+        "CoreLoss_mean_relative": 6.3145799455430795e-06,
+        "SolidLoss_mean_relative": 7.508708821080255e-05,
+        "StrandedLoss_mean_relative": 1.3991551402560814e-16,
+        "verified_lambda_d_Wb_mean_relative": 1.4476434716554875e-07,
+        "verified_lambda_d_Wb_wave_RMS_relative": 3.349842291990933e-06,
+        "verified_lambda_q_Wb_mean_relative": 2.128989764122518e-07,
+        "verified_lambda_q_Wb_wave_RMS_relative": 4.5887877480711694e-06
+      }
+    },
+    {
+      "case": "B6_Q80_TimeFine",
+      "end_s": 0.1,
+      "passed": false,
+      "maximum_metric": 0.8061116254341317,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 4.874977131929536e-05,
+        "Moving1.Torque_wave_RMS_relative": 0.00025901133137675076,
+        "CoreLoss_mean_relative": 0.8061116254341317,
+        "SolidLoss_mean_relative": 0.018204135614129705,
+        "StrandedLoss_mean_relative": 2.7983102805121623e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.1163967673724195e-05,
+        "verified_lambda_d_Wb_wave_RMS_relative": 7.506492130643843e-05,
+        "verified_lambda_q_Wb_mean_relative": 7.025662483277265e-05,
+        "verified_lambda_q_Wb_wave_RMS_relative": 0.0002727869336969953
+      }
+    },
+    {
+      "case": "B6_Q80_TimeFine",
+      "end_s": 0.15,
+      "passed": false,
+      "maximum_metric": 0.19949992857400567,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 1.018682494704111e-06,
+        "Moving1.Torque_wave_RMS_relative": 5.6279252538455325e-05,
+        "CoreLoss_mean_relative": 0.19949992857400567,
+        "SolidLoss_mean_relative": 2.4667918619850526e-05,
+        "StrandedLoss_mean_relative": 1.3991551402560814e-16,
+        "verified_lambda_d_Wb_mean_relative": 1.211398425543877e-07,
+        "verified_lambda_d_Wb_wave_RMS_relative": 2.8129985881605767e-06,
+        "verified_lambda_q_Wb_mean_relative": 1.773376701961915e-07,
+        "verified_lambda_q_Wb_wave_RMS_relative": 3.658082877753834e-06
+      }
+    },
+    {
+      "case": "B6_Q80_TimeFine",
+      "end_s": 0.2,
+      "passed": true,
+      "maximum_metric": 5.406673639800239e-05,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 1.5761313421410458e-06,
+        "Moving1.Torque_wave_RMS_relative": 5.406673639800239e-05,
+        "CoreLoss_mean_relative": 5.874245497514543e-06,
+        "SolidLoss_mean_relative": 5.55633984600014e-06,
+        "StrandedLoss_mean_relative": 1.3991551402560811e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.4501684822521135e-07,
+        "verified_lambda_d_Wb_wave_RMS_relative": 2.878903553618614e-06,
+        "verified_lambda_q_Wb_mean_relative": 3.3113085955000377e-07,
+        "verified_lambda_q_Wb_wave_RMS_relative": 3.860887793440471e-06
+      }
+    },
+    {
+      "case": "B6_Q80_MeshFine",
+      "end_s": 0.1,
+      "passed": false,
+      "maximum_metric": 0.8049116362461226,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 4.562743586353411e-05,
+        "Moving1.Torque_wave_RMS_relative": 0.00024073504906705639,
+        "CoreLoss_mean_relative": 0.8049116362461226,
+        "SolidLoss_mean_relative": 0.01802124824757569,
+        "StrandedLoss_mean_relative": 1.3991551402563735e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.082784908061963e-05,
+        "verified_lambda_d_Wb_wave_RMS_relative": 7.405850883039615e-05,
+        "verified_lambda_q_Wb_mean_relative": 6.936373670456723e-05,
+        "verified_lambda_q_Wb_wave_RMS_relative": 0.0002693779430448923
+      }
+    },
+    {
+      "case": "B6_Q80_MeshFine",
+      "end_s": 0.15,
+      "passed": false,
+      "maximum_metric": 0.1993450831831076,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 1.4914460551917824e-06,
+        "Moving1.Torque_wave_RMS_relative": 1.823254498958621e-05,
+        "CoreLoss_mean_relative": 0.1993450831831076,
+        "SolidLoss_mean_relative": 5.387287105904719e-06,
+        "StrandedLoss_mean_relative": 2.7983102805127465e-16,
+        "verified_lambda_d_Wb_mean_relative": 2.0380836535569165e-08,
+        "verified_lambda_d_Wb_wave_RMS_relative": 9.076349430148981e-07,
+        "verified_lambda_q_Wb_mean_relative": 3.226284685717424e-08,
+        "verified_lambda_q_Wb_wave_RMS_relative": 1.2044969572044678e-06
+      }
+    },
+    {
+      "case": "B6_Q80_MeshFine",
+      "end_s": 0.2,
+      "passed": true,
+      "maximum_metric": 2.0417993601513845e-05,
+      "metrics": {
+        "Moving1.Torque_mean_relative": 3.059206635144449e-06,
+        "Moving1.Torque_wave_RMS_relative": 1.687767298349505e-05,
+        "CoreLoss_mean_relative": 8.949910550021618e-06,
+        "SolidLoss_mean_relative": 2.0417993601513845e-05,
+        "StrandedLoss_mean_relative": 0.0,
+        "verified_lambda_d_Wb_mean_relative": 2.2547675068848562e-08,
+        "verified_lambda_d_Wb_wave_RMS_relative": 8.903383151236945e-07,
+        "verified_lambda_q_Wb_mean_relative": 9.741685686922112e-09,
+        "verified_lambda_q_Wb_wave_RMS_relative": 1.1614677675666005e-06
+      }
+    }
+  ]
+}

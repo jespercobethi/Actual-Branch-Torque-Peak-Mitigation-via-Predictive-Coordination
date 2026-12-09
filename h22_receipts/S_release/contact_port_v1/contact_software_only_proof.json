@@ -1,0 +1,144 @@
+{
+  "schema": "H22_SIGNED_CONTACT_NATIVE_ABI_TEST_V1",
+  "utc": "2026-11-19T11:00:52.804450+00:00",
+  "compiled": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\contact_port_v1\\compile_receipt.json",
+    "sha256": "f276a70157ca9377735b653f063c858d88d22308aea954ccacbc877b6458973f"
+  },
+  "inlet_assembly": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\机械齿形与装配设计_20261119_v1\\gear_design_numeric.json",
+    "sha256": "6f1ba48773a9428f17ac03f10716911a4072aee068130dd0ef58171343a77d13"
+  },
+  "fixture": "analytical independent motor and loss grid; not H22 field evidence",
+  "branches_zero_gap_bitwise_equal_to_parent": true,
+  "case_scenarios": [
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": 0.45,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.2445408600569863e-05
+    },
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": 1.15,
+      "case_torque": 9243.63244533128,
+      "power_check_difference_W": 1.7934462448465638e-07
+    },
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": 2.3,
+      "case_torque": 18778.147859537763,
+      "power_check_difference_W": 1.439019933968666e-05
+    },
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": -0.6,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.765446114632141e-06
+    },
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": -1.4,
+      "case_torque": -0.0,
+      "power_check_difference_W": 3.3831421433205833e-06
+    },
+    {
+      "channel": 1,
+      "relative_angle_fraction_of_half_gap": -2.5,
+      "case_torque": -4436.324453312798,
+      "power_check_difference_W": 1.7934462448465638e-07
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": 0.45,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.5976300829834145e-05
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": 1.15,
+      "case_torque": 0.0,
+      "power_check_difference_W": 2.608007724802519e-05
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": 2.3,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.6925698901104624e-05
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": -0.6,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.5976300829834145e-05
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": -1.4,
+      "case_torque": -15649.686520883413,
+      "power_check_difference_W": 1.140338952154707e-05
+    },
+    {
+      "channel": 2,
+      "relative_angle_fraction_of_half_gap": -2.5,
+      "case_torque": -24769.65778664613,
+      "power_check_difference_W": 2.8074650799680967e-06
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": 0.45,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.2445408600569863e-05
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": 1.15,
+      "case_torque": 0.0,
+      "power_check_difference_W": 1.3969768843935526e-05
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": 2.3,
+      "case_torque": 8878.147859537763,
+      "power_check_difference_W": 1.006376649570484e-05
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": -0.6,
+      "case_torque": 0.0,
+      "power_check_difference_W": 2.6656263315771866e-05
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": -1.4,
+      "case_torque": -5216.353187550079,
+      "power_check_difference_W": 2.4274621182485134e-05
+    },
+    {
+      "channel": 3,
+      "relative_angle_fraction_of_half_gap": -2.5,
+      "case_torque": -14336.324453312798,
+      "power_check_difference_W": 1.006376649570484e-05
+    }
+  ],
+  "compiled_full_cycle_fixture_steps": 30,
+  "cycle_branch_torque_reconstruction_max_error_Nm": 0.0,
+  "public_widths_unchanged": [
+    14,
+    2,
+    3
+  ],
+  "native_out_of_grid_fixture_rejection": {
+    "failure_index": 14,
+    "message": "SIGNED_LOSS_DOMAIN_AXIS_1: -2.0762529674321479 not in [-2,2]",
+    "untouched_no_projection": true
+  },
+  "verification_source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\h22_contact_loss_port_check_v2.py",
+    "sha256": "87418d227fcb9d436da6dd3670721a4c0e1c0b450ea76dfdb37c86146290645b"
+  },
+  "new_S_cases_evaluated": 0,
+  "S_release": false,
+  "real_continuous_rating_pass": false,
+  "G4_pass": false
+}

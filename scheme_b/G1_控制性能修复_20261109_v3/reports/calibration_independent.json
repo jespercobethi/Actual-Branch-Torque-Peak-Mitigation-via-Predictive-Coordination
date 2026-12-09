@@ -1,0 +1,251 @@
+{
+  "status": "INDEPENDENT_RAW_SIGNAL_AUDIT_PASS",
+  "stage": "calibration",
+  "paired_tasks": 24,
+  "raw_trajectories": 48,
+  "independent_checks": 936,
+  "resources_tasks_noise_identical": true,
+  "raw_metrics_match": true,
+  "decision": {
+    "variant": "blade_handoff",
+    "paired_tasks": 24,
+    "heavy_tasks": 6,
+    "heavy_mean_peak_reduction_percent": 6.445342860521841,
+    "heavy_mean_of_paired_reductions_descriptive_percent": 6.396135948191802,
+    "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+    "primary_existing_gates": {
+      "heavy_mean_peak_reduction_at_least_5": true,
+      "per_task_peak_harm_at_most_1": true,
+      "per_task_raw_RMSE_harm_at_most_5": true,
+      "no_new_legacy_failure": true,
+      "no_new_tail_completion_censoring": true,
+      "zero_numerical_failures": true
+    },
+    "primary_existing_gate_pass": true,
+    "additional_performance_gates": {
+      "all_mean_peak_not_increased": true,
+      "actual_current_peak_harm_at_most_1": true,
+      "capacity_share_RMS_harm_at_most_5": true,
+      "reverse_extra_duration_at_most_10ms": true,
+      "reverse_speed_worsening_at_most_0p05_deg_s": true,
+      "excess_integral_not_increased": true,
+      "excess_any_duration_not_increased": true,
+      "first_completion_not_lost": true
+    },
+    "additional_performance_pass": true,
+    "development_or_validation_performance_pass": true,
+    "worst": {
+      "peak_harm_pct": 3.3306690738754696e-13,
+      "peak_harm_pct_case": "K006",
+      "RMSE_harm_pct": 3.084117790545493,
+      "RMSE_harm_pct_case": "K003",
+      "current_harm_pct": 3.9968028886505635e-13,
+      "current_harm_pct_case": "K022",
+      "share_harm_pct": 1.4432899320127035e-12,
+      "share_harm_pct_case": "K020",
+      "reverse_extra_s": 0.0,
+      "reverse_speed_worsening_deg_s": 1.1157741397482823e-14
+    },
+    "mean_baseline_peak_Nm": 50869.957263885204,
+    "mean_candidate_peak_Nm": 49568.154367799405,
+    "baseline_completion_count": 24,
+    "candidate_completion_count": 24,
+    "baseline_tail_settled_count": 24,
+    "candidate_tail_settled_count": 24,
+    "case_details": [
+      {
+        "case": "K001",
+        "new_failure": false,
+        "peak_ratio": 1.000000000000003,
+        "raw_RMSE_ratio": 0.9999999999999992,
+        "share_RMS_ratio": 0.9999999999999737,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K002",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000007,
+        "raw_RMSE_ratio": 1.0000000000000024,
+        "share_RMS_ratio": 0.999999999999982,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K003",
+        "new_failure": false,
+        "peak_ratio": 0.8909277612573369,
+        "raw_RMSE_ratio": 1.030841177905455,
+        "share_RMS_ratio": 0.8099503155584572,
+        "reverse_extra_s": -0.5454000000000001
+      },
+      {
+        "case": "K004",
+        "new_failure": false,
+        "peak_ratio": 0.999999999999997,
+        "raw_RMSE_ratio": 0.9999999999999993,
+        "share_RMS_ratio": 0.9999999999999858,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K005",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000004,
+        "raw_RMSE_ratio": 1.0000000000000002,
+        "share_RMS_ratio": 0.9999999999999896,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K006",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000033,
+        "raw_RMSE_ratio": 1.0000000000000009,
+        "share_RMS_ratio": 0.9999999999999829,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K007",
+        "new_failure": false,
+        "peak_ratio": 0.9738200190914346,
+        "raw_RMSE_ratio": 0.9629708360995081,
+        "share_RMS_ratio": 0.9800039350438771,
+        "reverse_extra_s": -0.5638000000000001
+      },
+      {
+        "case": "K008",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999984,
+        "raw_RMSE_ratio": 0.9999999999999994,
+        "share_RMS_ratio": 0.9999999999999858,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K009",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000024,
+        "raw_RMSE_ratio": 1.0000000000000007,
+        "share_RMS_ratio": 1.0000000000000078,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K010",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.0000000000000004,
+        "share_RMS_ratio": 0.9999999999999944,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K011",
+        "new_failure": false,
+        "peak_ratio": 0.9479894554708702,
+        "raw_RMSE_ratio": 0.9787369663804174,
+        "share_RMS_ratio": 0.9948231057447224,
+        "reverse_extra_s": -0.6792
+      },
+      {
+        "case": "K012",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000004,
+        "raw_RMSE_ratio": 1.0000000000000013,
+        "share_RMS_ratio": 1.0000000000000098,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K013",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999994,
+        "raw_RMSE_ratio": 1.0000000000000002,
+        "share_RMS_ratio": 0.9999999999999767,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K014",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999997,
+        "raw_RMSE_ratio": 1.000000000000001,
+        "share_RMS_ratio": 1.0000000000000133,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K015",
+        "new_failure": false,
+        "peak_ratio": 0.9305569076614044,
+        "raw_RMSE_ratio": 0.9941172458296462,
+        "share_RMS_ratio": 0.8631394593202965,
+        "reverse_extra_s": -0.3492000000000002
+      },
+      {
+        "case": "K016",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999996,
+        "raw_RMSE_ratio": 0.9999999999999993,
+        "share_RMS_ratio": 0.999999999999994,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K017",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000018,
+        "raw_RMSE_ratio": 0.9999999999999963,
+        "share_RMS_ratio": 0.9999999999999618,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K018",
+        "new_failure": false,
+        "peak_ratio": 1.0,
+        "raw_RMSE_ratio": 1.0000000000000004,
+        "share_RMS_ratio": 1.0000000000000062,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K019",
+        "new_failure": false,
+        "peak_ratio": 0.9279639019335466,
+        "raw_RMSE_ratio": 0.9792533308318401,
+        "share_RMS_ratio": 0.9089767143216088,
+        "reverse_extra_s": -0.548
+      },
+      {
+        "case": "K020",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000002,
+        "raw_RMSE_ratio": 1.0000000000000047,
+        "share_RMS_ratio": 1.0000000000000144,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K021",
+        "new_failure": false,
+        "peak_ratio": 1.0000000000000004,
+        "raw_RMSE_ratio": 1.0000000000000018,
+        "share_RMS_ratio": 0.9999999999999784,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K022",
+        "new_failure": false,
+        "peak_ratio": 0.999999999999996,
+        "raw_RMSE_ratio": 1.0000000000000002,
+        "share_RMS_ratio": 1.00000000000001,
+        "reverse_extra_s": 0.0
+      },
+      {
+        "case": "K023",
+        "new_failure": false,
+        "peak_ratio": 0.9449737976938992,
+        "raw_RMSE_ratio": 0.971472252168516,
+        "share_RMS_ratio": 0.9487030061951793,
+        "reverse_extra_s": -0.5057999999999999
+      },
+      {
+        "case": "K024",
+        "new_failure": false,
+        "peak_ratio": 0.9999999999999998,
+        "raw_RMSE_ratio": 0.9999999999999999,
+        "share_RMS_ratio": 0.9999999999999889,
+        "reverse_extra_s": 0.0
+      }
+    ]
+  },
+  "independent_validation": false
+}

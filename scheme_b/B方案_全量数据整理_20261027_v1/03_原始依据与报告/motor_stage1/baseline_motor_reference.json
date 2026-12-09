@@ -1,0 +1,53 @@
+{
+  "status": "INHERITED_REFERENCE_NOT_NEW_DESIGN",
+  "source": "D:\\论文下载\\文献\\2026.6.7-李奔-海上大型风机双驱电动变桨系统研究-最终修改.doc",
+  "source_sha256": "ca76844d8bd09229555cdb8e619d8c342be0d4fb404bdb2a0b8272e02df88f8e",
+  "read_scope": "Source-matched text extracts, not full equation/figure reconstruction",
+  "rated_reference": {
+    "power_kW": 22,
+    "speed_rpm": 1160,
+    "torque_table_Nm": 180,
+    "line_voltage_V": 135,
+    "frequency_Hz": 58,
+    "pole_pairs": 3
+  },
+  "geometry_reference_mm": {
+    "stator_outer_diameter": 310,
+    "stator_inner_diameter": 210,
+    "stack_length": 180,
+    "air_gap": 1,
+    "rotor_inner_diameter": 75,
+    "magnet_thickness": 5.5,
+    "magnet_width": 70,
+    "bridge_width": 1.5
+  },
+  "winding_reference": {
+    "slots": 36,
+    "poles": 6,
+    "layers": 2,
+    "coil_pitch_slots": 5,
+    "parallel_paths_reported": 3,
+    "conductors_per_slot_label": 3,
+    "total_series_turns": null,
+    "turn_count_definition": "unresolved"
+  },
+  "magnet_reference": {
+    "grade": "N38SH",
+    "included_angle_label_deg": 140,
+    "angle_geometric_definition": null,
+    "remanence_label_T": 1.22,
+    "coercivity_label_kA_m": 907,
+    "temperature_curve": null
+  },
+  "steel_reference": {
+    "grade": "DW465_50",
+    "BH_curve": null
+  },
+  "not_verified": [
+    "geometry reconstruction",
+    "winding turn count",
+    "magnet angle definition",
+    "temperature-dependent material curves",
+    "FEA outputs"
+  ]
+}

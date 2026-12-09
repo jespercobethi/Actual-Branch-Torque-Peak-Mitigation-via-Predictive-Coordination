@@ -1,0 +1,20 @@
+{
+  "error": "Save()() - call failed. Logs or message window might have more details", 
+  "message_read_error": "('unknown', '\\x00', 0, 1, '')", 
+  "shutdown": "completed", 
+  "elapsed_seconds": 11.625747680664063, 
+  "design_name": "isolated_2d_probe", 
+  "solver_executed": false, 
+  "failed_stage": "save_design", 
+  "desktop_version": "2024.2.0", 
+  "status": "INTERFACE_FAILED", 
+  "designs": [
+    "isolated_2d_probe"
+  ], 
+  "design_type": "Maxwell 2D", 
+  "scope": "New isolated Desktop/API probe only; no motor geometry, windings, field solve, or thermal rating", 
+  "license_failure_confirmed": false, 
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\\u65b9\u6848B\uff1a\u7535\u673a\u53c2\u6570\u5316\u8bbe\u8ba1\u4e0e\u5b9e\u9645\u652f\u8def\u8f6c\u77e9\u5cf0\u503c\u7ea6\u675f\u534f\u8c03\\\u590d\u8dd1\u4e0e\u7a0b\u5e8f\u5ba1\u8ba1_20261105_v1\\ansys_fresh_probe.py\", line 24, in <module>\n    stage='save_design';project.Save()\nException: Save()() - call failed. Logs or message window might have more details\n", 
+  "motor_model_completed": false, 
+  "new_session": true
+}

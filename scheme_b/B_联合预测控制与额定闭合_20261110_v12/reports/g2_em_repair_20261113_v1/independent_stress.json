@@ -1,0 +1,71 @@
+{
+  "utc": "2026-11-12T18:15:24.064022+00:00",
+  "status": "STRESS_QUADRATURE_COMPLETE",
+  "all_pass": true,
+  "rows": [
+    {
+      "radius_mm": 104.25,
+      "intervals": 360,
+      "stress_torque_Nm": 132.8536192490138,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 0.0001564785073734326,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p25_N360.fld",
+      "sha256": "dcef7ab6b6def753524ff3f6c8ea1775abd51f16b95bc873cb02b11b009f7698"
+    },
+    {
+      "radius_mm": 104.25,
+      "intervals": 720,
+      "stress_torque_Nm": 132.87220763752669,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 0.000296416713808924,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p25_N720.fld",
+      "sha256": "85c2c7dc9fa4636ab94ef00a54686519a386d562a8482fb78dea6c60108b809e"
+    },
+    {
+      "radius_mm": 104.5,
+      "intervals": 360,
+      "stress_torque_Nm": 132.87085523711556,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 0.00028623549300089865,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p5_N360.fld",
+      "sha256": "4783f3964151636aa6762cc39cc97efe9a3432a7d5bd79feeb1a959f2cbf7209"
+    },
+    {
+      "radius_mm": 104.5,
+      "intervals": 720,
+      "stress_torque_Nm": 132.83067219597308,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 1.6272855299759188e-05,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p5_N720.fld",
+      "sha256": "9142cd40be52349aa119ee8bc21d8efabe9520700ad169ea06b0bfe46dd4c509"
+    },
+    {
+      "radius_mm": 104.75,
+      "intervals": 360,
+      "stress_torque_Nm": 132.16290398220104,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 0.005043405039734814,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p75_N360.fld",
+      "sha256": "a6c7a5712f075a7711896188de7a64575015db1aafcf4d6b6ea5b02efefd35b2"
+    },
+    {
+      "radius_mm": 104.75,
+      "intervals": 720,
+      "stress_torque_Nm": 132.424044617793,
+      "native_torque_Nm": 132.832833765456,
+      "relative_error": 0.003077470652962332,
+      "passed": true,
+      "field_file": "E:\\B_G2_em_20261113_v1\\raw\\stress_r104p75_N720.fld",
+      "sha256": "6d884d0d458b77f5fc00343e61ea263a3e00340b145f50c6378799548507a301"
+    }
+  ],
+  "maximum_relative_error": 0.005043405039734814,
+  "radial_relative_spread": 0.003373887366771256,
+  "source_project_unchanged": true,
+  "G1_unchanged": true
+}

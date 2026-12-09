@@ -1,0 +1,16 @@
+{
+  "matlab_executable": "E:/matlab/bin/matlab.exe",
+  "jvm_enabled": true,
+  "workers": 1,
+  "phase": "FULL_176_REGRESSION",
+  "detail": "Exception: D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\run_repair_pipeline.ps1:132\r\nLine |\r\n 132 |  … ount -gt 0){throw \"MATLAB phase $phase failed: $($failures -join '; ' …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | MATLAB phase ablations_batch6 failed: worker 1 exit=-1073741819\r\n     | log=D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v9_original_guarded_jvm_20261107\\logs\\ablations_batch6_1.log\r\n\r\n",
+  "preference_isolation_mode": "fresh_per_process",
+  "owner_pid": 4208,
+  "preference_isolation_root": "E:/G0_MATLAB_Preferences_Full_v9_20261107",
+  "run_root": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v9_original_guarded_jvm_20261107",
+  "max_tasks_per_process": 1,
+  "entry_mode": "guarded_r",
+  "updated_utc": "2026-11-07T04:44:49.6484281Z",
+  "full_G0_pass": false,
+  "status": "FAILED"
+}

@@ -1,0 +1,117 @@
+{
+  "utc": "2026-11-12T03:15:02.906621+00:00",
+  "status": "PASS_ARCHIVE_REMOVAL_AND_RETAINED_EVIDENCE",
+  "deleted_archives": 291,
+  "deleted_bytes": 102494963508,
+  "deleted_GiB": 95.45587329939008,
+  "deleted_allocated_bytes": 102495543296,
+  "preserved_files": 952,
+  "preserved_bytes": 12860359,
+  "preserved_allocated_bytes": 15643688,
+  "net_data_allocated_reduction_GiB": 95.44184394925833,
+  "protected_runtime_and_frozen_files_checked": 2760,
+  "retained_content_files_checked": 24553,
+  "failed_checks": [],
+  "remaining_project_ZIPs": [],
+  "excluded_dependency_fixtures": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\diagnostics_20261107\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\sfc64_np126.pkl.gz",
+      "bytes": 290,
+      "reason": "Installed-library test fixture, not a research archive"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\sfc64_np126.pkl.gz",
+      "bytes": 290,
+      "reason": "Installed-library test fixture, not a research archive"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\diagnostics_20261107\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\generator_pcg64_np126.pkl.gz",
+      "bytes": 208,
+      "reason": "Installed-library test fixture, not a research archive"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\generator_pcg64_np126.pkl.gz",
+      "bytes": 208,
+      "reason": "Installed-library test fixture, not a research archive"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\diagnostics_20261107\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\generator_pcg64_np121.pkl.gz",
+      "bytes": 203,
+      "reason": "Installed-library test fixture, not a research archive"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\numpy\\random\\tests\\data\\generator_pcg64_np121.pkl.gz",
+      "bytes": 203,
+      "reason": "Installed-library test fixture, not a research archive"
+    }
+  ],
+  "volumes_before": {
+    "D:/": {
+      "total": 158177685504,
+      "used": 148894142464,
+      "free": 9283543040
+    },
+    "E:/": {
+      "total": 1000186310656,
+      "used": 918936100864,
+      "free": 81250209792
+    }
+  },
+  "volumes_after": {
+    "D:/": {
+      "total": 158177685504,
+      "used": 128466612224,
+      "free": 29711073280
+    },
+    "E:/": {
+      "total": 1000186310656,
+      "used": 836918996992,
+      "free": 163267313664
+    }
+  },
+  "preservation_root": "E:\\B_archive_cleanup_preserved_20261112_v1",
+  "source_ZIP_container_removed_but_all_members_preserved": true,
+  "discarded_rejected_raw_archives": 264,
+  "discarded_rejected_raw_members": 3168,
+  "experiments_resumed": false,
+  "C_owned_experiment_directories_absent": true,
+  "C_project_writes": false,
+  "verification": "Read-only SHA256 of protected entry, executable, inputs, reference, original G0/G1 evidence and retained archive contents; no simulation rerun",
+  "allocation_method": "FileStandardInfo.AllocationSize; GetCompressedFileSizeW only for compressed/sparse files; excludes cleanup receipts and directory/MFT metadata",
+  "final_allocation_rescan": {
+    "sampled_utc": "2026-11-12T03:15:42.897278+00:00",
+    "before_scheme_B_GiB": 445.32933554798365,
+    "after_scheme_B_GiB": 349.9212980270386,
+    "measured_net_reduction_GiB": 95.40803752094507,
+    "includes_new_preserved_files_and_cleanup_ledgers": true,
+    "allocation_scan_errors": 0,
+    "drives": [
+      {
+        "drive": "C:",
+        "scheme_B_GiB": 0.0,
+        "free_GiB": 86.12721252441406
+      },
+      {
+        "drive": "D:",
+        "scheme_B_GiB": 57.73221638798714,
+        "free_GiB": 27.670284271240234
+      },
+      {
+        "drive": "E:",
+        "scheme_B_GiB": 292.18908163905144,
+        "free_GiB": 152.05451202392578
+      }
+    ],
+    "unmodified_shared_original_GiB": 46.89738783240318
+  },
+  "restore_guard": {
+    "utc": "2026-11-12T03:15:08.653952+00:00",
+    "status": "PASS_EXPLICIT_USER_REMOVAL_MESSAGE_NO_RESTORE_WRITE",
+    "actual_exit_code": 1,
+    "expected_exit_code": 1,
+    "target": "E:\\B_joint_prediction_rating_20261110_v12\\holding_extension\\S001__hold_r02_b025.bin",
+    "stderr": "RAW_ARCHIVE_REMOVED_BY_USER: 2026-11-12已按用户要求清除淘汰开发轨迹归档；此条完整原始波形/计时不可再从ZIP恢复。清理台账：D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\config\\archive_retention_20261112.json",
+    "target_created": false,
+    "C_project_writes": false
+  }
+}

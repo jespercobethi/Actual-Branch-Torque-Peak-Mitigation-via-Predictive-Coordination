@@ -1,0 +1,112 @@
+{
+  "issue": "B06",
+  "status": "WORK_SIDE_WORKAROUND_VERIFIED",
+  "date": "2026-11-06",
+  "cause_evidence": "Matches MathWorks R2021b known headless exit issue: preferences system initialization required; local A/B confirms settings initialization eliminates the Settings exit error.",
+  "vendor_source": "https://www.mathworks.com/matlabcentral/answers/1566246-got-error-using-exit-in-nodesktop-mode",
+  "verified_launch_prefix": "g0_runtime_settings=settings;",
+  "exit_route": "natural -batch return; no explicit exit/quit and no warning suppression",
+  "success_repetitions": 3,
+  "deliberate_failure_exit_code": 1,
+  "settings_error_after_prefix": false,
+  "user_preferences_modified": false,
+  "installation_modified": false,
+  "isolated_preference_path": "E:/B_g0_matlab_exit_20261105_v2/prefs",
+  "uninitialized_control": [
+    {
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\environment\\original_v2.log",
+      "receipt_exists": true,
+      "start": "2026-11-05T21:37:09.3484243+09:00",
+      "case": "original",
+      "settings_error": true,
+      "end": "2026-11-05T21:37:21.8654167+09:00",
+      "pid": 37480
+    },
+    {
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\environment\\isolated_pref_v2.log",
+      "receipt_exists": true,
+      "start": "2026-11-05T21:37:21.8870053+09:00",
+      "case": "isolated_pref",
+      "settings_error": true,
+      "end": "2026-11-05T21:37:33.6440874+09:00",
+      "pid": 36988
+    },
+    {
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\environment\\defaultpath_v2.log",
+      "receipt_exists": true,
+      "start": "2026-11-05T21:37:33.6472506+09:00",
+      "case": "defaultpath",
+      "settings_error": true,
+      "end": "2026-11-05T21:37:46.4151283+09:00",
+      "pid": 38924
+    }
+  ],
+  "verified_cases": [
+    {
+      "exit_code": 0,
+      "wrapper_receipt": false,
+      "settings_error": false,
+      "tag": "v4_prefix_1",
+      "body_receipt": true,
+      "pid": 3464
+    },
+    {
+      "exit_code": 0,
+      "wrapper_receipt": false,
+      "settings_error": false,
+      "tag": "v4_prefix_2",
+      "body_receipt": true,
+      "pid": 35164
+    },
+    {
+      "exit_code": 0,
+      "wrapper_receipt": false,
+      "settings_error": false,
+      "tag": "v4_prefix_3",
+      "body_receipt": true,
+      "pid": 38060
+    }
+  ],
+  "verified_failure": {
+    "exit_code": 1,
+    "wrapper_receipt": false,
+    "settings_error": false,
+    "tag": "v4_prefix_failure",
+    "body_receipt": false,
+    "pid": 36536
+  },
+  "rejected_native_exit_cases": [
+    {
+      "source": "settings_init_validation.json",
+      "pid": 22760,
+      "exit_code": -1073741819,
+      "tag": "v3_fixed_1",
+      "settings_error": false,
+      "body_receipt": true,
+      "wrapper_receipt": true
+    },
+    {
+      "source": "settings_init_validation.json",
+      "pid": 1808,
+      "exit_code": -1073741819,
+      "tag": "v3_fixed_failure",
+      "settings_error": false,
+      "body_receipt": false,
+      "wrapper_receipt": true
+    },
+    {
+      "source": "natural_exit_validation.json",
+      "exit_code": -1073741819,
+      "wrapper_receipt": true,
+      "settings_error": false,
+      "tag": "v4_wrapper_return",
+      "body_receipt": true,
+      "pid": 37056
+    }
+  ],
+  "experimental_function_entry_shipped": false,
+  "boundary": "This is an application-side compatibility fix, not a patch to MathWorks installation. Bare R2021b automatic exit remains reproducibly affected. Native exit failures seen in rejected wrapper/explicit-exit variants are retained and not declared fixed."
+}

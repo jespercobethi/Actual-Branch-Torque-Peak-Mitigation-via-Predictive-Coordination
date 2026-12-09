@@ -1,0 +1,48 @@
+{
+  "status": "BEFORE_NEW_ANGLE_FIELD_OUTCOMES",
+  "utc": "2026-11-10T16:05:48.660935+00:00",
+  "model": "Psi(i,theta)=Psi0(i)+theta*h(i); lambda=grad_iPsi; Te=1.5*(3*(lambda_d*iq-lambda_q*id)+h)",
+  "angle_unit": "mechanicalradians; rotor synchronous dq axes rotate3*mechanicalangle",
+  "angular_potential_degrees": [
+    2,
+    3
+  ],
+  "fit_data": "Only original17dq currents/flux/torque at originalangle; prior4theta0holdouts are observed diagnostic, not fresh tests",
+  "training_torque_difference_limit": "max(.5Nm,.05*abs(FEA))",
+  "angle_domain_deg": [
+    -1,
+    1
+  ],
+  "PD_H_lower_bound": 1e-06,
+  "new_test_points": [
+    [
+      0,
+      80,
+      1
+    ],
+    [
+      0,
+      80,
+      -1
+    ],
+    [
+      -10,
+      50,
+      0.5
+    ],
+    [
+      10,
+      50,
+      -0.5
+    ]
+  ],
+  "baseline_reproduction": [
+    0,
+    80,
+    0
+  ],
+  "new_flux_relative_limit": 0.03,
+  "new_torque_difference_limit": "max(.5Nm,.05*abs(FEA))",
+  "not_global_periodic_angle_map": true,
+  "real_rating_complete": false
+}

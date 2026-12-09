@@ -1,0 +1,5 @@
+from common import *
+text=(ROOT/'tools/verify_final_v25_equivalence.py').read_text(encoding='utf-8').replace('D:/B_final_equivalence_20261111_v25','D:/B_final_equivalence_20261111_v25_v2').replace("float(np.nanmax(abs(a[key]-old[key])))","float(np.nanmax(abs(a[key]-old[key]))) if a[key].size else 0.").replace('final_v25_audit_equivalence.json','final_v25_audit_equivalence_v2.json')
+(ROOT/'tools/verify_final_v25_equivalence_v2.py').write_text(text,encoding='utf-8')
+freeze=(ROOT/'tools/freeze_final_v25_and_prepare_fresh.py').read_text(encoding='utf-8').replace('final_v25_audit_equivalence.json','final_v25_audit_equivalence_v2.json');(ROOT/'tools/freeze_final_v25_and_prepare_fresh_v2.py').write_text(freeze,encoding='utf-8')
+write(ROOT/'reports/final_equivalence_empty_array_fix.json',dict(utc=utc(),original_attempt='Verifier attemptedmaximumofemptyheldwindowarray; no actor failure and no independent task generated',repair='Empty equalshape optionalheldarrays contributezerodifference. Requiredfullphysics/actions still compared, unchanged exactzero criteria. New equivalenceoutputdirectory.'))

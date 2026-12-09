@@ -1,0 +1,8 @@
+{
+  "status": "METADATA_ERRATUM_NOT_A_CONTROLLER_CHANGE",
+  "incorrect_key": "no_future_schedule_or_trueplant=false",
+  "correction": "That inverse-worded field should be true; the separate controller_has_future_or_trueplant=false field is correct. Original frozen file is retained.",
+  "actual_information": "Current measured14, current rawreference2, receivedcapacity3, publicnominalparams/model, controllerhistory only. No future schedule or true plant parameter is supplied to actor.",
+  "impulse_semantics": "Retained burst impulse is nominal output-equivalent command difference times period, not a measured real shaft torque or measured energy.",
+  "actor_or_input_or_result_modified": false
+}

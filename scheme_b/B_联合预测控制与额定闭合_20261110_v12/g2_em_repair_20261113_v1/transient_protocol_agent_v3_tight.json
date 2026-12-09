@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-12T19:27:44.589163+00:00",
+  "before_new_outcomes": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "owner": "agent_v3_tight",
+  "temperatures_C": [
+    20,
+    120
+  ],
+  "current_dq_A": [
+    0,
+    80
+  ],
+  "rpm": 200,
+  "DC_bus_V": 200,
+  "nonlinear_solver_residual": 1e-07,
+  "temporal_levels_s": [
+    0.00025,
+    0.000125,
+    6.25e-05,
+    3.125e-05
+  ],
+  "spatial_levels": [
+    [
+      5,
+      0.5
+    ],
+    [
+      3,
+      0.33
+    ],
+    [
+      2,
+      0.2
+    ],
+    [
+      1.5,
+      0.133
+    ],
+    [
+      1,
+      0.1
+    ]
+  ],
+  "minimum_two_temporal_levels": true,
+  "minimum_three_spatial_levels": true,
+  "common_motion_band_segments_full_equivalent": 1200,
+  "band_mapping_angle_enabled": false,
+  "stop_s": 0.2,
+  "analysis_window_s": 0.1,
+  "repeatability_half_cycle_s": 0.05,
+  "periodicity_relative_limit": 0.01,
+  "torque_flux_change_limit": 0.02,
+  "loss_change_limit": 0.05,
+  "coreloss_is_auxiliary_not_in_field": true,
+  "independent_projects_per_point": true,
+  "required_each_native_quantity_axis_complete": true,
+  "no_C_task_data": true,
+  "source_project": "E:\\B_G2_em_20261113_v1\\models\\MotionAH20\\MotionAH20.aedt",
+  "source_project_sha256": "2a8a8bfe7e690b5ab616a3a5a29fcab53222f33dbdfb700c39e1713a2673201c",
+  "old_loose_segmented_failures_retained": true,
+  "scope": "Finite conditional G2 numerical reference only; G3/G4 false; no G1/Mf backfill"
+}

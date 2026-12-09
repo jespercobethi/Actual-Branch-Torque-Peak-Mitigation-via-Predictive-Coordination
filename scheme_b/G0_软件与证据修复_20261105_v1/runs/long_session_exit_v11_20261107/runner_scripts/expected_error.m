@@ -1,0 +1,1 @@
+g0_settings=settings;assert(batchStartupOptionUsed&&usejava('jvm'));assert(strcmpi(strrep(matlabroot,'\','/'),'E:/matlab'));assert(strcmpi(strrep(prefdir,'\','/'),'E:/G0_Long_Session_Exit_Preferences_20261107/expected_error'));error('g0:expected','G0_EXIT_GATE_EXPECTED_ERROR');;

@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-12T11:13:03.072165+00:00",
+  "before_replay": true,
+  "policy": "risk_s45_e1000_a10",
+  "mex": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\g1_v37_actor_mex.mexw64",
+  "mex_sha256": "32fcfd6f770d8d340ef7d4fac9cca02d4cbbc0728b21edc5b14ec693002c6269",
+  "mex_function": "g1_v37_actor_mex",
+  "nominal_cache": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g1_reverse_repair_20261112_v36\\nominal_cache.mat",
+  "nominal_cache_sha256": "844386f54e3bc869f75ba9c0c1a908ddebd0fb1579eb21adf396acac5bc0ed2c",
+  "actual_exit_code": 0,
+  "compile_command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DMATLAB_MEX_FILE",
+    "-DV17_UTIL=.625",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=1",
+    "-DV6_BLEND=.75",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-DV18_REVERSE=.2",
+    "-DV18_RECOVERY=1",
+    "-DV21_MARGIN=.003",
+    "-DV34_DELAY_SCALE=.9",
+    "-DV36_LOOKAHEAD_S=0.01",
+    "-DV37_RISK_START=0.45",
+    "-DV37_RISK_EXTRA=0.001",
+    "-DV37_RISK_WIDTH=.1",
+    "-I",
+    "E:/matlab/extern/include",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\native\\v37_controller.c",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmex.lib",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmx.lib",
+    "-o",
+    "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\g1_v37_actor_mex.mexw64"
+  ],
+  "nominal_public_parameters_only": true,
+  "frame_tolerances": {
+    "iq_A": 1e-06,
+    "diagnostics": 0.001
+  },
+  "frame_tasks": [
+    [
+      "S001",
+      "S005",
+      "S009"
+    ],
+    [
+      "S013",
+      "V039",
+      "V067"
+    ]
+  ],
+  "frame_actor_timing_not_full_stack_deadline": true
+}

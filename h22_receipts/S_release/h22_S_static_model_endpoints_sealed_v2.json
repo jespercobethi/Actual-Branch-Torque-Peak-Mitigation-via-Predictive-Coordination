@@ -1,0 +1,2592 @@
+{
+  "schema": "B_H22_S_STATIC_TEMPERATURE_ENDPOINT_RECOVERY_V2",
+  "utc": "2026-11-20T06:21:24.834331+00:00",
+  "retained_failure": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_sealed_before_holdout.json",
+    "sha256": "ff27b05a4b4d3f22760350032b0709830ac90279504075e32fc7ab4595809b23"
+  },
+  "training": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_training_all792.json",
+    "sha256": "063352dc74722a63ca5827ccb19f4ba9f9e5113dd09dace14381bf4c772bf2d0"
+  },
+  "manifest": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_completion_manifest_v1.json",
+    "sha256": "3dfb89e7cedaabd911fec9c874f27751587b9ded325c0722d40048419fb00a67"
+  },
+  "fit_protocol": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_coenergy_fit_protocol_v3.json",
+    "sha256": "e8b0c53964987b85e82289bd7a871c054f5c6e50625e073ac00b510ae4024728"
+  },
+  "original_mesh": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\evidence_v3\\native_queue_manifest_v3_20261118a.json",
+    "sha256": "5e3fe320babc8f563386e34369be32cdcba0b9b220a89eb7f06bf1d1b7f7e161"
+  },
+  "frozen_blind_coordinates": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\evidence_v3\\native_staggered_holdout_frozen_20261118g.json",
+    "sha256": "b06b2999bb66acf672d274237a3f4b23b5bb871785874d4198b55639eec3e12d"
+  },
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_static_model_recover_v2.py",
+      "sha256": "78b1bbd0c79e4d6fc7e53d694779466192ee28f0b42677c450dee5d3d8e03e2f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_static_model_qualify_v1.py",
+      "sha256": "d425c3e69373540634599a9e45675bde1bcb441e1cd3b24b6982c0213600e00e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_fit_native_coenergy_v3.py",
+      "sha256": "d5d398958e3ea94c121b04a3fa1a4095c52d326f37a71e5e7bffe0f55c2c1be1"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_certify_coenergy_cells_v3.py",
+      "sha256": "c4169605ceb45502f16be201b0c8dffc4b2619b4180bb6d66e23f1f423f69fd8"
+    }
+  ],
+  "training_rows_sha256": "52a99779ff24d51404e4c908544fa4f74a5befe1656f1e180eaae874c5d9bb81",
+  "comparable_torque_peak_Nm": 137.941336628097,
+  "endpoint_diagnostics": {
+    "20": [
+      {
+        "family": "slot_h48_sparse_Q5",
+        "H_error_relative": 0.02657897724105349,
+        "term_count": 170,
+        "positive": true,
+        "training_cv_RMS": 0.877732375270062,
+        "eligible": true
+      },
+      {
+        "family": "slot_h48_sparse_Q7",
+        "H_error_relative": 0.025484382725561375,
+        "term_count": 212,
+        "positive": false,
+        "training_cv_RMS": 0.37003719569662663,
+        "eligible": false
+      },
+      {
+        "family": "slot_h60_sparse_Q7",
+        "H_error_relative": 0.025953344091970816,
+        "term_count": 236,
+        "positive": false,
+        "training_cv_RMS": 0.3836070958405038,
+        "eligible": false
+      },
+      {
+        "family": "slot_h48_sparse_Q5_smooth_d_curvature",
+        "H_error_relative": 0.033348506548666494,
+        "term_count": 144,
+        "positive": true,
+        "training_cv_RMS": 0.877070618927397,
+        "eligible": false
+      },
+      {
+        "family": "slot_h48_sparse_Q7_smooth_d_curvature",
+        "H_error_relative": 0.03256544603311877,
+        "term_count": 164,
+        "positive": true,
+        "training_cv_RMS": 0.36367497166827906,
+        "eligible": false
+      },
+      {
+        "family": "slot_h60_sparse_Q7_smooth_d_curvature",
+        "H_error_relative": 0.0320423058818201,
+        "term_count": 188,
+        "positive": true,
+        "training_cv_RMS": 0.37799747929170724,
+        "eligible": false
+      }
+    ],
+    "120": [
+      {
+        "family": "slot_h48_sparse_Q5",
+        "H_error_relative": 0.03705167676981502,
+        "term_count": 170,
+        "positive": true,
+        "training_cv_RMS": 0.6929760600741446,
+        "eligible": false
+      },
+      {
+        "family": "slot_h48_sparse_Q7",
+        "H_error_relative": 0.007117520683905123,
+        "term_count": 212,
+        "positive": false,
+        "training_cv_RMS": 0.489791287137509,
+        "eligible": false
+      },
+      {
+        "family": "slot_h60_sparse_Q7",
+        "H_error_relative": 0.0069699673584105665,
+        "term_count": 236,
+        "positive": false,
+        "training_cv_RMS": 0.4954694504536563,
+        "eligible": false
+      },
+      {
+        "family": "slot_h48_sparse_Q5_smooth_d_curvature",
+        "H_error_relative": 0.04326233165044344,
+        "term_count": 144,
+        "positive": true,
+        "training_cv_RMS": 0.6923882221514693,
+        "eligible": false
+      },
+      {
+        "family": "slot_h48_sparse_Q7_smooth_d_curvature",
+        "H_error_relative": 0.023659358916437882,
+        "term_count": 164,
+        "positive": true,
+        "training_cv_RMS": 0.4855655732182324,
+        "eligible": true
+      },
+      {
+        "family": "slot_h60_sparse_Q7_smooth_d_curvature",
+        "H_error_relative": 0.02269442865563921,
+        "term_count": 188,
+        "positive": true,
+        "training_cv_RMS": 0.4911653216563306,
+        "eligible": true
+      }
+    ]
+  },
+  "selected_endpoints": {
+    "20": {
+      "family": "slot_h48_sparse_Q5",
+      "H_error_relative": 0.02657897724105349,
+      "term_count": 170,
+      "positive": true,
+      "training_cv_RMS": 0.877732375270062,
+      "eligible": true
+    },
+    "120": {
+      "family": "slot_h48_sparse_Q7_smooth_d_curvature",
+      "H_error_relative": 0.023659358916437882,
+      "term_count": 164,
+      "positive": true,
+      "training_cv_RMS": 0.4855655732182324,
+      "eligible": true
+    }
+  },
+  "full_model_diagnostics": {
+    "basis": "temperature_endpoint_selection",
+    "term_count": 190,
+    "folds": [
+      {
+        "T_C": 20,
+        "held_Iq_A": [
+          -80,
+          -20,
+          40
+        ],
+        "n": 324,
+        "sse": 180.17174095556956,
+        "equilibrated_condition": 115.68868140425487
+      },
+      {
+        "T_C": 20,
+        "held_Iq_A": [
+          -60,
+          0,
+          60
+        ],
+        "n": 324,
+        "sse": 384.76919620949906,
+        "equilibrated_condition": 161.7873288833076
+      },
+      {
+        "T_C": 20,
+        "held_Iq_A": [
+          -40,
+          20,
+          80
+        ],
+        "n": 324,
+        "sse": 183.90158999943398,
+        "equilibrated_condition": 99.64746036461912
+      },
+      {
+        "T_C": 120,
+        "held_Iq_A": [
+          -80,
+          -20,
+          40
+        ],
+        "n": 324,
+        "sse": 58.9922158569202,
+        "equilibrated_condition": 589.5081144221466
+      },
+      {
+        "T_C": 120,
+        "held_Iq_A": [
+          -60,
+          0,
+          60
+        ],
+        "n": 324,
+        "sse": 108.85158438334894,
+        "equilibrated_condition": 505.02343445258873
+      },
+      {
+        "T_C": 120,
+        "held_Iq_A": [
+          -40,
+          20,
+          80
+        ],
+        "n": 324,
+        "sse": 61.328455729428434,
+        "equilibrated_condition": 526.5356849636297
+      }
+    ],
+    "training_cv_pooled_RMS": 0.7092912125819604,
+    "scored_training": {
+      "sample_count": 792,
+      "maximum_flux_vector_relative": 0.007982072733610703,
+      "maximum_torque_absolute_Nm": 0.8919856466216096,
+      "maximum_torque_on_training_peak_normalized": 0.00646641295804236,
+      "maximum_torque_local_floor_normalized": 0.4530492275644128,
+      "torque_sample_means": [
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -33.85874910472126,
+          "predicted_mean_difference_Nm": -0.028118405583798634,
+          "mean_torque_relative": 0.0008304620320387974
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.007033670615277636,
+          "predicted_mean_difference_Nm": -0.006570916863006255,
+          "mean_torque_relative": 0.006570916863006255
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 33.84831685890436,
+          "predicted_mean_difference_Nm": 0.014539981704165742,
+          "mean_torque_relative": 0.0004295629163711506
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 66.65938314352171,
+          "predicted_mean_difference_Nm": -0.009779442610537833,
+          "mean_torque_relative": 0.000146707667388432
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 97.40601360570436,
+          "predicted_mean_difference_Nm": 0.06865651819646364,
+          "mean_torque_relative": 0.0007048488656396767
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 125.76040912881332,
+          "predicted_mean_difference_Nm": 0.029566116381501455,
+          "mean_torque_relative": 0.0002350987610991119
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 128.47396395140316,
+          "predicted_mean_difference_Nm": 0.002965379968730512,
+          "mean_torque_relative": 2.3081563590987218e-05
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -123.83911231559159,
+          "predicted_mean_difference_Nm": 0.0237480632171921,
+          "mean_torque_relative": 0.00019176545093986573
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -33.235057984184905,
+          "predicted_mean_difference_Nm": -0.04442919799261406,
+          "mean_torque_relative": 0.0013368172251649432
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.006838882183211122,
+          "predicted_mean_difference_Nm": -0.006838882183211245,
+          "mean_torque_relative": 0.006838882183211245
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 33.224748755550635,
+          "predicted_mean_difference_Nm": 0.03173218838247571,
+          "mean_torque_relative": 0.00095507684996939
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 65.47635201250678,
+          "predicted_mean_difference_Nm": 0.014501978851482633,
+          "mean_torque_relative": 0.00022148422148980716
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 95.81061527955688,
+          "predicted_mean_difference_Nm": 0.06951727587832934,
+          "mean_torque_relative": 0.0007255696633978537
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 123.89552205894324,
+          "predicted_mean_difference_Nm": 0.046789973987850196,
+          "mean_torque_relative": 0.00037765669985707705
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 126.58846992745374,
+          "predicted_mean_difference_Nm": 0.027674621652340175,
+          "mean_torque_relative": 0.0002186188178765424
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -33.05670924610673,
+          "predicted_mean_difference_Nm": -0.010236687102603467,
+          "mean_torque_relative": 0.0003096704825151069
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 94.036944566515,
+          "predicted_mean_difference_Nm": -0.056975266330770324,
+          "mean_torque_relative": 0.0006058817265215385
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -29.826195530733767,
+          "predicted_mean_difference_Nm": -0.04596722775941734,
+          "mean_torque_relative": 0.0015411696645001671
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.006599848682944266,
+          "predicted_mean_difference_Nm": -0.005074014865225435,
+          "mean_torque_relative": 0.005074014865225435
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 29.821725959387233,
+          "predicted_mean_difference_Nm": 0.037080797495983475,
+          "mean_torque_relative": 0.001243415540283685
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 58.94657148342842,
+          "predicted_mean_difference_Nm": 0.012061554559229748,
+          "mean_torque_relative": 0.00020461842403540973
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 86.16256662691849,
+          "predicted_mean_difference_Nm": 0.02638770637743093,
+          "mean_torque_relative": 0.0003062548785447509
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 110.92849969527657,
+          "predicted_mean_difference_Nm": 0.0071278614482608305,
+          "mean_torque_relative": 6.425635853582487e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 113.28738849067095,
+          "predicted_mean_difference_Nm": 0.042685984985528336,
+          "mean_torque_relative": 0.000376793794562962
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -108.8525801149142,
+          "predicted_mean_difference_Nm": 0.038578996790503105,
+          "mean_torque_relative": 0.00035441508827604984
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -29.18371233704032,
+          "predicted_mean_difference_Nm": -0.031418638563544356,
+          "mean_torque_relative": 0.0010765812861877563
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.004690292692936702,
+          "predicted_mean_difference_Nm": -0.004690292692936665,
+          "mean_torque_relative": 0.004690292692936665
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 29.17672105261245,
+          "predicted_mean_difference_Nm": 0.024757321000077326,
+          "mean_torque_relative": 0.0008485299275211251
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 57.69124715822904,
+          "predicted_mean_difference_Nm": 0.031689668665563886,
+          "mean_torque_relative": 0.0005492976877176712
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 84.43943397362868,
+          "predicted_mean_difference_Nm": 0.06491003140603979,
+          "mean_torque_relative": 0.0007687170360037216
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 108.91708800754078,
+          "predicted_mean_difference_Nm": 0.020242607783080995,
+          "mean_torque_relative": 0.00018585336932327382
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 111.2557450298835,
+          "predicted_mean_difference_Nm": 0.05034714000407329,
+          "mean_torque_relative": 0.0004525351925920765
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": -20,
+          "count": 12,
+          "native_sample_mean_Nm": -29.047726864027833,
+          "predicted_mean_difference_Nm": 0.02271117447535609,
+          "mean_torque_relative": 0.0007818572028602068
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 60,
+          "count": 12,
+          "native_sample_mean_Nm": 82.43836857919182,
+          "predicted_mean_difference_Nm": 0.02210822910003311,
+          "mean_torque_relative": 0.0002681788769120963
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -128.4238678594524,
+          "predicted_mean_difference_Nm": 0.051826599499429214,
+          "mean_torque_relative": 0.0004035589362263131
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -113.19328703359963,
+          "predicted_mean_difference_Nm": -0.0019969080744542587,
+          "mean_torque_relative": 1.764157687073358e-05
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -126.32444235074826,
+          "predicted_mean_difference_Nm": -0.05205473112688944,
+          "mean_torque_relative": 0.0004120717270404092
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -111.4578286278943,
+          "predicted_mean_difference_Nm": -0.02211010361256527,
+          "mean_torque_relative": 0.00019837192133340933
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -97.25544922279504,
+          "predicted_mean_difference_Nm": 0.006477339749334732,
+          "mean_torque_relative": 6.660130410272737e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -86.03189839225287,
+          "predicted_mean_difference_Nm": 0.05273289852515125,
+          "mean_torque_relative": 0.0006129458899619007
+        },
+        {
+          "temperature_C": 20,
+          "id_A": -2,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -67.1585501247124,
+          "predicted_mean_difference_Nm": 0.030630500897152874,
+          "mean_torque_relative": 0.0004560923492283931
+        },
+        {
+          "temperature_C": 120,
+          "id_A": -2,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -59.36107218149855,
+          "predicted_mean_difference_Nm": -0.0030274263114963653,
+          "mean_torque_relative": 5.100019592368385e-05
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -127.19207758022931,
+          "predicted_mean_difference_Nm": -0.006073143998570174,
+          "mean_torque_relative": 4.7747816641641065e-05
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 124.38709941358259,
+          "predicted_mean_difference_Nm": -0.02637873881965902,
+          "mean_torque_relative": 0.00021206973186142618
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -124.60544377770543,
+          "predicted_mean_difference_Nm": 0.029984739617946825,
+          "mean_torque_relative": 0.00024063747705468816
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -93.99665445401462,
+          "predicted_mean_difference_Nm": 0.033136389127391176,
+          "mean_torque_relative": 0.00035252732472092695
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -109.12728876345561,
+          "predicted_mean_difference_Nm": 0.02563625007460028,
+          "mean_torque_relative": 0.00023492061761169045
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -107.4716904116044,
+          "predicted_mean_difference_Nm": -0.0026325240861181007,
+          "mean_torque_relative": 2.4495046798238975e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 82,
+          "count": 12,
+          "native_sample_mean_Nm": 108.9179495771239,
+          "predicted_mean_difference_Nm": -0.014880552216649079,
+          "mean_torque_relative": 0.0001366216704815241
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 64.75380561664225,
+          "predicted_mean_difference_Nm": -0.03753098368720901,
+          "mean_torque_relative": 0.0005795950265749824
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 122.50958211512192,
+          "predicted_mean_difference_Nm": -0.019055573235213785,
+          "mean_torque_relative": 0.00015554353305447825
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -82.5290924926005,
+          "predicted_mean_difference_Nm": -0.017760249559062895,
+          "mean_torque_relative": 0.00021519986495253498
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 40,
+          "count": 12,
+          "native_sample_mean_Nm": 56.82130538621437,
+          "predicted_mean_difference_Nm": 0.0011804142912848665,
+          "mean_torque_relative": 2.0774149471955837e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 80,
+          "count": 12,
+          "native_sample_mean_Nm": 107.35490684925962,
+          "predicted_mean_difference_Nm": -0.044772827599472244,
+          "mean_torque_relative": 0.0004170543192994352
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": -82,
+          "count": 12,
+          "native_sample_mean_Nm": -111.81465458820522,
+          "predicted_mean_difference_Nm": -0.031991701698148724,
+          "mean_torque_relative": 0.00028611367459810026
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -96.37621392094896,
+          "predicted_mean_difference_Nm": -0.07014349414320264,
+          "mean_torque_relative": 0.0007278091895240533
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": -60,
+          "count": 12,
+          "native_sample_mean_Nm": -84.94697605861087,
+          "predicted_mean_difference_Nm": -0.06776131681908619,
+          "mean_torque_relative": 0.0007976895701658986
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 0,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -65.25569327164612,
+          "predicted_mean_difference_Nm": 0.04653988223236638,
+          "mean_torque_relative": 0.0007131926717662834
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 0,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -57.51169969279135,
+          "predicted_mean_difference_Nm": 0.034553553595094044,
+          "mean_torque_relative": 0.0006008091184866349
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": -80,
+          "count": 12,
+          "native_sample_mean_Nm": -122.63864638115281,
+          "predicted_mean_difference_Nm": -0.03991881287015767,
+          "mean_torque_relative": 0.0003254994575371669
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -64.77251563840379,
+          "predicted_mean_difference_Nm": -0.0032087984749657275,
+          "mean_torque_relative": 4.953950673892343e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": -40,
+          "count": 12,
+          "native_sample_mean_Nm": -56.836920874339604,
+          "predicted_mean_difference_Nm": -0.035580969003742524,
+          "mean_torque_relative": 0.0006260185889099846
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.02140844680439972,
+          "predicted_mean_difference_Nm": -0.017744250253084654,
+          "mean_torque_relative": 0.017744250253084654
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 0,
+          "count": 12,
+          "native_sample_mean_Nm": 0.013337600769902952,
+          "predicted_mean_difference_Nm": -0.012913239983345731,
+          "mean_torque_relative": 0.012913239983345731
+        },
+        {
+          "temperature_C": 20,
+          "id_A": 2,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 32.4271895977292,
+          "predicted_mean_difference_Nm": -0.0009698894042318903,
+          "mean_torque_relative": 2.990975833131741e-05
+        },
+        {
+          "temperature_C": 120,
+          "id_A": 2,
+          "iq_A": 20,
+          "count": 12,
+          "native_sample_mean_Nm": 28.37207410018168,
+          "predicted_mean_difference_Nm": -0.020795896499797923,
+          "mean_torque_relative": 0.0007329706113965337
+        }
+      ],
+      "maximum_all_angle_mean_torque_relative": 0.017744250253084654
+    },
+    "differential_H": [
+      {
+        "temperature_C": 20,
+        "fitted_differential_H": [
+          [
+            0.0011021481276083094,
+            -0.00048048339513429554
+          ],
+          [
+            -0.00048048339513429554,
+            0.0028949684004440325
+          ]
+        ],
+        "finest_native_centered_incremental_H": [
+          [
+            0.0010846387793706919,
+            -0.0004728219832011993
+          ],
+          [
+            -0.0004728281452053215,
+            0.0028154518459744815
+          ]
+        ],
+        "Frobenius_relative_difference": 0.02657897724105349
+      },
+      {
+        "temperature_C": 120,
+        "fitted_differential_H": [
+          [
+            0.001326183565811113,
+            -0.00045086476216831857
+          ],
+          [
+            -0.00045086476216831857,
+            0.002971059556040728
+          ]
+        ],
+        "finest_native_centered_incremental_H": [
+          [
+            0.0012507330387098448,
+            -0.00043906085552325447
+          ],
+          [
+            -0.0004391603782664122,
+            0.0029808709731387745
+          ]
+        ],
+        "Frobenius_relative_difference": 0.023659358916437882
+      }
+    ],
+    "full_domain": {
+      "passed": true,
+      "temperature_planes": [
+        {
+          "temperature_C": 20,
+          "complete_cover_positive": true,
+          "inverse_sign_check_at_minimum_received40A": true,
+          "passed": true,
+          "checked_cell_count": 37168,
+          "accepted_leaf_count": 20120,
+          "unresolved_cell_count": 0,
+          "counterexample": null,
+          "minimum_eigenvalue_bound_H": 1.0570035223695125e-06,
+          "minimum_Id0_Te_slope_bound_Nm_A": 0.8409213188978593,
+          "nominal_Id0_torque_bounds_Nm_at_minimum_received_current": {
+            "-40": {
+              "lower_Nm": -72.52266123404442,
+              "upper_Nm": -54.61311935744721
+            },
+            "40": {
+              "lower_Nm": 54.288847297177675,
+              "upper_Nm": 72.73762788297745
+            }
+          }
+        },
+        {
+          "temperature_C": 120,
+          "complete_cover_positive": true,
+          "inverse_sign_check_at_minimum_received40A": true,
+          "passed": true,
+          "checked_cell_count": 42246,
+          "accepted_leaf_count": 22659,
+          "unresolved_cell_count": 0,
+          "counterexample": null,
+          "minimum_eigenvalue_bound_H": 1.0292669863078881e-06,
+          "minimum_Id0_Te_slope_bound_Nm_A": 0.04885626456432053,
+          "nominal_Id0_torque_bounds_Nm_at_minimum_received_current": {
+            "-40": {
+              "lower_Nm": -63.558607913586485,
+              "upper_Nm": -45.34829547664495
+            },
+            "40": {
+              "lower_Nm": 44.96376085104505,
+              "upper_Nm": 63.55270740663658
+            }
+          }
+        }
+      ],
+      "capacity_sign_covers_full_received_40_to_80_A": true,
+      "mathematical_domain_checked": {
+        "id_A": [
+          -2,
+          2
+        ],
+        "iq_A": [
+          -82,
+          82
+        ],
+        "temperature_C": [
+          20,
+          120
+        ],
+        "omega_rad_s": [
+          -52.35987755982988,
+          52.35987755982988
+        ],
+        "dq_norm_max_A": 83,
+        "minimum_differential_inductance_H": 1e-06
+      },
+      "electrical_angle_period_rad": 1.0471975511965976,
+      "temperature_extension": "H, torque and torque derivative affine in interpolated coefficients; positive-definite matrices and positive derivatives are preserved by convex mixtures",
+      "numeric_scope": "Conservative interval operations and trigonometric Lipschitz bounds in double precision with explicit padding. This is a numerical model property, not an electromagnetic fit or hardware claim.",
+      "formal_G4_release": false
+    },
+    "before_holdout_gates": {
+      "flux": true,
+      "torque_pointwise": true,
+      "torque_angular_mean": true,
+      "whole_current_angle_temperature_domain": true,
+      "fine_mesh_H": true
+    },
+    "eligible": true
+  },
+  "numerical_model": {
+    "schema": "B_G4_SCALAR_COENERGY_MODEL_V2",
+    "terms": [
+      [
+        0,
+        0,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        6,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        6,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        18,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        18,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        30,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        30,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        36,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        36,
+        "sin"
+      ],
+      [
+        0,
+        0,
+        48,
+        "cos"
+      ],
+      [
+        0,
+        0,
+        48,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        6,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        6,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        18,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        18,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        30,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        30,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        36,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        36,
+        "sin"
+      ],
+      [
+        0,
+        1,
+        48,
+        "cos"
+      ],
+      [
+        0,
+        1,
+        48,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        6,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        6,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        18,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        18,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        30,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        30,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        36,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        36,
+        "sin"
+      ],
+      [
+        0,
+        2,
+        48,
+        "cos"
+      ],
+      [
+        0,
+        2,
+        48,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        6,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        6,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        18,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        18,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        30,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        30,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        36,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        36,
+        "sin"
+      ],
+      [
+        0,
+        3,
+        48,
+        "cos"
+      ],
+      [
+        0,
+        3,
+        48,
+        "sin"
+      ],
+      [
+        0,
+        4,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        4,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        4,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        4,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        4,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        5,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        5,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        5,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        5,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        5,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        6,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        6,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        6,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        6,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        6,
+        24,
+        "sin"
+      ],
+      [
+        0,
+        7,
+        0,
+        "cos"
+      ],
+      [
+        0,
+        7,
+        12,
+        "cos"
+      ],
+      [
+        0,
+        7,
+        12,
+        "sin"
+      ],
+      [
+        0,
+        7,
+        24,
+        "cos"
+      ],
+      [
+        0,
+        7,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        6,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        6,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        18,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        18,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        30,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        30,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        36,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        36,
+        "sin"
+      ],
+      [
+        1,
+        0,
+        48,
+        "cos"
+      ],
+      [
+        1,
+        0,
+        48,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        6,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        6,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        18,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        18,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        30,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        30,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        36,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        36,
+        "sin"
+      ],
+      [
+        1,
+        1,
+        48,
+        "cos"
+      ],
+      [
+        1,
+        1,
+        48,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        6,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        6,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        18,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        18,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        30,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        30,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        36,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        36,
+        "sin"
+      ],
+      [
+        1,
+        2,
+        48,
+        "cos"
+      ],
+      [
+        1,
+        2,
+        48,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        6,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        6,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        18,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        18,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        30,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        30,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        36,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        36,
+        "sin"
+      ],
+      [
+        1,
+        3,
+        48,
+        "cos"
+      ],
+      [
+        1,
+        3,
+        48,
+        "sin"
+      ],
+      [
+        1,
+        4,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        4,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        4,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        4,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        4,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        5,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        5,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        5,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        5,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        5,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        6,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        6,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        6,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        6,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        6,
+        24,
+        "sin"
+      ],
+      [
+        1,
+        7,
+        0,
+        "cos"
+      ],
+      [
+        1,
+        7,
+        12,
+        "cos"
+      ],
+      [
+        1,
+        7,
+        12,
+        "sin"
+      ],
+      [
+        1,
+        7,
+        24,
+        "cos"
+      ],
+      [
+        1,
+        7,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        0,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        0,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        0,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        0,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        0,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        1,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        1,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        1,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        1,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        1,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        2,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        2,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        2,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        2,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        2,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        3,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        3,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        3,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        3,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        3,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        4,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        4,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        4,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        4,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        4,
+        24,
+        "sin"
+      ],
+      [
+        2,
+        5,
+        0,
+        "cos"
+      ],
+      [
+        2,
+        5,
+        12,
+        "cos"
+      ],
+      [
+        2,
+        5,
+        12,
+        "sin"
+      ],
+      [
+        2,
+        5,
+        24,
+        "cos"
+      ],
+      [
+        2,
+        5,
+        24,
+        "sin"
+      ]
+    ],
+    "coefficients": [
+      [
+        -0.006144099382402384,
+        -0.008904029927577025,
+        0.004984401312217079,
+        -0.010572025766244662,
+        0.0001515966175728709,
+        0.00019647719454829858,
+        -0.0006610815411108626,
+        0.03541364890357329,
+        -0.0004512237225374556,
+        5.649351731426973e-05,
+        0.00010303883972859033,
+        -0.005970534459955986,
+        -9.95879712150945e-05,
+        -0.004075930079255803,
+        0.00019171092691001873,
+        0.003141705183583463,
+        0.006735158202264296,
+        0.02751242151039975,
+        0.0010945915520902284,
+        0.17696422077374904,
+        -0.0017623159942422965,
+        -0.0007876577327391201,
+        0.0012694260591812555,
+        0.032512711935529966,
+        0.00020586532152153933,
+        -0.00015075421430679617,
+        -0.0006026473406630646,
+        -0.01994088933408542,
+        0.0002479532280950017,
+        0.0020410251537238857,
+        15.658189749878007,
+        0.022471168894501937,
+        0.008782101815938526,
+        -0.11356958293600707,
+        -0.002727734204090793,
+        0.0008868866613820213,
+        -0.0008252210250100906,
+        0.01770997366527385,
+        0.002317662644223323,
+        -0.00016340152807110543,
+        -8.363468623157106e-05,
+        -0.002824456922676245,
+        0.00017866367308088594,
+        -0.0001116780296494591,
+        -0.00019098509244668755,
+        -0.04205650445333514,
+        0.008726443300385205,
+        -0.0005641840567158067,
+        0.003440811593569517,
+        0.00420946859891619,
+        0.001191473822730161,
+        -0.0007550843353388426,
+        -0.005519882638963601,
+        -0.060821730366230405,
+        -0.00016481328340760019,
+        0.00032999276909442935,
+        0.0006530026333222121,
+        0.011710820202074602,
+        5.7139622784802823e-05,
+        0.0004635692219074778,
+        -1.8102127561063257,
+        0.008869972426027047,
+        0.0018995917550077746,
+        -0.010155760982757712,
+        -0.0017944086078534207,
+        0.008810578863872504,
+        -0.0008915685733926759,
+        -0.01049203964974173,
+        0.003164520341951433,
+        0.02753811693926845,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7431302401943256,
+        0.0008643050072281653,
+        -2.024507210987287e-06,
+        -0.002925791053390517,
+        2.8851760740407604e-05,
+        -0.00024818191496661635,
+        1.1484145501706782e-05,
+        -0.00012162406474388401,
+        3.7515730652651e-05,
+        0.00010772182128339224,
+        -2.4394924839117297e-05,
+        -6.941690459794167e-06,
+        3.1484450843425315e-05,
+        -0.0002252438101255958,
+        2.713072394778994e-05,
+        -0.0010835473092307279,
+        -0.00028768479654594007,
+        -0.0005579295399388276,
+        0.00010132805363800626,
+        -0.016169977581493758,
+        0.00045064549610008013,
+        -0.00032006247001574965,
+        0.0005729259442055763,
+        0.0008103433254986804,
+        -0.0001206850187553633,
+        0.00021658870231091389,
+        0.00017792666267427127,
+        -0.0004910372432513174,
+        -0.0008863841699192671,
+        0.00025879131392815915,
+        -0.06510253453999888,
+        -0.000867684393969709,
+        0.00030990192681569067,
+        -0.002380194922015975,
+        8.895539926363694e-05,
+        0.00017829303423115922,
+        -6.997989711010325e-05,
+        0.0005229401476287965,
+        -0.00010129304174547994,
+        -0.00018025946418802685,
+        -3.708666634371578e-05,
+        0.00015611674025648174,
+        -2.1257897955460703e-05,
+        8.734803323249766e-06,
+        -4.711909373723371e-06,
+        0.0006011740673329925,
+        0.00033594665300101204,
+        0.001952886454556485,
+        -0.00018683530389631805,
+        0.02307322850081686,
+        -0.00046660178865031213,
+        0.0004951703727370431,
+        -0.0010751493046510829,
+        -6.801387973958898e-05,
+        0.0001814298464920441,
+        -0.00016970307006361786,
+        -0.00019900062353825446,
+        0.00022893283971548144,
+        0.000822454275764353,
+        -0.0002785894812754443,
+        0.008799459448856612,
+        0.004610116676957973,
+        -8.347197560857341e-05,
+        -0.00030802070470135906,
+        1.1139692883424862e-05,
+        -7.842574146951931e-05,
+        -1.3421873047628604e-05,
+        -0.012068186639524471,
+        0.0006121419960254871,
+        -0.00015357808588419055,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.002524629367986575,
+        0.0001022691606270914,
+        2.6954550988955616e-05,
+        -4.424928589701499e-05,
+        7.173761766704271e-06,
+        -9.051638788228563e-06,
+        4.444776367949094e-05,
+        -0.00013159286475903357,
+        -0.00034766041638778695,
+        -0.00014731085619576598,
+        -0.0007475466860747015,
+        -0.00012873879220365553,
+        -3.896805126547641e-05,
+        -6.513748129214021e-05,
+        6.641987344596187e-05,
+        0.0002828828539693807,
+        -6.797485175433514e-05,
+        0.0005868523005252311,
+        0.0006943505939632471,
+        0.0007653383675650994,
+        0.00031607352765385994,
+        -4.105499171307933e-06,
+        2.2314026959270337e-05,
+        7.85513966596476e-05,
+        -0.00014230252000603025,
+        -0.00024420222902969864,
+        3.5586319789533e-05,
+        -0.0003630983107620561,
+        -0.0003348100770751897,
+        -0.0006854876365008985
+      ],
+      [
+        0.04031501530063215,
+        -0.0066128265458619126,
+        0.0033090915068157514,
+        -0.05597472441469167,
+        0.00023330323565789714,
+        0.0002676319461309785,
+        -0.0004946487974517802,
+        0.0303266650876546,
+        -0.0003182568365047196,
+        -2.2194275681302173e-05,
+        6.2760652514808e-05,
+        -0.005286330353694899,
+        -6.088569748431186e-05,
+        -0.00301323674448794,
+        9.159936779199325e-05,
+        0.01333319102461767,
+        0.006385304683510492,
+        0.030850474086556064,
+        0.0011059941868221583,
+        0.26686347040643127,
+        -0.0011600350387397703,
+        -0.0006314244603440293,
+        0.00138192434521465,
+        0.005604215249320048,
+        0.0002671527943097244,
+        5.070945051669347e-05,
+        -0.0007920839214501045,
+        -0.016945031826734402,
+        0.0006683180432118076,
+        0.0037704168934107616,
+        17.580492940793057,
+        0.02026068899864075,
+        -0.0012066594821990941,
+        -0.04363234113017167,
+        -0.0021828115776387517,
+        0.0004185502879001598,
+        -0.0007022843176883727,
+        0.02703869898900157,
+        0.0026580258606692876,
+        -2.289825188802107e-05,
+        0.00010547959959946552,
+        0.0006159896770846843,
+        0.00016263169124387886,
+        -0.0019097764658178014,
+        2.261733086269863e-05,
+        -0.028260971568741414,
+        0.004155615659490966,
+        -0.014895018712543855,
+        -0.005203896552953328,
+        -0.2531101626085451,
+        0.0006466808595579363,
+        -0.0010622017088781984,
+        -0.004833689502600292,
+        -0.02750991974649887,
+        -3.9828275341006606e-05,
+        4.6298470540806056e-05,
+        0.0009196838038153295,
+        0.008913971122768937,
+        -0.00036095597429203034,
+        -0.0010126462109102425,
+        -2.768844276179417,
+        -0.15901773251034293,
+        -0.0012520240555523793,
+        -0.03011176123243658,
+        -0.005073834231403089,
+        -0.006984146261593804,
+        0.013810345735858634,
+        0.3159016459604774,
+        0.0026097878658166637,
+        0.01844887602264068,
+        0.351271459601034,
+        0.08889663087540733,
+        0.0017560820781443516,
+        0.01290988097355145,
+        0.002579472742303377,
+        0.006254203358231207,
+        -0.007527032163268706,
+        -0.14223509296372905,
+        0.00010798131852222664,
+        -0.004263349335143793,
+        0.6510149835603236,
+        0.0005759767190304261,
+        0.00010792945161172634,
+        -0.004309055495357652,
+        -1.9910509686894016e-05,
+        -0.00023108065667438896,
+        2.0131367451249936e-05,
+        -0.00013349163237890677,
+        -6.413695456980636e-06,
+        8.608922436872683e-05,
+        1.6079333787918444e-05,
+        5.117433266921937e-06,
+        4.8345280121772954e-06,
+        -6.226405485637904e-05,
+        2.983492965772937e-05,
+        -0.0005299579514177877,
+        -0.00010153900957041121,
+        -6.379624291441811e-06,
+        -0.0002727531330771561,
+        -0.013072321875396696,
+        0.0005518166482128239,
+        -0.000385499550087816,
+        6.534437285499223e-05,
+        0.0010671331796205136,
+        -6.587820633315337e-05,
+        8.958095972681322e-05,
+        0.00020222335440554085,
+        -0.0005622931513890617,
+        -0.0005843785607713023,
+        0.00044089089928451756,
+        -0.03015207267115686,
+        -0.00011458153907329649,
+        4.3640833815117675e-05,
+        0.006348772954081468,
+        0.0010579896675030668,
+        0.00019162562793978213,
+        -0.00011987708658904028,
+        -9.198853793195044e-05,
+        0.000483933442895046,
+        -0.00012174413143513114,
+        2.6896645146989567e-05,
+        0.00019766596607974918,
+        6.787235218341958e-06,
+        -0.00016691032407893314,
+        -3.863508573980006e-05,
+        -0.0017564158869604355,
+        0.0004959667356157504,
+        0.0015067945008384095,
+        0.002298206373884278,
+        0.021194162505481312,
+        -0.000594993550209087,
+        0.0005107425257751544,
+        0.0010256876745916518,
+        -0.0005885440470415122,
+        9.182491511554429e-05,
+        -3.987643289456065e-05,
+        -0.00022271208996778644,
+        0.0004438696764365187,
+        0.0004724844715677966,
+        -0.0005510790991928391,
+        -0.04334038358329254,
+        -0.004669409960797827,
+        -0.0028637628354085346,
+        0.0015003541432751632,
+        -0.0014731785070182476,
+        0.003640162619584164,
+        -0.00470859454641085,
+        -0.025800051592937447,
+        -0.0023007770510582153,
+        0.0004657359339997853,
+        0.026259414295674965,
+        0.002037758875917683,
+        0.0018906712767719882,
+        -0.001100493037124338,
+        0.0009966344788039185,
+        -0.0018506779714403312,
+        0.0026895367346248217,
+        0.011025138522002353,
+        0.001357028011685305,
+        -0.00031108502906037055,
+        0.003027321906445611,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.8892474291005836e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0007451299738213034,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.1418869633032438e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "temperatures_C": [
+      20,
+      120
+    ],
+    "current_center_A": [
+      0,
+      0
+    ],
+    "current_scale_A": [
+      2,
+      82
+    ],
+    "domain": {
+      "id_A": [
+        -2,
+        2
+      ],
+      "iq_A": [
+        -82,
+        82
+      ],
+      "temperature_C": [
+        20,
+        120
+      ],
+      "omega_rad_s": [
+        -52.35987755982988,
+        52.35987755982988
+      ],
+      "dq_norm_max_A": 83,
+      "minimum_differential_inductance_H": 1e-06
+    },
+    "pole_pairs": 3,
+    "Rs20_phase_ohm": 0.03338557993730408,
+    "alpha_R_per_K": 0.00393,
+    "motor_design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+    "metadata": {
+      "tilt_deg": 20,
+      "source_table": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_training_all792.json",
+        "sha256": "063352dc74722a63ca5827ccb19f4ba9f9e5113dd09dace14381bf4c772bf2d0"
+      },
+      "geometry": {
+        "design_id": "G4_H36P6_N38AH_310x180_V20_20261113",
+        "evidence": "CONDITIONAL_GEOMETRIC_CALCULATION_NOT_FE_PARAMETER_EXPORT",
+        "phase_series_turns": 36,
+        "parallel_paths": 1,
+        "wire_area_m2": 1.3199999999999997e-05,
+        "phase_wire_length_m": 25.56,
+        "Rs_phase_20C_ohm": 0.03338557993730408,
+        "copper_mass_kg": 9.069096959999996,
+        "stator_steel_mass_kg": 45.8271458160144,
+        "rotor_steel_mass_kg": 37.13038764035356,
+        "magnet_mass_kg": 3.742199999999999,
+        "rotor_inertia_kg_m2": 0.24963034630483427,
+        "winding_factor": {
+          "A": 0.9330127018922193,
+          "B": 0.9330127018922193,
+          "C": 0.9330127018922193
+        },
+        "Ld_H": null,
+        "Lq_H": null,
+        "psi_Wb": null,
+        "loss_maps": null,
+        "eligible_for_controller_parameter_replacement": false
+      },
+      "training_only_selection": true,
+      "temperatures_fixed_per_task": true,
+      "loss_interface_certified": false,
+      "physical_temperature_datum_identified": false,
+      "potential_gauge": "F(0,0,0,T)=0 by convention",
+      "formal_G4_release": false
+    },
+    "nominal_model_sha256": "3a43ae50389f89e26815bf4f1704d1ba720319146249268f2b5b63bbf75a4e53",
+    "actual_parameter_contract_sha256": "3878deb89cf39759413cdf69413e207a3ba60e944b2aaa5eb6c3fc602df52e8c",
+    "actual_realization_sha256": "e80f26c98340357ecbdf506d66dbd552a4a7125b63301c1649e8663ccb6bf1e8"
+  },
+  "model_content_sha256": "0531dcfbcde81489020e3db92a114e3394dce52a5ecb244a88c5e52107108aaa",
+  "ready_for_blind_native_solve": true,
+  "same_thresholds_as_v1": true,
+  "previously_observed_M3_reference_used_for_endpoint_eligibility": true,
+  "untouched_holdout_count": 141,
+  "blind_native_outcomes_opened": false,
+  "release_to_dynamic_plant": false,
+  "G4_pass": false
+}

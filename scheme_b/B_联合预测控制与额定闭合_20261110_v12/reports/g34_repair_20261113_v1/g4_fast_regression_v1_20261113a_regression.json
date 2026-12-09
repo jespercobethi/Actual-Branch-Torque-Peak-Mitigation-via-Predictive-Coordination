@@ -1,0 +1,424 @@
+{
+  "utc": "2026-11-13T10:02:30.134378+00:00",
+  "status": "PASS_FAST_KERNEL_ORIGINAL_PORT_6S_EQUALITY_AND_SEPARATE_FULL_H_COMMON_PI",
+  "tests": [
+    {
+      "name": "profile_instrumentation_preserves_old_6s_state",
+      "passed": true
+    },
+    {
+      "name": "policy0_window_fast_slow_6s_state_equivalence",
+      "passed": true,
+      "maximum_state_difference": 0.0,
+      "failure": null
+    },
+    {
+      "name": "policy0_window_fast_slow_voltage_equivalence",
+      "passed": true,
+      "maximum_voltage_difference": 0.0
+    },
+    {
+      "name": "policy0_window_all_60000_PI_updates_native",
+      "passed": true
+    },
+    {
+      "name": "risk_s45_e1000_a10_fast_slow_6s_state_equivalence",
+      "passed": true,
+      "maximum_state_difference": 0.0,
+      "failure": null
+    },
+    {
+      "name": "risk_s45_e1000_a10_fast_slow_voltage_equivalence",
+      "passed": true,
+      "maximum_voltage_difference": 0.0
+    },
+    {
+      "name": "risk_s45_e1000_a10_all_60000_PI_updates_native",
+      "passed": true
+    },
+    {
+      "name": "full_H_rule_has_distinct_nominal_model_identity",
+      "passed": true
+    },
+    {
+      "name": "policy0_window_full_H_6s_completes",
+      "passed": true,
+      "failure": null
+    },
+    {
+      "name": "risk_s45_e1000_a10_full_H_6s_completes",
+      "passed": true,
+      "failure": null
+    },
+    {
+      "name": "native_full_H_PI_uses_cross_terms",
+      "passed": true,
+      "maximum_difference": 1.4210854715202004e-14
+    },
+    {
+      "name": "isotropic_linear_full_H_reduces_to_original_scalar_rule",
+      "passed": true
+    }
+  ],
+  "test_count": 12,
+  "slow_timing": {
+    "total_s": 36.380948799982434,
+    "nominal_map_from_outer_s": 23.917376402503578,
+    "outer_other_s": 3.984755897836294,
+    "nominal_map_from_PI_s": 2.3957371022261214,
+    "PI_other_s": 3.347193296533078,
+    "compiled_physics_RK4_and_dispatch_s": 1.5677017009002157,
+    "setup_and_postprocess_recording_s": 1.1681843999831472,
+    "native_body_including_callbacks_s": 35.21276439999929
+  },
+  "results": [
+    {
+      "policy": "policy0_window",
+      "PI_gain_rule": "legacy_q_scalar",
+      "timing": {
+        "outer_callback_s": 1.679392799618654,
+        "nominal_prepare_native_s": 0.003396199463168159,
+        "nominal_inverse_native_s": 0.05153650004649535,
+        "nominal_PI_native_s": 0.01383800120675005,
+        "nominal_PI_calls": 60000,
+        "nominal_prediction_python_s": 1.1979133005079348,
+        "original_actor_including_prediction_s": 1.3541461006680038,
+        "total_s": 3.2022450999938883,
+        "native_body_s": 2.0563956999976654,
+        "physical_RK4_loss_and_dispatch_s": 0.36316489917226136,
+        "setup_postprocess_recording_s": 1.145849399996223
+      },
+      "maximum_state_difference": 0.0,
+      "maximum_voltage_difference": 0.0,
+      "actual_dq_peak_A": 47.48485658212278,
+      "completed": true,
+      "provenance": {
+        "policy": "policy0_window",
+        "nominal_model_sha256": "5245826e6218e76a70b3d2084829b4dc4e7c3be4027b15251f9cc9bbcbb9e50b",
+        "nominal_cache_content_sha256": "b1b0f3043850278c34386a87e22da08b961a8dcf92e35a76265c6d672eebe57d",
+        "actor_dll_sha256": "03afbcd2d3595e6d57970d153cf32a578f9a78e747dcdd7e73539dd0cfc64dc4",
+        "controller_source_sha256": "eaa427726f1866f239991008fc062d0cefa2c75287d99168a1d5874de6357bed",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "legacy_q_scalar",
+        "current_Hessian_cross_term_used": false,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true
+      }
+    },
+    {
+      "policy": "risk_s45_e1000_a10",
+      "PI_gain_rule": "legacy_q_scalar",
+      "timing": {
+        "outer_callback_s": 1.675035798776662,
+        "nominal_prepare_native_s": 0.0033430998446419835,
+        "nominal_inverse_native_s": 0.05129660092643462,
+        "nominal_PI_native_s": 0.014340299559989944,
+        "nominal_PI_calls": 60000,
+        "nominal_prediction_python_s": 1.2007411003287416,
+        "original_actor_including_prediction_s": 1.3563034000108019,
+        "total_s": 3.1953377000172623,
+        "native_body_s": 2.049128299986478,
+        "physical_RK4_loss_and_dispatch_s": 0.359752201649826,
+        "setup_postprocess_recording_s": 1.1462094000307843
+      },
+      "maximum_state_difference": 0.0,
+      "maximum_voltage_difference": 0.0,
+      "actual_dq_peak_A": 47.48485658212278,
+      "completed": true,
+      "provenance": {
+        "policy": "risk_s45_e1000_a10",
+        "nominal_model_sha256": "5245826e6218e76a70b3d2084829b4dc4e7c3be4027b15251f9cc9bbcbb9e50b",
+        "nominal_cache_content_sha256": "b1b0f3043850278c34386a87e22da08b961a8dcf92e35a76265c6d672eebe57d",
+        "actor_dll_sha256": "eee2900520b4294d016e9a3b8a31847a4bf7c9406bfe7eff69042163c9110034",
+        "controller_source_sha256": "363829d65c0aba031521c0c9e42f7866c3799a90e5a54be2f343833425b690ce",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "legacy_q_scalar",
+        "current_Hessian_cross_term_used": false,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true
+      }
+    },
+    {
+      "policy": "policy0_window",
+      "PI_gain_rule": "full_H_nominal_current_state",
+      "elapsed_s": 3.278782699984731,
+      "timings": {
+        "outer_callback_s": 1.7305667001346592,
+        "nominal_prepare_native_s": 0.003459600091446191,
+        "nominal_inverse_native_s": 0.05229470052290708,
+        "nominal_PI_native_s": 0.014830600674031302,
+        "nominal_PI_calls": 60000,
+        "nominal_prediction_python_s": 1.2390077983145602,
+        "original_actor_including_prediction_s": 1.399795900535537
+      },
+      "actual_Id_range_A": [
+        -0.0649575252970696,
+        0.04246284403516133
+      ],
+      "actual_dq_peak_A": 47.484866743472054,
+      "provenance": {
+        "policy": "policy0_window",
+        "nominal_model_sha256": "fd967df4c567683e0c2119212f3794f86f049e0a2924c5b4b963ef183240dd71",
+        "nominal_cache_content_sha256": "83d710d4b435695c6742dfa1e80b46a08cb85425c042f457a5642b7c670cb7e7",
+        "actor_dll_sha256": "03afbcd2d3595e6d57970d153cf32a578f9a78e747dcdd7e73539dd0cfc64dc4",
+        "controller_source_sha256": "f4542c577b3c84caaed8dbd919ba3e564714d3cb2ed87b1dbf28b394d34484ac",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true
+      },
+      "completed": true,
+      "nominal_model_sha256": "fd967df4c567683e0c2119212f3794f86f049e0a2924c5b4b963ef183240dd71",
+      "physical_validation": false
+    },
+    {
+      "policy": "risk_s45_e1000_a10",
+      "PI_gain_rule": "full_H_nominal_current_state",
+      "elapsed_s": 3.184882400004426,
+      "timings": {
+        "outer_callback_s": 1.646251099271467,
+        "nominal_prepare_native_s": 0.0033032001520041376,
+        "nominal_inverse_native_s": 0.050008399615762755,
+        "nominal_PI_native_s": 0.01418800072860904,
+        "nominal_PI_calls": 60000,
+        "nominal_prediction_python_s": 1.183293800073443,
+        "original_actor_including_prediction_s": 1.3337956005125307
+      },
+      "actual_Id_range_A": [
+        -0.0649575252970696,
+        0.04246284403516133
+      ],
+      "actual_dq_peak_A": 47.484866743472054,
+      "provenance": {
+        "policy": "risk_s45_e1000_a10",
+        "nominal_model_sha256": "fd967df4c567683e0c2119212f3794f86f049e0a2924c5b4b963ef183240dd71",
+        "nominal_cache_content_sha256": "83d710d4b435695c6742dfa1e80b46a08cb85425c042f457a5642b7c670cb7e7",
+        "actor_dll_sha256": "eee2900520b4294d016e9a3b8a31847a4bf7c9406bfe7eff69042163c9110034",
+        "controller_source_sha256": "1c082b310b6bc7b615c3269880ade10ecb5fe046441a592c06f573c822493c1e",
+        "information_contract": [
+          "raw14",
+          "reference2",
+          "received3"
+        ],
+        "measured_torque_uses_full_nominal_coenergy": true,
+        "current_feedforward_uses_nominal_lambda_and_lambda_theta": true,
+        "inverse_current_uses_full_nominal_torque": true,
+        "old_450_cache_reused": false,
+        "old_actor_logic_preserved": true,
+        "nominal_PI_integral_initialization": "Rnom(Tw)*current measured Id/Iq",
+        "prediction_scope": "full20 local nominal tangent at frozen state, no saturation in predictor",
+        "symmetric_torque_cap": "N*max(0,min(Te(0,+received),-Te(0,-received))) at current measured angle/speed",
+        "torque_inverse_monotonicity": "17 fixed Iq samples per request; full domain proof remains map acceptance requirement",
+        "passive_losses_in_nominal_predictor": true,
+        "formal_G4_accepted": false,
+        "PI_gain_rule": "full_H_nominal_current_state",
+        "current_Hessian_cross_term_used": true,
+        "PI_current_callback_entirely_native": true,
+        "nominal_inverse_entirely_native": true,
+        "field_basis_current_powers_cached": true,
+        "one_trig_pair_per_distinct_harmonic": true
+      },
+      "completed": true,
+      "nominal_model_sha256": "fd967df4c567683e0c2119212f3794f86f049e0a2924c5b4b963ef183240dd71",
+      "physical_validation": false
+    }
+  ],
+  "backend_sha256": "ea515ccea39e98e64aee9ddae84b455192db60fa929c050d02455158da57981d",
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_build_v1.py",
+      "sha256": "aea58d4f2b769bcfed60ce63502547ba247f10da0262d08d80bd20f035c7baaf"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port.py",
+      "sha256": "418fcf94d5858d69bf6e5200ab2a5416849201755285a8c6512bb611fbd5e9a5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port_v2.py",
+      "sha256": "3d196dac8353c6d51b31d45f6b16a9e0bceaa526836e2113ba45eae104329c46"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input.py",
+      "sha256": "51d9842aa5a46f50767736e8049cb6337e72b1856d1aab69a8a954a5db3e9891"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input_v2.py",
+      "sha256": "c07e597244eadf79cebc87791013626c6e2f770664d7ac748bae63d71a62bd9f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+      "sha256": "ad32eb1f514892c16739a42412f56be339aa36892c5cc5588d3be9d45ab92638"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h",
+      "sha256": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.py",
+      "sha256": "dfd25d4e92d89c43b7756ba6e82f97424548458cd7d0ae1ddeb05a3744a3ef79"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend_fast_v1.cpp",
+      "sha256": "5e533038ba49b394bf22b6ac4db920dd0ef92888afa60fa6cc1547d1e69afbea"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_build_v1.py",
+      "sha256": "ea17a54df0dfa013e8018340c82230fe2456596acbeb732cab48a98b9e181c05"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_common.py",
+      "sha256": "c5a425c4ba550bcc85802a8077e276ae9d0c45d812b0bd5325d8fc4d48b3052b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_validate_v1.py",
+      "sha256": "917aa258171bf745681c1243494f3c21d2c048fb0385183e67cf6eab2a2e5bbb"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_backend.cpp",
+      "sha256": "d51f2fad1d3c9aab1d062159c5b4e1a722e4404361b7798ff5ab33758543b0e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_build_v1.py",
+      "sha256": "41ba0c4a37347da8fef290b4ad43986ce23c03ea1a202601a95f8d1c181b3c21"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_fast_v1.cpp",
+      "sha256": "90fd4771638b06c4ae87a62e712fd1bf4d0fdc0ad339dff15d1da78868455a3f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v1.py",
+      "sha256": "3c8dec1a23f7d057b1b89083d7c09a75e7233029235424fe82d1a1bc1c49c90b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_backend_build_v1.py",
+      "sha256": "b0593bfc30dd7139ea64f3f1c6596a0243e3e1bde8a348423df72ddd9b1bb053"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_helpers_v1.cpp",
+      "sha256": "b905cde467e6524bd8479b1452ad197aa96a61beafc8d0808cea56fa53cd5c77"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_ports_v1.py",
+      "sha256": "da726b7772fa582c75dc1430126e7b7ff479fc64ce575cfdafcfe575f6b16848"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_python_generation_v1.py",
+      "sha256": "165f33343f4ad69be55a67f6ed22f73a3e9a33d1bdadd36abdfffe927783a442"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_regression_v1.py",
+      "sha256": "4504a80af634e4e4b8bcfc82bac61bc5ecbb55709f802acc7df1848b7f75cbcc"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_loss_backend.py",
+      "sha256": "9758f991282c2801269f49baa3b2dac0ec829d5a7e97ef288cf8a6008a035e50"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_loss_driver_fast_v1.py",
+      "sha256": "04fd06f94410e0b90fb18b4755016215af5320779b31da1058844e7778a7b249"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_cache.py",
+      "sha256": "58f8caa71d2226b201c7bf54dcc1e1a2bde8241194b2fc9d55aea92c553fb3ed"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_cache_fullH_v1.py",
+      "sha256": "edb244d4e767f1440d9af8e8f32a6fe290e1f16c93a99050e342a374c9b65e1b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_loss_cache.py",
+      "sha256": "6f0122898ead4ee037528de2bc1e72e0f662f8f46561fbc5fe06c62744ae324b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_loss_cache_fullH_v1.py",
+      "sha256": "d39ac5f3ad52bf40c351da08540a00b960e5f95c680306936d13c09cc4744f8f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v1.py",
+      "sha256": "52a4218829e63d4af2825010366ddcb2a00f8cac6e8a3107da99f7334cf42454"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v2.py",
+      "sha256": "36bea463bf15d978458fd0bb2b73a887050249dac078dd7c40dd31e71d3ba674"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_backend.cpp",
+      "sha256": "e77dfc39f01055353b71213847985365dac95f642ce42d1c1edfb7da67c1cb7e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_fast_v1.cpp",
+      "sha256": "a79ca7bbf3f894711c2d422eac9c3f47c60ba5a340c1bc96083c78e8caad0b7e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_schema_fix_v2.py",
+      "sha256": "62dbfb879f086b3443b263ada2e7b87d8197952496639125b533ccbb55b7f914"
+    }
+  ],
+  "old_report": "D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/B_联合预测控制与额定闭合_20261110_v12/reports/g34_repair_20261113_v1/g4_port_regression_v2_20261113a_software_regression.json",
+  "old_report_sha256": "c558345c448d4e3872ecc43ccef750ee683e836b84c887c6460d4464932b544d",
+  "unchanged_physical_dt_s": 0.0001,
+  "unchanged_steps": 60000,
+  "all_actual_states_retained": true,
+  "current_domain_checks_preserved": true,
+  "physical_current_clamping": false,
+  "full_H_gain_rule": "wc*H_nom(current measured Id/Iq,theta,Tnom); Ki=wc*Rnom(Tw)*I",
+  "full_H_nominal_cache_rebuilt": true,
+  "formal_G4_tasks": 0,
+  "new_independent_units": 0,
+  "G4_pass": false,
+  "physical_FEA_map_accepted": false,
+  "raw_directory": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_fast_regression_v1_20261113a",
+  "limitation": "Only analytic old-linear and synthetic cross-H software tests. Actual nonlinear FEA map/domain and D/C remain pending."
+}

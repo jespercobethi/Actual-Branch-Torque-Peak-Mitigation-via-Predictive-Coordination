@@ -1,0 +1,36 @@
+{
+  "status": "PREREGISTERED_BEFORE_NEW40_OUTER_INTERVAL_TASKS",
+  "utc": "2026-11-09T09:58:40.676220+00:00",
+  "point_forecast": "Frozen complementary monitor eta1; actuator remains frozen original blade_handoff",
+  "formula": {
+    "lower": "min(legacy_prediction-expanded_legacy_margin, complementary_prediction-complementary_margin)",
+    "upper": "max(legacy_prediction+expanded_legacy_margin, complementary_prediction+complementary_margin)"
+  },
+  "containment_proof": "min lower endpoints <= each original lower endpoint, and max upper endpoints >= each original upper endpoint. Thus both empirical intervals are subsets of the outer hull, without using any true residual.",
+  "novelty": "Elementary interval union hull; no claim to invent this operation or obtain a probability or physical safety certificate",
+  "old56_roles": "Observed during this wrapper decision; not the independent acceptance of the new outer-hull rule",
+  "margins_recalibrated_or_enlarged_from_old56_errors": false,
+  "additional_tuning_parameters": 0,
+  "random_tasks": 24,
+  "random_seed_base": 3385800,
+  "stress_tasks": 16,
+  "stress_seed_base": 3385900,
+  "random_prefix": "R",
+  "stress_prefix": "Q",
+  "sampling_and_stress_rules": "Original bweek3.sample and frozen g1final.stress_case, original raw task and same resource/model distributions",
+  "validation": "Policy/source/coefficients frozen before new tasks; count all cases/nodes, including unavailable-domain features, and retain all misses. Zero observed node misses target unchanged. No retuning after outcomes.",
+  "scope": "Selected unchanged actor only; not paired G1 performance validation;40 new units, never a5percentcontrolclaim",
+  "nodes_s": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "node_tolerance_Nm": 0.02,
+  "feature_domains": "Original frozen observed_feature_domains; unknown and out-of-range logged separately",
+  "width_tradeoff_required": true,
+  "changed_controller_development_cap_not_consumed": true,
+  "original_config_sha256": "3d0e227a1cf82ffc32565d3268bd9e9f74599fa5b40781a244b1caf1b28c5a2b",
+  "coefficient_table_sha256": "a7733cba69e9d54fe92354807c4986ff2c11983004591be0e4a3845a292362ab"
+}

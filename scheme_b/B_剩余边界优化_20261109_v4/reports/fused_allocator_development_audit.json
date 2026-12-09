@@ -1,0 +1,115 @@
+{
+  "status": "COMPLEMENTARY_ALLOCATOR_DEVELOPMENT_SCREEN_COMPLETE",
+  "candidates": [
+    {
+      "candidate": "fused_allocator_025",
+      "stress_pilot_gain_percent": 2.3623561101997925,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -1.6921215870336903,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.2834799934283723,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.0001268944663346261,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 2.2499287084429165,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0018999999999999018,
+        "reverse_speed_worsening_deg_s": 0.020932262113599887
+      },
+      "eligible": false
+    },
+    {
+      "candidate": "fused_allocator_050",
+      "stress_pilot_gain_percent": 2.251636151120706,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -1.589915508948192,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.279499398243945,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.00010262630802948536,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 2.359733302015554,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0018999999999999018,
+        "reverse_speed_worsening_deg_s": 0.020891516265189924
+      },
+      "eligible": false
+    },
+    {
+      "candidate": "fused_allocator_100",
+      "stress_pilot_gain_percent": 2.0373035215854984,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -1.3867999724899271,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.2716725644109648,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 5.423971765061708e-05,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 2.654611333076029,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0018999999999999018,
+        "reverse_speed_worsening_deg_s": 0.020812970531259634
+      },
+      "eligible": false
+    }
+  ],
+  "new_development_trajectories": 18,
+  "independent_raw_metric_checks": 288,
+  "total_new_development_trajectories_excluding_zero_equivalence": 90,
+  "zero_equivalence_extra": 1,
+  "unique_observed_cases": 6,
+  "producer_actual_exit": -1073740940,
+  "new_independent_control_validation": false,
+  "new_actor_selected": false
+}

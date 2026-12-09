@@ -1,0 +1,247 @@
+{
+  "status": "FINE_CORE_DIAGNOSTIC_FAILED",
+  "project": "E:\\B_remaining_optimization_20261109_v4\\em\\fine_core_benchmark_v2\\B4_rotating_loss.aedt",
+  "plan": {
+    "status": "DECLARED_BEFORE_FINEMESH_CORE_BENCHMARK",
+    "mesh": {
+      "steel_mm": 2,
+      "gap_mm": 0.2,
+      "band_segments": 1200
+    },
+    "stop_s": 0.003,
+    "dt_s": 0.0005,
+    "sequence": [
+      {
+        "name": "Prime1",
+        "cores": 1,
+        "timing_used": false
+      },
+      {
+        "name": "Measure4",
+        "cores": 4,
+        "timing_used": true
+      },
+      {
+        "name": "Measure1",
+        "cores": 1,
+        "timing_used": true
+      }
+    ],
+    "per_solve_budget_s": 600,
+    "choice": "Use4only if actual currents/R checks pass, max torque trace difference<=0.02Nm, and measured4solve is faster than measured1. No change to physical/resource model or acceptance thresholds."
+  },
+  "points": [
+    {
+      "name": "Prime1",
+      "cores": 1,
+      "timing_used": false,
+      "solver_elapsed_s": 159.0564250946045,
+      "traces": {
+        "Moving1.Torque": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            130.557697171408,
+            130.556080644241,
+            129.661500060709,
+            128.107481590891,
+            126.398333616866,
+            125.656542708956,
+            124.716657802744
+          ]
+        },
+        "InputCurrent(PhaseA)": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            -79.9999843233003,
+            -79.9620822943076,
+            -79.8452673440295,
+            -79.6496547547188,
+            -79.3754375723847,
+            -79.0228864162793,
+            -78.5923492118297
+          ]
+        },
+        "StrandedLoss": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            203.134796232842,
+            203.13479623242,
+            203.134796231971,
+            203.134796231497,
+            203.134796231,
+            203.134796230482,
+            203.134796229945
+          ]
+        }
+      }
+    },
+    {
+      "name": "Measure4",
+      "cores": 4,
+      "timing_used": true,
+      "solver_elapsed_s": 178.821697473526,
+      "traces": {
+        "Moving1.Torque": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            130.560072050188,
+            130.548364007968,
+            129.702899247182,
+            128.182052456205,
+            126.521790067562,
+            125.805379270517,
+            124.86322750593
+          ]
+        },
+        "InputCurrent(PhaseA)": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            -79.9999843233003,
+            -79.9620822943075,
+            -79.8452673440296,
+            -79.6496547547189,
+            -79.3754375723846,
+            -79.0228864162792,
+            -78.5923492118297
+          ]
+        },
+        "StrandedLoss": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            203.134796232843,
+            203.13479623242,
+            203.134796231972,
+            203.134796231498,
+            203.134796231,
+            203.134796230482,
+            203.134796229945
+          ]
+        }
+      }
+    },
+    {
+      "name": "Measure1",
+      "cores": 1,
+      "timing_used": true,
+      "solver_elapsed_s": 158.77822875976562,
+      "traces": {
+        "Moving1.Torque": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            130.55782788424,
+            130.55608844008,
+            129.661502391557,
+            128.107483532344,
+            126.398335102279,
+            125.656543699013,
+            124.716658363568
+          ]
+        },
+        "InputCurrent(PhaseA)": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            -79.9999843233003,
+            -79.9620822943076,
+            -79.8452673440295,
+            -79.6496547547188,
+            -79.3754375723847,
+            -79.0228864162793,
+            -78.5923492118297
+          ]
+        },
+        "StrandedLoss": {
+          "t": [
+            0.0,
+            0.0005,
+            0.001,
+            0.0015,
+            0.002,
+            0.0025,
+            0.003
+          ],
+          "v": [
+            203.134796232842,
+            203.13479623242,
+            203.134796231971,
+            203.134796231497,
+            203.134796231,
+            203.134796230482,
+            203.134796229945
+          ]
+        }
+      }
+    }
+  ],
+  "formal_G2_acceptance": false,
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\\u65b9\u6848B\uff1a\u7535\u673a\u53c2\u6570\u5316\u8bbe\u8ba1\u4e0e\u5b9e\u9645\u652f\u8def\u8f6c\u77e9\u5cf0\u503c\u7ea6\u675f\u534f\u8c03\\B_\u5269\u4f59\u8fb9\u754c\u4f18\u5316_20261109_v4\\em\\benchmark_fine_solver_cores_v2.py\", line 36, in <module>\n    difference=float(np.max(np.abs(np.asarray(one['traces']['Moving1.Torque']['v'])-np.asarray(four['traces']['Moving1.Torque']['v']))));assert difference<=.02\n                                                                                                                                                ^^^^^^^^^^^^^^^\nAssertionError\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 62980.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [info]  Normal completion of simulation on server: Local Machine. (07:27:05 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 549.198249578476
+}

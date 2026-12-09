@@ -1,0 +1,6 @@
+from common import *
+old=(WORK/'archived_rejected_v22/holding_extension_000.zip').resolve();canonical=(WORK/'archived_rejected_v22_v2/holding_extension_000.zip').resolve();assert old.parent==WORK.resolve()/'archived_rejected_v22' and canonical.parent==WORK.resolve()/'archived_rejected_v22_v2'
+assert read(ROOT/'evidence/archive_rejected_raw_v22_v2_process.json')['actual_exit_code']==0
+entry=next(q for q in read(ROOT/'evidence/rejected_raw_archive_manifest_v2.json')['archives'] if Path(q['archive']).resolve()==canonical);digest=sha(canonical);assert digest==entry['archive_sha256'] and sha(old)==digest;size=old.stat().st_size
+report=dict(utc=utc(),status='VERIFIED_BYTE_IDENTICAL_DUPLICATE_BEFORE_REMOVAL',duplicate=str(old),canonical=str(canonical),sha256=digest,bytes_freed=size,original_failed_archive_log_retained=True,restoration='Copycanonicalarchivebacktoduplicatepathifneeded; contentisbyteidentical',protected_main_modified=False)
+write(ROOT/'evidence/duplicate_archive_cleanup_20261111.json',report);old.unlink();assert canonical.exists() and sha(canonical)==digest;report['status']='COMPLETE_IDENTICAL_DUPLICATE_REMOVED_CANONICAL_RETAINED';write(ROOT/'reports/duplicate_archive_cleanup_20261111.json',report);print('EXACT_DUPLICATE_ARCHIVE_REMOVED '+str(size),flush=True)

@@ -1,0 +1,187 @@
+{
+  "status": "INDEPENDENT_RAW_SIGNAL_AUDIT_PASS",
+  "stage": "stress",
+  "paired_tasks": 16,
+  "raw_trajectories": 32,
+  "independent_checks": 624,
+  "resources_tasks_noise_identical": true,
+  "raw_metrics_match": true,
+  "decision": {
+    "variant": "blade_handoff",
+    "paired_tasks": 16,
+    "heavy_tasks": 4,
+    "heavy_mean_peak_reduction_percent": 2.938102130861653,
+    "heavy_mean_of_paired_reductions_descriptive_percent": 2.945075656540758,
+    "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+    "primary_existing_gates": {
+      "heavy_mean_peak_reduction_at_least_5": false,
+      "per_task_peak_harm_at_most_1": true,
+      "per_task_raw_RMSE_harm_at_most_5": true,
+      "no_new_legacy_failure": true,
+      "no_new_tail_completion_censoring": true,
+      "zero_numerical_failures": true
+    },
+    "primary_existing_gate_pass": false,
+    "additional_performance_gates": {
+      "all_mean_peak_not_increased": true,
+      "actual_current_peak_harm_at_most_1": true,
+      "capacity_share_RMS_harm_at_most_5": true,
+      "reverse_extra_duration_at_most_10ms": true,
+      "reverse_speed_worsening_at_most_0p05_deg_s": true,
+      "excess_integral_not_increased": true,
+      "excess_any_duration_not_increased": true,
+      "first_completion_not_lost": true
+    },
+    "additional_performance_pass": true,
+    "development_or_validation_performance_pass": false,
+    "worst": {
+      "peak_harm_pct": -1.794720459235133,
+      "peak_harm_pct_case": "S005",
+      "RMSE_harm_pct": -2.0085032485441467,
+      "RMSE_harm_pct_case": "S002",
+      "current_harm_pct": 0.00015054252826551817,
+      "current_harm_pct_case": "S013",
+      "share_harm_pct": 2.1654394129326127,
+      "share_harm_pct_case": "S001",
+      "reverse_extra_s": -0.0018000000000000238,
+      "reverse_speed_worsening_deg_s": -0.03236211738271466
+    },
+    "mean_baseline_peak_Nm": 82025.0748217449,
+    "mean_candidate_peak_Nm": 79573.83552816979,
+    "baseline_completion_count": 16,
+    "candidate_completion_count": 16,
+    "baseline_tail_settled_count": 16,
+    "candidate_tail_settled_count": 16,
+    "case_details": [
+      {
+        "case": "S001",
+        "new_failure": false,
+        "peak_ratio": 0.9801457515205244,
+        "raw_RMSE_ratio": 0.9750482590333982,
+        "share_RMS_ratio": 1.0216543941293261,
+        "reverse_extra_s": -0.0019000000000000128
+      },
+      {
+        "case": "S002",
+        "new_failure": false,
+        "peak_ratio": 0.9736801365029533,
+        "raw_RMSE_ratio": 0.9799149675145585,
+        "share_RMS_ratio": 0.999863748291031,
+        "reverse_extra_s": -0.0018000000000000238
+      },
+      {
+        "case": "S003",
+        "new_failure": false,
+        "peak_ratio": 0.9715494668144034,
+        "raw_RMSE_ratio": 0.9740112239585024,
+        "share_RMS_ratio": 1.0040275854545175,
+        "reverse_extra_s": -0.6437
+      },
+      {
+        "case": "S004",
+        "new_failure": false,
+        "peak_ratio": 0.9708073582531225,
+        "raw_RMSE_ratio": 0.9765189964599291,
+        "share_RMS_ratio": 1.0135537100250709,
+        "reverse_extra_s": -0.2774000000000001
+      },
+      {
+        "case": "S005",
+        "new_failure": false,
+        "peak_ratio": 0.9820527954076487,
+        "raw_RMSE_ratio": 0.9636504880831585,
+        "share_RMS_ratio": 0.9892908433589211,
+        "reverse_extra_s": -0.3228
+      },
+      {
+        "case": "S006",
+        "new_failure": false,
+        "peak_ratio": 0.9680277919372569,
+        "raw_RMSE_ratio": 0.973178769915054,
+        "share_RMS_ratio": 0.9770445076918531,
+        "reverse_extra_s": -0.0024000000000000687
+      },
+      {
+        "case": "S007",
+        "new_failure": false,
+        "peak_ratio": 0.968122799538879,
+        "raw_RMSE_ratio": 0.9750948356919472,
+        "share_RMS_ratio": 0.9736536742282218,
+        "reverse_extra_s": -0.0022000000000000908
+      },
+      {
+        "case": "S008",
+        "new_failure": false,
+        "peak_ratio": 0.9464211046361412,
+        "raw_RMSE_ratio": 0.9795439240524668,
+        "share_RMS_ratio": 0.9740239748023174,
+        "reverse_extra_s": -0.43489999999999995
+      },
+      {
+        "case": "S009",
+        "new_failure": false,
+        "peak_ratio": 0.9735888017612397,
+        "raw_RMSE_ratio": 0.9725488818964377,
+        "share_RMS_ratio": 0.9924333395516022,
+        "reverse_extra_s": -0.0022999999999999687
+      },
+      {
+        "case": "S010",
+        "new_failure": false,
+        "peak_ratio": 0.9693556333712134,
+        "raw_RMSE_ratio": 0.9694406646305448,
+        "share_RMS_ratio": 0.9897652203659401,
+        "reverse_extra_s": -0.0024999999999999467
+      },
+      {
+        "case": "S011",
+        "new_failure": false,
+        "peak_ratio": 0.9759150718939971,
+        "raw_RMSE_ratio": 0.9675225974745081,
+        "share_RMS_ratio": 0.9991094698166841,
+        "reverse_extra_s": -0.0025000000000000577
+      },
+      {
+        "case": "S012",
+        "new_failure": false,
+        "peak_ratio": 0.980422935473321,
+        "raw_RMSE_ratio": 0.9679886913358534,
+        "share_RMS_ratio": 1.0050760634510922,
+        "reverse_extra_s": -0.0024999999999999467
+      },
+      {
+        "case": "S013",
+        "new_failure": false,
+        "peak_ratio": 0.9647778458327619,
+        "raw_RMSE_ratio": 0.9764288949521328,
+        "share_RMS_ratio": 0.9949456631566352,
+        "reverse_extra_s": -0.19740000000000002
+      },
+      {
+        "case": "S014",
+        "new_failure": false,
+        "peak_ratio": 0.9626685261078197,
+        "raw_RMSE_ratio": 0.9742970717762771,
+        "share_RMS_ratio": 0.9905197059048774,
+        "reverse_extra_s": -0.4716999999999999
+      },
+      {
+        "case": "S015",
+        "new_failure": false,
+        "peak_ratio": 0.9666096354910902,
+        "raw_RMSE_ratio": 0.9752622362016243,
+        "share_RMS_ratio": 0.9824033580531832,
+        "reverse_extra_s": -0.4750000000000001
+      },
+      {
+        "case": "S016",
+        "new_failure": false,
+        "peak_ratio": 0.9656658849110572,
+        "raw_RMSE_ratio": 0.9740705822472221,
+        "share_RMS_ratio": 0.9875166098102699,
+        "reverse_extra_s": -0.4215
+      }
+    ]
+  },
+  "independent_validation": false
+}

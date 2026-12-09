@@ -1,0 +1,271 @@
+{
+  "status": "ALL24_MATCHED_TRIALS_COMPLETED",
+  "utc": "2026-11-10T09:52:56.306687+00:00",
+  "summaries": {
+    "old": {
+      "samples": 72000,
+      "p50_ms": 0.004799962043762207,
+      "p99_ms": 0.015799999237060547,
+      "maximum_ms": 0.2857999801635742,
+      "one_ms_pass": true,
+      "p99_target_pass": true,
+      "all12_process_first_periods_included": true
+    },
+    "merged": {
+      "samples": 72000,
+      "p50_ms": 0.004799962043762207,
+      "p99_ms": 0.016099989414215088,
+      "maximum_ms": 0.5557000041007996,
+      "one_ms_pass": true,
+      "p99_target_pass": true,
+      "all12_process_first_periods_included": true
+    }
+  },
+  "trials": [
+    {
+      "case_id": "W001",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.20139998197555542,
+      "p99_ms": 0.014999986290931702,
+      "maximum_ms": 0.2857999801635742,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "W001",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.22369998693466187,
+      "p99_ms": 0.014999986290931702,
+      "maximum_ms": 0.22369998693466187,
+      "separate_initialization_ms": 3.623899996
+    },
+    {
+      "case_id": "W001",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.19930005073547363,
+      "p99_ms": 0.015000985860824607,
+      "maximum_ms": 0.19930005073547363,
+      "separate_initialization_ms": 3.440600038
+    },
+    {
+      "case_id": "W001",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.18039995431900024,
+      "p99_ms": 0.014400005340576172,
+      "maximum_ms": 0.18039995431900024,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "T001",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.18400001525878906,
+      "p99_ms": 0.01510000228881836,
+      "maximum_ms": 0.18400001525878906,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "T001",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.18599998950958252,
+      "p99_ms": 0.015500009059906006,
+      "maximum_ms": 0.18599998950958252,
+      "separate_initialization_ms": 3.893299997
+    },
+    {
+      "case_id": "T001",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.17180001735687256,
+      "p99_ms": 0.016799986362457275,
+      "maximum_ms": 0.22990000247955322,
+      "separate_initialization_ms": 3.857599974
+    },
+    {
+      "case_id": "T001",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.1896999478340149,
+      "p99_ms": 0.01580399930477151,
+      "maximum_ms": 0.1896999478340149,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "R001",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16280001401901245,
+      "p99_ms": 0.014999985694885254,
+      "maximum_ms": 0.16280001401901245,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "R001",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.1662999987602234,
+      "p99_ms": 0.01510000228881836,
+      "maximum_ms": 0.1662999987602234,
+      "separate_initialization_ms": 3.511700034
+    },
+    {
+      "case_id": "R001",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.2064000368118286,
+      "p99_ms": 0.014400005340576172,
+      "maximum_ms": 0.2064000368118286,
+      "separate_initialization_ms": 3.735399961
+    },
+    {
+      "case_id": "R001",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.18050003051757812,
+      "p99_ms": 0.015800998806953452,
+      "maximum_ms": 0.18050003051757812,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "Q001",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16969996690750122,
+      "p99_ms": 0.016200006008148193,
+      "maximum_ms": 0.16969996690750122,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "Q001",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.171999990940094,
+      "p99_ms": 0.017099976539611816,
+      "maximum_ms": 0.5557000041007996,
+      "separate_initialization_ms": 3.914600015
+    },
+    {
+      "case_id": "Q001",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.1949000358581543,
+      "p99_ms": 0.01719999372959137,
+      "maximum_ms": 0.1949000358581543,
+      "separate_initialization_ms": 4.221499979
+    },
+    {
+      "case_id": "Q001",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16610002517700195,
+      "p99_ms": 0.0153999924659729,
+      "maximum_ms": 0.16610002517700195,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "W003",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.21390002965927124,
+      "p99_ms": 0.01690000295639038,
+      "maximum_ms": 0.21390002965927124,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "W003",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16820001602172852,
+      "p99_ms": 0.015900015830993652,
+      "maximum_ms": 0.16820001602172852,
+      "separate_initialization_ms": 3.405200005
+    },
+    {
+      "case_id": "W003",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.22960001230239868,
+      "p99_ms": 0.016601012945175193,
+      "maximum_ms": 0.22960001230239868,
+      "separate_initialization_ms": 3.548299968
+    },
+    {
+      "case_id": "W003",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.17040002346038818,
+      "p99_ms": 0.016000032424926758,
+      "maximum_ms": 0.18629997968673706,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "T003",
+      "trial": 0,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.171999990940094,
+      "p99_ms": 0.017000960111618064,
+      "maximum_ms": 0.2581999897956848,
+      "separate_initialization_ms": null
+    },
+    {
+      "case_id": "T003",
+      "trial": 1,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16679996252059937,
+      "p99_ms": 0.017100036144256592,
+      "maximum_ms": 0.16679996252059937,
+      "separate_initialization_ms": 3.31400001
+    },
+    {
+      "case_id": "T003",
+      "trial": 2,
+      "variant": "merged",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.1728000044822693,
+      "p99_ms": 0.01690200269222264,
+      "maximum_ms": 0.3240000009536743,
+      "separate_initialization_ms": 3.56309998
+    },
+    {
+      "case_id": "T003",
+      "trial": 3,
+      "variant": "old",
+      "actual_exit_code": 0,
+      "first_period_ms": 0.16749995946884155,
+      "p99_ms": 0.016099989414215088,
+      "maximum_ms": 0.16749995946884155,
+      "separate_initialization_ms": null
+    }
+  ],
+  "all_new_interval_domain_products_inside_timed_checksum": true,
+  "outliers_filtered": 0,
+  "IO_configuration_allocation_outside_cyclic_period": true,
+  "cold_initialization_not_1ms_certified": true,
+  "hardware_WCET": false
+}

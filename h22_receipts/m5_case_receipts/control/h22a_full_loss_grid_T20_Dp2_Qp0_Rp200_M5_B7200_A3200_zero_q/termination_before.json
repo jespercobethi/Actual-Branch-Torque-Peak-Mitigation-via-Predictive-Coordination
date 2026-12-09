@@ -1,0 +1,64 @@
+{
+  "reason": "STAGE_RPC_HARD_TIMEOUT_('NATIVE_SOLVING', 0, 411)",
+  "owned": [
+    {
+      "ProcessId": 36228,
+      "ParentProcessId": 17252,
+      "Name": "python.exe",
+      "CommandLine": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Scripts\\python.exe -B -X utf8 D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_band7200_worker_v2.py --job E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_zero_q.json",
+      "CreationDate": "/Date(1796648343128)/"
+    },
+    {
+      "ProcessId": 15440,
+      "ParentProcessId": 36228,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\xuan1\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B -X utf8 D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_band7200_worker_v2.py --job E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_zero_q.json",
+      "CreationDate": "/Date(1796648343134)/"
+    },
+    {
+      "ProcessId": 39100,
+      "ParentProcessId": 15440,
+      "Name": "ansysedt.exe",
+      "CommandLine": "E:\\AnsysEM\\v242\\Win64\\ansysedt.exe -grpcsrv 51163 -ng",
+      "CreationDate": "/Date(1796648344702)/"
+    },
+    {
+      "ProcessId": 17504,
+      "ParentProcessId": 39100,
+      "Name": "MAXWELL2DCOMENGINE.exe",
+      "CommandLine": "\"E:/AnsysEM/v242/Win64/MAXWELL2DCOMENGINE.exe\" \"$begin 'AnsoftCOM'\n\t$begin 'Marshall'\n\t\tInstanceID=507\n\t\tInterfaceID=1\n\t\tFactoryIntID='Maxwell2DComEngineProxyStubFactory'\n\t$end 'Marshall'\n\t$begin 'CommDetails'\n\t\tTransportType=1\n\t\tListenPort='51168'\n\t\tIPAddress='127.0.0.1'\n\t\tIPAddressVector[2: '10.18.16.238', '198.18.0.1']\n\t$end 'CommDetails'\n$end 'AnsoftCOM'\n\" \"$begin ''\n$end ''\n\"",
+      "CreationDate": "/Date(1796648386710)/"
+    }
+  ],
+  "targets": [
+    {
+      "ProcessId": 36228,
+      "ParentProcessId": 17252,
+      "Name": "python.exe",
+      "CommandLine": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Scripts\\python.exe -B -X utf8 D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_band7200_worker_v2.py --job E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_zero_q.json",
+      "CreationDate": "/Date(1796648343128)/"
+    },
+    {
+      "ProcessId": 15440,
+      "ParentProcessId": 36228,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\xuan1\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B -X utf8 D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_band7200_worker_v2.py --job E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_full_loss_grid_T20_Dp2_Qp0_Rp200_M5_B7200_A3200_zero_q.json",
+      "CreationDate": "/Date(1796648343134)/"
+    },
+    {
+      "ProcessId": 39100,
+      "ParentProcessId": 15440,
+      "Name": "ansysedt.exe",
+      "CommandLine": "E:\\AnsysEM\\v242\\Win64\\ansysedt.exe -grpcsrv 51163 -ng",
+      "CreationDate": "/Date(1796648344702)/"
+    },
+    {
+      "ProcessId": 17504,
+      "ParentProcessId": 39100,
+      "Name": "MAXWELL2DCOMENGINE.exe",
+      "CommandLine": "\"E:/AnsysEM/v242/Win64/MAXWELL2DCOMENGINE.exe\" \"$begin 'AnsoftCOM'\n\t$begin 'Marshall'\n\t\tInstanceID=507\n\t\tInterfaceID=1\n\t\tFactoryIntID='Maxwell2DComEngineProxyStubFactory'\n\t$end 'Marshall'\n\t$begin 'CommDetails'\n\t\tTransportType=1\n\t\tListenPort='51168'\n\t\tIPAddress='127.0.0.1'\n\t\tIPAddressVector[2: '10.18.16.238', '198.18.0.1']\n\t$end 'CommDetails'\n$end 'AnsoftCOM'\n\" \"$begin ''\n$end ''\n\"",
+      "CreationDate": "/Date(1796648386710)/"
+    }
+  ],
+  "license_or_service_actions": 0
+}

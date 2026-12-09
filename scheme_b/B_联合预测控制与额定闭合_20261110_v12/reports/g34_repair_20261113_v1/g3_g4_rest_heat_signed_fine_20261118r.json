@@ -1,0 +1,147 @@
+{
+  "schema": "B_G3_G4_CONDITIONAL_REST_HEAT_MARGIN_V1",
+  "utc": "2026-11-18T14:02:29.468206+00:00",
+  "input_screen": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_g4_bidirectional_source_screen_20261118j.json",
+    "sha256": "a18cb3ffde5f38ed6761030d13a3947db7a4cdff86b31f81621006bd08fae494"
+  },
+  "implementation": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_g4_rest_heat_margin_v1.py",
+    "sha256": "949bea0c2261f21ee2f7ef441289fda0a67ed38990824e58d4c41c4d1cd2005d"
+  },
+  "bounded_on_seconds": 6,
+  "bounded_rest_seconds": 54,
+  "off_abs_phase_current_envelope_A": 20.0,
+  "extra_external_W": [
+    10.0,
+    10.0,
+    10.0
+  ],
+  "assumed_limit_C": 120,
+  "numerical_reserve_C": 1.0,
+  "motors": [
+    {
+      "tilt_deg": 20,
+      "temperature_upper_C": 120.79648226523953,
+      "validated_grid_difference_C": 0.002598998991814483,
+      "rest_A_cap_with_named_extra_external_heat_and_reserve": 17.987407253421942,
+      "rows": [
+        {
+          "spacing_m": 0.0006,
+          "nodes": 507,
+          "reproduced_zero_rest_hot_bound_C": 108.46784101132752,
+          "extra_source_power_W": {
+            "copper_capped_W": 61.38806896551725,
+            "stator_W": 10.0,
+            "rotor_and_PM_W": 10.0,
+            "housing_W": 10.0
+          },
+          "max_temperature_gain_per_source": [
+            0.023495066726794783,
+            0.11057068741893916,
+            0.2350843060959805,
+            0.08333333333333529
+          ],
+          "nonnegative_gain": true,
+          "conduction_equation_residual": 6.927791673660977e-14,
+          "ambient_heat_balance_residual_W": 1.554312234475219e-14,
+          "extra_steady_response_max_C": 12.326042254920194,
+          "conservative_hot_all_cycles_bound_C": 120.79388326624772,
+          "remaining_temperature_margin_C": -0.7938832662477182,
+          "joint_rest_current_cap_with_extra_10_10_10W_and_one_degree_reserve_A": 17.990233841171246,
+          "specified_rest_witness_pass": false
+        },
+        {
+          "spacing_m": 0.0003,
+          "nodes": 1889,
+          "reproduced_zero_rest_hot_bound_C": 108.46934290683485,
+          "extra_source_power_W": {
+            "copper_capped_W": 61.38806896551726,
+            "stator_W": 10.0,
+            "rotor_and_PM_W": 10.0,
+            "housing_W": 10.0
+          },
+          "max_temperature_gain_per_source": [
+            0.02349780948550364,
+            0.11057068741897046,
+            0.2350843060959945,
+            0.08333333333335928
+          ],
+          "nonnegative_gain": true,
+          "conduction_equation_residual": 6.572520305780927e-14,
+          "ambient_heat_balance_residual_W": 1.716404796070492e-13,
+          "extra_steady_response_max_C": 12.327139358404684,
+          "conservative_hot_all_cycles_bound_C": 120.79648226523953,
+          "remaining_temperature_margin_C": -0.7964822652395327,
+          "joint_rest_current_cap_with_extra_10_10_10W_and_one_degree_reserve_A": 17.987407253421942,
+          "specified_rest_witness_pass": false
+        }
+      ],
+      "specified_rest_witness_pass": false
+    },
+    {
+      "tilt_deg": 21,
+      "temperature_upper_C": 120.81502667416947,
+      "validated_grid_difference_C": 0.002599324683330906,
+      "rest_A_cap_with_named_extra_external_heat_and_reserve": 17.965456363600925,
+      "rows": [
+        {
+          "spacing_m": 0.0006,
+          "nodes": 507,
+          "reproduced_zero_rest_hot_bound_C": 108.48638509456595,
+          "extra_source_power_W": {
+            "copper_capped_W": 61.38806896551725,
+            "stator_W": 10.0,
+            "rotor_and_PM_W": 10.0,
+            "housing_W": 10.0
+          },
+          "max_temperature_gain_per_source": [
+            0.023495066726794783,
+            0.11057068741893916,
+            0.2350843060959805,
+            0.08333333333333529
+          ],
+          "nonnegative_gain": true,
+          "conduction_equation_residual": 6.927791673660977e-14,
+          "ambient_heat_balance_residual_W": 1.554312234475219e-14,
+          "extra_steady_response_max_C": 12.326042254920194,
+          "conservative_hot_all_cycles_bound_C": 120.81242734948614,
+          "remaining_temperature_margin_C": -0.8124273494861427,
+          "joint_rest_current_cap_with_extra_10_10_10W_and_one_degree_reserve_A": 17.96828422652261,
+          "specified_rest_witness_pass": false
+        },
+        {
+          "spacing_m": 0.0003,
+          "nodes": 1889,
+          "reproduced_zero_rest_hot_bound_C": 108.4878873157648,
+          "extra_source_power_W": {
+            "copper_capped_W": 61.38806896551726,
+            "stator_W": 10.0,
+            "rotor_and_PM_W": 10.0,
+            "housing_W": 10.0
+          },
+          "max_temperature_gain_per_source": [
+            0.02349780948550364,
+            0.11057068741897046,
+            0.2350843060959945,
+            0.08333333333335928
+          ],
+          "nonnegative_gain": true,
+          "conduction_equation_residual": 6.572520305780927e-14,
+          "ambient_heat_balance_residual_W": 1.716404796070492e-13,
+          "extra_steady_response_max_C": 12.327139358404684,
+          "conservative_hot_all_cycles_bound_C": 120.81502667416947,
+          "remaining_temperature_margin_C": -0.8150266741694736,
+          "joint_rest_current_cap_with_extra_10_10_10W_and_one_degree_reserve_A": 17.965456363600925,
+          "specified_rest_witness_pass": false
+        }
+      ],
+      "specified_rest_witness_pass": false
+    }
+  ],
+  "all_specified_rest_witnesses_pass": false,
+  "comparison": "Use the zero-rest periodic/hot bound; add K^-1 q_extra for the full cycle. The positive transient solution of an extra source present only during REST is componentwise no larger. Copper uses the same local R(120C) cap prior to first exit; sign and heat balance are rechecked.",
+  "thermal_sources_are_continuous_operating_domain_envelope": false,
+  "real_thermal_rating_pass": false,
+  "G4_pass": false
+}

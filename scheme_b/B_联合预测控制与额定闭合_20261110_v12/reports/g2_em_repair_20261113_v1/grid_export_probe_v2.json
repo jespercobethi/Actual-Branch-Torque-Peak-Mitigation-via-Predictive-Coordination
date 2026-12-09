@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-12T17:18:02.415582+00:00",
+  "status": "PASS_CYLINDRICAL_SAMPLE_COORDINATES_AND_GLOBAL_VECTOR",
+  "coordinate_columns": [
+    "rho_m",
+    "phi_rad",
+    "z_m"
+  ],
+  "field_columns": [
+    "Bx_global_T",
+    "By_global_T",
+    "Bz_global_T"
+  ],
+  "sample_points": 721,
+  "maximum_By_difference_T": 0.00027747962419277794,
+  "original_error": "Caller treated explicitly labelled cylindrical sample coordinates as Cartesian; native field vector remains inGlobal frame",
+  "no_field_solve_repeated": true,
+  "field_sha256": "c12ea135969e4d06467c1622266c3457b842a387fa1f4430a45df7bffb4839fb",
+  "G1_unchanged": true
+}

@@ -1,0 +1,72 @@
+{
+  "status": "SHORT_PROBE_TIME_AXIS_READBACK_PASS",
+  "no_resimulation": true,
+  "setups": [
+    "Probe3ms"
+  ],
+  "traces": [
+    {
+      "expression": "Moving1.Torque",
+      "time_s": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+      ],
+      "values": [
+        -0.155749036751754,
+        -1.99401199026727,
+        -1.36292861484025,
+        6.2564565029286
+      ]
+    },
+    {
+      "expression": "RotorTorque.Torque",
+      "time_s": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+      ],
+      "values": [
+        -0.155749036751754,
+        -1.99401199026727,
+        -1.36292861484025,
+        6.2564565029286
+      ]
+    },
+    {
+      "expression": "InputCurrent(PhaseA)",
+      "time_s": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+      ],
+      "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "expression": "FluxLinkage(PhaseA)",
+      "time_s": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+      ],
+      "values": [
+        1.55445273903043e-05,
+        -0.0213883350960532,
+        -0.0421172610197331,
+        -0.0609401824984602
+      ]
+    }
+  ],
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 59738.\n"
+  ]
+}

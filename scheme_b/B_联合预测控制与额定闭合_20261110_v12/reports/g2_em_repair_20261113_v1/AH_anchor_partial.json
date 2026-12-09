@@ -1,0 +1,1282 @@
+{
+  "utc": "2026-11-12T17:42:08.094610+00:00",
+  "status": "RUNNING",
+  "points": [
+    {
+      "model": "Full",
+      "point": "OC",
+      "torque_full_equivalent_Nm": 0.00257155046705031,
+      "flux_alpha_beta_full_equivalent_Wb": [
+        0.0002613002474995777,
+        0.3708388518243771
+      ],
+      "fields": {
+        "phase_flux_Wb": {
+          "A": 7.715461595249967e-06,
+          "B": 0.32077163148050963,
+          "C": -0.32154010129981786
+        },
+        "flux_alpha_beta_Wb": [
+          0.0002613002474995777,
+          0.3708388518243771
+        ],
+        "lambda_dq_Wb": [
+          0.37083894388297683,
+          0.0
+        ],
+        "torque_Nm": 0.00257155046705031,
+        "raw_coil_integrals": [
+          {
+            "coil": "Coil00T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -2.2704767605227439e-10,
+            "phase_flux_contribution_Wb": -1.5480523367200538e-06
+          },
+          {
+            "coil": "Coil00B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 1.072114544923618e-06,
+            "phase_flux_contribution_Wb": -0.007309871897206492
+          },
+          {
+            "coil": "Coil01T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 1.0724465931992116e-06,
+            "phase_flux_contribution_Wb": 0.007312135862721897
+          },
+          {
+            "coil": "Coil01B",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": -1.0152456996382008e-10,
+            "phase_flux_contribution_Wb": 6.922129770260449e-07
+          },
+          {
+            "coil": "Coil02T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": 2.145716929348944e-06,
+            "phase_flux_contribution_Wb": -0.0146298881546519
+          },
+          {
+            "coil": "Coil02B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -1.072348654119716e-06,
+            "phase_flux_contribution_Wb": -0.007311468096270783
+          },
+          {
+            "coil": "Coil03T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": 2.499402117965762e-06,
+            "phase_flux_contribution_Wb": -0.01704137807703928
+          },
+          {
+            "coil": "Coil03B",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -2.1422182359145052e-06,
+            "phase_flux_contribution_Wb": -0.014606033426689816
+          },
+          {
+            "coil": "Coil04T",
+            "area_m2": 7.919999999999981e-05,
+            "Az_integral": 2.145748156580559e-06,
+            "phase_flux_contribution_Wb": 0.014630101067594756
+          },
+          {
+            "coil": "Coil04B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.4802294502220894e-06,
+            "phase_flux_contribution_Wb": 0.016910655342423326
+          },
+          {
+            "coil": "Coil05T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": 1.0724882096556522e-06,
+            "phase_flux_contribution_Wb": 0.007312419611288557
+          },
+          {
+            "coil": "Coil05B",
+            "area_m2": 7.919999999999995e-05,
+            "Az_integral": -2.1422914653362133e-06,
+            "phase_flux_contribution_Wb": 0.014606532718201464
+          },
+          {
+            "coil": "Coil06T",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": -1.0232553808879887e-10,
+            "phase_flux_contribution_Wb": 6.976741233327185e-07
+          },
+          {
+            "coil": "Coil06B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -1.0723324585271868e-06,
+            "phase_flux_contribution_Wb": -0.007311357671776266
+          },
+          {
+            "coil": "Coil07T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": -1.072719648405855e-06,
+            "phase_flux_contribution_Wb": 0.0073139976027671895
+          },
+          {
+            "coil": "Coil07B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": -4.075019838423192e-12,
+            "phase_flux_contribution_Wb": -2.7784226171067206e-08
+          },
+          {
+            "coil": "Coil08T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -2.1459593402496017e-06,
+            "phase_flux_contribution_Wb": -0.01463154095624728
+          },
+          {
+            "coil": "Coil08B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 1.0723506352037117e-06,
+            "phase_flux_contribution_Wb": -0.007311481603661677
+          },
+          {
+            "coil": "Coil09T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -2.499682109104394e-06,
+            "phase_flux_contribution_Wb": -0.017043287107529972
+          },
+          {
+            "coil": "Coil09B",
+            "area_m2": 7.919999999999989e-05,
+            "Az_integral": 2.1423210170694445e-06,
+            "phase_flux_contribution_Wb": -0.014606734207291687
+          },
+          {
+            "coil": "Coil10T",
+            "area_m2": 7.919999999999997e-05,
+            "Az_integral": -2.1460343322248325e-06,
+            "phase_flux_contribution_Wb": 0.014632052265169317
+          },
+          {
+            "coil": "Coil10B",
+            "area_m2": 7.920000000000022e-05,
+            "Az_integral": 2.4802707364808254e-06,
+            "phase_flux_contribution_Wb": 0.016910936839641944
+          },
+          {
+            "coil": "Coil11T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -1.072703498412208e-06,
+            "phase_flux_contribution_Wb": 0.0073138874891741455
+          },
+          {
+            "coil": "Coil11B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 2.1425796185655055e-06,
+            "phase_flux_contribution_Wb": 0.014608497399310246
+          },
+          {
+            "coil": "Coil12T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": -4.151141701368425e-12,
+            "phase_flux_contribution_Wb": -2.8303238872966517e-08
+          },
+          {
+            "coil": "Coil12B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 1.0725596323127754e-06,
+            "phase_flux_contribution_Wb": -0.007312906583950739
+          },
+          {
+            "coil": "Coil13T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": 1.0727217182190657e-06,
+            "phase_flux_contribution_Wb": 0.007314011715130013
+          },
+          {
+            "coil": "Coil13B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 2.691447138055517e-10,
+            "phase_flux_contribution_Wb": -1.8350775941287599e-06
+          },
+          {
+            "coil": "Coil14T",
+            "area_m2": 7.91999999999998e-05,
+            "Az_integral": 2.1460651644971007e-06,
+            "phase_flux_contribution_Wb": -0.014632262485207544
+          },
+          {
+            "coil": "Coil14B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -1.072044901740423e-06,
+            "phase_flux_contribution_Wb": -0.007309397057321057
+          },
+          {
+            "coil": "Coil15T",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 2.499738993271411e-06,
+            "phase_flux_contribution_Wb": -0.01704367495412323
+          },
+          {
+            "coil": "Coil15B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": -2.1419659122886214e-06,
+            "phase_flux_contribution_Wb": -0.014604313038331488
+          },
+          {
+            "coil": "Coil16T",
+            "area_m2": 7.920000000000008e-05,
+            "Az_integral": 2.1462834942651185e-06,
+            "phase_flux_contribution_Wb": 0.014633751097262157
+          },
+          {
+            "coil": "Coil16B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": -2.4799579138465045e-06,
+            "phase_flux_contribution_Wb": 0.01690880395804432
+          },
+          {
+            "coil": "Coil17T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 1.0729319565191753e-06,
+            "phase_flux_contribution_Wb": 0.007315445158085285
+          },
+          {
+            "coil": "Coil17B",
+            "area_m2": 7.920000000000019e-05,
+            "Az_integral": -2.1420313461504656e-06,
+            "phase_flux_contribution_Wb": 0.014604759178298593
+          },
+          {
+            "coil": "Coil18T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.689844710300685e-10,
+            "phase_flux_contribution_Wb": -1.8339850297504686e-06
+          },
+          {
+            "coil": "Coil18B",
+            "area_m2": 7.91999999999999e-05,
+            "Az_integral": -1.0721442923296498e-06,
+            "phase_flux_contribution_Wb": -0.007310074720429438
+          },
+          {
+            "coil": "Coil19T",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -1.0724134652889313e-06,
+            "phase_flux_contribution_Wb": 0.0073119099906063445
+          },
+          {
+            "coil": "Coil19B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": 6.403552868557986e-11,
+            "phase_flux_contribution_Wb": 4.366058774016802e-07
+          },
+          {
+            "coil": "Coil20T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -2.145692902368684e-06,
+            "phase_flux_contribution_Wb": -0.014629724334331934
+          },
+          {
+            "coil": "Coil20B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 1.0723033096720373e-06,
+            "phase_flux_contribution_Wb": -0.0073111589295820675
+          },
+          {
+            "coil": "Coil21T",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -2.4994012473259003e-06,
+            "phase_flux_contribution_Wb": -0.017041372140858393
+          },
+          {
+            "coil": "Coil21B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.142166608961056e-06,
+            "phase_flux_contribution_Wb": -0.014605681424734465
+          },
+          {
+            "coil": "Coil22T",
+            "area_m2": 7.92000000000002e-05,
+            "Az_integral": -2.1457698892837423e-06,
+            "phase_flux_contribution_Wb": 0.014630249245116387
+          },
+          {
+            "coil": "Coil22B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 2.480156034163002e-06,
+            "phase_flux_contribution_Wb": 0.016910154778384093
+          },
+          {
+            "coil": "Coil23T",
+            "area_m2": 7.91999999999998e-05,
+            "Az_integral": -1.0725179675914608e-06,
+            "phase_flux_contribution_Wb": 0.007312622506305433
+          },
+          {
+            "coil": "Coil23B",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": 2.1421782756450296e-06,
+            "phase_flux_contribution_Wb": 0.014605760970306999
+          },
+          {
+            "coil": "Coil24T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 6.48219439216668e-11,
+            "phase_flux_contribution_Wb": 4.4196779946591e-07
+          },
+          {
+            "coil": "Coil24B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": 1.0722626655408592e-06,
+            "phase_flux_contribution_Wb": -0.007310881810505857
+          },
+          {
+            "coil": "Coil25T",
+            "area_m2": 7.919999999999995e-05,
+            "Az_integral": 1.072674272996289e-06,
+            "phase_flux_contribution_Wb": 0.0073136882249747025
+          },
+          {
+            "coil": "Coil25B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": -2.0329273297116316e-11,
+            "phase_flux_contribution_Wb": 1.3860868157124757e-07
+          },
+          {
+            "coil": "Coil26T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 2.1459067845019235e-06,
+            "phase_flux_contribution_Wb": -0.014631182621604021
+          },
+          {
+            "coil": "Coil26B",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -1.072334534320879e-06,
+            "phase_flux_contribution_Wb": -0.007311371824915086
+          },
+          {
+            "coil": "Coil27T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.499602881325972e-06,
+            "phase_flux_contribution_Wb": -0.01704274691813164
+          },
+          {
+            "coil": "Coil27B",
+            "area_m2": 7.919999999999977e-05,
+            "Az_integral": -2.1422676452677946e-06,
+            "phase_flux_contribution_Wb": -0.014606370308644097
+          },
+          {
+            "coil": "Coil28T",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 2.1459189831477446e-06,
+            "phase_flux_contribution_Wb": 0.01463126579418915
+          },
+          {
+            "coil": "Coil28B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": -2.4801851266633166e-06,
+            "phase_flux_contribution_Wb": 0.016910353136340768
+          },
+          {
+            "coil": "Coil29T",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 1.0726336704350347e-06,
+            "phase_flux_contribution_Wb": 0.00731341138932978
+          },
+          {
+            "coil": "Coil29B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.1425216131728474e-06,
+            "phase_flux_contribution_Wb": 0.014608101907996676
+          },
+          {
+            "coil": "Coil30T",
+            "area_m2": 7.919999999999984e-05,
+            "Az_integral": -2.026065900027115e-11,
+            "phase_flux_contribution_Wb": 1.3814085682003083e-07
+          },
+          {
+            "coil": "Coil30B",
+            "area_m2": 7.919999999999997e-05,
+            "Az_integral": -1.072508785670438e-06,
+            "phase_flux_contribution_Wb": -0.007312559902298442
+          },
+          {
+            "coil": "Coil31T",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": -1.0727056104660622e-06,
+            "phase_flux_contribution_Wb": 0.007313901889541321
+          },
+          {
+            "coil": "Coil31B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.2722272744705467e-10,
+            "phase_flux_contribution_Wb": -1.5492458689571897e-06
+          },
+          {
+            "coil": "Coil32T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -2.1460108744890062e-06,
+            "phase_flux_contribution_Wb": -0.014631892326061418
+          },
+          {
+            "coil": "Coil32B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": 1.0720780163788323e-06,
+            "phase_flux_contribution_Wb": -0.007309622838946582
+          },
+          {
+            "coil": "Coil33T",
+            "area_m2": 7.920000000000016e-05,
+            "Az_integral": -2.4996465500549846e-06,
+            "phase_flux_contribution_Wb": -0.017043044659465767
+          },
+          {
+            "coil": "Coil33B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 2.14198949186592e-06,
+            "phase_flux_contribution_Wb": -0.01460447380817671
+          },
+          {
+            "coil": "Coil34T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -2.1462244285221666e-06,
+            "phase_flux_contribution_Wb": 0.014633348376287507
+          },
+          {
+            "coil": "Coil34B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.4799586853274256e-06,
+            "phase_flux_contribution_Wb": 0.01690880921814153
+          },
+          {
+            "coil": "Coil35T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -1.0728810816107108e-06,
+            "phase_flux_contribution_Wb": 0.007315098283709395
+          },
+          {
+            "coil": "Coil35B",
+            "area_m2": 7.919999999999985e-05,
+            "Az_integral": 2.142010016653148e-06,
+            "phase_flux_contribution_Wb": 0.014604613749907853
+          }
+        ],
+        "PM_H_parallel_minima": [
+          {
+            "object": "PM0_L",
+            "minimum_H_parallel_A_m": -923782.6055350185
+          },
+          {
+            "object": "PM0_R",
+            "minimum_H_parallel_A_m": -996155.1238665192
+          },
+          {
+            "object": "PM1_L",
+            "minimum_H_parallel_A_m": -923779.5467722393
+          },
+          {
+            "object": "PM1_R",
+            "minimum_H_parallel_A_m": -996166.261857273
+          },
+          {
+            "object": "PM2_L",
+            "minimum_H_parallel_A_m": -923835.3951742965
+          },
+          {
+            "object": "PM2_R",
+            "minimum_H_parallel_A_m": -1015187.9292877448
+          },
+          {
+            "object": "PM3_L",
+            "minimum_H_parallel_A_m": -923769.3254689085
+          },
+          {
+            "object": "PM3_R",
+            "minimum_H_parallel_A_m": -996145.2156412976
+          },
+          {
+            "object": "PM4_L",
+            "minimum_H_parallel_A_m": -923789.9343835373
+          },
+          {
+            "object": "PM4_R",
+            "minimum_H_parallel_A_m": -996176.3911754924
+          },
+          {
+            "object": "PM5_L",
+            "minimum_H_parallel_A_m": -923793.6846365859
+          },
+          {
+            "object": "PM5_R",
+            "minimum_H_parallel_A_m": -1127354.0708722998
+          }
+        ],
+        "minimum_H_parallel_A_m": -1127354.0708722998,
+        "demag_postprocessing_complete": true
+      },
+      "project": "E:\\B_G2_em_20261113_v1\\models\\AHAnchorFull\\AHAnchorFull.aedt",
+      "solve_elapsed_s": 41.03100000001723
+    },
+    {
+      "model": "Full",
+      "point": "Q80",
+      "torque_full_equivalent_Nm": 132.763881449618,
+      "flux_alpha_beta_full_equivalent_Wb": [
+        -0.288540234855476,
+        0.34423594728461204
+      ],
+      "fields": {
+        "phase_flux_Wb": {
+          "A": -0.29875702479208577,
+          "B": 0.4321704027354031,
+          "C": -0.1640637477531467
+        },
+        "flux_alpha_beta_Wb": [
+          -0.288540234855476,
+          0.34423594728461204
+        ],
+        "lambda_dq_Wb": [
+          0.3440325508347386,
+          0.2887827184918281
+        ],
+        "torque_Nm": 132.763881449618,
+        "raw_coil_integrals": [
+          {
+            "coil": "Coil00T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -2.0234779901581404e-06,
+            "phase_flux_contribution_Wb": -0.01379644084198733
+          },
+          {
+            "coil": "Coil00B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.593828233956183e-06,
+            "phase_flux_contribution_Wb": -0.017685192504246716
+          },
+          {
+            "coil": "Coil01T",
+            "area_m2": 7.92e-05,
+            "Az_integral": -6.169740498089777e-07,
+            "phase_flux_contribution_Wb": -0.004206641248697575
+          },
+          {
+            "coil": "Coil01B",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": 2.068023153090799e-06,
+            "phase_flux_contribution_Wb": -0.014100157861982697
+          },
+          {
+            "coil": "Coil02T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": 1.1302599423902261e-06,
+            "phase_flux_contribution_Wb": -0.007706317789024272
+          },
+          {
+            "coil": "Coil02B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 6.416170741520812e-07,
+            "phase_flux_contribution_Wb": 0.00437466186921873
+          },
+          {
+            "coil": "Coil03T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": 2.4172463415618587e-06,
+            "phase_flux_contribution_Wb": -0.016481225056103575
+          },
+          {
+            "coil": "Coil03B",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -1.104254961290077e-06,
+            "phase_flux_contribution_Wb": -0.0075290110997050744
+          },
+          {
+            "coil": "Coil04T",
+            "area_m2": 7.919999999999981e-05,
+            "Az_integral": 2.8000786051063504e-06,
+            "phase_flux_contribution_Wb": 0.01909144503481607
+          },
+          {
+            "coil": "Coil04B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.4195924168262884e-06,
+            "phase_flux_contribution_Wb": 0.01649722102381559
+          },
+          {
+            "coil": "Coil05T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": 2.5816822728491428e-06,
+            "phase_flux_contribution_Wb": 0.017602379133062382
+          },
+          {
+            "coil": "Coil05B",
+            "area_m2": 7.919999999999995e-05,
+            "Az_integral": -2.7611428524099908e-06,
+            "phase_flux_contribution_Wb": 0.018825973993704496
+          },
+          {
+            "coil": "Coil06T",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 2.023120911155012e-06,
+            "phase_flux_contribution_Wb": -0.013794006212420516
+          },
+          {
+            "coil": "Coil06B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -2.5950702448707206e-06,
+            "phase_flux_contribution_Wb": -0.017693660760482163
+          },
+          {
+            "coil": "Coil07T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": 6.167795827419078e-07,
+            "phase_flux_contribution_Wb": -0.0042053153368766414
+          },
+          {
+            "coil": "Coil07B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": -2.0683212490216794e-06,
+            "phase_flux_contribution_Wb": -0.014102190334238717
+          },
+          {
+            "coil": "Coil08T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -1.1307245797950577e-06,
+            "phase_flux_contribution_Wb": -0.007709485771329938
+          },
+          {
+            "coil": "Coil08B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -6.414106130057323e-07,
+            "phase_flux_contribution_Wb": 0.004373254179584542
+          },
+          {
+            "coil": "Coil09T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -2.417366815439947e-06,
+            "phase_flux_contribution_Wb": -0.016482046468908745
+          },
+          {
+            "coil": "Coil09B",
+            "area_m2": 7.919999999999989e-05,
+            "Az_integral": 1.1043340822073134e-06,
+            "phase_flux_contribution_Wb": -0.007529550560504419
+          },
+          {
+            "coil": "Coil10T",
+            "area_m2": 7.919999999999997e-05,
+            "Az_integral": -2.800198245162073e-06,
+            "phase_flux_contribution_Wb": 0.01909226076246869
+          },
+          {
+            "coil": "Coil10B",
+            "area_m2": 7.920000000000022e-05,
+            "Az_integral": 2.4199255154982966e-06,
+            "phase_flux_contribution_Wb": 0.016499492151124704
+          },
+          {
+            "coil": "Coil11T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -2.5827603370415293e-06,
+            "phase_flux_contribution_Wb": 0.017609729570737698
+          },
+          {
+            "coil": "Coil11B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 2.762591794424225e-06,
+            "phase_flux_contribution_Wb": 0.018835853143801512
+          },
+          {
+            "coil": "Coil12T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": -2.023434854651473e-06,
+            "phase_flux_contribution_Wb": -0.013796146736260036
+          },
+          {
+            "coil": "Coil12B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.5947660478579316e-06,
+            "phase_flux_contribution_Wb": -0.017691586689940433
+          },
+          {
+            "coil": "Coil13T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": -6.165682132467208e-07,
+            "phase_flux_contribution_Wb": -0.004203874181227653
+          },
+          {
+            "coil": "Coil13B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 2.0683554882771914e-06,
+            "phase_flux_contribution_Wb": -0.014102423783708112
+          },
+          {
+            "coil": "Coil14T",
+            "area_m2": 7.91999999999998e-05,
+            "Az_integral": 1.1308019470592453e-06,
+            "phase_flux_contribution_Wb": -0.007710013275403964
+          },
+          {
+            "coil": "Coil14B",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 6.41833639711597e-07,
+            "phase_flux_contribution_Wb": 0.004376138452579065
+          },
+          {
+            "coil": "Coil15T",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 2.4177234185861885e-06,
+            "phase_flux_contribution_Wb": -0.016484477853996718
+          },
+          {
+            "coil": "Coil15B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": -1.1037666609081657e-06,
+            "phase_flux_contribution_Wb": -0.007525681778919301
+          },
+          {
+            "coil": "Coil16T",
+            "area_m2": 7.920000000000008e-05,
+            "Az_integral": 2.8014039538539124e-06,
+            "phase_flux_contribution_Wb": 0.019100481503549382
+          },
+          {
+            "coil": "Coil16B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": -2.4195379143395433e-06,
+            "phase_flux_contribution_Wb": 0.016496849415951403
+          },
+          {
+            "coil": "Coil17T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 2.5825986049737826e-06,
+            "phase_flux_contribution_Wb": 0.01760862685209397
+          },
+          {
+            "coil": "Coil17B",
+            "area_m2": 7.920000000000019e-05,
+            "Az_integral": -2.7611272637735406e-06,
+            "phase_flux_contribution_Wb": 0.01882586770754682
+          },
+          {
+            "coil": "Coil18T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.023495661032971e-06,
+            "phase_flux_contribution_Wb": -0.013796561325224815
+          },
+          {
+            "coil": "Coil18B",
+            "area_m2": 7.91999999999999e-05,
+            "Az_integral": -2.5938356609694604e-06,
+            "phase_flux_contribution_Wb": -0.017685243142973615
+          },
+          {
+            "coil": "Coil19T",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 6.16994098603121e-07,
+            "phase_flux_contribution_Wb": -0.004206777945021277
+          },
+          {
+            "coil": "Coil19B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": -2.0680444669337273e-06,
+            "phase_flux_contribution_Wb": -0.014100303183639026
+          },
+          {
+            "coil": "Coil20T",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -1.1302392786174919e-06,
+            "phase_flux_contribution_Wb": -0.007706176899664716
+          },
+          {
+            "coil": "Coil20B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -6.416514035293516e-07,
+            "phase_flux_contribution_Wb": 0.0043748959331546666
+          },
+          {
+            "coil": "Coil21T",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": -2.417243617521663e-06,
+            "phase_flux_contribution_Wb": -0.01648120648310223
+          },
+          {
+            "coil": "Coil21B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 1.1042158541158928e-06,
+            "phase_flux_contribution_Wb": -0.007528744459881084
+          },
+          {
+            "coil": "Coil22T",
+            "area_m2": 7.92000000000002e-05,
+            "Az_integral": -2.800083925405763e-06,
+            "phase_flux_contribution_Wb": 0.0190914813095847
+          },
+          {
+            "coil": "Coil22B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": 2.4195327256516545e-06,
+            "phase_flux_contribution_Wb": 0.016496814038533997
+          },
+          {
+            "coil": "Coil23T",
+            "area_m2": 7.91999999999998e-05,
+            "Az_integral": -2.58169073078417e-06,
+            "phase_flux_contribution_Wb": 0.017602436800801206
+          },
+          {
+            "coil": "Coil23B",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": 2.761107835857753e-06,
+            "phase_flux_contribution_Wb": 0.018825735244484647
+          },
+          {
+            "coil": "Coil24T",
+            "area_m2": 7.92e-05,
+            "Az_integral": -2.0231424679485763e-06,
+            "phase_flux_contribution_Wb": -0.013794153190558475
+          },
+          {
+            "coil": "Coil24B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": 2.59506765736436e-06,
+            "phase_flux_contribution_Wb": -0.017693643118393363
+          },
+          {
+            "coil": "Coil25T",
+            "area_m2": 7.919999999999995e-05,
+            "Az_integral": -6.168138471704713e-07,
+            "phase_flux_contribution_Wb": -0.004205548957980489
+          },
+          {
+            "coil": "Coil25B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.0683628925215233e-06,
+            "phase_flux_contribution_Wb": -0.0141024742671922
+          },
+          {
+            "coil": "Coil26T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 1.1306853878262695e-06,
+            "phase_flux_contribution_Wb": -0.007709218553360929
+          },
+          {
+            "coil": "Coil26B",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": 6.414962901765848e-07,
+            "phase_flux_contribution_Wb": 0.00437383834211308
+          },
+          {
+            "coil": "Coil27T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.4173034780499515e-06,
+            "phase_flux_contribution_Wb": -0.016481614623067863
+          },
+          {
+            "coil": "Coil27B",
+            "area_m2": 7.919999999999977e-05,
+            "Az_integral": -1.104227782431772e-06,
+            "phase_flux_contribution_Wb": -0.007528825789307559
+          },
+          {
+            "coil": "Coil28T",
+            "area_m2": 7.92000000000001e-05,
+            "Az_integral": 2.800155588370746e-06,
+            "phase_flux_contribution_Wb": 0.01909196992070961
+          },
+          {
+            "coil": "Coil28B",
+            "area_m2": 7.920000000000014e-05,
+            "Az_integral": -2.4198367695084133e-06,
+            "phase_flux_contribution_Wb": 0.01649888706483006
+          },
+          {
+            "coil": "Coil29T",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.582757531391792e-06,
+            "phase_flux_contribution_Wb": 0.017609710441307668
+          },
+          {
+            "coil": "Coil29B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.762567429174247e-06,
+            "phase_flux_contribution_Wb": 0.018835687017097123
+          },
+          {
+            "coil": "Coil30T",
+            "area_m2": 7.919999999999984e-05,
+            "Az_integral": 2.0234769440305283e-06,
+            "phase_flux_contribution_Wb": -0.013796433709299085
+          },
+          {
+            "coil": "Coil30B",
+            "area_m2": 7.919999999999997e-05,
+            "Az_integral": -2.594751647934844e-06,
+            "phase_flux_contribution_Wb": -0.01769148850864667
+          },
+          {
+            "coil": "Coil31T",
+            "area_m2": 7.920000000000012e-05,
+            "Az_integral": 6.16653599987234e-07,
+            "phase_flux_contribution_Wb": -0.004204456363549316
+          },
+          {
+            "coil": "Coil31B",
+            "area_m2": 7.920000000000005e-05,
+            "Az_integral": -2.068338006172372e-06,
+            "phase_flux_contribution_Wb": -0.014102304587538889
+          },
+          {
+            "coil": "Coil32T",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": -1.1306952158552476e-06,
+            "phase_flux_contribution_Wb": -0.007709285562649422
+          },
+          {
+            "coil": "Coil32B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -6.41813586218162e-07,
+            "phase_flux_contribution_Wb": 0.004376001724214739
+          },
+          {
+            "coil": "Coil33T",
+            "area_m2": 7.920000000000016e-05,
+            "Az_integral": -2.4176289559072117e-06,
+            "phase_flux_contribution_Wb": -0.01648383379027641
+          },
+          {
+            "coil": "Coil33B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 1.1037872910247855e-06,
+            "phase_flux_contribution_Wb": -0.007525822438805346
+          },
+          {
+            "coil": "Coil34T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -2.8013744389013403e-06,
+            "phase_flux_contribution_Wb": 0.01910028026523642
+          },
+          {
+            "coil": "Coil34B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.41954049251869e-06,
+            "phase_flux_contribution_Wb": 0.016496866994445608
+          },
+          {
+            "coil": "Coil35T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": -2.582582264711623e-06,
+            "phase_flux_contribution_Wb": 0.017608515441215618
+          },
+          {
+            "coil": "Coil35B",
+            "area_m2": 7.919999999999985e-05,
+            "Az_integral": 2.761122892657607e-06,
+            "phase_flux_contribution_Wb": 0.018825837904483715
+          }
+        ],
+        "PM_H_parallel_minima": [
+          {
+            "object": "PM0_L",
+            "minimum_H_parallel_A_m": -994362.6838975139
+          },
+          {
+            "object": "PM0_R",
+            "minimum_H_parallel_A_m": -871318.4784540928
+          },
+          {
+            "object": "PM1_L",
+            "minimum_H_parallel_A_m": -994473.5303903961
+          },
+          {
+            "object": "PM1_R",
+            "minimum_H_parallel_A_m": -871452.0302528495
+          },
+          {
+            "object": "PM2_L",
+            "minimum_H_parallel_A_m": -994520.8080270598
+          },
+          {
+            "object": "PM2_R",
+            "minimum_H_parallel_A_m": -893218.5305804203
+          },
+          {
+            "object": "PM3_L",
+            "minimum_H_parallel_A_m": -994360.8127142738
+          },
+          {
+            "object": "PM3_R",
+            "minimum_H_parallel_A_m": -871309.2952933018
+          },
+          {
+            "object": "PM4_L",
+            "minimum_H_parallel_A_m": -994478.8606100085
+          },
+          {
+            "object": "PM4_R",
+            "minimum_H_parallel_A_m": -871462.9227765901
+          },
+          {
+            "object": "PM5_L",
+            "minimum_H_parallel_A_m": -994483.893028181
+          },
+          {
+            "object": "PM5_R",
+            "minimum_H_parallel_A_m": -995797.1272337983
+          }
+        ],
+        "minimum_H_parallel_A_m": -995797.1272337983,
+        "demag_postprocessing_complete": true
+      },
+      "project": "E:\\B_G2_em_20261113_v1\\models\\AHAnchorFull\\AHAnchorFull.aedt",
+      "solve_elapsed_s": 45.203000000008615
+    },
+    {
+      "model": "Sector",
+      "point": "OC",
+      "torque_full_equivalent_Nm": 0.027544986658466043,
+      "flux_alpha_beta_full_equivalent_Wb": [
+        0.00023256712518196496,
+        0.3708790405836141
+      ],
+      "fields": {
+        "phase_flux_Wb": {
+          "A": -2.394880243519666e-06,
+          "B": 0.05347124181789592,
+          "C": -0.05359231514097394
+        },
+        "flux_alpha_beta_Wb": [
+          3.876118753032749e-05,
+          0.06181317343060235
+        ],
+        "lambda_dq_Wb": [
+          0.06181318539772117,
+          4.793572159496989e-06
+        ],
+        "torque_Nm": 0.00459083110974434,
+        "raw_coil_integrals": [
+          {
+            "coil": "Coil00T",
+            "area_m2": 3.9599999999999966e-05,
+            "Az_integral": -3.522266232128548e-11,
+            "phase_flux_contribution_Wb": -2.4015451582694663e-07
+          },
+          {
+            "coil": "Coil00B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 1.0724209329056144e-06,
+            "phase_flux_contribution_Wb": -0.0073119609061746485
+          },
+          {
+            "coil": "Coil01T",
+            "area_m2": 7.92e-05,
+            "Az_integral": 1.0725003354288576e-06,
+            "phase_flux_contribution_Wb": 0.007312502287014936
+          },
+          {
+            "coil": "Coil01B",
+            "area_m2": 3.960000000000032e-05,
+            "Az_integral": 1.1588684130368414e-10,
+            "phase_flux_contribution_Wb": -7.901375543432945e-07
+          },
+          {
+            "coil": "Coil02T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": 2.145746406807393e-06,
+            "phase_flux_contribution_Wb": -0.014630089137323141
+          },
+          {
+            "coil": "Coil03T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": 2.5002873941467885e-06,
+            "phase_flux_contribution_Wb": -0.017047414051000822
+          },
+          {
+            "coil": "Coil04T",
+            "area_m2": 7.919999999999981e-05,
+            "Az_integral": 2.1460992776416206e-06,
+            "phase_flux_contribution_Wb": 0.014632495074829265
+          },
+          {
+            "coil": "Coil05T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": 1.072793416789532e-06,
+            "phase_flux_contribution_Wb": 0.007314500569019557
+          },
+          {
+            "coil": "Coil06T",
+            "area_m2": 3.960000000000008e-05,
+            "Az_integral": 1.8008194459797564e-10,
+            "phase_flux_contribution_Wb": -1.2278314404407403e-06
+          },
+          {
+            "coil": "Coil31B",
+            "area_m2": 3.960000000000003e-05,
+            "Az_integral": -9.946017740220235e-11,
+            "phase_flux_contribution_Wb": -6.781375731968337e-07
+          },
+          {
+            "coil": "Coil32B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": 1.0721286635317222e-06,
+            "phase_flux_contribution_Wb": -0.007309968160443559
+          },
+          {
+            "coil": "Coil33B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 2.142043756190278e-06,
+            "phase_flux_contribution_Wb": -0.014604843792206418
+          },
+          {
+            "coil": "Coil34B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.4811003679245585e-06,
+            "phase_flux_contribution_Wb": 0.01691659341766744
+          },
+          {
+            "coil": "Coil35B",
+            "area_m2": 7.919999999999985e-05,
+            "Az_integral": 2.142455737602346e-06,
+            "phase_flux_contribution_Wb": 0.014607652756379657
+          }
+        ],
+        "PM_H_parallel_minima": [
+          {
+            "object": "PM0_R",
+            "minimum_H_parallel_A_m": -1065042.2099179616
+          },
+          {
+            "object": "PM1_L",
+            "minimum_H_parallel_A_m": -905467.5615855922
+          }
+        ],
+        "minimum_H_parallel_A_m": -1065042.2099179616,
+        "demag_postprocessing_complete": true
+      },
+      "project": "E:\\B_G2_em_20261113_v1\\models\\AHAnchorSector\\AHAnchorSector.aedt",
+      "solve_elapsed_s": 8.937999999994645
+    },
+    {
+      "model": "Sector",
+      "point": "Q80",
+      "torque_full_equivalent_Nm": 132.8237227867806,
+      "flux_alpha_beta_full_equivalent_Wb": [
+        -0.28870219196585356,
+        0.3442076988092624
+      ],
+      "fields": {
+        "phase_flux_Wb": {
+          "A": -0.04981387905921074,
+          "B": 0.07204377082341996,
+          "C": -0.027320432958914655
+        },
+        "flux_alpha_beta_Wb": [
+          -0.04811703199430893,
+          0.05736794980154373
+        ],
+        "lambda_dq_Wb": [
+          0.057334031374718104,
+          0.04815744260959703
+        ],
+        "torque_Nm": 22.1372871311301,
+        "raw_coil_integrals": [
+          {
+            "coil": "Coil00T",
+            "area_m2": 3.9599999999999966e-05,
+            "Az_integral": -1.0120129941108225e-06,
+            "phase_flux_contribution_Wb": -0.00690008859621016
+          },
+          {
+            "coil": "Coil00B",
+            "area_m2": 7.919999999999993e-05,
+            "Az_integral": 2.595338919955465e-06,
+            "phase_flux_contribution_Wb": -0.01769549263606
+          },
+          {
+            "coil": "Coil01T",
+            "area_m2": 7.92e-05,
+            "Az_integral": -6.173453120924046e-07,
+            "phase_flux_contribution_Wb": -0.004209172582448213
+          },
+          {
+            "coil": "Coil01B",
+            "area_m2": 3.960000000000032e-05,
+            "Az_integral": 1.034577132718781e-06,
+            "phase_flux_contribution_Wb": -0.007053934995809814
+          },
+          {
+            "coil": "Coil02T",
+            "area_m2": 7.919999999999996e-05,
+            "Az_integral": 1.1292930480258893e-06,
+            "phase_flux_contribution_Wb": -0.007699725327449249
+          },
+          {
+            "coil": "Coil03T",
+            "area_m2": 7.920000000000004e-05,
+            "Az_integral": 2.417064256301283e-06,
+            "phase_flux_contribution_Wb": -0.016479983565690557
+          },
+          {
+            "coil": "Coil04T",
+            "area_m2": 7.919999999999981e-05,
+            "Az_integral": 2.8013583619844344e-06,
+            "phase_flux_contribution_Wb": 0.019100170649893916
+          },
+          {
+            "coil": "Coil05T",
+            "area_m2": 7.919999999999978e-05,
+            "Az_integral": 2.5831170902539128e-06,
+            "phase_flux_contribution_Wb": 0.017612161979003997
+          },
+          {
+            "coil": "Coil06T",
+            "area_m2": 3.960000000000008e-05,
+            "Az_integral": 1.0122064347567662e-06,
+            "phase_flux_contribution_Wb": -0.00690140750970521
+          },
+          {
+            "coil": "Coil31B",
+            "area_m2": 3.960000000000003e-05,
+            "Az_integral": -1.0345548017166782e-06,
+            "phase_flux_contribution_Wb": -0.007053782738977347
+          },
+          {
+            "coil": "Coil32B",
+            "area_m2": 7.920000000000001e-05,
+            "Az_integral": -6.421961412449954e-07,
+            "phase_flux_contribution_Wb": 0.00437861005394315
+          },
+          {
+            "coil": "Coil33B",
+            "area_m2": 7.920000000000011e-05,
+            "Az_integral": 1.1028356708919749e-06,
+            "phase_flux_contribution_Wb": -0.007519334119718
+          },
+          {
+            "coil": "Coil34B",
+            "area_m2": 7.920000000000003e-05,
+            "Az_integral": 2.41931490322606e-06,
+            "phase_flux_contribution_Wb": 0.01649532888563222
+          },
+          {
+            "coil": "Coil35B",
+            "area_m2": 7.919999999999985e-05,
+            "Az_integral": 2.762629365303837e-06,
+            "phase_flux_contribution_Wb": 0.01883610930888983
+          }
+        ],
+        "PM_H_parallel_minima": [
+          {
+            "object": "PM0_R",
+            "minimum_H_parallel_A_m": -936811.4286935872
+          },
+          {
+            "object": "PM1_L",
+            "minimum_H_parallel_A_m": -975015.8284933547
+          }
+        ],
+        "minimum_H_parallel_A_m": -975015.8284933547,
+        "demag_postprocessing_complete": true
+      },
+      "project": "E:\\B_G2_em_20261113_v1\\models\\AHAnchorSector\\AHAnchorSector.aedt",
+      "solve_elapsed_s": 14.078000000008615
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "status": "FLUX_ACCEPTED_TORQUE_CAPABILITY_EXPLICITLY_BLOCKED",
+  "utc": "2026-11-10T09:18:23.432436+00:00",
+  "prospective_holdout_points": 4,
+  "flux_validation_pass": true,
+  "maximum_flux_relative_error": 0.011307730739353445,
+  "torque_consistency_failed_points": 3,
+  "exact_FEA_flux_torque_formula_failures": 3,
+  "diagnostic": [
+    {
+      "point": 1,
+      "id_A": -20,
+      "iq_A": 20,
+      "flux_relative_error": 0.008120551048510965,
+      "torque_FEA_Nm": 43.3672616948684,
+      "torque_from_FEA_flux_Nm": 38.81250792047297,
+      "torque_from_fitted_flux_Nm": 39.011045798825606,
+      "torque_from_FEA_flux_difference_Nm": 4.554753774395429,
+      "allowed_torque_difference_Nm": 2.16836308474342,
+      "formula_even_with_exact_FEA_flux_pass": false
+    },
+    {
+      "point": 2,
+      "id_A": -20,
+      "iq_A": 60,
+      "flux_relative_error": 0.0041281929335580635,
+      "torque_FEA_Nm": 120.033001278425,
+      "torque_from_FEA_flux_Nm": 110.52941156105207,
+      "torque_from_fitted_flux_Nm": 110.27773245988544,
+      "torque_from_FEA_flux_difference_Nm": 9.503589717372932,
+      "allowed_torque_difference_Nm": 6.00165006392125,
+      "formula_even_with_exact_FEA_flux_pass": false
+    },
+    {
+      "point": 3,
+      "id_A": 20,
+      "iq_A": 20,
+      "flux_relative_error": 0.011307730739353445,
+      "torque_FEA_Nm": 27.5339659461803,
+      "torque_from_FEA_flux_Nm": 26.762725362503613,
+      "torque_from_fitted_flux_Nm": 26.208356214528074,
+      "torque_from_FEA_flux_difference_Nm": 0.7712405836766862,
+      "allowed_torque_difference_Nm": 1.376698297309015,
+      "formula_even_with_exact_FEA_flux_pass": true
+    },
+    {
+      "point": 4,
+      "id_A": 20,
+      "iq_A": 60,
+      "flux_relative_error": 0.0014387637776771731,
+      "torque_FEA_Nm": 83.5358523217947,
+      "torque_from_FEA_flux_Nm": 78.64650421808966,
+      "torque_from_fitted_flux_Nm": 78.75037270242895,
+      "torque_from_FEA_flux_difference_Nm": 4.889348103705046,
+      "allowed_torque_difference_Nm": 4.1767926160897355,
+      "formula_even_with_exact_FEA_flux_pass": false
+    }
+  ],
+  "inference": "Even substituting native FEA flux into the ideal dq torque formula leaves failures; improving current-to-flux fit alone does not establish the missing rotor-angle/harmonic torque dependence",
+  "unsupported_torque_call_blocked": true,
+  "above80A_control_resource_call_blocked": true,
+  "affine_diagnostic": {
+    "added_after_holdout_outcomes": true,
+    "not_a_preregistered_comparison": true,
+    "fit_uses_original17_only": true,
+    "holdout_relative_flux_errors": [
+      0.027655717305556504,
+      0.05549300267139831,
+      0.03805834421056761,
+      0.034383781490726094
+    ],
+    "maximum_relative_error": 0.05549300267139831,
+    "symmetric_inductance_eigenvalues_H": [
+      0.0011695002449702194,
+      0.003592679743905155
+    ]
+  },
+  "real_rating_complete": false,
+  "original_Mf_unchanged": true
+}

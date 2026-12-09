@@ -1,0 +1,29 @@
+{
+  "status": "DECLARED_BEFORE_FINEMESH_CORE_BENCHMARK",
+  "mesh": {
+    "steel_mm": 2,
+    "gap_mm": 0.2,
+    "band_segments": 1200
+  },
+  "stop_s": 0.003,
+  "dt_s": 0.0005,
+  "sequence": [
+    {
+      "name": "Prime1",
+      "cores": 1,
+      "timing_used": false
+    },
+    {
+      "name": "Measure4",
+      "cores": 4,
+      "timing_used": true
+    },
+    {
+      "name": "Measure1",
+      "cores": 1,
+      "timing_used": true
+    }
+  ],
+  "per_solve_budget_s": 600,
+  "choice": "Use4only if actual currents/R checks pass, max torque trace difference<=0.02Nm, and measured4solve is faster than measured1. No change to physical/resource model or acceptance thresholds."
+}

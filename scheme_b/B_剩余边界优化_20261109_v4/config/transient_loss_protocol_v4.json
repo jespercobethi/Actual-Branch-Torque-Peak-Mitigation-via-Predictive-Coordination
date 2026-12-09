@@ -1,0 +1,65 @@
+{
+  "status": "DECLARED_BEFORE_TRANSIENT_SOLVES",
+  "rpm": 200,
+  "electrical_Hz": 10,
+  "pole_pairs": 3,
+  "stop_s": 0.3,
+  "last_cycle_start_s": 0.2,
+  "points": [
+    {
+      "name": "B4_NoLoad",
+      "current": 0.0,
+      "dt": 0.001,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600
+    },
+    {
+      "name": "B4_Q80_TimeCoarse",
+      "current": 80.0,
+      "dt": 0.001,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600
+    },
+    {
+      "name": "B4_Q80_TimeFine",
+      "current": 80.0,
+      "dt": 0.0005,
+      "steel": 3.0,
+      "gap": 0.33,
+      "band_segments": 600
+    },
+    {
+      "name": "B4_Q80_MeshFine",
+      "current": 80.0,
+      "dt": 0.0005,
+      "steel": 2.0,
+      "gap": 0.2,
+      "band_segments": 1200
+    }
+  ],
+  "copper_bulk_conductivity_S_m": 58000000.0,
+  "slot_fill_assumed": 0.4,
+  "effective_stranded_conductivity_S_m": 23200000.0,
+  "PM_conductivity_assumed_S_m": 555555.5556,
+  "PM_conductivity_scope": "Generic numerical hypothesis from a different-grade official PyAEDT example; not material identification",
+  "steel_loss_coefficients_source": "910544df5e06be1550857e7e0f575e941458b882a6aeef18bc2840ea1aafcb74",
+  "kh": 190,
+  "kc": 0.822,
+  "ke": 0,
+  "core_loss_equivalent_manufacturing_cut_depth": "0mm",
+  "physical_lamination_thickness_verified": false,
+  "phase_R20_total_ohm": 0.0417319749216301,
+  "phase_R20_active_ohm": 0.02115987460815047,
+  "phase_R20_end_ohm": 0.020572100313479627,
+  "source_urls": [
+    "https://examples.aedt.docs.pyansys.com/version/dev/examples/low_frequency/motor/aedt_motor/pm_synchronous.html",
+    "https://aedt.docs.pyansys.com/version/stable/API/_autosummary/ansys.aedt.core.maxwell.Maxwell2d.assign_rotate_motion.html"
+  ],
+  "time_and_mesh_torque_relative_target": 0.02,
+  "loss_relative_target": 0.05,
+  "resistance_relative_target": 0.05,
+  "physical_rating_claim": false,
+  "numerical_resource_revision": "After retained1800segment full-model probe, refine600->1200motion interfaces and3mm/.33mm->2mm/.2mm spatial meshes. Physical materials/geometry/current/speed and convergence targets unchanged."
+}

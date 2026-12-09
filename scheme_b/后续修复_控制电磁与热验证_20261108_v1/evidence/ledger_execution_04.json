@@ -1,0 +1,17 @@
+{
+  "kind": "tool_receipt",
+  "step": "check_conditional_thermal_network",
+  "command": "thermal/run_conditional_thermal.py with library_v2 config and export",
+  "status": "passed",
+  "exit_status": 0,
+  "retries_used": 0,
+  "input_sha256": {
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\thermal\\run_conditional_thermal.py": "58ab2b626ca59e308ee335e5b37051d44c4700b7f92302d8f18768ed71a9aa14",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\config\\conditional_thermal_library_v2.json": "89caf10b24ea7bbc8d78822a4c6ce12f27d7ad6089398529714ddd0aae5b4b79",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\thermal\\library_v2\\thermal_checks_with_periodic.json": "1950382f836c9ad3026f18a1fc304257bd8bd02e698d42c9fb62f0e5a37f4270"
+  },
+  "gate_tokens": [
+    "CONDITIONAL_NUMERICS_PASS",
+    "REAL_RATING_OPEN"
+  ]
+}

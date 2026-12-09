@@ -1,0 +1,101 @@
+{
+  "utc": "2026-11-13T09:58:11.064802+00:00",
+  "candidate_pool_deg": [
+    18,
+    19,
+    21
+  ],
+  "reference_only_deg": 20,
+  "motors": [
+    {
+      "tilt_deg": 18,
+      "mean24_torque_Nm": 118.7299047763574,
+      "mean12_torque_Nm": 118.73395220275349,
+      "relative12_to24": 3.408935940535291e-05,
+      "finite_static_and_H_checks": true,
+      "converged": true,
+      "same_copper_loss_W": 320.50156739811916
+    },
+    {
+      "tilt_deg": 19,
+      "mean24_torque_Nm": 121.35149425825595,
+      "mean12_torque_Nm": 121.30408984070458,
+      "relative12_to24": 0.0003906372792616167,
+      "finite_static_and_H_checks": true,
+      "converged": true,
+      "same_copper_loss_W": 320.50156739811916
+    },
+    {
+      "tilt_deg": 20,
+      "mean24_torque_Nm": 123.97061099619486,
+      "mean12_torque_Nm": 123.89578624746808,
+      "relative12_to24": 0.0006035684435650632,
+      "finite_static_and_H_checks": true,
+      "converged": true,
+      "same_copper_loss_W": 320.50156739811916
+    },
+    {
+      "tilt_deg": 21,
+      "mean24_torque_Nm": 126.62249114561313,
+      "mean12_torque_Nm": 126.54968145744567,
+      "relative12_to24": 0.0005750138660889524,
+      "finite_static_and_H_checks": true,
+      "converged": true,
+      "same_copper_loss_W": 320.50156739811916
+    }
+  ],
+  "sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g4_candidate_periodic_v1.json",
+      "sha256": "dfac0ac3d92459ba481ca5dfe223f474c49afa0cd641f3aad2de0c8638265222"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V18_b00_v2\\worker_result.json",
+      "sha256": "5bda4ef72c18156cca6fe3ffb73b977e78f05afbfde3b7f694428b0a5f409dd7"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V18_b01_v2\\worker_result.json",
+      "sha256": "ee4b4bb67fd7077b22aaa1ba27d1c08d96aa55f8d510a04c354ba2475894b25a"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V19_b00_v2\\worker_result.json",
+      "sha256": "84af127ac97b08ec426776d22f2873daeed896d7779135d465ab1d9578173cbb"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V19_b01_v2\\worker_result.json",
+      "sha256": "a6f50e80e9b0d3027dd13b986d5455a32191670fbc6e92c5056efdfdfcb2247c"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V20_b00_v2\\worker_result.json",
+      "sha256": "bb179823e145deba3fedd3fb8aa55a2c31e7f219955bd33105ebff2d5578f8de"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V20_b01_v2\\worker_result.json",
+      "sha256": "2a7728fc8b2cd1a65d419a269c17842b1eee0bb33ad3fd45a38843f2cad2fa94"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V21_b00_v2\\worker_result.json",
+      "sha256": "ade3eb4781cc3b62d1713733ccfc4d6e59313266b151fd1409781ec5924e7195"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\native_chunks_v2\\g4_c24_V21_b01_v2\\worker_result.json",
+      "sha256": "23b53341fbe481e3f24af9c8f5e9c9031d89e2e127c05403d537807d432ace9e"
+    }
+  ],
+  "frozen_protocol_sha256": "06d189036db323009aa0737067d0857af893b77d02d9bd0af140f6f1dad51c2b",
+  "old_v1_provisional19_is_not_final": true,
+  "no_G1_task_performance_used": true,
+  "G4_pass": false,
+  "status": "SELECTED_BY_FROZEN_INDEPENDENT24ANGLE_RULE",
+  "selected_tilt_deg": 21,
+  "mean_difference_vs_reference_Nm": 2.651880149418261,
+  "relative_mean_difference_vs_reference": 0.02139120012483975,
+  "motor_G2_G3_qualification_pending": true,
+  "qualification_requirements": [
+    "three_mesh_anchors",
+    "temperature_and_angle_holdout",
+    "full_signed_map",
+    "signed500rpm_loss",
+    "conditional_G3"
+  ]
+}

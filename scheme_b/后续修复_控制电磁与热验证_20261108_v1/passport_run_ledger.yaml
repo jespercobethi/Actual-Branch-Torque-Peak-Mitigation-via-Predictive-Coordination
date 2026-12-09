@@ -1,0 +1,161 @@
+ledger: ars-run-ledger/1.0
+created_at: '2026-11-08T09:21:40Z'
+entries:
+- seq: 1
+  kind: initial_instructions
+  at: '2026-11-08T09:21:40Z'
+  user_words: 继续修复这段。所选内容：旧短进程路线仍不在通过范围内。控制性能尚无改善；电磁设计、真实 ANSYS 电机建模和热额定验证仍待完成。
+  prev_hash: null
+  hash: cea2e50388ce312020708cbf16a1ffa4092c730bbb9a861fe40dae3d57922334
+- seq: 2
+  kind: checkpoint_opened
+  at: '2026-11-08T09:21:40Z'
+  checkpoint_id: conditional_model_scope
+  stage: remaining_repair
+  checkpoint_type: SLIM
+  question: 正式电磁与热额定验收仍缺材料曲线、完整槽形/绕组、冷却条件、工作制和温度上限。你目前有可直接读取的 Maxwell/RMxprt 原工程或这些资料的本机路径吗？我会同时继续控制修复，并先建立明确标注假设的电磁、热模型。
+  options:
+  - 暂无，先完成条件性仿真模型
+  - 有资料，我提供本机路径
+  prev_hash: cea2e50388ce312020708cbf16a1ffa4092c730bbb9a861fe40dae3d57922334
+  hash: a7f2b5db67b13fb0b75cd388928343e6a944457a3950053b5c75045fd469971b
+- seq: 3
+  kind: checkpoint_closed
+  at: '2026-11-08T09:21:40Z'
+  checkpoint_id: conditional_model_scope
+  answer: 暂无，先完成条件性仿真模型
+  user_words: 暂无，先完成条件性仿真模型
+  prev_hash: a7f2b5db67b13fb0b75cd388928343e6a944457a3950053b5c75045fd469971b
+  hash: 8b057ec3130fb1ac024295a7c06d9d9326ee92765ba55967ed1d3f469a416fac
+- seq: 4
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: execute_72_development_trajectories
+  command: tools/run_control*.ps1; tools/analyze_control.py
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\evidence\development_extended_source_manifest.json: 979a9e29a12c74df13927cedcf3229c325447e6444b70cfba2d3da343db94a99
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\reports\control_development_audit.json: 727c303f6e1904f1603ae5bb9e661e4186bf2081bbbb5a02bacc467d973b1603
+  gate_tokens:
+  - G1_FAIL
+  - VALIDATION_NOT_RUN
+  prev_hash: 8b057ec3130fb1ac024295a7c06d9d9326ee92765ba55967ed1d3f469a416fac
+  hash: adef20b28b931fa30fe00b35acf0ac52fc6240fe7304229f259af0f8ba1c01f6
+- seq: 5
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: test_short_client_bridge
+  command: runtime/test_short_clients.ps1
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\runtime\broker_loop.m: 8fe7b53fbc4ced4b395cc324a919ccd247bee1c12e01a63867048471f14f2d91
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\runtime\client.py: 73456a3b9ffa6b2c7372df49a508c677caa1e74e04d44f6f072e35913b2a8a54
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\evidence\short_client_test_receipt.json: 6d61825611d3a628ddb5adaa3c356ffcaa73ddae270dce788dc1fafe8db2a01a
+  gate_tokens:
+  - BRIDGE_SMOKE_PASS
+  - LEGACY_NATIVE_FAULT_OPEN
+  prev_hash: adef20b28b931fa30fe00b35acf0ac52fc6240fe7304229f259af0f8ba1c01f6
+  hash: 66d115a2b79b9539fb0c3f5be97e75d4625b034d7d081f5a3cb2a997aefc3970
+- seq: 6
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: solve_conditional_nonlinear_motor
+  command: em/solve_library_motor.py
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\em\solve_library_motor.py: 92002531c103e132d2b85a8aec67cc1e465877cec79db505bb344d680bd546e4
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\config\conditional_motor_library_v2.json: 334bb369b20b325d155ed65b51a18be8ef5122a72d8c21ca39cc3aa5b7c7ef34
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\em\nonlinear_library_receipt.json: 7734b96410e07b69474b3103c1a2f4dc2893a0d5b4047d1870be471816269c89
+  gate_tokens:
+  - STATIC_MESH_PASS
+  - FULL_G2_OPEN
+  prev_hash: 66d115a2b79b9539fb0c3f5be97e75d4625b034d7d081f5a3cb2a997aefc3970
+  hash: bafae0ce1719dea38b932e0842bff217e49ad68d337a31bf41c7e8b65c99c9e8
+- seq: 7
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: check_conditional_thermal_network
+  command: thermal/run_conditional_thermal.py with library_v2 config and export
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\thermal\run_conditional_thermal.py: 58ab2b626ca59e308ee335e5b37051d44c4700b7f92302d8f18768ed71a9aa14
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\config\conditional_thermal_library_v2.json: 89caf10b24ea7bbc8d78822a4c6ce12f27d7ad6089398529714ddd0aae5b4b79
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\thermal\library_v2\thermal_checks_with_periodic.json: 1950382f836c9ad3026f18a1fc304257bd8bd02e698d42c9fb62f0e5a37f4270
+  gate_tokens:
+  - CONDITIONAL_NUMERICS_PASS
+  - REAL_RATING_OPEN
+  prev_hash: bafae0ce1719dea38b932e0842bff217e49ad68d337a31bf41c7e8b65c99c9e8
+  hash: 55286c9d4a5c48a1d6d4983a7041e020adc74eb4202901f24512f84d00ebb977
+- seq: 8
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: test_protection_and_mapping_modules
+  command: tools/run_remaining_checks.ps1
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\protection\conditional_protection.m: 86fc14ceb2ec8a1dee17cd2eed04a26527215358f4d975e0abd95b10f5ba30e5
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\design\motor_model_export.m: 387e0159f81e1a8214bded5e7be94b0f28043884f621644cd37486736f4178ee
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\evidence\remaining_checks_process.json: f55323bb59340bf2cede4b33d3486dae09ce600d66b750699cd580da8365417a
+  gate_tokens:
+  - MODULE_CHECKS_PASS
+  prev_hash: 55286c9d4a5c48a1d6d4983a7041e020adc74eb4202901f24512f84d00ebb977
+  hash: 93fab72d715a7ba3d83e701e6ac9f78e2ce9dd4fb78926d025e3ae0b22dcf622
+- seq: 9
+  kind: tool_receipt
+  at: '2026-11-08T09:52:13Z'
+  step: measure_10000_update_latency
+  command: benchmark/run_latency_benchmark.m
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\benchmark\run_latency_benchmark.m: 221b7b140549579b978eb7de33e0e8c73374061247732b3ed6787055af704e6d
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\benchmark\latency_10000.json: 2de5dd82864169c82379817401904121af3c3fbde1a6714ad87caf6db2cf81b4
+  gate_tokens:
+  - MEASUREMENT_COMPLETED
+  - LATENCY_TARGET_FAIL
+  prev_hash: 93fab72d715a7ba3d83e701e6ac9f78e2ce9dd4fb78926d025e3ae0b22dcf622
+  hash: 379fdb6e31e2659ca62cad17dbee6df3278c22b677701a04c6ad293a2fecb5ef
+- seq: 10
+  kind: tool_receipt
+  at: '2026-11-08T09:52:14Z'
+  step: restore_real_ANSYS_models_and_fields
+  command: em/read_archived_models.py
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\em\read_archived_models.py: 39c6c230ddedef4db08d14709bac370928b1f64a7f48b0314884891e87ed37f5
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\em\archive_reopen_receipt.json: 94cd72071eb5bc446f9e6600e59bd1b4cdf25b5a9695ecc4ca93f917895b92a4
+  gate_tokens:
+  - FIELD_READBACK_PASS
+  - ARCHIVE_BYTES_UNCHANGED
+  prev_hash: 379fdb6e31e2659ca62cad17dbee6df3278c22b677701a04c6ad293a2fecb5ef
+  hash: 8084aee0d94ab6ea84fa853cf3c06d019b6843f7a44f25ce2028a9164acb7c92
+- seq: 11
+  kind: tool_receipt
+  at: '2026-11-08T09:52:14Z'
+  step: verify_final_delivery_integrity
+  command: tools/finalize_repair_report.py
+  status: passed
+  exit_status: 0
+  retries_used: 0
+  input_sha256:
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\01_本轮缺陷状态.json: 5356a46e49d3f655eea51cd19b85e4b5d4fd7363c7920348e4df7a260b125845
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\00_修复结果与剩余边界.md: 2c5b53bde150362cc86e38674fc818b886ccda4831e8a4f62d552bb034d4ccec
+    D:\方案B：电机参数化设计与实际支路转矩峰值约束协调\后续修复_控制电磁与热验证_20261108_v1\reports\final_integrity_checks.json: f27f1c498b35541215ce76810f4b80e300abdd5febf3b0584328853fd7954d41
+  gate_tokens:
+  - G0_PRESERVED
+  - ALL_GATES_NOT_PASSED
+  prev_hash: 8084aee0d94ab6ea84fa853cf3c06d019b6843f7a44f25ce2028a9164acb7c92
+  hash: 613990a6c701953ae90ace90245ddd2f94bf985e09b6fa4cd2c430ef9952e46b

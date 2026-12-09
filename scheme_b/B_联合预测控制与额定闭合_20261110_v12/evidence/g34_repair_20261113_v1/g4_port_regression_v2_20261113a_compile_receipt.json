@@ -1,0 +1,118 @@
+{
+  "utc": "2026-11-13T09:47:16.090432+00:00",
+  "actual_exit_code": 0,
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "c++",
+    "-std=c++17",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-nostdlib++",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_backend.cpp",
+    "-o",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_port_regression_v2_20261113a\\g4_regression_backend.dll"
+  ],
+  "elapsed_s": 0.29699999999138527,
+  "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_port_regression_v2_20261113a\\g4_regression_backend.dll",
+  "dll_sha256": "36dbd6dba4a54aedb31352ac84a7abc944fd5608d93294a75f769a36e3245c36",
+  "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_port_regression_v2_20261113a\\compile.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_build_v1.py",
+      "sha256": "aea58d4f2b769bcfed60ce63502547ba247f10da0262d08d80bd20f035c7baaf"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port.py",
+      "sha256": "418fcf94d5858d69bf6e5200ab2a5416849201755285a8c6512bb611fbd5e9a5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port_v2.py",
+      "sha256": "3d196dac8353c6d51b31d45f6b16a9e0bceaa526836e2113ba45eae104329c46"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input.py",
+      "sha256": "51d9842aa5a46f50767736e8049cb6337e72b1856d1aab69a8a954a5db3e9891"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input_v2.py",
+      "sha256": "c07e597244eadf79cebc87791013626c6e2f770664d7ac748bae63d71a62bd9f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+      "sha256": "ad32eb1f514892c16739a42412f56be339aa36892c5cc5588d3be9d45ab92638"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h",
+      "sha256": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.py",
+      "sha256": "dfd25d4e92d89c43b7756ba6e82f97424548458cd7d0ae1ddeb05a3744a3ef79"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_build_v1.py",
+      "sha256": "ea17a54df0dfa013e8018340c82230fe2456596acbeb732cab48a98b9e181c05"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_common.py",
+      "sha256": "c5a425c4ba550bcc85802a8077e276ae9d0c45d812b0bd5325d8fc4d48b3052b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_validate_v1.py",
+      "sha256": "917aa258171bf745681c1243494f3c21d2c048fb0385183e67cf6eab2a2e5bbb"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_backend.cpp",
+      "sha256": "d51f2fad1d3c9aab1d062159c5b4e1a722e4404361b7798ff5ab33758543b0e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_build_v1.py",
+      "sha256": "41ba0c4a37347da8fef290b4ad43986ce23c03ea1a202601a95f8d1c181b3c21"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_loss_backend.py",
+      "sha256": "9758f991282c2801269f49baa3b2dac0ec829d5a7e97ef288cf8a6008a035e50"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_cache.py",
+      "sha256": "58f8caa71d2226b201c7bf54dcc1e1a2bde8241194b2fc9d55aea92c553fb3ed"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_loss_cache.py",
+      "sha256": "6f0122898ead4ee037528de2bc1e72e0f662f8f46561fbc5fe06c62744ae324b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v1.py",
+      "sha256": "52a4218829e63d4af2825010366ddcb2a00f8cac6e8a3107da99f7334cf42454"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v2.py",
+      "sha256": "36bea463bf15d978458fd0bb2b73a887050249dac078dd7c40dd31e71d3ba674"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_backend.cpp",
+      "sha256": "e77dfc39f01055353b71213847985365dac95f642ce42d1c1edfb7da67c1cb7e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_schema_fix_v2.py",
+      "sha256": "62dbfb879f086b3443b263ada2e7b87d8197952496639125b533ccbb55b7f914"
+    }
+  ],
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "PYTHONPYCACHEPREFIX": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\pycache",
+    "MPLCONFIGDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\mplconfig",
+    "XDG_CACHE_HOME": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\cache",
+    "NUMBA_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\numba",
+    "ZIG_GLOBAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_global_cache",
+    "ZIG_LOCAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_local_cache"
+  }
+}

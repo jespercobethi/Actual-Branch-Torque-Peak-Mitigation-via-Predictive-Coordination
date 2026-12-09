@@ -1,0 +1,48 @@
+{
+  "pdf": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\论文初稿_20261027_v1\\图件与数据\\fig1_paired_peak.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 15,
+  "text_trace_count": 15,
+  "stroke_path_count": 34,
+  "filled_region_count": 30,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 1,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-page-clipping",
+      "page": 1,
+      "message": "Text extends beyond the final PDF page boundary",
+      "text": "150",
+      "text_bbox": [
+        230.75100708007812,
+        185.11004638671875,
+        242.00100708007812,
+        192.61004638671875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        0.0,
+        0.0,
+        241.1999969482422,
+        216.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        4
+      ]
+    }
+  ]
+}

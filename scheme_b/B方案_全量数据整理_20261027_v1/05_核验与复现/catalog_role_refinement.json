@@ -1,0 +1,2611 @@
+{
+  "reason": "Classify atomic metrics by the398 primary CSV paths, not filename suffix; explicitly identify held-window packets and stage1 row summaries. Raw files and run counts unchanged.",
+  "changes": [
+    {
+      "file_id": "FILE00205",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week2_20261025_v1\\results\\closed_loop_v1\\all_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE00332",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week2_20261025_v1\\results\\postprocess_v1\\common_limit_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE00339",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week2_20261025_v1\\results\\prediction_diagnostics_v1\\counterfactual_snapshots.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00450",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\all_calibration_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE00451",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\all_main_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE00632",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C001.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00634",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C002.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00636",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C003.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00638",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C004.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00640",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C005.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00642",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C006.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00644",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C007.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00646",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\calibration_margin\\C008.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00926",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V001.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00928",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V002.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00930",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V003.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00932",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V004.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00934",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V005.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00936",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V006.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00938",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V007.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE00940",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v1\\results\\validation_margin\\V008.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01050",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\all_main_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE01481",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W001.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01483",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W002.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01485",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W003.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01487",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W004.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01489",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W005.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01491",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W006.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01493",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W007.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01495",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week3_20261026_v2\\results\\validation_fresh_margin\\W008.mat",
+      "old_role": "supporting",
+      "new_role": "counterfactual_windows"
+    },
+    {
+      "file_id": "FILE01609",
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\week4_20261026_v1\\results\\all_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    },
+    {
+      "file_id": "FILE02680",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s001_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02681",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s001_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02682",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s002_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02683",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s002_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02684",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s003_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02685",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s003_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02686",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s004_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02687",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s004_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02688",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s005_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02689",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s005_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02690",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s006_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02691",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s006_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02692",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s007_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02693",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s007_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02694",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s008_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02695",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s008_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02696",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s009_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02697",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s009_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02698",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s010_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02699",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s010_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02700",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s011_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02701",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s011_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02702",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s012_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02703",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s012_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02704",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s013_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02705",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s013_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02706",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s014_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02707",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s014_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02708",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s015_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02709",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s015_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02710",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s016_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02711",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s016_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02712",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s017_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02713",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s017_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02714",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s018_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02715",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s018_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02716",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s019_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02717",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s019_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02718",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s020_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02719",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s020_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02720",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s021_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02721",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s021_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02722",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s022_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02723",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s022_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02724",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s023_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02725",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s023_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02726",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s024_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02727",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s024_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02728",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s025_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02729",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s025_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02730",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s026_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02731",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s026_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02732",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s027_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02733",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s027_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02734",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s028_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02735",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s028_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02736",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s029_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02737",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s029_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02738",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s030_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02739",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s030_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02740",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s031_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02741",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s031_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02742",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s032_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02743",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s032_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02744",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s033_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02745",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s033_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02746",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s034_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02747",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s034_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02748",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s035_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02749",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s035_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02750",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s036_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02751",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s036_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02752",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s037_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02753",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s037_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02754",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s038_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02755",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s038_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02756",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s039_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02757",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s039_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02758",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s040_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02759",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s040_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02760",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s041_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02761",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s041_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02762",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s042_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02763",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s042_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02764",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s043_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02765",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s043_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02766",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s044_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02767",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s044_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02768",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s045_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02769",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s045_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02770",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s046_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02771",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s046_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02772",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s047_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02773",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s047_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02774",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s048_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02775",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s048_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02776",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s049_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02777",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s049_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02778",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s050_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02779",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s050_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02780",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s051_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02781",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s051_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02782",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s052_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02783",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s052_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02784",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s053_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02785",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s053_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02786",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s054_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02787",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s054_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02788",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s055_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02789",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s055_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02790",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s056_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02791",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s056_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02792",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s057_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02793",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s057_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02794",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s058_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02795",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s058_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02796",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s059_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02797",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s059_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02798",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s060_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02799",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s060_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02800",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s061_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02801",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s061_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02802",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s062_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02803",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s062_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02804",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s063_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02805",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s063_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02806",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s064_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02807",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s064_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02808",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s065_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02809",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s065_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02810",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s066_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02811",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s066_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02812",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s067_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02813",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s067_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02814",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s068_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02815",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s068_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02816",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s069_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02817",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s069_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02818",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s070_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02819",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s070_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02820",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s071_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02821",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s071_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02822",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s072_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02823",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s072_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02824",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s073_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02825",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s073_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02826",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s074_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02827",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s074_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02828",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s075_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02829",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s075_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02830",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s076_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02831",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s076_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02832",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s077_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02833",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s077_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02834",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s078_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02835",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s078_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02836",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s079_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02837",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s079_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02838",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s080_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02839",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s080_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02840",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s081_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02841",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s081_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02842",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s082_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02843",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s082_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02844",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s083_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02845",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s083_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02846",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s084_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02847",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s084_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02848",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s085_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02849",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s085_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02850",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s086_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02851",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s086_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02852",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s087_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02853",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s087_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02854",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s088_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02855",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s088_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02856",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s089_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02857",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s089_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02858",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s090_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02859",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s090_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02860",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s091_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02861",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s091_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02862",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s092_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02863",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s092_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02864",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s093_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02865",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s093_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02866",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s094_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02867",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s094_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02868",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s095_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02869",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s095_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02870",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s096_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02871",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s096_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02872",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s097_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02873",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s097_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02874",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s098_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02875",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s098_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02876",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s099_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02877",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s099_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02878",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s100_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02879",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s100_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02880",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s101_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02881",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s101_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02882",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s102_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02883",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s102_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02884",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s103_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02885",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s103_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02886",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s104_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02887",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s104_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02888",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s105_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02889",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s105_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02890",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s106_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02891",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s106_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02892",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s107_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02893",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s107_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02894",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s108_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02895",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s108_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02896",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s109_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02897",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s109_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02898",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s110_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02899",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s110_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02900",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s111_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02901",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s111_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02902",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s112_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02903",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s112_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02904",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s113_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02905",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s113_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02906",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s114_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02907",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s114_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02908",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s115_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02909",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s115_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02910",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s116_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02911",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s116_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02912",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s117_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02913",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s117_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02914",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s118_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02915",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s118_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02916",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s119_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02917",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s119_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02918",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s120_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02919",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s120_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02920",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s121_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02921",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s121_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02922",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s122_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02923",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s122_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02924",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s123_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02925",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s123_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02926",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s124_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02927",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s124_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02928",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s125_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02929",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s125_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02930",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s126_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02931",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s126_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02932",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s127_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02933",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s127_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02934",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s128_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02935",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s128_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02936",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s129_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02937",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s129_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02938",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s130_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02939",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s130_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02940",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s131_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02941",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s131_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02942",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s132_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02943",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s132_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02944",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s133_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02945",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s133_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02946",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s134_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02947",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s134_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02948",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s135_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02949",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s135_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02950",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s136_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02951",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s136_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02952",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s137_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02953",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s137_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02954",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s138_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02955",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s138_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02956",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s139_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02957",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s139_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02958",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s140_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02959",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s140_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02960",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s141_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02961",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s141_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02962",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s142_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02963",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s142_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02964",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s143_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02965",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s143_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02966",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s144_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02967",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s144_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02968",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s145_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02969",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s145_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02970",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s146_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02971",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s146_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02972",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s147_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02973",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s147_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02974",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s148_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02975",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s148_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02976",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s149_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02977",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s149_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02978",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s150_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02979",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s150_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02980",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s151_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02981",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s151_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02982",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s152_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02983",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s152_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02984",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s153_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02985",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s153_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02986",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s154_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02987",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s154_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02988",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s155_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02989",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s155_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02990",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s156_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02991",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s156_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02992",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s157_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02993",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s157_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02994",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s158_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02995",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s158_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02996",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s159_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02997",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s159_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02998",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s160_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE02999",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s160_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03000",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s161_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03001",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s161_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03002",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s162_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03003",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s162_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03004",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s163_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03005",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s163_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03006",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s164_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03007",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s164_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03008",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s165_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03009",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s165_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03010",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s166_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03011",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s166_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03012",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s167_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03013",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s167_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03014",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s168_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03015",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s168_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03016",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s169_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03017",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s169_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03018",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s170_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03019",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s170_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03020",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s171_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03021",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s171_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03022",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s172_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03023",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s172_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03024",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s173_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03025",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s173_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03026",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s174_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03027",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s174_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03028",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s175_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03029",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s175_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03030",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s176_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03031",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s176_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03032",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s177_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03033",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s177_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03034",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s178_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03035",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s178_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03036",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s179_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03037",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s179_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03038",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s180_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03039",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s180_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03040",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s181_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03041",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s181_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03042",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s182_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03043",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s182_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03044",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s183_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03045",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s183_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03046",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s184_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03047",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s184_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03048",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s185_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03049",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s185_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03050",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s186_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03051",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s186_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03052",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s187_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03053",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s187_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03054",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s188_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03055",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s188_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03056",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s189_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03057",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s189_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03058",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s190_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03059",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s190_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03060",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s191_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03061",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s191_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03062",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s192_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03063",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s192_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03064",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s193_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03065",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s193_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03066",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s194_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03067",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s194_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03068",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s195_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03069",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s195_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03070",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s196_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03071",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s196_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03072",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s197_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03073",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s197_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03074",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s198_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03075",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s198_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03076",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s199_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03077",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s199_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03078",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s200_m4.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03079",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\rows\\test_s200_m5.mat",
+      "old_role": "supporting",
+      "new_role": "derived_metric_packet"
+    },
+    {
+      "file_id": "FILE03941",
+      "path": "D:\\Three motors journal\\results\\s6_formal_20261008_153032_765\\paired_metrics.csv",
+      "old_role": "atomic_metrics",
+      "new_role": "derived_table"
+    }
+  ],
+  "role_counts": {
+    "document": 57,
+    "prior_archive": 5,
+    "derived_table": 230,
+    "supporting": 926,
+    "code": 928,
+    "log": 53,
+    "figure_or_document": 28,
+    "new_raw_trajectory": 398,
+    "atomic_metrics": 398,
+    "counterfactual_windows": 129,
+    "derived_metric_packet": 400,
+    "legacy_raw_trajectory": 400
+  }
+}

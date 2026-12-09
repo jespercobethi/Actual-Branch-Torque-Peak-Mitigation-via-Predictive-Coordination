@@ -1,0 +1,24 @@
+{
+  "status": "REGULAR_B10_RETAINED_CACHED_TIMER_REJECTED",
+  "utc": "2026-11-10T11:16:09.459963+00:00",
+  "regular_profile_samples": 144000,
+  "all24_instance_first_periods_included": true,
+  "regular_p50_ms": 0.0051999688148498535,
+  "regular_p99_ms": 0.0252000093460083,
+  "regular_max_ms": 0.9827999472618103,
+  "regular_one_ms_pass": true,
+  "cached_timer_max_ms": 4.913500010967255,
+  "cached_maximum_sample": {
+    "case": "Q001",
+    "trial": "2",
+    "variant": "cached",
+    "period": "2456",
+    "elapsed_ms": "4.913500010967255"
+  },
+  "cached_timer_adopted": false,
+  "cached_MATLAB_session_intentionally_not_run": "Timing gate failed before this optional compatibility session",
+  "all_numerical_diagnostics_retained": true,
+  "all_samples_retained": true,
+  "cold_startup_not_1ms_pass": true,
+  "hardware_WCET": false
+}

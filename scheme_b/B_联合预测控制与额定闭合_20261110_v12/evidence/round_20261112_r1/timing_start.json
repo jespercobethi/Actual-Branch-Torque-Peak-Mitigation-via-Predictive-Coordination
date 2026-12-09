@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-11T16:24:00.350613+00:00",
+  "policy": "shortdelay_s900",
+  "case_ids": [
+    "V003",
+    "V007",
+    "V039",
+    "V067",
+    "S003",
+    "S011"
+  ],
+  "trials_per_case": 2,
+  "normal_process_priority": true,
+  "no_owned_parallel_simulations_or_archives": true,
+  "all_process_first_cycles_included": true,
+  "outlier_filtering": 0,
+  "no_best_run_selection": true,
+  "cyclic_p99_limit_ms": 0.8,
+  "cyclic_max_limit_ms": 1,
+  "hardware_WCET": false
+}

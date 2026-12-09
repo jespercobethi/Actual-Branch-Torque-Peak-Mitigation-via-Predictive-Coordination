@@ -1,0 +1,36 @@
+{
+  "schema": "B_G4_SCALAR_COENERGY_MODEL_V2",
+  "status": "INTERFACE_ONLY_NO_FEA_COEFFICIENT_SET_ACCEPTED",
+  "required_fields": ["schema", "motor_design_id", "nominal_model_sha256", "actual_realization_sha256", "actual_parameter_contract_sha256", "terms", "coefficients", "temperatures_C", "current_center_A", "current_scale_A", "domain", "pole_pairs", "Rs20_phase_ohm", "alpha_R_per_K", "metadata"],
+  "terms": {
+    "shape": "nTerms x 4",
+    "row": ["Id integer exponent >=0", "Iq integer exponent >=0", "electrical angle harmonic integer >=0", "cos or sin"],
+    "ordering": "identical to coefficient columns; never reorder without an explicit new hash"
+  },
+  "coefficients": {
+    "shape": "nTemperatures x nTerms",
+    "units": "A Wb",
+    "temperature_rule": "piecewise linear coefficient interpolation; at an interior knot use the right interval, at final knot use left interval"
+  },
+  "current_center_A": "[Id0,Iq0]",
+  "current_scale_A": "[positive Id_scale,positive Iq_scale]",
+  "basis_definition": "F=sum(c_abhs(T)*((Id-Id0)/Idscale)^a*((Iq-Iq0)/Iqscale)^b*trig(h*theta_e)); lambda=gradient_current F; magnetic coenergy=1.5F",
+  "theta_e_definition": "p*mechanical rotor angle relative to initial rotor position; Id/Iq are already in the PM rotor frame whose phase offset phi0 was frozen separately",
+  "domain": {
+    "id_A": "[min,max]",
+    "iq_A": "[min,max]",
+    "temperature_C": "[min,max] for PM constitutive map",
+    "omega_rad_s": "[min,max] mechanical rotor speed",
+    "dq_norm_max_A": "coverage of field map, not a new allowable current",
+    "minimum_differential_inductance_H": "positive lower bound applied to minimum eigenvalue of symmetric Hessian at every evaluated state"
+  },
+  "electrical_rhs_inputs": ["Id/Iq", "Vd/Vq", "theta_e", "Tpm_C", "omega_mechanical_rad_s", "Tpm_dot_C_s", "Twinding_C"],
+  "v2_temperature_rule": "Tpm_dot!=0 is rejected because no independent physical temperature-dependent magnetic potential datum has been identified; Twinding enters Rs and Tpm enters the flux map",
+  "v2_task_temperature_assumption": "fixed uniform temperature for the full task; Twinding=Tpm by explicit scenario assumption; no claim of full electrothermal coupling",
+  "torque_equation": "Te=1.5*p*(lambda_d*Iq-lambda_q*Id+dF/dtheta_e)",
+  "magnetic_energy_equation": "Wmag=1.5*(Id*lambda_d+Iq*lambda_q-F)",
+  "current_derivative_equation": "H*dI/dt=V-R(Twinding)*I-omega_e*J*lambda-omega_e*d(lambda)/dtheta_e; J*lambda=[-lambda_q,lambda_d]",
+  "physical_temperature_potential_datum_identified": false,
+  "nominal_actual_rule": "controller gets the frozen nominal model only; actual Rs/J/etc realization may differ under its own pre-frozen uncertainty contract. A matching base design id does not imply matching actual parameters.",
+  "formal_G4_pass": false
+}

@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_MSVC96_PRODUCTION",
+  "utc": "2026-11-09T14:28:24.954394+00:00",
+  "software_regression_tasks": 56,
+  "new_independent_outer_interval_tasks": 40,
+  "new_independent_control_tasks": 0,
+  "old56_not_pooled_into_new_interval_acceptance": true,
+  "controller_equations_and_resources_unchanged": true,
+  "native_binaries_rebuilt": true,
+  "backend": "Clang10MSVCinterface/staticCRT/explicitMATLABR2017bAPI;not a vendor-supportedcompiler claim",
+  "six_case_exact_arrays": 84,
+  "six_case_natural_exit": 0,
+  "old_Zig_and_version_only_full_production_failures_preserved": true,
+  "point_interval_formula_source": "config/outer_interval_study_protocol.json",
+  "coefficient_refit_after_outcomes": false,
+  "independent_audits_required_before_exit": [
+    "tools/audit_msvc_known56.py",
+    "tools/audit_msvc_new40.py"
+  ],
+  "actual_natural_exit_required": 0,
+  "allowed_compute_budget_minutes": 90,
+  "physical_G2_G3_rating_claim": false
+}

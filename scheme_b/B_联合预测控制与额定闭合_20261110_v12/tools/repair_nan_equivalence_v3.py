@@ -1,0 +1,6 @@
+from common import *
+text=(ROOT/'tools/verify_final_v25_equivalence_v2.py').read_text(encoding='utf-8').replace('D:/B_final_equivalence_20261111_v25_v2','D:/B_final_equivalence_20261111_v25_v3').replace('final_v25_audit_equivalence_v2.json','final_v25_audit_equivalence_v3.json')
+text=text.replace("assert abs(a['packet'][:,indices]-old['packet'][:,indices]).max()==0","assert np.array_equal(a['packet'][:,indices],old['packet'][:,indices],equal_nan=True)")
+anchor='assert max(diff.values())==0,diff';assert anchor in text;text=text.replace(anchor,anchor+";assert all(np.array_equal(a[key],old[key],equal_nan=True) for key in diff)")
+(ROOT/'tools/verify_final_v25_equivalence_v3.py').write_text(text,encoding='utf-8');freeze=(ROOT/'tools/freeze_final_v25_and_prepare_fresh_v2.py').read_text(encoding='utf-8').replace('final_v25_audit_equivalence_v2.json','final_v25_audit_equivalence_v3.json');(ROOT/'tools/freeze_final_v25_and_prepare_fresh_v3.py').write_text(freeze,encoding='utf-8')
+write(ROOT/'reports/final_equivalence_nan_comparison_fix.json',dict(utc=utc(),cause='Initialconsistency diagnostic is deliberatelyNaNinbothfrozenoldandnewinterfaces; subtractionmaximumcomparedNaNtozero',repair='Requirearray_equal(equal_nan=True), includingidenticalNaNpositions andallfinitevalues. No tolerancerelaxation, no actor change, no independent tasks opened.'))

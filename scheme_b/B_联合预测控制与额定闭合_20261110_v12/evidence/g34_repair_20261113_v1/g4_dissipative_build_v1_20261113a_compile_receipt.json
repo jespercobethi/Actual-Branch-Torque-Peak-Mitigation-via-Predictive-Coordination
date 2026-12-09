@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-13T09:40:05.230229+00:00",
+  "actual_exit_code": 0,
+  "elapsed_s": 0.7339999999967404,
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "c++",
+    "-std=c++17",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-nostdlib++",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_backend.cpp",
+    "-o",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_dissipative_build_v1_20261113a\\g4_dissipative_backend.dll"
+  ],
+  "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_dissipative_build_v1_20261113a\\g4_dissipative_backend.dll",
+  "dll_sha256": "a63ac7345d3e1506f3d2df8fdc6f6a031edf056e8d261c64c031021c8678f487",
+  "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_dissipative_build_v1_20261113a\\compile.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_backend.cpp",
+      "sha256": "d51f2fad1d3c9aab1d062159c5b4e1a722e4404361b7798ff5ab33758543b0e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+      "sha256": "ad32eb1f514892c16739a42412f56be339aa36892c5cc5588d3be9d45ab92638"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h",
+      "sha256": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b"
+    }
+  ],
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "PYTHONPYCACHEPREFIX": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\pycache",
+    "XDG_CACHE_HOME": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\cache",
+    "MPLCONFIGDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp\\mplconfig",
+    "NUMBA_CACHE_DIR": "E:\\B_G34_20261113_v1\\_temp\\numba",
+    "ZIG_GLOBAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_global_cache",
+    "ZIG_LOCAL_CACHE_DIR": "E:\\B_G34_20261113_v1\\g4_cpp\\zig_local_cache"
+  },
+  "noncopper_loss_components": [
+    "PM eddy",
+    "stator core auxiliary",
+    "rotor core auxiliary"
+  ],
+  "low_speed_assumption": "P=P(first_positive_speed)*(omega/first_positive_speed)^2; tau(0)=0",
+  "moving_torque_used_in_conservative_plant": false,
+  "additional_10W_mechanical_torque_added": false,
+  "formal_G4_tasks": 0,
+  "G4_pass": false
+}

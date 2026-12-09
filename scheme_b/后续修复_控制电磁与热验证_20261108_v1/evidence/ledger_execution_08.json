@@ -1,0 +1,17 @@
+{
+  "kind": "tool_receipt",
+  "step": "verify_final_delivery_integrity",
+  "command": "tools/finalize_repair_report.py",
+  "status": "passed",
+  "exit_status": 0,
+  "retries_used": 0,
+  "input_sha256": {
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\01_本轮缺陷状态.json": "5356a46e49d3f655eea51cd19b85e4b5d4fd7363c7920348e4df7a260b125845",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\00_修复结果与剩余边界.md": "2c5b53bde150362cc86e38674fc818b886ccda4831e8a4f62d552bb034d4ccec",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\reports\\final_integrity_checks.json": "f27f1c498b35541215ce76810f4b80e300abdd5febf3b0584328853fd7954d41"
+  },
+  "gate_tokens": [
+    "G0_PRESERVED",
+    "ALL_GATES_NOT_PASSED"
+  ]
+}

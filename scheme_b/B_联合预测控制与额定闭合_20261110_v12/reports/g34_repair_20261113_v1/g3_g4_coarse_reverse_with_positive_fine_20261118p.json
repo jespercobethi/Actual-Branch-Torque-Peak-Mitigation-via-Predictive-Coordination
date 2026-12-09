@@ -1,0 +1,292 @@
+{
+  "schema": "B_G3_G4_THERMAL_FINITE_SOURCE_SCREEN_V1",
+  "utc": "2026-11-18T13:42:10.880706+00:00",
+  "source_audit": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\evidence_v3\\native_reverse_coarse_update_20261118p.json",
+    "sha256": "dbc21f81149b46e9876f8a9964b41739fae2cbd11373e7c3fc6e893f3a15525a"
+  },
+  "protocol": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_g4_resource_overlay_protocol_v1.json",
+    "sha256": "b4ca6d4cf757b84ab08928ad117d345bd80af97f6630154e697cba5dcb636459"
+  },
+  "shared_geometry_protocol": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_independent_candidate_protocol_v2.json",
+    "sha256": "a1a56f3cb2c25ee7a22681561261df4cb5f7c5533387e9bb15683d2042aa6de5"
+  },
+  "selected_geometry": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g4_candidate_selection_after24_v2.json",
+    "sha256": "b0888566d2022e7177e5b17b7915eec4275ab3dbf19e6410436e8f441aa49bd8"
+  },
+  "retained_original_G3": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_thermal_v1.json",
+    "sha256": "0960712946acdcccbe821b3131b70a068dda303b0e45dfd573e6926d4226e8ad"
+  },
+  "thermal_model": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_model_v2.py",
+    "sha256": "b8786451bfb8509ecfe8e3a0c8ffe68a3a5d679ed4116d64d8d4b13f0c81ab0f"
+  },
+  "phase_current_envelope_A": 83.0,
+  "resistance_ratio": 1.1,
+  "ambient_C": 40.0,
+  "hot_start_C": 100.0,
+  "limit_C": 120.0,
+  "cooling_multiplier": 0.5,
+  "on_s": 6.0,
+  "off_zero_loss_s": 54.0,
+  "source_maximum_padding": 1.05,
+  "noncu_scale": 1.2,
+  "motor_results": [
+    {
+      "tilt_deg": 20,
+      "native_conditions": [
+        {
+          "label": "g4_loss_V20_T120_Q82_P500_dt100_M1_v1",
+          "rpm": 500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 0.0001,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        },
+        {
+          "label": "g4_loss_V20_T120_Q82_P500_dt50_M1_v2",
+          "rpm": 500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 5e-05,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        },
+        {
+          "label": "g4_nq3_loss_V20_T120_Q82_N500_dt100_M1_wrapfix_20261118j",
+          "rpm": -500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 0.0001,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        }
+      ],
+      "simulated_external_sources_W": {
+        "stator": 133.35574235319632,
+        "rotor_and_magnet": 10.866597781770002,
+        "housing": 10.0
+      },
+      "rows": [
+        {
+          "spacing_m": 0.0006,
+          "thermal_nodes": 507,
+          "copper_R120_total_W": 1057.256017758621,
+          "external_ON_W": [
+            133.35574235319632,
+            10.866597781770002,
+            10.0
+          ],
+          "cold_6_on_54_off_bound_C": 58.56046433515603,
+          "hot_6_on_54_off_bound_C": 108.46750753005357,
+          "time_upper_bound_change_C": 0.10949951006394087,
+          "time_check": {
+            "step_s": 0.5,
+            "eigen_residual": 1.4432899320127035e-15,
+            "eigen_min_s_inv": 0.0001516003414343185,
+            "periodic_residual_C": 1.0575129582786954e-14,
+            "exact_periodic_max_sampled_C": 58.450964825092086,
+            "intersample_padding_C": 0.1094995100639415,
+            "certified_discrete_spatial_periodic_upper_C": 58.56046433515603,
+            "uniform100C_start_all_cycles_upper_C": 108.46750753005357,
+            "BE_periodic_max_C": 58.45132972060895,
+            "BE_vs_exact_max_difference_C": 0.0003648955168635837,
+            "BE_energy_residual_W": 2.474082272385658e-09,
+            "periodic_start_min_C": 50.09295680510246,
+            "below_assumed_limit_from_cold": true,
+            "below_assumed_limit_from_hot": true
+          },
+          "warm_single_ON_crosscheck": {
+            "hot_start_6s_local_R_T_sample_max_C": 101.24163417710096,
+            "hot_start_6s_capped_R120_sample_max_C": 101.31344500563445,
+            "local_R_T_minus_capped_max_C": 2.8492763703980017e-11,
+            "comparison_pass": true
+          }
+        },
+        {
+          "spacing_m": 0.0003,
+          "thermal_nodes": 1889,
+          "copper_R120_total_W": 1057.256017758621,
+          "external_ON_W": [
+            133.35574235319632,
+            10.866597781770002,
+            10.0
+          ],
+          "cold_6_on_54_off_bound_C": 58.56196004032756,
+          "hot_6_on_54_off_bound_C": 108.46900941519911,
+          "time_upper_bound_change_C": 0.10949951006395509,
+          "time_check": {
+            "step_s": 0.5,
+            "eigen_residual": 9.96425164601078e-15,
+            "eigen_min_s_inv": 0.0001516005514893238,
+            "periodic_residual_C": 6.700456688661928e-15,
+            "exact_periodic_max_sampled_C": 58.45246053026362,
+            "intersample_padding_C": 0.10949951006394151,
+            "certified_discrete_spatial_periodic_upper_C": 58.56196004032756,
+            "uniform100C_start_all_cycles_upper_C": 108.46900941519911,
+            "BE_periodic_max_C": 58.45286251092085,
+            "BE_vs_exact_max_difference_C": 0.00040198065723018317,
+            "BE_energy_residual_W": 1.7392326023824012e-08,
+            "periodic_start_min_C": 50.092950625128445,
+            "below_assumed_limit_from_cold": true,
+            "below_assumed_limit_from_hot": true
+          },
+          "warm_single_ON_crosscheck": {
+            "hot_start_6s_local_R_T_sample_max_C": 101.24180839240563,
+            "hot_start_6s_capped_R120_sample_max_C": 101.3136294199461,
+            "local_R_T_minus_capped_max_C": 1.1461054327810416e-11,
+            "comparison_pass": true
+          }
+        }
+      ],
+      "grid_change_C": 0.0015018851455437243,
+      "hottest_discrete_bound_C": 108.46900941519911,
+      "limit_margin_C": 11.53099058480089,
+      "numerical_checks_pass": true,
+      "specified_source_pass": true
+    },
+    {
+      "tilt_deg": 21,
+      "native_conditions": [
+        {
+          "label": "g4_loss_V21_T120_Q82_P500_dt100_M1_v1",
+          "rpm": 500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 0.0001,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        },
+        {
+          "label": "g4_loss_V21_T120_Q82_P500_dt50_M1_v2",
+          "rpm": 500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 5e-05,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        },
+        {
+          "label": "g4_nq3_loss_V21_T120_Q82_N500_dt100_M1_wrapfix_20261118j",
+          "rpm": -500,
+          "id_A": 0,
+          "iq_A": 82,
+          "T_C": 120,
+          "dt_s": 0.0001,
+          "mesh": {
+            "steel_mm": 5,
+            "gap_mm": 0.5
+          }
+        }
+      ],
+      "simulated_external_sources_W": {
+        "stator": 137.14971116101793,
+        "rotor_and_magnet": 15.721017320771203,
+        "housing": 10.0
+      },
+      "rows": [
+        {
+          "spacing_m": 0.0006,
+          "thermal_nodes": 507,
+          "copper_R120_total_W": 1057.256017758621,
+          "external_ON_W": [
+            137.14971116101793,
+            15.721017320771203,
+            10.0
+          ],
+          "cold_6_on_54_off_bound_C": 58.650416139576116,
+          "hot_6_on_54_off_bound_C": 108.48540227138785,
+          "time_upper_bound_change_C": 0.10949951006394087,
+          "time_check": {
+            "step_s": 0.5,
+            "eigen_residual": 1.4432899320127035e-15,
+            "eigen_min_s_inv": 0.0001516003414343185,
+            "periodic_residual_C": 3.708211587297142e-15,
+            "exact_periodic_max_sampled_C": 58.540916629512175,
+            "intersample_padding_C": 0.1094995100639415,
+            "certified_discrete_spatial_periodic_upper_C": 58.650416139576116,
+            "uniform100C_start_all_cycles_upper_C": 108.48540227138785,
+            "BE_periodic_max_C": 58.54128122747696,
+            "BE_vs_exact_max_difference_C": 0.00036459796478283124,
+            "BE_energy_residual_W": 2.279264776916534e-09,
+            "periodic_start_min_C": 50.16501386818826,
+            "below_assumed_limit_from_cold": true,
+            "below_assumed_limit_from_hot": true
+          },
+          "warm_single_ON_crosscheck": {
+            "hot_start_6s_local_R_T_sample_max_C": 101.24163464194686,
+            "hot_start_6s_capped_R120_sample_max_C": 101.31344546932661,
+            "local_R_T_minus_capped_max_C": 2.872013737942325e-11,
+            "comparison_pass": true
+          }
+        },
+        {
+          "spacing_m": 0.0003,
+          "thermal_nodes": 1889,
+          "copper_R120_total_W": 1057.256017758621,
+          "external_ON_W": [
+            137.14971116101793,
+            15.721017320771203,
+            10.0
+          ],
+          "cold_6_on_54_off_bound_C": 58.65191217220531,
+          "hot_6_on_54_off_bound_C": 108.48690447876157,
+          "time_upper_bound_change_C": 0.10949951006392666,
+          "time_check": {
+            "step_s": 0.5,
+            "eigen_residual": 9.96425164601078e-15,
+            "eigen_min_s_inv": 0.0001516005514893238,
+            "periodic_residual_C": 6.6159709913724475e-15,
+            "exact_periodic_max_sampled_C": 58.542412662141366,
+            "intersample_padding_C": 0.10949951006394151,
+            "certified_discrete_spatial_periodic_upper_C": 58.65191217220531,
+            "uniform100C_start_all_cycles_upper_C": 108.48690447876157,
+            "BE_periodic_max_C": 58.54281431385368,
+            "BE_vs_exact_max_difference_C": 0.0004016517123197616,
+            "BE_energy_residual_W": 1.8872729379282305e-08,
+            "periodic_start_min_C": 50.16500769344374,
+            "below_assumed_limit_from_cold": true,
+            "below_assumed_limit_from_hot": true
+          },
+          "warm_single_ON_crosscheck": {
+            "hot_start_6s_local_R_T_sample_max_C": 101.24180870120173,
+            "hot_start_6s_capped_R120_sample_max_C": 101.31362972804243,
+            "local_R_T_minus_capped_max_C": 1.1667111721180845e-11,
+            "comparison_pass": true
+          }
+        }
+      ],
+      "grid_change_C": 0.0015022073737185337,
+      "hottest_discrete_bound_C": 108.48690447876157,
+      "limit_margin_C": 11.513095521238426,
+      "numerical_checks_pass": true,
+      "specified_source_pass": true
+    }
+  ],
+  "all_sampled_source_screens_pass": true,
+  "temperature_bound_scope": "Discrete network with all-phase |I|<=83 A, local R20*1.1, sampled pointwise maxima as specified sources, 6 s ON/54 s zero-loss REST. Not a continuous-current rating.",
+  "native_loss_source_is_full_domain_bound": false,
+  "complete_G4_thermal_release": false,
+  "real_thermal_rating_pass": false,
+  "G4_pass": false
+}

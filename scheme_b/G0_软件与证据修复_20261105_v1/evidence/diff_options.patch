@@ -1,0 +1,11 @@
+--- frozen/matlab/+bweek4/options.m
++++ repair/matlab/+bweek4/options.m
+@@ -1,6 +1,8 @@
+ function o=options(root,variant,cfg)
+ p=jsondecode(fileread(fullfile(root,'config/protocol.json')));m=jsondecode(fileread(fullfile(root,'config/week3_margin.json')));
++signature=bweek4.validate_calibration_contract(root,p);
+ o=struct('limit_Nm',p.limit_Nm,'margin_Nm',repmat(m.margin_Nm(:)',3,1),'audit_margin_Nm',repmat(m.margin_Nm(:)',3,1),'guard',p.guard);
++o.contract_signature=signature;o.diagnostics=p.g0_diagnostics;
+ o.context_margin=[];o.monitor_threshold=[Inf Inf];
+ if contains(variant,'context')||strcmp(variant,'guard_global')
+  c=jsondecode(fileread(fullfile(root,'config/context_calibration.json')));assert(strcmp(c.status,'FROZEN_FROM_CALIBRATION_ONLY'));

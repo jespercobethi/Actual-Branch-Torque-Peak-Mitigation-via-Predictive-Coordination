@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-10T16:56:12.397424+00:00",
+  "status": "FAILED_INDEPENDENT_VALIDATION_RETAINED_NOT_REUSED_AS_UNSEEN",
+  "failure_receipt_sha256": "6da315f907d3988812ab7b9908e690f270590d0023b9e890b51537ab35a9198f",
+  "original_seeds": [
+    3396100,
+    3396200,
+    3396300
+  ],
+  "negative_examples": [
+    "primaryV049:fullcapacity_spurious_intervention/currentpeak",
+    "stressS012:reverse_and_tracking_worsening"
+  ],
+  "allowed_future_use": "Explicit observed regression only. Any revised policy requires a different newly frozen independent cohort.",
+  "next_unused_seed_bases": {
+    "calibration": 3397100,
+    "primary": 3397200,
+    "stress": 3397300
+  }
+}

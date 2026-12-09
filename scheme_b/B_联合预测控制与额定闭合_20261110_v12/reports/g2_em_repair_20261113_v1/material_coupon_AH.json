@@ -1,0 +1,93 @@
+{
+  "utc": "2026-11-12T17:40:01.786351+00:00",
+  "status": "COUPON_COMPLETE",
+  "points": [
+    {
+      "temperature_C": 20,
+      "imposed_B_T": 0.0,
+      "actual_mean_B_T": 6.497277866363189e-32,
+      "expected_H_A_m": -952222.7488151658,
+      "actual_mean_H_A_m": -952222.7499999999,
+      "B_abs_error_T": 6.497277866363189e-32,
+      "H_relative_error": 1.2442824459090124e-09,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 5.719000000011874
+    },
+    {
+      "temperature_C": 20,
+      "imposed_B_T": 0.4,
+      "actual_mean_B_T": 0.4000000189989806,
+      "expected_H_A_m": -645255.3191489362,
+      "actual_mean_H_A_m": -645252.4800754457,
+      "B_abs_error_T": 1.8998980555462452e-08,
+      "H_relative_error": 4.399922644903523e-06,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 5.9689999999827705
+    },
+    {
+      "temperature_C": 20,
+      "imposed_B_T": 0.8,
+      "actual_mean_B_T": 0.8000000379979612,
+      "expected_H_A_m": -337808.5106382978,
+      "actual_mean_H_A_m": -337808.51056806813,
+      "B_abs_error_T": 3.7997961110924905e-08,
+      "H_relative_error": 2.0789794917496726e-10,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 5.98399999999674
+    },
+    {
+      "temperature_C": 120,
+      "imposed_B_T": 0.0,
+      "actual_mean_B_T": 7.181201852296157e-32,
+      "expected_H_A_m": -836698.5294117647,
+      "actual_mean_H_A_m": -835000.0000000002,
+      "B_abs_error_T": 7.181201852296157e-32,
+      "H_relative_error": 0.0020300375249357808,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 7.782000000006519
+    },
+    {
+      "temperature_C": 120,
+      "imposed_B_T": 0.4,
+      "actual_mean_B_T": 0.4000000189989806,
+      "expected_H_A_m": -530461.5384615384,
+      "actual_mean_H_A_m": -530461.5385622083,
+      "B_abs_error_T": 1.8998980555462452e-08,
+      "H_relative_error": 1.8977797525370898e-10,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 6.0
+    },
+    {
+      "temperature_C": 120,
+      "imposed_B_T": 0.8,
+      "actual_mean_B_T": 0.800000037997961,
+      "expected_H_A_m": -223823.5294117647,
+      "actual_mean_H_A_m": -223823.52938138306,
+      "B_abs_error_T": 3.79979609999026e-08,
+      "H_relative_error": 1.3573923265700977e-10,
+      "B_pass": true,
+      "H_pass": true,
+      "solve_elapsed_s": 5.937000000005355
+    }
+  ],
+  "projects": [
+    {
+      "project": "E:\\B_G2_em_20261113_v1\\models\\MaterialCouponAH20C\\MaterialCouponAH20C.aedt",
+      "sha256": "d2fd0bc6c87692ad65cfb12f0a22298aaa19a56e21e2b2a0f2f39fe00bd4510b",
+      "reopened_fields_match": true
+    },
+    {
+      "project": "E:\\B_G2_em_20261113_v1\\models\\MaterialCouponAH120C\\MaterialCouponAH120C.aedt",
+      "sha256": "fcd203b68dac6ca79dd45d00aae94c81e7b3182fd7d1e24732dce30f1d5eab04",
+      "reopened_fields_match": true
+    }
+  ],
+  "all_pass": true,
+  "elapsed_s": 125.875,
+  "G1_unchanged": true
+}

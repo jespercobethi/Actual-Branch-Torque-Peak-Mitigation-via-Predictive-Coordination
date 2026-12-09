@@ -1,0 +1,108 @@
+{
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "evidence": "HYPOTHETICAL_NEW_REFERENCE_NOT_SENIOR_ORIGINAL_MACHINE",
+  "route": "R_proto_80A_peak_200rpm_200V_design_simulation",
+  "units": {
+    "length": "mm",
+    "current": "phase peak A = dq amplitude for balanced sinusoidal source",
+    "voltage": "phase peak V unless explicitly suffixed",
+    "resistance": "phase ohm at 20 C",
+    "turns": "series turns per coil, single parallel path"
+  },
+  "geometry": {
+    "stator_outer_radius_mm": 155,
+    "stator_bore_radius_mm": 105,
+    "rotor_outer_radius_mm": 104,
+    "rotor_shaft_radius_mm": 37.5,
+    "stack_length_mm": 180,
+    "slots": 36,
+    "poles": 6,
+    "slot_inner_radius_mm": 107,
+    "slot_outer_radius_mm": 137,
+    "slot_width_mm": 7.0,
+    "slot_opening_width_mm": 3.0,
+    "slot_opening_outer_radius_mm": 108,
+    "magnet_length_mm": 42,
+    "magnet_thickness_mm": 5.5,
+    "magnet_pair_tilt_deg": 20,
+    "magnet_inner_joint_radius_mm": 76,
+    "bridge_minimum_mm": 1.5,
+    "coil_radial_inner_clearance_mm": 2.0,
+    "coil_radial_outer_clearance_mm": 2.0,
+    "coil_interlayer_gap_mm": 2.0,
+    "coil_side_margin_mm": 0.2
+  },
+  "winding": {
+    "layers": 2,
+    "coil_pitch_slots": 5,
+    "turns_per_coil": 3,
+    "parallel_paths": 1,
+    "connection": "star",
+    "strands_parallel_per_turn": 1,
+    "fill_factor_assumed": 0.5,
+    "end_turn_extra_length_per_turn_m": 0.35
+  },
+  "materials": {
+    "steel": {
+      "name": "DW465_50_library",
+      "density_kg_m3": 7700,
+      "nonlinear_BH_available": true,
+      "BH_source": "em/material_library_receipt.json"
+    },
+    "magnet": {
+      "name": "Arnold_Magnetics_N38AH_temperature_library",
+      "curve_temperatures_C": [
+        20,
+        80,
+        120
+      ],
+      "manufacturer_grade_selected_for_new_reference_only": true,
+      "physical_batch_identified": false,
+      "source": "E:/AnsysEM/v242/Win64/syslib/ArnoldMagnetics.amat",
+      "density_kg_m3": 7500,
+      "conductivity_axial_S_m": 555555.5555555556,
+      "conductivity_basis": "N38AH manufacturer datasheet180 microohm cm; no reuse of N38UH anisotropic resistivity",
+      "specific_heat_J_kgK": 460,
+      "grade": "N38AH",
+      "manufacturer_datasheet": "https://www.arnoldmagnetics.com/wp-content/uploads/2017/11/N38AH-151021.pdf",
+      "temperature_curve_available": true
+    },
+    "copper": {
+      "conductivity_S_m": 58000000,
+      "density_kg_m3": 8960,
+      "alpha_R_per_K": 0.00393
+    }
+  },
+  "field": {
+    "solution": "Magnetostatic",
+    "rotor_angle_deg": 0,
+    "current_phase_peak_A": 80,
+    "load_angle_electrical_deg": 90,
+    "mesh_max_lengths_mm": [
+      5,
+      3,
+      2
+    ],
+    "max_passes": 8,
+    "relative_energy_error_percent": 1,
+    "operating_points": [
+      "open-circuit flux to define dq",
+      "80 A phase-peak q-axis load with three mesh levels"
+    ]
+  },
+  "unknowns": [
+    "Actual manufactured geometry and tolerances",
+    "Physical material batch identification",
+    "Temperature-dependent steel/loss curves beyond the named installed library",
+    "Real cooling,duty and thermal limits",
+    "Real mechanical strength and protection limits"
+  ],
+  "prohibited_claims": [
+    "replication of senior original machine",
+    "actual manufactured material identification",
+    "real thermal rating",
+    "G1 Mf replacement",
+    "full joint control design validation"
+  ],
+  "scope_addendum": "Same hypothetical geometry; nonlinear installed-library steel, still hypothetical PM and unverified real cooling/rating"
+}

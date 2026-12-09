@@ -1,0 +1,5 @@
+{
+  "early_summary_attempt": "build_week4_summary.py started before the final read-only trajectory audit had finished; missing validation_trajectory_checks.json caused an explicit FileNotFoundError.",
+  "resolution": "Wait for the audit process and rebuild derived summaries. No primary simulation repeated and no controller, frozen configuration or raw trajectory changed.",
+  "task_failure_receipts": "This was a postprocessing dependency timing error, not a simulation task failure."
+}

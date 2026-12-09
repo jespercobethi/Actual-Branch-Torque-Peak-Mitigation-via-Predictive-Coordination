@@ -1,0 +1,645 @@
+{
+  "status": "PASS_DECLARED_CLOSED_LOOP_C_BACKEND_WITH_MATLAB_INPUT_AND_TWO_READBACKS",
+  "utc": "2026-11-09T17:18:35.133277+00:00",
+  "fully_recomputed_trajectories": 96,
+  "all96_C_process_exit_codes_zero": true,
+  "controller_updates": 576000,
+  "current_PI_updates": 5760000,
+  "holding_window_torque_scalar_checks": 4386774,
+  "independent_raw_metric_checks": 1536,
+  "maximum_state_difference_per_component": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_other_differences": {
+    "tau": 0,
+    "Te": 0,
+    "energy": 3.410605131648481e-13,
+    "measurements": 0,
+    "sampled_power": 4.547473508864641e-13,
+    "voltage": 0,
+    "raw_voltage": 0,
+    "iq_requested": 0,
+    "iq_applied": 0,
+    "monitor": 0,
+    "correction": 0,
+    "held_tau": 0,
+    "outer_lower": 0,
+    "outer_upper": 0
+  },
+  "MATLAB_input_export_exit": 0,
+  "MATLAB_independent_readback_exits": [
+    0,
+    0
+  ],
+  "readback_physical_identity_checks": 89376,
+  "protected_timing": {
+    "samples": 576000,
+    "all96_instance_first_periods_included": true,
+    "warmup_periods_excluded": 0,
+    "p99_ms": 0.01759999990463257,
+    "maximum_ms": 0.557200014591217,
+    "one_ms_target_met": true,
+    "outliers_filtered": 0,
+    "scope": "FullCnumericperiodwithmeasurement/frame/referencevalueassembly,controller/monitor/outerhull,10chronologicalPI/physicalcap+voltageprojection+RK4plantstepsandtracememorystores. Rawreferencevaluespreloaded,notprofilegeneration. FileIO/cache/bufferallocationoutside. NohardwareWCET.",
+    "numeric_checksum_overhead_included": true,
+    "hardware_WCET_certified": false
+  },
+  "malformed_input_exit_code": 82,
+  "malformed_input_created_no_output": true,
+  "new_statistical_units_from_reproduction": 0,
+  "original_MATLAB_native_heap_defect_resolved": false,
+  "old_long_and_bounded4_failed_routes_reclassified": false,
+  "original_controller_policy_changed": false,
+  "real_machine_rating_complete": false,
+  "per_case_timing": [
+    {
+      "case_id": "W001",
+      "p99_ms": 0.015101001858711265,
+      "maximum_ms": 0.18380004167556763,
+      "first_period_ms": 0.18380004167556763
+    },
+    {
+      "case_id": "W002",
+      "p99_ms": 0.014699995517730713,
+      "maximum_ms": 0.20020002126693726,
+      "first_period_ms": 0.20020002126693726
+    },
+    {
+      "case_id": "W003",
+      "p99_ms": 0.014601038098335288,
+      "maximum_ms": 0.25609999895095825,
+      "first_period_ms": 0.17500001192092896
+    },
+    {
+      "case_id": "W004",
+      "p99_ms": 0.014299988746643066,
+      "maximum_ms": 0.1698000431060791,
+      "first_period_ms": 0.1698000431060791
+    },
+    {
+      "case_id": "W005",
+      "p99_ms": 0.014500021934509277,
+      "maximum_ms": 0.24950003623962402,
+      "first_period_ms": 0.24950003623962402
+    },
+    {
+      "case_id": "W006",
+      "p99_ms": 0.014901028275489829,
+      "maximum_ms": 0.1751999855041504,
+      "first_period_ms": 0.1751999855041504
+    },
+    {
+      "case_id": "W007",
+      "p99_ms": 0.017799974083900452,
+      "maximum_ms": 0.17659997940063477,
+      "first_period_ms": 0.17659997940063477
+    },
+    {
+      "case_id": "W008",
+      "p99_ms": 0.016301022171974204,
+      "maximum_ms": 0.19290000200271606,
+      "first_period_ms": 0.19290000200271606
+    },
+    {
+      "case_id": "W009",
+      "p99_ms": 0.015901015400886558,
+      "maximum_ms": 0.1686999797821045,
+      "first_period_ms": 0.1686999797821045
+    },
+    {
+      "case_id": "W010",
+      "p99_ms": 0.014199972152709961,
+      "maximum_ms": 0.19620001316070557,
+      "first_period_ms": 0.19620001316070557
+    },
+    {
+      "case_id": "W011",
+      "p99_ms": 0.014900969266891502,
+      "maximum_ms": 0.20520001649856567,
+      "first_period_ms": 0.20520001649856567
+    },
+    {
+      "case_id": "W012",
+      "p99_ms": 0.015401992797851606,
+      "maximum_ms": 0.16470003128051758,
+      "first_period_ms": 0.16470003128051758
+    },
+    {
+      "case_id": "W013",
+      "p99_ms": 0.0163000226020813,
+      "maximum_ms": 0.17820000648498535,
+      "first_period_ms": 0.17820000648498535
+    },
+    {
+      "case_id": "W014",
+      "p99_ms": 0.01569998323917389,
+      "maximum_ms": 0.16439998149871826,
+      "first_period_ms": 0.16439998149871826
+    },
+    {
+      "case_id": "W015",
+      "p99_ms": 0.014699995517730713,
+      "maximum_ms": 0.23640000820159912,
+      "first_period_ms": 0.18219995498657227
+    },
+    {
+      "case_id": "W016",
+      "p99_ms": 0.015300976037979148,
+      "maximum_ms": 0.17970001697540283,
+      "first_period_ms": 0.17970001697540283
+    },
+    {
+      "case_id": "W017",
+      "p99_ms": 0.015900015830993652,
+      "maximum_ms": 0.17660003900527954,
+      "first_period_ms": 0.17660003900527954
+    },
+    {
+      "case_id": "W018",
+      "p99_ms": 0.016000032424926758,
+      "maximum_ms": 0.19699996709823608,
+      "first_period_ms": 0.19699996709823608
+    },
+    {
+      "case_id": "W019",
+      "p99_ms": 0.017500983476638816,
+      "maximum_ms": 0.16920000314712524,
+      "first_period_ms": 0.16920000314712524
+    },
+    {
+      "case_id": "W020",
+      "p99_ms": 0.016901003122329734,
+      "maximum_ms": 0.21650004386901855,
+      "first_period_ms": 0.21650004386901855
+    },
+    {
+      "case_id": "W021",
+      "p99_ms": 0.013801024556159995,
+      "maximum_ms": 0.17020004987716675,
+      "first_period_ms": 0.17020004987716675
+    },
+    {
+      "case_id": "W022",
+      "p99_ms": 0.016699970364570618,
+      "maximum_ms": 0.17549997568130493,
+      "first_period_ms": 0.17549997568130493
+    },
+    {
+      "case_id": "W023",
+      "p99_ms": 0.017199993133544922,
+      "maximum_ms": 0.557200014591217,
+      "first_period_ms": 0.557200014591217
+    },
+    {
+      "case_id": "W024",
+      "p99_ms": 0.0163000226020813,
+      "maximum_ms": 0.16260004043579102,
+      "first_period_ms": 0.16260004043579102
+    },
+    {
+      "case_id": "W025",
+      "p99_ms": 0.01690000295639038,
+      "maximum_ms": 0.16759997606277466,
+      "first_period_ms": 0.16759997606277466
+    },
+    {
+      "case_id": "W026",
+      "p99_ms": 0.013799965381622314,
+      "maximum_ms": 0.17489999532699585,
+      "first_period_ms": 0.17489999532699585
+    },
+    {
+      "case_id": "W027",
+      "p99_ms": 0.017100036144256592,
+      "maximum_ms": 0.2580000162124634,
+      "first_period_ms": 0.16939997673034668
+    },
+    {
+      "case_id": "W028",
+      "p99_ms": 0.01719999372959137,
+      "maximum_ms": 0.2612999677658081,
+      "first_period_ms": 0.16220003366470337
+    },
+    {
+      "case_id": "W029",
+      "p99_ms": 0.016099989414215088,
+      "maximum_ms": 0.18310004472732544,
+      "first_period_ms": 0.18310004472732544
+    },
+    {
+      "case_id": "W030",
+      "p99_ms": 0.013700008392333984,
+      "maximum_ms": 0.2070000171661377,
+      "first_period_ms": 0.2070000171661377
+    },
+    {
+      "case_id": "W031",
+      "p99_ms": 0.025401042103767417,
+      "maximum_ms": 0.23110002279281616,
+      "first_period_ms": 0.23110002279281616
+    },
+    {
+      "case_id": "W032",
+      "p99_ms": 0.01680098652839663,
+      "maximum_ms": 0.23070001602172852,
+      "first_period_ms": 0.23070001602172852
+    },
+    {
+      "case_id": "W033",
+      "p99_ms": 0.021399974822998047,
+      "maximum_ms": 0.20480000972747803,
+      "first_period_ms": 0.20480000972747803
+    },
+    {
+      "case_id": "W034",
+      "p99_ms": 0.013999998569488525,
+      "maximum_ms": 0.1873999834060669,
+      "first_period_ms": 0.17370003461837769
+    },
+    {
+      "case_id": "W035",
+      "p99_ms": 0.020601020455360435,
+      "maximum_ms": 0.19999998807907104,
+      "first_period_ms": 0.19999998807907104
+    },
+    {
+      "case_id": "W036",
+      "p99_ms": 0.015502008795738265,
+      "maximum_ms": 0.16029995679855347,
+      "first_period_ms": 0.16029995679855347
+    },
+    {
+      "case_id": "W037",
+      "p99_ms": 0.014600038528442383,
+      "maximum_ms": 0.18949997425079346,
+      "first_period_ms": 0.18949997425079346
+    },
+    {
+      "case_id": "W038",
+      "p99_ms": 0.015299975872039795,
+      "maximum_ms": 0.2595999836921692,
+      "first_period_ms": 0.18269997835159302
+    },
+    {
+      "case_id": "W039",
+      "p99_ms": 0.015401051640510581,
+      "maximum_ms": 0.241100013256073,
+      "first_period_ms": 0.16179996728897095
+    },
+    {
+      "case_id": "W040",
+      "p99_ms": 0.018101023435592674,
+      "maximum_ms": 0.2536999583244324,
+      "first_period_ms": 0.1777999997138977
+    },
+    {
+      "case_id": "T001",
+      "p99_ms": 0.01389998197555542,
+      "maximum_ms": 0.18609994649887085,
+      "first_period_ms": 0.18609994649887085
+    },
+    {
+      "case_id": "T002",
+      "p99_ms": 0.017300009727478027,
+      "maximum_ms": 0.18970000743865967,
+      "first_period_ms": 0.17339998483657837
+    },
+    {
+      "case_id": "T003",
+      "p99_ms": 0.015601025223732017,
+      "maximum_ms": 0.194100022315979,
+      "first_period_ms": 0.1853000521659851
+    },
+    {
+      "case_id": "T004",
+      "p99_ms": 0.017399966716766357,
+      "maximum_ms": 0.20010000467300415,
+      "first_period_ms": 0.20010000467300415
+    },
+    {
+      "case_id": "T005",
+      "p99_ms": 0.018699944615364075,
+      "maximum_ms": 0.1679999828338623,
+      "first_period_ms": 0.1679999828338623
+    },
+    {
+      "case_id": "T006",
+      "p99_ms": 0.017401025891304038,
+      "maximum_ms": 0.16909998655319214,
+      "first_period_ms": 0.16909998655319214
+    },
+    {
+      "case_id": "T007",
+      "p99_ms": 0.01419997274875641,
+      "maximum_ms": 0.16820001602172852,
+      "first_period_ms": 0.16820001602172852
+    },
+    {
+      "case_id": "T008",
+      "p99_ms": 0.014601038098335288,
+      "maximum_ms": 0.2257000207901001,
+      "first_period_ms": 0.2257000207901001
+    },
+    {
+      "case_id": "T009",
+      "p99_ms": 0.016300963163375877,
+      "maximum_ms": 0.26190000772476196,
+      "first_period_ms": 0.16369998455047607
+    },
+    {
+      "case_id": "T010",
+      "p99_ms": 0.018899977207183838,
+      "maximum_ms": 0.21969997882843018,
+      "first_period_ms": 0.21969997882843018
+    },
+    {
+      "case_id": "T011",
+      "p99_ms": 0.018700003623962402,
+      "maximum_ms": 0.1735999584197998,
+      "first_period_ms": 0.1735999584197998
+    },
+    {
+      "case_id": "T012",
+      "p99_ms": 0.020901010632514976,
+      "maximum_ms": 0.19999998807907104,
+      "first_period_ms": 0.19999998807907104
+    },
+    {
+      "case_id": "T013",
+      "p99_ms": 0.020201013684272788,
+      "maximum_ms": 0.19439995288848877,
+      "first_period_ms": 0.19439995288848877
+    },
+    {
+      "case_id": "T014",
+      "p99_ms": 0.01570198297500615,
+      "maximum_ms": 0.1949000358581543,
+      "first_period_ms": 0.1949000358581543
+    },
+    {
+      "case_id": "T015",
+      "p99_ms": 0.01389998197555542,
+      "maximum_ms": 0.18580001592636108,
+      "first_period_ms": 0.18580001592636108
+    },
+    {
+      "case_id": "T016",
+      "p99_ms": 0.019299983978271484,
+      "maximum_ms": 0.16829997301101685,
+      "first_period_ms": 0.16829997301101685
+    },
+    {
+      "case_id": "R001",
+      "p99_ms": 0.01660001277923584,
+      "maximum_ms": 0.23570001125335693,
+      "first_period_ms": 0.18360000848770142
+    },
+    {
+      "case_id": "R002",
+      "p99_ms": 0.018701003789901756,
+      "maximum_ms": 0.21170002222061157,
+      "first_period_ms": 0.19179999828338623
+    },
+    {
+      "case_id": "R003",
+      "p99_ms": 0.016500996351242088,
+      "maximum_ms": 0.17069995403289795,
+      "first_period_ms": 0.17069995403289795
+    },
+    {
+      "case_id": "R004",
+      "p99_ms": 0.020001040101051352,
+      "maximum_ms": 0.18889999389648438,
+      "first_period_ms": 0.18889999389648438
+    },
+    {
+      "case_id": "R005",
+      "p99_ms": 0.02080099403858187,
+      "maximum_ms": 0.19840002059936523,
+      "first_period_ms": 0.19840002059936523
+    },
+    {
+      "case_id": "R006",
+      "p99_ms": 0.020802994370460577,
+      "maximum_ms": 0.2594999670982361,
+      "first_period_ms": 0.21549999713897705
+    },
+    {
+      "case_id": "R007",
+      "p99_ms": 0.018700003623962402,
+      "maximum_ms": 0.2778000235557556,
+      "first_period_ms": 0.1981000304222107
+    },
+    {
+      "case_id": "R008",
+      "p99_ms": 0.020303030014038152,
+      "maximum_ms": 0.19630002975463867,
+      "first_period_ms": 0.19630002975463867
+    },
+    {
+      "case_id": "R009",
+      "p99_ms": 0.019901023507118247,
+      "maximum_ms": 0.20179998874664307,
+      "first_period_ms": 0.20179998874664307
+    },
+    {
+      "case_id": "R010",
+      "p99_ms": 0.019903023838996954,
+      "maximum_ms": 0.19910001754760742,
+      "first_period_ms": 0.19910001754760742
+    },
+    {
+      "case_id": "R011",
+      "p99_ms": 0.014799953103065491,
+      "maximum_ms": 0.20480000972747803,
+      "first_period_ms": 0.20480000972747803
+    },
+    {
+      "case_id": "R012",
+      "p99_ms": 0.02120000123977661,
+      "maximum_ms": 0.27059996128082275,
+      "first_period_ms": 0.19779998064041138
+    },
+    {
+      "case_id": "R013",
+      "p99_ms": 0.017099976539611816,
+      "maximum_ms": 0.15720003843307495,
+      "first_period_ms": 0.15720003843307495
+    },
+    {
+      "case_id": "R014",
+      "p99_ms": 0.0181999808549881,
+      "maximum_ms": 0.18309998512268066,
+      "first_period_ms": 0.17089998722076416
+    },
+    {
+      "case_id": "R015",
+      "p99_ms": 0.016202005743980452,
+      "maximum_ms": 0.20840001106262207,
+      "first_period_ms": 0.16969996690750122
+    },
+    {
+      "case_id": "R016",
+      "p99_ms": 0.02290298521518714,
+      "maximum_ms": 0.19940000772476196,
+      "first_period_ms": 0.19940000772476196
+    },
+    {
+      "case_id": "R017",
+      "p99_ms": 0.016499996185302734,
+      "maximum_ms": 0.19900000095367432,
+      "first_period_ms": 0.19900000095367432
+    },
+    {
+      "case_id": "R018",
+      "p99_ms": 0.017699957489967347,
+      "maximum_ms": 0.19840002059936523,
+      "first_period_ms": 0.19840002059936523
+    },
+    {
+      "case_id": "R019",
+      "p99_ms": 0.021101984977722213,
+      "maximum_ms": 0.24350005388259888,
+      "first_period_ms": 0.24350005388259888
+    },
+    {
+      "case_id": "R020",
+      "p99_ms": 0.017301009297370933,
+      "maximum_ms": 0.17010003328323364,
+      "first_period_ms": 0.17010003328323364
+    },
+    {
+      "case_id": "R021",
+      "p99_ms": 0.019299983978271484,
+      "maximum_ms": 0.20389997959136963,
+      "first_period_ms": 0.1832999587059021
+    },
+    {
+      "case_id": "R022",
+      "p99_ms": 0.01840001344680786,
+      "maximum_ms": 0.19600003957748413,
+      "first_period_ms": 0.19600003957748413
+    },
+    {
+      "case_id": "R023",
+      "p99_ms": 0.01830099642276766,
+      "maximum_ms": 0.2297000288963318,
+      "first_period_ms": 0.18709999322891235
+    },
+    {
+      "case_id": "R024",
+      "p99_ms": 0.02230100452899935,
+      "maximum_ms": 0.22020000219345093,
+      "first_period_ms": 0.19699996709823608
+    },
+    {
+      "case_id": "Q001",
+      "p99_ms": 0.021201001405715965,
+      "maximum_ms": 0.23499995470046997,
+      "first_period_ms": 0.19439995288848877
+    },
+    {
+      "case_id": "Q002",
+      "p99_ms": 0.019300984144210838,
+      "maximum_ms": 0.19489997625350952,
+      "first_period_ms": 0.19489997625350952
+    },
+    {
+      "case_id": "Q003",
+      "p99_ms": 0.016200006008148193,
+      "maximum_ms": 0.1687999963760376,
+      "first_period_ms": 0.1687999963760376
+    },
+    {
+      "case_id": "Q004",
+      "p99_ms": 0.015501008629798911,
+      "maximum_ms": 0.16830003261566162,
+      "first_period_ms": 0.16830003261566162
+    },
+    {
+      "case_id": "Q005",
+      "p99_ms": 0.013900041580200195,
+      "maximum_ms": 0.18209999799728394,
+      "first_period_ms": 0.18209999799728394
+    },
+    {
+      "case_id": "Q006",
+      "p99_ms": 0.022300004959106445,
+      "maximum_ms": 0.1970999836921692,
+      "first_period_ms": 0.1970999836921692
+    },
+    {
+      "case_id": "Q007",
+      "p99_ms": 0.015899956822395325,
+      "maximum_ms": 0.171999990940094,
+      "first_period_ms": 0.171999990940094
+    },
+    {
+      "case_id": "Q008",
+      "p99_ms": 0.013700008392333984,
+      "maximum_ms": 0.1881999969482422,
+      "first_period_ms": 0.1881999969482422
+    },
+    {
+      "case_id": "Q009",
+      "p99_ms": 0.017299950122833252,
+      "maximum_ms": 0.1962999701499939,
+      "first_period_ms": 0.1962999701499939
+    },
+    {
+      "case_id": "Q010",
+      "p99_ms": 0.019102010130882308,
+      "maximum_ms": 0.18720000982284546,
+      "first_period_ms": 0.18720000982284546
+    },
+    {
+      "case_id": "Q011",
+      "p99_ms": 0.019101009964942954,
+      "maximum_ms": 0.17229998111724854,
+      "first_period_ms": 0.17229998111724854
+    },
+    {
+      "case_id": "Q012",
+      "p99_ms": 0.0214009749889374,
+      "maximum_ms": 0.20080000162124634,
+      "first_period_ms": 0.20080000162124634
+    },
+    {
+      "case_id": "Q013",
+      "p99_ms": 0.01940000057220459,
+      "maximum_ms": 0.2028999924659729,
+      "first_period_ms": 0.2028999924659729
+    },
+    {
+      "case_id": "Q014",
+      "p99_ms": 0.02090001106262207,
+      "maximum_ms": 0.20069998502731323,
+      "first_period_ms": 0.20069998502731323
+    },
+    {
+      "case_id": "Q015",
+      "p99_ms": 0.023402008414268538,
+      "maximum_ms": 0.20160001516342163,
+      "first_period_ms": 0.19840002059936523
+    },
+    {
+      "case_id": "Q016",
+      "p99_ms": 0.02040104627609255,
+      "maximum_ms": 0.19789999723434448,
+      "first_period_ms": 0.19789999723434448
+    }
+  ]
+}

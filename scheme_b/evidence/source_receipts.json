@@ -1,0 +1,142 @@
+﻿{
+    "purpose":  "Week-1 deliverable receipts for route B (motor design + actual branch torque peak constraints)",
+    "date":  "2026-10-24",
+    "protocol_version":  "motor_data_integrated_replan_v3",
+    "matlab":  "9.11.0.1769968 (R2021b)",
+    "scope":  "Read-only postprocessing and algebraic audit. No new simulation, no motor design, no field solution.",
+    "inputs":  [
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\requirements_summary.json",
+                       "bytes":  11880,
+                       "sha256":  "130760fd2114311aa5b5065fcb41a9fad6ee7af76e2668922ff4e413a7b4e043"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\stage1_validation.json",
+                       "bytes":  386,
+                       "sha256":  "bf956d0778fe148efb768d2b35624f3a988649b36299be12c2fdec1a4cda17c4"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\baseline_motor_reference.json",
+                       "bytes":  1551,
+                       "sha256":  "abd6f481ab800e7d59c0dc70053d9ab10e33faf803f3d7b7352b88ff0b3248ba"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\参数来源与处置台账.csv",
+                       "bytes":  3258,
+                       "sha256":  "8c77d0a4f5ce25c692963b1162a4c9e8751ab987f509fcc89f79fe2512944f4f"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\source_trajectory_manifest.json",
+                       "bytes":  106630,
+                       "sha256":  "8b8d1d12e1f7c17fbfc3150195b17cb9082cc36667adee9340a042bb0d9cb75b"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\branch_requirements.csv",
+                       "bytes":  1040707,
+                       "sha256":  "8533eed289acc82b11f7c88967da9ab8a3f92d7371c2b6ccfa68ee754b0fbb7d"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\window_requirements.csv",
+                       "bytes":  632290,
+                       "sha256":  "d8ac4e5e9c9fda7531f12d387776edddb67c6631126c6126630d18e1d7582404"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\frozen_metric_checks.csv",
+                       "bytes":  299411,
+                       "sha256":  "02cadb3741e86d80337ed532e75fd8c2bca1772d45a7926214e5c8822662688b"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\00_总览与共同实验协议.md",
+                       "bytes":  18364,
+                       "sha256":  "cc41cd3dc859a5e7f88af6e8c70f1157301cef51d8ad20afc92d942efe937a94"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\B_实际支路转矩峰值约束.md",
+                       "bytes":  12697,
+                       "sha256":  "818586a76395ef85da18d8a667c9d179cc4554756fe32b9912a0bfd92507e9ec"
+                   },
+                   {
+                       "path":  "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\replan_evidence_20261024\\planning_evidence.json",
+                       "bytes":  17756,
+                       "sha256":  "aa6037ac4ad7bb030ddd0918fa51f865f28ac4ede566aabb439cab4608a35f5e"
+                   }
+               ],
+    "outputs":  [
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\01_数据依据与峰值事件定位.md",
+                        "bytes":  6679,
+                        "sha256":  "75d192bfa56cd857bef6be1fd5f34563cfa6bbf32cc94a12fd6d1e0e90c3277d"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\02_电机单位审计.md",
+                        "bytes":  5768,
+                        "sha256":  "03deecb5670399c655d87258a8226536a484a4481ce04ab4a7cac50e23cce785"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\03_任务谱与限值来源登记.md",
+                        "bytes":  6974,
+                        "sha256":  "95bfd9fceccf77c254ec67a65163946a4cfef6f59ccd0cca644a71a193691e79"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\04_设计接口与参数契约.md",
+                        "bytes":  7098,
+                        "sha256":  "f21cbfe2cb4781420a69b6f081cee35ea5ba25eff9be48f9fd94da0346da922b"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\05_额定路线对照_R_ref与R_task.md",
+                        "bytes":  4252,
+                        "sha256":  "9f02eee9533ffd7662bcf9ab471fee758e8abae575462199e9d6b8a3e892d59f"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\06_未定项与M_f可并行开发范围.md",
+                        "bytes":  6019,
+                        "sha256":  "fa66894c3b0adc66ca536899fd00a4eac549ad7f665ea56dbe3704414a9a2ad8"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\README_第一周交付索引.md",
+                        "bytes":  5622,
+                        "sha256":  "d317dbcf6331617310df6b898fee0d9fd5b6f58925a3b3eebc3100c3893ae178"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_parameter_spread.csv",
+                        "bytes":  597,
+                        "sha256":  "c9ab4682f6f91d95c1c00044ef45c3999855a25e8979a450b404142977bd034d"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_case_summary.csv",
+                        "bytes":  53570,
+                        "sha256":  "230951eab575f93d2a8238672753c0d7d2f783f6bb784308168db53e3bf523c6"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_pair_comparison.csv",
+                        "bytes":  26201,
+                        "sha256":  "2f76e8992dc73b645dd36753f20c2ad7e7d1b885ed273faa30c08a0f2b858527"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_summary.json",
+                        "bytes":  10588,
+                        "sha256":  "74cb17c6456d01e90bef6484a15ef3fb87fc373f187b7b173d60f67c5573afc7"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_tau_peak_events.csv",
+                        "bytes":  485974,
+                        "sha256":  "b84c66cec6a40f241518f44819e25a117f0a7324d5008a40149beff97ec6fb9c"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\data\\week1_unit_audit.json",
+                        "bytes":  12952,
+                        "sha256":  "a4bfbc8d50c34f15915959019085a9b0ea77165fcaf66f5ac137e04cb87a2172"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\matlab\\week1_peak_event_localization.m",
+                        "bytes":  13485,
+                        "sha256":  "c1e33d00300dd88af43dc02f238121d2a8703c6630f47cb21482343631014c40"
+                    },
+                    {
+                        "path":  "D:\\三电机设计与实际支路峰值约束\\matlab\\week1_unit_audit.m",
+                        "bytes":  10373,
+                        "sha256":  "88b510ffa1319a6c14bcf30dfeab0e45ed0ed158cffcae0cbdb43460c8e5ae50"
+                    }
+                ],
+    "note":  "This receipt file is excluded from its own hash list. Source trajectory hashes are in source_trajectory_manifest.json (400 MAT files)."
+}

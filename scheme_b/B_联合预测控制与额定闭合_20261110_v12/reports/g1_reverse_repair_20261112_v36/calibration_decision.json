@@ -1,0 +1,909 @@
+{
+  "utc": "2026-11-12T10:46:48.892588+00:00",
+  "status": "CALIBRATION_COMPLETE",
+  "policy": "risk_s45_e1000_a10",
+  "trajectory_joint_pass": null,
+  "decisions": [],
+  "input_cases": [
+    {
+      "case": "K001",
+      "cohort": "calibration",
+      "plant_seed": 3399101,
+      "noise_seed": 3399100001,
+      "original_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+      "executed_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K002",
+      "cohort": "calibration",
+      "plant_seed": 3399102,
+      "noise_seed": 3399100002,
+      "original_sha256": "9ceb9401097b0bcbb8a909cc28d358af00f96a22fbd71a202a0d48800ea96547",
+      "executed_sha256": "9ceb9401097b0bcbb8a909cc28d358af00f96a22fbd71a202a0d48800ea96547",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K003",
+      "cohort": "calibration",
+      "plant_seed": 3399103,
+      "noise_seed": 3399100003,
+      "original_sha256": "9683913a521f5dbc7afea511ece6205c6551bd2e39d27373e3393f81412428dd",
+      "executed_sha256": "9683913a521f5dbc7afea511ece6205c6551bd2e39d27373e3393f81412428dd",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K004",
+      "cohort": "calibration",
+      "plant_seed": 3399104,
+      "noise_seed": 3399100004,
+      "original_sha256": "adc42388eeb82739d22e91764ed2f9c5d18cf1014d805e6230eb32cc49937ead",
+      "executed_sha256": "adc42388eeb82739d22e91764ed2f9c5d18cf1014d805e6230eb32cc49937ead",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K005",
+      "cohort": "calibration",
+      "plant_seed": 3399105,
+      "noise_seed": 3399100005,
+      "original_sha256": "d163f93f41285a8101ad6ca18e4c093bb88c61095f1a6cc6e7d6c37726f8b959",
+      "executed_sha256": "d163f93f41285a8101ad6ca18e4c093bb88c61095f1a6cc6e7d6c37726f8b959",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K006",
+      "cohort": "calibration",
+      "plant_seed": 3399106,
+      "noise_seed": 3399100006,
+      "original_sha256": "1241fa3cfca22f07cf3b972706905c2eb60d944fc31a19c4ed49d0d6471efa55",
+      "executed_sha256": "1241fa3cfca22f07cf3b972706905c2eb60d944fc31a19c4ed49d0d6471efa55",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K007",
+      "cohort": "calibration",
+      "plant_seed": 3399107,
+      "noise_seed": 3399100007,
+      "original_sha256": "d253d39d8b23cb01ec47008a51063cd5f1ea27e8eaf40af21d012fffdfc1d32f",
+      "executed_sha256": "d253d39d8b23cb01ec47008a51063cd5f1ea27e8eaf40af21d012fffdfc1d32f",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K008",
+      "cohort": "calibration",
+      "plant_seed": 3399108,
+      "noise_seed": 3399100008,
+      "original_sha256": "9b833801b9cf7b41e5b743c052f93c8397b8539c4ce29b0987708b7a70386ec1",
+      "executed_sha256": "9b833801b9cf7b41e5b743c052f93c8397b8539c4ce29b0987708b7a70386ec1",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K009",
+      "cohort": "calibration",
+      "plant_seed": 3399109,
+      "noise_seed": 3399100009,
+      "original_sha256": "38c185182f9139393c741d9c23afce03aa62e41f4622cb36dca4224c34c6ee74",
+      "executed_sha256": "38c185182f9139393c741d9c23afce03aa62e41f4622cb36dca4224c34c6ee74",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K010",
+      "cohort": "calibration",
+      "plant_seed": 3399110,
+      "noise_seed": 3399100010,
+      "original_sha256": "00ae471008d46add8a23426422ad997c683827c29ca08fbc7ef8cea9debeb6e6",
+      "executed_sha256": "00ae471008d46add8a23426422ad997c683827c29ca08fbc7ef8cea9debeb6e6",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K011",
+      "cohort": "calibration",
+      "plant_seed": 3399111,
+      "noise_seed": 3399100011,
+      "original_sha256": "cc400042cfcc22e706c8100d5b41e1834eef513e470773139eabff83f3324301",
+      "executed_sha256": "cc400042cfcc22e706c8100d5b41e1834eef513e470773139eabff83f3324301",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K012",
+      "cohort": "calibration",
+      "plant_seed": 3399112,
+      "noise_seed": 3399100012,
+      "original_sha256": "297b14a100aa795bb2dca3cf206462fe94604da444318cca10b4b330d3da0095",
+      "executed_sha256": "297b14a100aa795bb2dca3cf206462fe94604da444318cca10b4b330d3da0095",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K013",
+      "cohort": "calibration",
+      "plant_seed": 3399113,
+      "noise_seed": 3399100013,
+      "original_sha256": "464ec29ed0c5824597d6daaa54793456f4d5180d4cd984d04400a1dc02769760",
+      "executed_sha256": "464ec29ed0c5824597d6daaa54793456f4d5180d4cd984d04400a1dc02769760",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K014",
+      "cohort": "calibration",
+      "plant_seed": 3399114,
+      "noise_seed": 3399100014,
+      "original_sha256": "c379d323bf20f532c1fb3ccd881b63f2b4205b183d36e562683ffd6ad0f35adf",
+      "executed_sha256": "c379d323bf20f532c1fb3ccd881b63f2b4205b183d36e562683ffd6ad0f35adf",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K015",
+      "cohort": "calibration",
+      "plant_seed": 3399115,
+      "noise_seed": 3399100015,
+      "original_sha256": "7b83eb9a6949c0beddba0a947503f50a17841c165ade55d5df067b0248bfb735",
+      "executed_sha256": "7b83eb9a6949c0beddba0a947503f50a17841c165ade55d5df067b0248bfb735",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K016",
+      "cohort": "calibration",
+      "plant_seed": 3399116,
+      "noise_seed": 3399100016,
+      "original_sha256": "08d1136a474c17cc23edf7526b2c626d0bc53b5bf50e7405170deeb425f2bb43",
+      "executed_sha256": "08d1136a474c17cc23edf7526b2c626d0bc53b5bf50e7405170deeb425f2bb43",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K017",
+      "cohort": "calibration",
+      "plant_seed": 3399117,
+      "noise_seed": 3399100017,
+      "original_sha256": "1768c6dbb083e08b63e65a381badb2ecaa11aac9b2dee6b50954b2da934ed549",
+      "executed_sha256": "1768c6dbb083e08b63e65a381badb2ecaa11aac9b2dee6b50954b2da934ed549",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K018",
+      "cohort": "calibration",
+      "plant_seed": 3399118,
+      "noise_seed": 3399100018,
+      "original_sha256": "12ce20c4ea6f2f07e4d6341c547ebdd152556143acddfcbb00d7aca0b2f0ae62",
+      "executed_sha256": "12ce20c4ea6f2f07e4d6341c547ebdd152556143acddfcbb00d7aca0b2f0ae62",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K019",
+      "cohort": "calibration",
+      "plant_seed": 3399119,
+      "noise_seed": 3399100019,
+      "original_sha256": "3ce6370b08d6d79c71d7aba2e754ae9119c84a6d8e133d4828af7d732584e0a7",
+      "executed_sha256": "3ce6370b08d6d79c71d7aba2e754ae9119c84a6d8e133d4828af7d732584e0a7",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K020",
+      "cohort": "calibration",
+      "plant_seed": 3399120,
+      "noise_seed": 3399100020,
+      "original_sha256": "066483705e82bc8162ead79173df8c573a2cb9717e7399ffde52a3a5ea0d069d",
+      "executed_sha256": "066483705e82bc8162ead79173df8c573a2cb9717e7399ffde52a3a5ea0d069d",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K021",
+      "cohort": "calibration",
+      "plant_seed": 3399121,
+      "noise_seed": 3399100021,
+      "original_sha256": "ad3b3e84f9d127f23b96343e734d187220102bf1850d8b433d1613846f51bea4",
+      "executed_sha256": "ad3b3e84f9d127f23b96343e734d187220102bf1850d8b433d1613846f51bea4",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K022",
+      "cohort": "calibration",
+      "plant_seed": 3399122,
+      "noise_seed": 3399100022,
+      "original_sha256": "68b2a9e9a3ce978da2c78140e3babf7066d2dd2c77f699ada50123db9c83bd74",
+      "executed_sha256": "68b2a9e9a3ce978da2c78140e3babf7066d2dd2c77f699ada50123db9c83bd74",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K023",
+      "cohort": "calibration",
+      "plant_seed": 3399123,
+      "noise_seed": 3399100023,
+      "original_sha256": "0e0fd44d325927f23eef5d4679f4b4d377421285667534dd43aa89cab3c6e981",
+      "executed_sha256": "0e0fd44d325927f23eef5d4679f4b4d377421285667534dd43aa89cab3c6e981",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K024",
+      "cohort": "calibration",
+      "plant_seed": 3399124,
+      "noise_seed": 3399100024,
+      "original_sha256": "a55e2797d4a069a444f023e1a82c07c9f10856548777a900e7cc6e70e6d376b8",
+      "executed_sha256": "a55e2797d4a069a444f023e1a82c07c9f10856548777a900e7cc6e70e6d376b8",
+      "only_diagnostic_margins_changed": false
+    }
+  ],
+  "processes": [
+    {
+      "case": "K001",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K001",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K002",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K002",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K003",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K003",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K004",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K004",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K005",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K005",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K006",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K006",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K007",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K007",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K008",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K008",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K009",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K009",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K010",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K010",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K011",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=57\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K011",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=57\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K012",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K012",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=45\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K013",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=39\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K013",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=39\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K014",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K014",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K015",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K015",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K016",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K016",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K017",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K017",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K018",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K018",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K019",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K019",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K020",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K020",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K021",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K021",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=40\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K022",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K022",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K023",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K023",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=58\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K024",
+      "cohort": "calibration",
+      "variant": "window_cost",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    },
+    {
+      "case": "K024",
+      "cohort": "calibration",
+      "variant": "risk_s45_e1000_a10",
+      "actual_exit_code": 0,
+      "stdout": "CSIM_FULL_CLOSED_LOOP_DONE n=60001 outer=6000 windows=46\r\n",
+      "stderr": ""
+    }
+  ],
+  "artifacts": [
+    {
+      "case": "K001",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K001__window_cost.bin",
+      "sha256": "52b52c5fc462251dd20c80c8dd764cc2032b0ebec800397bc44746f506c64ac7"
+    },
+    {
+      "case": "K001",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K001__risk_s45_e1000_a10.bin",
+      "sha256": "b7fa9f9bc6d39feda097823e9c52dd4d2061efad458b3cabe218ec600a155996"
+    },
+    {
+      "case": "K002",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K002__window_cost.bin",
+      "sha256": "dbdd8558e2727f2fe5ce52f74660f718c23223a3b87d47d3bbbb48ca0949d8a2"
+    },
+    {
+      "case": "K002",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K002__risk_s45_e1000_a10.bin",
+      "sha256": "5fe5402c9bdc4e8bb3f4600fe9f6dd91134be7a88413d0914e48a29f9010dd9c"
+    },
+    {
+      "case": "K003",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K003__window_cost.bin",
+      "sha256": "d2dc1e262b5c2322e1c7fa722aaed6f775d9ad952601b79bf634b8c611f6ac58"
+    },
+    {
+      "case": "K003",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K003__risk_s45_e1000_a10.bin",
+      "sha256": "dd6628e67c70c2b6b495ea6bb8de58cf0a100198f0c6e5e49d6dec98ec1800f9"
+    },
+    {
+      "case": "K004",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K004__window_cost.bin",
+      "sha256": "d4068b23bd1bbe0eb0ebeb8f307884f3d6d759c8eaec5848c3791bd36ae30fa2"
+    },
+    {
+      "case": "K004",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K004__risk_s45_e1000_a10.bin",
+      "sha256": "0925ccb2c4c19a1bb7fc4252dd976f3ff07c8537393ec2322f5b3632c232b0d5"
+    },
+    {
+      "case": "K005",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K005__window_cost.bin",
+      "sha256": "bbbb9574ea414428dc3a3bacf20f3ec13bc51d403c19fb039e44e427c255234c"
+    },
+    {
+      "case": "K005",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K005__risk_s45_e1000_a10.bin",
+      "sha256": "d6a66fa31eaf58c4971e642459cc8e49d41ec30b70b0efa5963064419e52aba9"
+    },
+    {
+      "case": "K006",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K006__window_cost.bin",
+      "sha256": "93b9f6a0e482c399f5b5ab603f8acedd5c7531f88e38f2dad841a11b2b5765d5"
+    },
+    {
+      "case": "K006",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K006__risk_s45_e1000_a10.bin",
+      "sha256": "f3884030abd426cad06475fb2005270c358f17e1f2f6a00312d095e8b50b4de2"
+    },
+    {
+      "case": "K007",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K007__window_cost.bin",
+      "sha256": "c17cf5d75e06e7f1350a8f2006c6c6130e7391d0b4d07f909812b776bdad4ce2"
+    },
+    {
+      "case": "K007",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K007__risk_s45_e1000_a10.bin",
+      "sha256": "a4ab7d5f480af36671522990f2536313fab35e3f21a215100a4527abc8d1c555"
+    },
+    {
+      "case": "K008",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K008__window_cost.bin",
+      "sha256": "62faf2ff25cdaeae196b7e703678de474ca2d933d35045620e5981de27b275d5"
+    },
+    {
+      "case": "K008",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K008__risk_s45_e1000_a10.bin",
+      "sha256": "f5b1ee0bffd49ba2408d4dd2353d4a6bfccb6feb963cef98081004842966a432"
+    },
+    {
+      "case": "K009",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K009__window_cost.bin",
+      "sha256": "5e5e1bd81198b30e7721e367a6a90df0eec396aac0ed2158a4cd695abcd0dffb"
+    },
+    {
+      "case": "K009",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K009__risk_s45_e1000_a10.bin",
+      "sha256": "3177c6640294ca2b3402394e216ebab839b666e251c8f0e8164d94fc0730da13"
+    },
+    {
+      "case": "K010",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K010__window_cost.bin",
+      "sha256": "a882cc97aa13f17ee4a49cb6bf142cafd83d3f515671b1388b3ba4c9b6b21a7f"
+    },
+    {
+      "case": "K010",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K010__risk_s45_e1000_a10.bin",
+      "sha256": "d8aca274e699e8c4c1fd93e5a570ce6c35073bcb20768dd890db49cbaab4a861"
+    },
+    {
+      "case": "K011",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K011__window_cost.bin",
+      "sha256": "6e6e2fc28a293853aa925d5826d91f11179de73333af6a3edc97d9533479cdce"
+    },
+    {
+      "case": "K011",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K011__risk_s45_e1000_a10.bin",
+      "sha256": "0408943827770848666d3620436dd2e892775f47e4f6f2a9166c14657aac8809"
+    },
+    {
+      "case": "K012",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K012__window_cost.bin",
+      "sha256": "0bbba41b316a8c2b41db3e6cb852beb5da095ff9ad3c4c4d55d0f0e5a9a74304"
+    },
+    {
+      "case": "K012",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K012__risk_s45_e1000_a10.bin",
+      "sha256": "1d7f65333c53f0445f0defbe18f5757f54cf98a77825c16564ffa4f3952050b5"
+    },
+    {
+      "case": "K013",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K013__window_cost.bin",
+      "sha256": "136d7ea395f508cc9e6c3532bd1dab831ce5ad61083325b2d4ec3afafdd2e635"
+    },
+    {
+      "case": "K013",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K013__risk_s45_e1000_a10.bin",
+      "sha256": "72da6ec135064e93e3f3e7bdada4e1ce96427c7a9109de182994675a08c0b0db"
+    },
+    {
+      "case": "K014",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K014__window_cost.bin",
+      "sha256": "b58ae4d1514e6cd6d472489f75ee3009998f13a8560dc2c42234909942ef1ec9"
+    },
+    {
+      "case": "K014",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K014__risk_s45_e1000_a10.bin",
+      "sha256": "06006e6c95b3651f4c957cfa017fc948851c7ec509fc28fe6f4e2231339fc5fe"
+    },
+    {
+      "case": "K015",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K015__window_cost.bin",
+      "sha256": "6ebbf3dc60f91197f72b3eb6b4a27a1e4a3de906151ea331be00f9beef8fd286"
+    },
+    {
+      "case": "K015",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K015__risk_s45_e1000_a10.bin",
+      "sha256": "3e5739abdc6a7f3480a26bbd95f05a3c1f58f7202016333653f3f35f2afcea85"
+    },
+    {
+      "case": "K016",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K016__window_cost.bin",
+      "sha256": "117cbc6666b4982491db5151d74b4d84405b27eb42971713a39b53a1adcf51d6"
+    },
+    {
+      "case": "K016",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K016__risk_s45_e1000_a10.bin",
+      "sha256": "7908e100c5648f2558a9635e46c66854d9e029d9d60ee058e499c83d9d46bfd7"
+    },
+    {
+      "case": "K017",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K017__window_cost.bin",
+      "sha256": "54c93dad2032bcf4261fe53d923365d755d14f4759ea3524c92e915825f4255e"
+    },
+    {
+      "case": "K017",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K017__risk_s45_e1000_a10.bin",
+      "sha256": "17b88743b6451ab3adbc80e4ceeb51f0d6b8e46e88f8d89b89f12cc252d653e0"
+    },
+    {
+      "case": "K018",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K018__window_cost.bin",
+      "sha256": "338fafe71e71a30d2359b2abf01f3c0787bc1eaa017fdc8a2a08df0be4b32948"
+    },
+    {
+      "case": "K018",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K018__risk_s45_e1000_a10.bin",
+      "sha256": "d0587c1109cab5572b9b78f2e234037f252543da822d3e74d32dc87a9f385bb8"
+    },
+    {
+      "case": "K019",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K019__window_cost.bin",
+      "sha256": "bd0f9c28526954caead630e4bbba186a4d549cfa9d77c9f99a45d3629e60e5fc"
+    },
+    {
+      "case": "K019",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K019__risk_s45_e1000_a10.bin",
+      "sha256": "2609b9fe483132652573f6300b5dd6e3f1c2ae26af9f40cc514dfc1d387bcefa"
+    },
+    {
+      "case": "K020",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K020__window_cost.bin",
+      "sha256": "ab2724681cf082db721b4147d917f254894589c5605aadcf693de6a530cafc5e"
+    },
+    {
+      "case": "K020",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K020__risk_s45_e1000_a10.bin",
+      "sha256": "fcdd22c551f29d13c04ee017cd867314761035e6f2bef30f914055e54032e7bf"
+    },
+    {
+      "case": "K021",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K021__window_cost.bin",
+      "sha256": "a33d6cc0615f360b51bd2a92e1637ea51d4288d4362ab70c0660e25666c018b0"
+    },
+    {
+      "case": "K021",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K021__risk_s45_e1000_a10.bin",
+      "sha256": "4c8a6ba2d9830286c845267a62565361bab4c8257312dc683c906afcfb5f4fa6"
+    },
+    {
+      "case": "K022",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K022__window_cost.bin",
+      "sha256": "f57194c419c6a44814161f5908e10b4c7a039fe5c1bf5357d6201937b2cefa21"
+    },
+    {
+      "case": "K022",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K022__risk_s45_e1000_a10.bin",
+      "sha256": "5ea4051b420b8af925152d7cf56dc68cd341b7eea7e9aa71493123b1a325862a"
+    },
+    {
+      "case": "K023",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K023__window_cost.bin",
+      "sha256": "a7817fce047a245e5dd440197ca54bceb6387294cafd49af76387bc2b8159249"
+    },
+    {
+      "case": "K023",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K023__risk_s45_e1000_a10.bin",
+      "sha256": "4e070519cde7624643234f696cbaa8e6eff008f551d5ff613159e70f5d2d3c4c"
+    },
+    {
+      "case": "K024",
+      "variant": "window_cost",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K024__window_cost.bin",
+      "sha256": "ecd2c69cc74ffeae53743bf8c37aac04b796a7c23bde2fd1bf052b8e300f018a"
+    },
+    {
+      "case": "K024",
+      "variant": "risk_s45_e1000_a10",
+      "output": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\calibration\\K024__risk_s45_e1000_a10.bin",
+      "sha256": "136d89911f1c48774fcb6a2f23faec08d7b19869ce5df306ceea3782d5c18206"
+    }
+  ],
+  "coverage": [],
+  "outer_uncovered_nodes": 0,
+  "narrow_uncovered_nodes": 0,
+  "selected_nodes": 0,
+  "new_independent_units": 24,
+  "actor_or_gate_tuned_after_freeze": false,
+  "controller_adopted": false,
+  "software_acceptance_pending": true
+}

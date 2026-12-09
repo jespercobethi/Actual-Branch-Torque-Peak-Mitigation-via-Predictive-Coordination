@@ -1,0 +1,199 @@
+{
+  "status": "DESCRIPTIVE_PAIRED_TASK_BOOTSTRAP",
+  "stage": "validation",
+  "plan": {
+    "status": "FIXED_BEFORE_UNSEEN_VALIDATION",
+    "role": "Descriptive uncertainty only; no change to the original deterministic sample gates",
+    "experimental_unit": "A paired six-second task with the same plant, raw reference and coupled measurement noise",
+    "primary_effect": "100*(1-mean(candidate heavy peaks)/mean(baseline heavy peaks))",
+    "bootstrap": {
+      "replicates": 20000,
+      "seed": 8910901,
+      "paired": true,
+      "resampling_unit": "whole task",
+      "stratify_by": "scenario_class",
+      "interval": "two-sided percentile 95%"
+    },
+    "metrics": [
+      "tau_peak_Nm",
+      "angle_rmse_deg",
+      "current_peak_A",
+      "capacity_share_rms_Nm",
+      "reverse_duration_s",
+      "minimum_blade_speed_deg_s",
+      "completion_confirmed_s",
+      "tail_settled_confirmed_s"
+    ],
+    "completion_rule": "Report missing/censored tasks and completion fractions; do not impute missing time or silently drop failures",
+    "no_probability_safety_or_real_machine_inference": true,
+    "stress_cohort_separate": true
+  },
+  "primary_heavy_peak_reduction": {
+    "estimate_percent": 5.966036506689432,
+    "paired_heavy_tasks": 20,
+    "percentile_95_CI": [
+      5.275584207989914,
+      6.738082682383783
+    ],
+    "gate_uses_point_estimate_only": true
+  },
+  "metrics": [
+    {
+      "metric": "tau_peak_Nm",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 50352.84703999186,
+      "candidate_mean": 49136.89362907753,
+      "mean_candidate_minus_baseline": -1215.9534109143283,
+      "paired_difference_percentile_95_CI": [
+        -1369.3023749951521,
+        -1077.8456591540464
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "angle_rmse_deg",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 0.12062749739552547,
+      "candidate_mean": 0.11970851402390799,
+      "mean_candidate_minus_baseline": -0.0009189833716174926,
+      "paired_difference_percentile_95_CI": [
+        -0.0014607675883315028,
+        -0.0003776313661988852
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "current_peak_A",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 52.20645664566605,
+      "candidate_mean": 52.2043297582346,
+      "mean_candidate_minus_baseline": -0.002126887431450264,
+      "paired_difference_percentile_95_CI": [
+        -0.0032935660815075927,
+        -0.0010651124255298733
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "capacity_share_rms_Nm",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 730.9028550468372,
+      "candidate_mean": 710.266596276907,
+      "mean_candidate_minus_baseline": -20.63625876993014,
+      "paired_difference_percentile_95_CI": [
+        -25.43657506456138,
+        -16.34852007523007
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "reverse_duration_s",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 0.8877862499999999,
+      "candidate_mean": 0.75769125,
+      "mean_candidate_minus_baseline": -0.13009500000000002,
+      "paired_difference_percentile_95_CI": [
+        -0.14196503125,
+        -0.11710843750000004
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "minimum_blade_speed_deg_s",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": -0.9504827078670001,
+      "candidate_mean": -0.942317787184324,
+      "mean_candidate_minus_baseline": 0.008164920682675884,
+      "paired_difference_percentile_95_CI": [
+        0.0024222608711807233,
+        0.016156550325163718
+      ],
+      "conditional_on_both_completing": false
+    },
+    {
+      "metric": "completion_confirmed_s",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 3.4694625,
+      "candidate_mean": 3.3675474999999997,
+      "mean_candidate_minus_baseline": -0.101915,
+      "paired_difference_percentile_95_CI": [
+        -0.12158578125000001,
+        -0.08070493749999996
+      ],
+      "conditional_on_both_completing": false,
+      "baseline_observed": 80,
+      "candidate_observed": 80,
+      "baseline_censored": 0,
+      "candidate_censored": 0
+    },
+    {
+      "metric": "tail_settled_confirmed_s",
+      "paired_tasks": 80,
+      "observed_pairs": 80,
+      "baseline_mean": 5.4873175,
+      "candidate_mean": 5.37536875,
+      "mean_candidate_minus_baseline": -0.11194875,
+      "paired_difference_percentile_95_CI": [
+        -0.12593634375000004,
+        -0.09785737500000001
+      ],
+      "conditional_on_both_completing": false,
+      "baseline_observed": 80,
+      "candidate_observed": 80,
+      "baseline_censored": 0,
+      "candidate_censored": 0
+    }
+  ],
+  "scope": "Task-level finite synthetic-model cohort. Confidence intervals describe task resampling; no identification, physical-machine population, safety probability, or threshold redefinition. Stress not pooled with primary validation.",
+  "modeled_energy_descriptive_only": [
+    {
+      "metric": "signed_AC_J",
+      "baseline_mean_J": 1516.1910627638294,
+      "candidate_mean_J": 1522.697460969845,
+      "mean_difference_J": 6.506398206015547
+    },
+    {
+      "metric": "positive_AC_J",
+      "baseline_mean_J": 2328.4204236739615,
+      "candidate_mean_J": 2329.1394756833206,
+      "mean_difference_J": 0.7190520093590749
+    },
+    {
+      "metric": "AC_return_J",
+      "baseline_mean_J": 812.2293609101318,
+      "candidate_mean_J": 806.4420147134755,
+      "mean_difference_J": -5.787346196656358
+    },
+    {
+      "metric": "losses_J",
+      "baseline_mean_J": 602.2407205230702,
+      "candidate_mean_J": 602.4736112446889,
+      "mean_difference_J": 0.23289072161867352
+    },
+    {
+      "metric": "stored_change_J",
+      "baseline_mean_J": 3.32556112106815,
+      "candidate_mean_J": 3.3232686774391054,
+      "mean_difference_J": -0.0022924436290447936
+    },
+    {
+      "metric": "load_work_J",
+      "baseline_mean_J": 910.9244377236342,
+      "candidate_mean_J": 917.2331812532881,
+      "mean_difference_J": 6.308743529653839
+    },
+    {
+      "metric": "left_sample_energy_residual_J",
+      "baseline_mean_J": -0.2996566039431906,
+      "candidate_mean_J": -0.3326002055710796,
+      "mean_difference_J": -0.03294360162788901
+    }
+  ]
+}

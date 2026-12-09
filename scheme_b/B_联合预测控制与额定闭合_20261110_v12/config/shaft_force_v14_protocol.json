@@ -1,0 +1,30 @@
+{
+  "status": "V14_SHAFT_FORCE_FEEDBACK_BEFORE_OUTCOMES",
+  "utc": "2026-11-10T16:10:21.538563+00:00",
+  "base": "Frozenlead_f1000_p1 (bounded causal load lead and share-protected allocation)",
+  "estimated_shaft_torque": "Existing momentum+elastic-highpass complementary estimate; no true shaft torque sensor or true plant parameters",
+  "acceleration": "Original raw task/governor common acceleration feedback",
+  "shaft_target": "capacityshare*(Jbeta*a_control+M_est+Bbeta*blade_speed), clipped only to nominal research80kNm target",
+  "force_request": "tau_fused+b*N^2*vrot+J*N^2*a_control+g*(tau_target-tau_fused+c*relative_speed)-2*zeta*wf*J*N^2*relative_speed; g=wf^2*J*N^2/k",
+  "frequency_scales": [
+    1,
+    1.5
+  ],
+  "damping_ratios": [
+    0.7,
+    1.0
+  ],
+  "action_blends": [
+    0.5,
+    1.0
+  ],
+  "activation_blend": true,
+  "projection": "Closest force request inside original cap/slew box and original executed impulse-account total interval",
+  "new_measurement_or_future_information": false,
+  "physical_resources_PI_task_reference_and_ledger_bounds_unchanged": true,
+  "nominal_stability": "Singlebranch idealized force-loop with current-lag cubic Routh diagnostic; not global nonlinear proof",
+  "maximum_changed_pilot": 48,
+  "maximum_observed_extension": 768,
+  "original_all_trajectory_metrics_and_thresholds_unchanged": true,
+  "independent_control_seeds_still_locked": true
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-12T10:37:22.908133+00:00",
+  "before_outcomes": true,
+  "base_peak_prediction_margin": 0.003,
+  "mechanism": "Risk-dependent recovery guard slack, leaving low-risk peak shaping unchanged",
+  "risk_start_fractions": [
+    0.35,
+    0.4,
+    0.45
+  ],
+  "extra_prediction_margins": [
+    0.0005,
+    0.001
+  ],
+  "lookahead_seconds": [
+    0.005,
+    0.01
+  ],
+  "risk_width_fraction": 0.1,
+  "risk_equation": "clip((-measured_speed-lookahead*min(causal_acceleration,0))/nominal_max_rate-risk_start,0,risk_width)/risk_width",
+  "all_actor_information_resources_and_original_gates_unchanged": true,
+  "development_groups": "old stress16, observed round1 stress16, observed round1 primary5, old primary V039/V067",
+  "selection": "Pass every screen group, then maximize minimum normalized gate margin; extend one selected variant to all192 observed tasks",
+  "new_independent_units": 0,
+  "reserved_independent_data_still_locked": true
+}

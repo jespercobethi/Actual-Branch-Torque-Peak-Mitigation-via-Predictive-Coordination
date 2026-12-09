@@ -1,0 +1,14 @@
+{
+  "reference_amplitude_deg": 3,
+  "reference_duration_s": 2,
+  "reference_start_s": 0.15,
+  "maximum_report_delay_s": 0.025,
+  "base_load_Nm": 100000,
+  "groups": [
+    "extreme rotor inertia/stiffness/damping",
+    "maximum report delay and 1.5x sensor noise",
+    "190V bus/flux extremes/minimum blade inertia",
+    "opposite mechanical extremes/maximum blade inertia"
+  ],
+  "scope": "Named boundary stress cohort reported separately from random validation; all two-policy resources/tasks/noise paired"
+}

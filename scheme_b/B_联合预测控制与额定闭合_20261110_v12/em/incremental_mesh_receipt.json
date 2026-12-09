@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_OR_PARTIAL",
+  "points": [],
+  "levels": [],
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\em\\validate_incremental_mesh.py\", line 26, in <module>\n    mesh={q.name:q for q in app.mesh.meshoperations};mesh['MotorLength'].props['MaxLength']=str(steel)+'mm';assert mesh['MotorLength'].update();mesh['AirgapLength'].props['MaxLength']=str(gap)+'mm';assert mesh['AirgapLength'].update()\n                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "elapsed_s": 27.375,
+  "source_unchanged": true,
+  "protocol_sha256": "3077a68407af3f44f15de4d8dfc7c539ca5e167f46877aabc2fb1e683c2dc373"
+}

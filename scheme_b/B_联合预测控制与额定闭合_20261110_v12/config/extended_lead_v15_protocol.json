@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-10T16:19:16.724624+00:00",
+  "before_outcomes": true,
+  "reason": "Unit lead reached4.228percent observed stress without other trajectory violations; force overlay and constant-hold shield did not jointly pass",
+  "lead_fractions": [
+    1.25,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "protected_minimax_blends": [
+    0,
+    0.75
+  ],
+  "base": "Original causal highpass action, same filtered load estimate and original clipped impulse account",
+  "no_new_measurement_or_true_plant_or_future": true,
+  "maximum_pilot": 60,
+  "maximum_extension": 960,
+  "all_metrics_thresholds_and_physics_unchanged": true,
+  "independent_seeds_locked": true
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-10T16:24:46.365691+00:00",
+  "before_outcomes": true,
+  "diagnosis": "Old observed stress peaks occur while received current caps are already saturated and the original impulse account is near its reserve. Increasing load lead alone saturates at4.33percent stress gain.",
+  "activation_util_start": [
+    0.55,
+    0.7,
+    0.85
+  ],
+  "activation_util_off": "start-.1",
+  "lead_fractions": [
+    1.0,
+    4.0
+  ],
+  "credit_charge_rate_s_inverse": [
+    0.0,
+    10.0
+  ],
+  "charge_rule": "activation*rate*max(0,min(.1*J*maxRate,J*max(0,vref-measured_blade_speed))-credit) only while max|fusedshaft|<.8*researchlimit",
+  "reason": "Build admissible forward impulse from current tracking headroom before torsional peak, then original shaper may spend it; no future load/current knowledge",
+  "base_reference_ledger_and_original_bounds_unchanged": true,
+  "current_PI_resources_physics_raw_task_unchanged": true,
+  "maximum_pilot": 72,
+  "maximum_extension": 1152,
+  "independent_seeds_locked": true
+}

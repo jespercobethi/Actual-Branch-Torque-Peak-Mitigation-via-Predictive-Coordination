@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "status": "FAILED",
+      "pid": 8440,
+      "end": "2026-11-06T13:39:27.5028910+09:00",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs_v3\\missing_dependency_run\\logs\\preflight_1.log",
+      "start": "2026-11-06T13:39:15.4648142+09:00",
+      "worker": 1,
+      "exit_code": 1,
+      "command": "prepare_g0_run('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/tools/test_runs_v3/missing_dependency_run','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/tools/test_runs_v3/missing_reference/week3_20261026_v2');",
+      "phase": "preflight"
+    }
+  ],
+  "status": "FAILED",
+  "requested_stage": "preflight",
+  "error": "Exception: D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\run_repair_pipeline.ps1:99\r\nLine |\r\n  99 |  … ount -gt 0){throw \"MATLAB phase $phase failed: $($failures -join '; ' …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | MATLAB phase preflight failed: worker 1 exit=1\r\n     | log=D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs_v3\\missing_dependency_run\\logs\\preflight_1.log\r\n\r\n"
+}

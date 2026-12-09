@@ -1,0 +1,63 @@
+{
+  "status": "RUNNING",
+  "original_completed_field_results_preserved": true,
+  "source_project": "E:\\B_remaining_20261108_v1\\em\\H36P6_conditional_attempt04.aedt",
+  "project": "E:\\B_remaining_20261108_v1\\em\\verified_mesh\\H36P6_conditional_attempt04.aedt",
+  "mesh_rows": [
+    {
+      "level": 1,
+      "steel_max_mm": 5,
+      "airgap_max_mm": 0.5,
+      "setup": "MeshL1",
+      "quantities": {
+        "Torque": {
+          "RotorTorque.Torque": [
+            0.00224933762788859
+          ]
+        }
+      },
+      "torque_Nm": 0.00224933762788859
+    },
+    {
+      "level": 2,
+      "steel_max_mm": 3,
+      "airgap_max_mm": 0.33,
+      "setup": "MeshL2",
+      "quantities": {
+        "Torque": {
+          "RotorTorque.Torque": [
+            0.00188616152148026
+          ]
+        }
+      },
+      "torque_Nm": 0.00188616152148026
+    },
+    {
+      "level": 3,
+      "steel_max_mm": 2,
+      "airgap_max_mm": 0.2,
+      "setup": "MeshL3",
+      "quantities": {
+        "Torque": {
+          "RotorTorque.Torque": [
+            0.00236311760766096
+          ]
+        }
+      },
+      "torque_Nm": 0.00236311760766096
+    }
+  ],
+  "full_G2_pass": false,
+  "reopened_coils": 72,
+  "initial_solved_quantities": {
+    "Torque": {
+      "RotorTorque.Torque": [
+        0.00297121685414479
+      ]
+    }
+  },
+  "initial_torque_Nm": [
+    0.00297121685414479
+  ],
+  "nonzero_field_solve_readback_verified": true
+}

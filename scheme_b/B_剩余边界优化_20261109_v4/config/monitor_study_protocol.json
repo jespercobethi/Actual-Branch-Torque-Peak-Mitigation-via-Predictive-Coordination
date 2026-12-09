@@ -1,0 +1,18 @@
+{
+  "role": "Observed-only predictor calibration; old validation results are not reused as new independent validation",
+  "fusion_weights": [
+    0,
+    0.5,
+    1
+  ],
+  "selection": "Minimize RMS residual normalized by baseline node RMS, subject to no increase in maximum absolute residual; prefer smaller weight on ties",
+  "margin_rule": "Same1.10 times calibration maximum absolute residual by context/node, using all old K24,V80 and observed S16 if available",
+  "fresh_audit": {
+    "random_tasks": 40,
+    "random_base": 3384300,
+    "stress_tasks": 16,
+    "stress_base": 3384400
+  },
+  "controller_actions_unchanged": true,
+  "full_G1_primary_80_not_reclaimed_from_this_monitor_audit": true
+}

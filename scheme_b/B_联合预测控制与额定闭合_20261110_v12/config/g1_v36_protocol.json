@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-12T10:28:33.221970+00:00",
+  "before_new_outcomes": true,
+  "work": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36",
+  "mechanism": "Use already available causal measured velocity-history acceleration to anticipate reversal in the existing credit/peak/share-constrained recovery allocator",
+  "trigger": "speed_guard = measured_blade_speed + horizon*min(existing_measured_acceleration,0)",
+  "candidates": [
+    {
+      "name": "anticipate_a05_m30",
+      "lookahead_s": 0.005,
+      "peak_prediction_margin": 0.003
+    },
+    {
+      "name": "anticipate_a05_m40",
+      "lookahead_s": 0.005,
+      "peak_prediction_margin": 0.004
+    },
+    {
+      "name": "anticipate_a10_m30",
+      "lookahead_s": 0.01,
+      "peak_prediction_margin": 0.003
+    },
+    {
+      "name": "anticipate_a10_m40",
+      "lookahead_s": 0.01,
+      "peak_prediction_margin": 0.004
+    },
+    {
+      "name": "anticipate_a20_m30",
+      "lookahead_s": 0.02,
+      "peak_prediction_margin": 0.003
+    },
+    {
+      "name": "anticipate_a20_m40",
+      "lookahead_s": 0.02,
+      "peak_prediction_margin": 0.004
+    }
+  ],
+  "original_reference_resources_currentPI_ledger_and_gates_unchanged": true,
+  "actor_inputs_unchanged": [
+    "present measured sensor frame",
+    "present raw reference",
+    "received branch capacities",
+    "nominal parameters",
+    "own causal state"
+  ],
+  "prohibited_actor_inputs": [
+    "case identity",
+    "true plant parameters",
+    "future load or capacity",
+    "baseline counterfactual trajectory",
+    "validation seed"
+  ],
+  "screening_cohort": "Previously observed round1 stress16 and primary V003,V007,V039,V059,V067; all are development",
+  "screening_primary_cases": [
+    "V003",
+    "V007",
+    "V039",
+    "V059",
+    "V067"
+  ],
+  "selection": "Among candidates passing all screen stress and primary gates, maximize minimum normalized margin, then smaller anticipation horizon then smaller guard slack; at most one full development extension initially",
+  "full_development_groups": [
+    "original96 development tasks",
+    "previous round1 primary80 and stress16"
+  ],
+  "failed_candidates_keep": "source,flags,input/output hashes,per-case metrics,gate failures; delete disposable dense outputs after successful parsing",
+  "independent_seed_bases_reserved": {
+    "calibration": 3399100,
+    "primary": 3399200,
+    "stress": 3399300
+  },
+  "independent_counts": {
+    "calibration": 24,
+    "primary": 80,
+    "stress": 16
+  },
+  "independent_not_generated_until_policy_frozen": true,
+  "independent_results_cannot_retune_same_policy": true,
+  "retained_output_budget_GiB": 30,
+  "C_project_writes": false,
+  "default_main_switch_requires_full_G1_pass": true
+}

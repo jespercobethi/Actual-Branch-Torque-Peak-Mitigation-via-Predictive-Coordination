@@ -1,0 +1,523 @@
+{
+  "utc": "2026-11-13T03:09:53.000338+00:00",
+  "status": "RUNNING",
+  "points": [
+    {
+      "setup": "G4_Fast000",
+      "variations": {
+        "G4_Id": [
+          "0A"
+        ],
+        "G4_Iq": [
+          "80A"
+        ],
+        "G4_Angle": [
+          "0deg"
+        ],
+        "Time": "All"
+      },
+      "angle_deg": 0,
+      "id_A": 0,
+      "iq_A": 80,
+      "native_axes": [
+        {
+          "quantity": "Moving1.Position",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "91afa924b04335f4f89f7e567b651a2c6df8ded4c4eaffa439ea5a8f12c501b8"
+        },
+        {
+          "quantity": "Moving1.Torque",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "654000d2f31ce56bb766d9328318c1744a7a8bf4fe2141f97a360566854be92c"
+        },
+        {
+          "quantity": "SolidLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "91eec320e116e46ce43b7ac13bfcdc2f4dc0a7f8a5a204c77b0fba39daab741f"
+        },
+        {
+          "quantity": "StrandedLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "4031db0c127b2da6594155c5619f79e1080b5ed3f53f74fc2308e10428801860"
+        },
+        {
+          "quantity": "InputCurrent(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "a982af83d624e76c564df490da28a7f6ad4a5a5940dda137a23300990c1001ba"
+        },
+        {
+          "quantity": "InputCurrent(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "9cf61f231ea27d96df30e2612268eb8a3b382ffe718e50109a5924e8c2a3d069"
+        },
+        {
+          "quantity": "InputCurrent(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "f1d9aa0e3f66246447b4c06dec41b7fde6c89afbfbadf082e60e6d8ce0f3b7de"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "6286373dd9266839b97c0c2ce8f80fe6f82325bde526dd6736dfdd823d3cb228"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "38a59ed86a12ead4172b43da0398460edfc059a89b99ecf70b2dbd63db9a9db5"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "4d8a7424d5ad8556126fff674909bcbc26822de1aed7455d4b13b547b0cc1933"
+        }
+      ],
+      "lambda_dq_Wb": [
+        [
+          0.34373740673756575,
+          0.2889534853648974
+        ],
+        [
+          0.343737406804929,
+          0.28895348554219386
+        ]
+      ],
+      "torque_Nm": [
+        132.798800190095,
+        132.798800206857
+      ],
+      "position_rad": [
+        1e-10,
+        1e-10
+      ],
+      "current_dq_A": [
+        [
+          2.4000017202763235e-08,
+          79.99999999999996
+        ],
+        [
+          2.4000017202763235e-08,
+          79.99999999999996
+        ]
+      ],
+      "PM_eddy_max_W": 2.31162733811299e-13,
+      "binding_errors": {
+        "position": 1e-10,
+        "id_A": 2.4000017202763235e-08,
+        "iq_A": 4.263256414560601e-14
+      },
+      "initial_final_flux_relative": 4.2235993296541037e-10,
+      "initial_final_torque_relative": 1.262211386803984e-10,
+      "field_export_elapsed_s": 1.2030000000086147,
+      "native_solve_elapsed_s": 13.671999999991385,
+      "five_step_comparison": {
+        "flux_relative": 1.39287737361752e-06,
+        "torque_relative": 2.243533124812764e-05,
+        "passed": true
+      }
+    },
+    {
+      "setup": "G4_Fast001",
+      "variations": {
+        "G4_Id": [
+          "0A"
+        ],
+        "G4_Iq": [
+          "80A"
+        ],
+        "G4_Angle": [
+          "2.5deg"
+        ],
+        "Time": "All"
+      },
+      "angle_deg": 2.5,
+      "id_A": 0,
+      "iq_A": 80,
+      "native_axes": [
+        {
+          "quantity": "Moving1.Position",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "eca29d13fed256780dd985dd8703ae408d705c1a1cfce0fea82b8c87425e4718"
+        },
+        {
+          "quantity": "Moving1.Torque",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "4d1cb1991abded1457f37d3a850d77916388410189f0b7f10ff9e5a685163d36"
+        },
+        {
+          "quantity": "SolidLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "d759ce63b4046fbd6d528d235dedbf19feed09cf2296e2c48492cd4f2bf72d1a"
+        },
+        {
+          "quantity": "StrandedLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "3e1ff93f020fb289158689389e74e0210bd7167383c743feba26db020d92b575"
+        },
+        {
+          "quantity": "InputCurrent(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "bbf37356809a683d26f10531d47586a12ccc4b572e966c739182073a3805371f"
+        },
+        {
+          "quantity": "InputCurrent(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "58c9cd2af5b937ad761c8807aec9e4f3d1ddf47b56369a6ebcbc4a9cf8e0389f"
+        },
+        {
+          "quantity": "InputCurrent(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "a865aeacca36017b9b6823e08a77bee4ede31f23782873d5f605a66d1e84b10a"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "ff69712a7a1363477947b53c47597ba1f9d019d2aa0ca7da2fccf7effe6d7c5b"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "c69257b887086f049d718980c9d353baf7e066b7760920887ac9afaad03fdf37"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "a2197a6a6d9234a4c59a7fcba56e06940d43f26d9a0d662c85cb26a67d55616c"
+        }
+      ],
+      "lambda_dq_Wb": [
+        [
+          0.34238510742682027,
+          0.29217121951481184
+        ],
+        [
+          0.3423851074206805,
+          0.2921712195955314
+        ]
+      ],
+      "torque_Nm": [
+        128.750217037349,
+        128.750217038589
+      ],
+      "position_rad": [
+        0.0436332312998582,
+        0.0436332312998582
+      ],
+      "current_dq_A": [
+        [
+          -3.375077994860476e-14,
+          80.00000000000003
+        ],
+        [
+          -3.375077994860476e-14,
+          80.00000000000003
+        ]
+      ],
+      "PM_eddy_max_W": 1.26202560422784e-14,
+      "binding_errors": {
+        "position": 3.469446951953614e-17,
+        "id_A": 3.375077994860476e-14,
+        "iq_A": 2.842170943040401e-14
+      },
+      "initial_final_flux_relative": 1.7985424259747577e-10,
+      "initial_final_torque_relative": 9.631135304256483e-12,
+      "field_export_elapsed_s": 0.8599999999860302,
+      "native_solve_elapsed_s": 14.39000000001397,
+      "five_step_comparison": {
+        "flux_relative": 4.075738375451306e-09,
+        "torque_relative": 2.1477275858470287e-08,
+        "passed": true
+      }
+    },
+    {
+      "setup": "G4_Fast002",
+      "variations": {
+        "G4_Id": [
+          "0A"
+        ],
+        "G4_Iq": [
+          "80A"
+        ],
+        "G4_Angle": [
+          "5deg"
+        ],
+        "Time": "All"
+      },
+      "angle_deg": 5,
+      "id_A": 0,
+      "iq_A": 80,
+      "native_axes": [
+        {
+          "quantity": "Moving1.Position",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "9605666a55dec802118891d64f78c770aa4d0a289ef372f5568b27a3a635331e"
+        },
+        {
+          "quantity": "Moving1.Torque",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "b41a35d501ba4720a89ce86c9fe0a3d4abff7055b722f6063b997756fca8ee2b"
+        },
+        {
+          "quantity": "SolidLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "5dca0d02c16efed6defb1c09e6be1052248566fa5024336d6a85d4493de71e8f"
+        },
+        {
+          "quantity": "StrandedLoss",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "c19330054cdb96731bf52de99efef5b2fdd864219dfa5a5e91ae8fe770c29e83"
+        },
+        {
+          "quantity": "InputCurrent(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "aff3736cb38c4d105b47e1fa2aa822cd5e6265bf6d70ce0864f53a50ea47b1f6"
+        },
+        {
+          "quantity": "InputCurrent(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "480aa8f40bed384dbb50a481ffbb4cb89cd58228b76f01273e68ee98e5199a66"
+        },
+        {
+          "quantity": "InputCurrent(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "a755dc51988544517c9331f46223374570c352018c330ab4ca62aaf365222040"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseA)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "064bfbd536c00c0d9e21896b4b6a2fee7df573de294dd16a8d56f1c17bea5836"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseB)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "9405d75f68b457598f157c8e62a27aa2529d77a653c7cd6d967d424068a11636"
+        },
+        {
+          "quantity": "FluxLinkage(PhaseC)",
+          "first_s": 0.0,
+          "last_s": 0.000125,
+          "count": 2,
+          "native_axis_sha256": "309093bbf10a27e3960af3690d7f1a063642532fcb87920f78f5d98cd360c207",
+          "native_values_sha256": "ffb0c92b40ec550c95f53d41d6548281bdb2ec3e87d0ab3ab4e4540bdd712a39"
+        }
+      ],
+      "lambda_dq_Wb": [
+        [
+          0.34544595619681245,
+          0.2919579893539608
+        ],
+        [
+          0.3454459561963444,
+          0.291957989357762
+        ]
+      ],
+      "torque_Nm": [
+        116.453809838763,
+        116.453809838306
+      ],
+      "position_rad": [
+        0.0872664625997165,
+        0.0872664625997165
+      ],
+      "current_dq_A": [
+        [
+          2.4868995751603507e-14,
+          80.00000000000006
+        ],
+        [
+          2.4868995751603507e-14,
+          80.00000000000006
+        ]
+      ],
+      "PM_eddy_max_W": 3.05032216334711e-17,
+      "binding_errors": {
+        "position": 2.7755575615628914e-17,
+        "id_A": 2.4868995751603507e-14,
+        "iq_A": 5.684341886080802e-14
+      },
+      "initial_final_flux_relative": 8.467773933693566e-12,
+      "initial_final_torque_relative": 3.924239718427406e-12,
+      "field_export_elapsed_s": 0.9379999999946449,
+      "native_solve_elapsed_s": 13.5,
+      "five_step_comparison": {
+        "flux_relative": 5.485244200581789e-09,
+        "torque_relative": 3.0576929644315494e-09,
+        "passed": true
+      }
+    }
+  ],
+  "requeries": [],
+  "G4_pass": false,
+  "protocol": {
+    "utc": "2026-11-13T03:09:53.007337+00:00",
+    "before_outcomes": true,
+    "source_project": "E:\\B_G2_em_20261113_v1\\models\\MotionAH20\\MotionAH20.aedt",
+    "source_sha256": "2a8a8bfe7e690b5ab616a3a5a29fcab53222f33dbdfb700c39e1713a2673201c",
+    "angles_deg": [
+      0,
+      2.5,
+      5
+    ],
+    "id_A": 0,
+    "iq_A": 80,
+    "temperature_C": 20,
+    "one_step_stop_s": 0.000125,
+    "flux_torque_one_vs_five_relative_limit": 0.02,
+    "PM_eddy_absolute_W_limit": 0.01,
+    "previous_variation_requery_relative_limit": 1e-09,
+    "all_quantities_original_axes_checked": true,
+    "same_desktop_multiple_setups": true,
+    "cores": 1,
+    "tasks": 1,
+    "concurrent_owned_candidate_worker_requested_cores": 4,
+    "background_load_disclosed": true,
+    "formal80_started": false,
+    "G4_pass": false
+  },
+  "desktop_start_elapsed_s": 9.39100000000326,
+  "bindings": {
+    "motion": {
+      "ID": 0,
+      "MotionType": "Band",
+      "Move Type": "Rotate",
+      "Coordinate System": 1,
+      "Axis": "Z",
+      "Is Positive": true,
+      "InitPos": "G4_Angle",
+      "HasRotateLimit": false,
+      "NonCylindrical": false,
+      "Consider Mechanical Transient": false,
+      "Angular Velocity": "0rpm",
+      "Objects": [
+        1237
+      ]
+    },
+    "phase_bindings": {
+      "PhaseA": {
+        "ID": 0,
+        "BoundType": "Winding Group",
+        "IsComponent": false,
+        "ParentBndID": -1,
+        "Type": "Current",
+        "IsSolid": false,
+        "Current": "G4_Id*cos((G4_Phi+3*G4_Angle))-G4_Iq*sin((G4_Phi+3*G4_Angle))",
+        "Resistance": "0ohm",
+        "Inductance": "0H",
+        "Voltage": "0V",
+        "ParallelBranchesNum": "1"
+      },
+      "PhaseB": {
+        "ID": 1,
+        "BoundType": "Winding Group",
+        "IsComponent": false,
+        "ParentBndID": -1,
+        "Type": "Current",
+        "IsSolid": false,
+        "Current": "G4_Id*cos((G4_Phi+3*G4_Angle-120deg))-G4_Iq*sin((G4_Phi+3*G4_Angle-120deg))",
+        "Resistance": "0ohm",
+        "Inductance": "0H",
+        "Voltage": "0V",
+        "ParallelBranchesNum": "1"
+      },
+      "PhaseC": {
+        "ID": 2,
+        "BoundType": "Winding Group",
+        "IsComponent": false,
+        "ParentBndID": -1,
+        "Type": "Current",
+        "IsSolid": false,
+        "Current": "G4_Id*cos((G4_Phi+3*G4_Angle+120deg))-G4_Iq*sin((G4_Phi+3*G4_Angle+120deg))",
+        "Resistance": "0ohm",
+        "Inductance": "0H",
+        "Voltage": "0V",
+        "ParallelBranchesNum": "1"
+      }
+    }
+  }
+}

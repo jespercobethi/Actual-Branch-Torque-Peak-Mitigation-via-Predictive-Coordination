@@ -1,0 +1,5 @@
+from common import *
+text=(ROOT/'tools/assemble_conditional_rating_certificate_v2.py').read_text(encoding='utf-8');old='abs(phasecurrent-80)<1e-5 and abs(dqcurrent[mask]-80).max()<1e-5';assert old in text
+text=text.replace(old,"phasecurrent<=80+1e-5 and abs(dqcurrent[mask]-80).max()<1e-5 and max(point['actual_current_reference_max_difference_A'].values())<1e-5").replace('设计级条件仿真验收证书.json','设计级条件仿真验收证书_v3.json').replace('设计级条件仿真验收说明.md','设计级条件仿真验收说明_v3.md')
+(ROOT/'tools/assemble_conditional_rating_certificate_v3.py').write_text(text,encoding='utf-8')
+write(ROOT/'reports/rating_sampled_peak_check_correction.json',dict(utc=utc(),previous_failed_check='Incorrectlyrequired the largest sampled phase current to equal80A within1e-5. A sinusoid sample grid need not contain its exact phasepeak.',correct_gate='Actual sampledphasecurrent<=80A+1e-5, dqamplitude=80A within1e-5, andnativephasecurrent matches original80Aanalyticalcosine within original1e-5. No waveform, model or allowed amplitude changed.',old_v2_certificate_retained=True))

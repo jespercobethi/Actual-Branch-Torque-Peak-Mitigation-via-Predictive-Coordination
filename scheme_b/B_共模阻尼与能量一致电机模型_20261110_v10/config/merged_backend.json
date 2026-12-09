@@ -1,0 +1,65 @@
+{
+  "status": "MERGED_MONITOR_FROZEN_BEFORE_FIRST_OUTPUT",
+  "utc": "2026-11-10T08:45:30.670775+00:00",
+  "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\b10_production.exe",
+  "exe_sha256": "f38994838be026bb2d304e88f27537bd276bcbeb0975a841dbe8008e109e7fc0",
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\merged_monitor_simulator.c",
+    "-o",
+    "E:\\B_commonmode_energy_model_20261110_v10\\build\\b10_production.exe"
+  ],
+  "output_magic": "B10OUT01",
+  "gamma": 1.1269175240250433,
+  "domain_features": [
+    "raw_error_deg",
+    "blade_speed_deg_s",
+    "received_capacity_min_A",
+    "received_capacity_max_A",
+    "slow_support_utilization",
+    "consistency_residual_Nm",
+    "measured_dq_peak_A",
+    "estimated_branch_torque_peak_Nm",
+    "fast_support_utilization",
+    "monitor_correction_1ms_Nm"
+  ],
+  "domain_codes": {
+    "0": "within_known_expanded_domain",
+    "1": "confirmed_outside",
+    "2": "unknown_value_or_unknown_domain"
+  },
+  "original_actor_unchanged": true,
+  "old_outer_hull_retained": true,
+  "new_calibrated_endpoints_in_same_timed_period": true,
+  "all_new_products_consumed_before_timestamp": true,
+  "startup_IO_allocation_separately_reported": true,
+  "cold_start_not_declared_1ms_pass": true,
+  "no_physical_or_probability_safety_certificate": true,
+  "equivalence_cases": "Prior96W/T/R/Q plus prior new80H/Z, reused only as implementation regression; zero new statistical units",
+  "paired_timing_cases": [
+    "W001",
+    "T001",
+    "R001",
+    "Q001",
+    "W003",
+    "T003"
+  ],
+  "paired_order": [
+    "old",
+    "merged",
+    "merged",
+    "old"
+  ],
+  "all_first_periods_included": true,
+  "p99_target_ms": 0.8,
+  "max_target_ms": 1,
+  "hardware_WCET": false
+}

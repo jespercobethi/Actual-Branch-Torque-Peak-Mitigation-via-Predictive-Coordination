@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-12T16:16:54.158142+00:00",
+  "status": "STARTED_G2_NUMERICAL_REPAIR",
+  "design_id": "H36P6_N38UH_DW465_310x180_G2_20261113",
+  "basis": "80A phase peak/200rpm/200V; approx power determined from solved fields",
+  "unchanged_G1": true,
+  "new_design_Md_separate_from_original_Mf": true,
+  "work": "E:\\B_G2_em_20261113_v1",
+  "reports": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g2_em_repair_20261113_v1",
+  "scope": [
+    "parametric geometry and native model readback",
+    "source-traced nonlinear steel and20/80/120C PM curves",
+    "independent PM constitutive coupon",
+    "cold/hot OC and loaded three-mesh checks",
+    "d/q map and incremental inductance",
+    "no-load backEMF/cogging and loaded rotation timestep/mesh checks",
+    "named current/speed/temperature capability and demag margin",
+    "grouped parameter export"
+  ],
+  "gates": {
+    "mesh_levels_min": 3,
+    "flux_and_average_torque_last_mesh_rel_delta_max": 0.02,
+    "inductance_last_mesh_rel_delta_max": 0.03,
+    "loss_last_mesh_rel_delta_max": 0.05,
+    "time_step_levels_min": 2,
+    "independent_analytic_comparison_target_rel_difference_max": 0.05
+  },
+  "storage_budget_GiB": 12,
+  "solve_order": "material coupon before motor; finite boundary points and serial transient study; preserve failures",
+  "real_motor_material_batch_or_thermal_experiment_claim": false,
+  "C_project_writes": false
+}

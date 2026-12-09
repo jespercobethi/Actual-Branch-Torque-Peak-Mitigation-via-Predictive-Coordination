@@ -1,0 +1,7 @@
+{
+  "original_rows": 45,
+  "correct_rows": 40,
+  "cause": "Resume aggregation included previous all_metrics.csv from the five-task smoke batch",
+  "fix": "Read only * __ * _metrics task files (without spaces), unique case_id/variant keys; original aggregate retained",
+  "simulation_rerun": false
+}

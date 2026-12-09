@@ -1,0 +1,11 @@
+{
+  "status": "REJECT_ALL_V1_BR_SENSITIVITY_RESULTS",
+  "utc": "2026-11-10T04:08:35.192133+00:00",
+  "v1_process_actual_exit": 0,
+  "reason": "Native saved coercivity was positive about1e15A/m instead of negative about9e5A/m; cached high-level property readback did not preserve native signed decimal magnitude. Torque about1e12Nm invalid despite energy convergence and normal exit.",
+  "v1_receipt_preserved": true,
+  "v1_model_excluded_from_design_and_ratings": true,
+  "original_v4_project_untouched": true,
+  "v2_fix": "Read exact signed SI magnitude/direction from native saved project; direct set_magnetic_coercivity; verify saved native properties before EVERY solve; original80A torque reproduction gate before later points",
+  "no_real_temperature_curve_invented": true
+}

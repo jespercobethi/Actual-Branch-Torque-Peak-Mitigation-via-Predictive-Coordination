@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-12T10:35:04.158499+00:00",
+  "before_additional_outputs": true,
+  "policy": {
+    "name": "anticipate_u6250_m325",
+    "early_utilization": 0.625,
+    "lookahead_s": 0.01,
+    "peak_prediction_margin": 0.00325,
+    "exe": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\anticipate_u6250_m325.exe",
+    "sha256": "1ad2a7c28678b14faac24076e15e2ce5ec1582d3b5584ceb7fe86c6f581f11b5",
+    "flags": [
+      "-DV17_UTIL=0.625",
+      "-DV17_CHARGE=0",
+      "-DV11_LEAD=1",
+      "-DV6_BLEND=.75",
+      "-DV7_SHARE_ALLOW=.05",
+      "-DV6_FUSED=0",
+      "-DV18_REVERSE=.2",
+      "-DV18_RECOVERY=1",
+      "-DV21_MARGIN=0.00325",
+      "-DV34_DELAY_SCALE=.9",
+      "-DV36_LOOKAHEAD_S=.010"
+    ],
+    "command": [
+      "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "cc",
+      "-target",
+      "x86_64-windows-gnu",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-DV17_UTIL=0.625",
+      "-DV17_CHARGE=0",
+      "-DV11_LEAD=1",
+      "-DV6_BLEND=.75",
+      "-DV7_SHARE_ALLOW=.05",
+      "-DV6_FUSED=0",
+      "-DV18_REVERSE=.2",
+      "-DV18_RECOVERY=1",
+      "-DV21_MARGIN=0.00325",
+      "-DV34_DELAY_SCALE=.9",
+      "-DV36_LOOKAHEAD_S=.010",
+      "-I",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\runtime",
+      "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g1_reverse_repair_20261112_v36\\csim\\v36_simulator.c",
+      "-o",
+      "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_reverse_repair_20261112_v36\\build\\anticipate_u6250_m325.exe"
+    ],
+    "actual_exit_code": 0
+  },
+  "groups": [
+    "old_stress16",
+    "old_validation80",
+    "observed_round1_stress16",
+    "observed_round1_primary80"
+  ],
+  "cached_tasks": 21,
+  "new_executions": 171,
+  "new_independent_units": 0,
+  "source_freeze_sha256": "0dd51193dc16b01f4ac8c8c0595d437c5817728cb6809db40d83c690c9071691"
+}

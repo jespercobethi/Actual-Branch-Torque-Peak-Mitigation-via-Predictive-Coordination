@@ -1,0 +1,7 @@
+from common import *
+text=(ROOT/'tools/inventory_experiment_storage_20261111.py').read_text(encoding='utf-8')
+for old,new in [('storage_inventory_progress_20261111','storage_inventory_progress_20261112'),('storage_inventory_partial_20261111','storage_inventory_partial_20261112'),('实验磁盘占用盘点_20261111.json','实验磁盘占用盘点_20261112.json'),("experiment_state='USER_PAUSED'","experiment_state='ROUND_COMPLETE'"),("last_segment='shorter_delay_screen_v35'","last_segment='round_20261112_r1'"),('shorter_delay_screen_v35_process.json','round_20261112_finish_process.json')]:text=text.replace(old,new)
+anchor='allfiles=0';assert text.count(anchor)==1;text=text.replace(anchor,anchor+";scope_categories=collections.defaultdict(lambda:collections.defaultdict(lambda:dict(files=0,logical_bytes=0,allocated_bytes=0)))")
+old="[total['children'][top],total['second_level'][second],categories[kind(p)]]";assert text.count(old)==1;text=text.replace(old,"[total['children'][top],total['second_level'][second],categories[kind(p)],scope_categories[scope][kind(p)]]")
+anchor='all_files=allfiles,allocation_method=';assert text.count(anchor)==1;text=text.replace(anchor,"scope_file_type_totals={scope:[dict(category=k,**v) for k,v in values.items()] for scope,values in scope_categories.items()},"+anchor)
+target=ROOT/'tools/inventory_experiment_storage_20261112.py';assert not target.exists();target.write_text(text,encoding='utf-8');print('READ_ONLY_STORAGE_REFRESH_PREPARED')

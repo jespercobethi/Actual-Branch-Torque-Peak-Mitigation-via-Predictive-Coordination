@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-11-06T11:38:28.2792530Z",
+  "run_root": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial",
+  "max_tasks_per_process": 1,
+  "sources": [
+    {
+      "path": "tools/run_repair_pipeline.ps1",
+      "sha256": "4D362E9660F3D4365F1C45BBFDEBF9955415491E4E75CC4583A1FC6988019E0D"
+    },
+    {
+      "path": "tools/runtime_identity.ps1",
+      "sha256": "7959447E190C00A7D31F53BA71F35E63EF547D88ECA39560F9AC8E1984C9270C"
+    },
+    {
+      "path": "tools/accept_g0.ps1",
+      "sha256": "A3C3C4C17A237415D95B365618DB3788EF650065CED2D9456B2E4525320ADC6C"
+    },
+    {
+      "path": "tools/build_g0_report.py",
+      "sha256": "406A9AFD5264F21D5D54441CBE8CC497E4341E6B43E8CD97A9BB0B640CD6F3A5"
+    },
+    {
+      "path": "tools/verify_derived_outputs.py",
+      "sha256": "64F2107901684E50DAAEF933DB00E37F2138F5B0157E5012DD632DFC5B3F349B"
+    },
+    {
+      "path": "tools/package_g0.py",
+      "sha256": "ADD8079D7827D39D9B4CACB244B0C9E3EC4EE15FA58B1A9A1E83CE1846DC6709"
+    },
+    {
+      "path": "tests/verify_g0_regression.m",
+      "sha256": "841908E0B7AD3E5DB9A4BB772D7869839A71AD3CCF771ECCD0BDE9EAD9A51C48"
+    },
+    {
+      "path": "tests/merge_regression_parts.py",
+      "sha256": "A9B3A7442926AE6CDC2F254B1ECF5531FB1EB4C627EBDF06B124FFD4235AD227"
+    },
+    {
+      "path": "tests/compare_g0_metrics.py",
+      "sha256": "2E1ECE89BED4419499EC966EE4A0937CF05C863FF9C31E9CBA05B28C27421A7D"
+    },
+    {
+      "path": "tests/test_g0_core.m",
+      "sha256": "B5651ABBAADE20BCD6A9526EC61D509DA1FFD45EA42BEDB712A9042F0531C056"
+    }
+  ],
+  "runtime_validation": {
+    "runtime_validation_sha256": "66eea2f6a1210fe6cbe2c38276412d51df1433b57d84af9fbf6a8de776081142",
+    "core_unit_checks_sha256": "277cc1e2e07b84e3481572a852d40a5226b49701abb8e881d0fbc626d2f8d431",
+    "directory": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_serial_runtime_20261106",
+    "full_G0_pass": false
+  },
+  "original_numerical_acceptance_gate_unchanged": true,
+  "workers": 1,
+  "comparison_tasks_per_process": 1
+}

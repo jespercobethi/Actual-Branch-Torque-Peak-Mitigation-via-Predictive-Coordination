@@ -1,0 +1,11 @@
+{
+  "status": "FIXED_BEFORE_UNSEEN_VALIDATION",
+  "role": "Descriptive uncertainty only; no change to the original deterministic sample gates",
+  "experimental_unit": "A paired six-second task with the same plant, raw reference and coupled measurement noise",
+  "primary_effect": "100*(1-mean(candidate heavy peaks)/mean(baseline heavy peaks))",
+  "bootstrap": {"replicates": 20000, "seed": 8910901, "paired": true, "resampling_unit": "whole task", "stratify_by": "scenario_class", "interval": "two-sided percentile 95%"},
+  "metrics": ["tau_peak_Nm", "angle_rmse_deg", "current_peak_A", "capacity_share_rms_Nm", "reverse_duration_s", "minimum_blade_speed_deg_s", "completion_confirmed_s", "tail_settled_confirmed_s"],
+  "completion_rule": "Report missing/censored tasks and completion fractions; do not impute missing time or silently drop failures",
+  "no_probability_safety_or_real_machine_inference": true,
+  "stress_cohort_separate": true
+}

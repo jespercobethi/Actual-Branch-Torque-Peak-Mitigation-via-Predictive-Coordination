@@ -1,0 +1,42 @@
+{
+  "utc": "2026-11-13T03:00:51.482291+00:00",
+  "status": "PASS_EXACT_BALANCED_FIXED_ANGLE_HOLD_ENVELOPE",
+  "all_pass": true,
+  "rows": [
+    {
+      "cooling": 0.5,
+      "balanced_unknown_fixed_angle_continuous_Iq_A": 76.08209941476528,
+      "cold_start_80A_worst_angle_source_upper_C": 127.34581252908558,
+      "electrical_angle_samples": 721,
+      "angle_upper_vs_sample_C": 0.0,
+      "residual_W": 1.1937117960769683e-10,
+      "metzler_and_substochastic_generator_conditions_pass": true,
+      "global_copper_constant_over_angle_W": 446.45868338557995,
+      "all_source_heating_balanced": true
+    },
+    {
+      "cooling": 1.0,
+      "balanced_unknown_fixed_angle_continuous_Iq_A": 80.0,
+      "cold_start_80A_worst_angle_source_upper_C": 108.74336738805383,
+      "electrical_angle_samples": 721,
+      "angle_upper_vs_sample_C": 0.0,
+      "residual_W": 5.1159076974727213e-11,
+      "metzler_and_substochastic_generator_conditions_pass": true,
+      "global_copper_constant_over_angle_W": 446.45868338557995,
+      "all_source_heating_balanced": true
+    },
+    {
+      "cooling": 2.0,
+      "balanced_unknown_fixed_angle_continuous_Iq_A": 80.0,
+      "cold_start_80A_worst_angle_source_upper_C": 99.44214481753374,
+      "electrical_angle_samples": 721,
+      "angle_upper_vs_sample_C": 0.0,
+      "residual_W": 4.746425474877469e-11,
+      "metzler_and_substochastic_generator_conditions_pass": true,
+      "global_copper_constant_over_angle_W": 446.45868338557995,
+      "all_source_heating_balanced": true
+    }
+  ],
+  "G1_G2_unchanged": true,
+  "real_thermal_rating_pass": false
+}

@@ -1,0 +1,1403 @@
+{
+  "status": "DIAGNOSTIC_FAILED",
+  "diagnostic_only": true,
+  "project": "E:\\B_remaining_optimization_20261109_v4\\em\\direct_current_rk_preflight_v2\\B4_rotating_loss.aedt",
+  "acceptance": false,
+  "points": [],
+  "original_boundaries": {
+    "Outer_Az0": {
+      "ID": 75,
+      "BoundType": "Vector Potential",
+      "IsComponent": false,
+      "Edges": [
+        2877
+      ],
+      "ParentBndID": -1,
+      "Value": "0",
+      "CoordinateSystem": -1
+    },
+    "Exc_Coil00T": {
+      "ID": 3,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2012
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil00B": {
+      "ID": 4,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2024
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil01T": {
+      "ID": 5,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2036
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil01B": {
+      "ID": 6,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2048
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil02T": {
+      "ID": 7,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2060
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil02B": {
+      "ID": 8,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2072
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil03T": {
+      "ID": 9,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2084
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil03B": {
+      "ID": 10,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2096
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil04T": {
+      "ID": 11,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2108
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil04B": {
+      "ID": 12,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2120
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil05T": {
+      "ID": 13,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2132
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil05B": {
+      "ID": 14,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2144
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil06T": {
+      "ID": 15,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2156
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil06B": {
+      "ID": 16,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2168
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil07T": {
+      "ID": 17,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2180
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil07B": {
+      "ID": 18,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2192
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil08T": {
+      "ID": 19,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2204
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil08B": {
+      "ID": 20,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2216
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil09T": {
+      "ID": 21,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2228
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil09B": {
+      "ID": 22,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2240
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil10T": {
+      "ID": 23,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2252
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil10B": {
+      "ID": 24,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2264
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil11T": {
+      "ID": 25,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2276
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil11B": {
+      "ID": 26,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2288
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil12T": {
+      "ID": 27,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2300
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil12B": {
+      "ID": 28,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2312
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil13T": {
+      "ID": 29,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2324
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil13B": {
+      "ID": 30,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2336
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil14T": {
+      "ID": 31,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2348
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil14B": {
+      "ID": 32,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2360
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil15T": {
+      "ID": 33,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2372
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil15B": {
+      "ID": 34,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2384
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil16T": {
+      "ID": 35,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2396
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil16B": {
+      "ID": 36,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2408
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil17T": {
+      "ID": 37,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2420
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil17B": {
+      "ID": 38,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2432
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil18T": {
+      "ID": 39,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2444
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil18B": {
+      "ID": 40,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2456
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil19T": {
+      "ID": 41,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2468
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil19B": {
+      "ID": 42,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2480
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil20T": {
+      "ID": 43,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2492
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil20B": {
+      "ID": 44,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2504
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil21T": {
+      "ID": 45,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2516
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil21B": {
+      "ID": 46,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2528
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil22T": {
+      "ID": 47,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2540
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil22B": {
+      "ID": 48,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2552
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil23T": {
+      "ID": 49,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2564
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil23B": {
+      "ID": 50,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2576
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil24T": {
+      "ID": 51,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2588
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil24B": {
+      "ID": 52,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2600
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil25T": {
+      "ID": 53,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2612
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil25B": {
+      "ID": 54,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2624
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil26T": {
+      "ID": 55,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2636
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil26B": {
+      "ID": 56,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2648
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil27T": {
+      "ID": 57,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2660
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil27B": {
+      "ID": 58,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2672
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil28T": {
+      "ID": 59,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2684
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil28B": {
+      "ID": 60,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2696
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil29T": {
+      "ID": 61,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2708
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil29B": {
+      "ID": 62,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2720
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil30T": {
+      "ID": 63,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2732
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil30B": {
+      "ID": 64,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2744
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil31T": {
+      "ID": 65,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2756
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil31B": {
+      "ID": 66,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2768
+      ],
+      "ParentBndID": 0,
+      "Conductor number": "3",
+      "Winding": 0,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil32T": {
+      "ID": 67,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2780
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil32B": {
+      "ID": 68,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2792
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil33T": {
+      "ID": 69,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2804
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil33B": {
+      "ID": 70,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2816
+      ],
+      "ParentBndID": 2,
+      "Conductor number": "3",
+      "Winding": 2,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil34T": {
+      "ID": 71,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2828
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil34B": {
+      "ID": 72,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2840
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "Exc_Coil35T": {
+      "ID": 73,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2852
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Negative"
+    },
+    "Exc_Coil35B": {
+      "ID": 74,
+      "BoundType": "Coil",
+      "IsComponent": false,
+      "Objects": [
+        2864
+      ],
+      "ParentBndID": 1,
+      "Conductor number": "3",
+      "Winding": 1,
+      "PolarityType": "Positive"
+    },
+    "PhaseA": {
+      "ID": 0,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "Resistance": "1ohm",
+      "Inductance": "0H",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1"
+    },
+    "PhaseB": {
+      "ID": 1,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "Resistance": "1ohm",
+      "Inductance": "0H",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1"
+    },
+    "PhaseC": {
+      "ID": 2,
+      "BoundType": "Winding Group",
+      "IsComponent": false,
+      "ParentBndID": -1,
+      "Type": "Current",
+      "IsSolid": false,
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "Resistance": "1ohm",
+      "Inductance": "0H",
+      "Voltage": "0V",
+      "ParallelBranchesNum": "1"
+    },
+    "RotorTorque": {
+      "ID": 0,
+      "MaxwellParameterType": "Torque",
+      "Coordinate System": 1,
+      "Is Positive": true,
+      "Objects": [
+        20,
+        1616,
+        1649,
+        1682,
+        1715,
+        1748,
+        1781,
+        1814,
+        1847,
+        1880,
+        1913,
+        1946,
+        1979
+      ]
+    },
+    "MotionSetup1": {
+      "ID": 0,
+      "MotionType": "Band",
+      "Move Type": "Rotate",
+      "Coordinate System": 1,
+      "Axis": "Z",
+      "Is Positive": true,
+      "InitPos": "0deg",
+      "HasRotateLimit": false,
+      "NonCylindrical": false,
+      "Consider Mechanical Transient": false,
+      "Angular Velocity": "200rpm",
+      "Objects": [
+        5885
+      ]
+    }
+  },
+  "currents": [
+    {
+      "coil": "Coil00T",
+      "name": "Direct_Coil00T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil00B",
+      "name": "Direct_Coil00B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil01T",
+      "name": "Direct_Coil01T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil01B",
+      "name": "Direct_Coil01B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil02T",
+      "name": "Direct_Coil02T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil02B",
+      "name": "Direct_Coil02B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil03T",
+      "name": "Direct_Coil03T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil03B",
+      "name": "Direct_Coil03B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil04T",
+      "name": "Direct_Coil04T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil04B",
+      "name": "Direct_Coil04B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil05T",
+      "name": "Direct_Coil05T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil05B",
+      "name": "Direct_Coil05B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil06T",
+      "name": "Direct_Coil06T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil06B",
+      "name": "Direct_Coil06B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil07T",
+      "name": "Direct_Coil07T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil07B",
+      "name": "Direct_Coil07B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil08T",
+      "name": "Direct_Coil08T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil08B",
+      "name": "Direct_Coil08B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil09T",
+      "name": "Direct_Coil09T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil09B",
+      "name": "Direct_Coil09B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil10T",
+      "name": "Direct_Coil10T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil10B",
+      "name": "Direct_Coil10B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil11T",
+      "name": "Direct_Coil11T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil11B",
+      "name": "Direct_Coil11B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil12T",
+      "name": "Direct_Coil12T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil12B",
+      "name": "Direct_Coil12B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil13T",
+      "name": "Direct_Coil13T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil13B",
+      "name": "Direct_Coil13B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil14T",
+      "name": "Direct_Coil14T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil14B",
+      "name": "Direct_Coil14B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil15T",
+      "name": "Direct_Coil15T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil15B",
+      "name": "Direct_Coil15B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil16T",
+      "name": "Direct_Coil16T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil16B",
+      "name": "Direct_Coil16B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil17T",
+      "name": "Direct_Coil17T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil17B",
+      "name": "Direct_Coil17B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil18T",
+      "name": "Direct_Coil18T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil18B",
+      "name": "Direct_Coil18B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil19T",
+      "name": "Direct_Coil19T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil19B",
+      "name": "Direct_Coil19B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil20T",
+      "name": "Direct_Coil20T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil20B",
+      "name": "Direct_Coil20B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil21T",
+      "name": "Direct_Coil21T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil21B",
+      "name": "Direct_Coil21B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil22T",
+      "name": "Direct_Coil22T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil22B",
+      "name": "Direct_Coil22B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil23T",
+      "name": "Direct_Coil23T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil23B",
+      "name": "Direct_Coil23B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil24T",
+      "name": "Direct_Coil24T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil24B",
+      "name": "Direct_Coil24B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil25T",
+      "name": "Direct_Coil25T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil25B",
+      "name": "Direct_Coil25B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil26T",
+      "name": "Direct_Coil26T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil26B",
+      "name": "Direct_Coil26B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil27T",
+      "name": "Direct_Coil27T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil27B",
+      "name": "Direct_Coil27B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil28T",
+      "name": "Direct_Coil28T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil28B",
+      "name": "Direct_Coil28B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil29T",
+      "name": "Direct_Coil29T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil29B",
+      "name": "Direct_Coil29B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil30T",
+      "name": "Direct_Coil30T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil30B",
+      "name": "Direct_Coil30B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil31T",
+      "name": "Direct_Coil31T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil31B",
+      "name": "Direct_Coil31B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil32T",
+      "name": "Direct_Coil32T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil32B",
+      "name": "Direct_Coil32B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil33T",
+      "name": "Direct_Coil33T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil33B",
+      "name": "Direct_Coil33B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil34T",
+      "name": "Direct_Coil34T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil34B",
+      "name": "Direct_Coil34B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil35T",
+      "name": "Direct_Coil35T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil35B",
+      "name": "Direct_Coil35B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    }
+  ],
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\preflight_direct_current_rk_v2.py\", line 46, in <module>\n    assert app.validate_simple()==1\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 52802.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Excitation 'PhaseA':  Winding does not have any coil. (06:03:34 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Excitation 'PhaseB':  Winding does not have any coil. (06:03:34 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Excitation 'PhaseC':  Winding does not have any coil. (06:03:34 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 171.94059443473816
+}

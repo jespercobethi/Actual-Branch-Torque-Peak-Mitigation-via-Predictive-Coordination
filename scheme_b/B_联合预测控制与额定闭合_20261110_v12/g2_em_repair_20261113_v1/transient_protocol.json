@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-12T18:27:10.547387+00:00",
+  "before_steady_rotating_outcomes": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "temperatures_C": [
+    20,
+    120
+  ],
+  "current_dq_A": [
+    0,
+    80
+  ],
+  "rpm": 200,
+  "DC_bus_V": 200,
+  "temporal_levels_s": [
+    0.00025,
+    0.000125,
+    6.25e-05,
+    3.125e-05
+  ],
+  "minimum_two_temporal_levels": true,
+  "spatial_levels": [
+    [
+      5,
+      0.5
+    ],
+    [
+      3,
+      0.33
+    ],
+    [
+      2,
+      0.2
+    ],
+    [
+      1.5,
+      0.133
+    ],
+    [
+      1,
+      0.1
+    ]
+  ],
+  "minimum_three_spatial_levels": true,
+  "reference_spatial_level_for_temporal": 2,
+  "common_motion_band_segments_full_equivalent": 1200,
+  "initial_stop_s": 0.1,
+  "periodicity_extensions_s": [
+    0.15,
+    0.2
+  ],
+  "periodicity_rule": "Final two0.05s half electrical cycles: torque/dqflux wave RMS and all mean torque/loss/dqflux repeat within1%",
+  "torque_flux_change_limit": 0.02,
+  "loss_change_limit": 0.05,
+  "coreloss_is_auxiliary_not_in_field": true,
+  "no_load": "Finest accepted spatial/time case at each temperature for backEMF,cogging and loss characterization; rated80A cases carry the formal time/mesh loss study",
+  "copper": "50percent homogenized stranded region; total winding resistance includes named0.35m end-turn length",
+  "copper_R_crosscheck_limit": 0.05,
+  "mean_torque_flux_crosscheck_limit": 0.05,
+  "field_power_balance_limit": 0.05,
+  "actual_current_error_A_max": 0.001,
+  "phase_voltage_peak_limit_V": 115.47005383792516,
+  "minimum_heat_model_or_real_rating_claim": false,
+  "cores": 4,
+  "hot_final_fields": "Every50steps for finite angle-dependent H-parallel screening; not a continuous or real-batch guarantee",
+  "scope": "One selected numerical design; no G1 Mf/controller parameter replacement"
+}

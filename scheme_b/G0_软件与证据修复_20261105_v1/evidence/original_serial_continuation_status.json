@@ -1,0 +1,12 @@
+{
+  "matlab_executable": "E:/matlab/bin/matlab.exe",
+  "phase": "FULL_176_REGRESSION",
+  "max_tasks_per_process": 1,
+  "run_root": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial",
+  "detail": "Exception: D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\run_repair_pipeline.ps1:109\r\nLine |\r\n 109 |  … ount -gt 0){throw \"MATLAB phase $phase failed: $($failures -join '; ' …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | MATLAB phase observed_baselines_batch5 failed: worker 1 exit=-1073740940\r\n     | log=D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch5_1.log\r\n\r\n",
+  "status": "FAILED",
+  "updated_utc": "2026-11-06T11:42:15.0668965Z",
+  "workers": 1,
+  "full_G0_pass": false,
+  "owner_pid": 11136
+}

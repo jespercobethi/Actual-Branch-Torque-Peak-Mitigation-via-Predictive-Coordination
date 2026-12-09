@@ -1,0 +1,172 @@
+{
+  "status": "ACTUAL_DEVELOPMENT_LINEAGE_DISCLOSED_BEFORE_NEW_V80",
+  "utc": "2026-11-08T18:38:53.978984+00:00",
+  "stages": [
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "pilot_round1b",
+      "executed_six_second_trajectories": 24,
+      "independent_task_count": 8,
+      "policy_counts": {
+        "damped_supply": 8,
+        "fast_supply": 8,
+        "window_cost": 8
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "pilot_round2",
+      "executed_six_second_trajectories": 24,
+      "independent_task_count": 8,
+      "policy_counts": {
+        "budget_12": 8,
+        "budget_24": 8,
+        "window_cost": 8
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "modal_pilot",
+      "executed_six_second_trajectories": 24,
+      "independent_task_count": 8,
+      "policy_counts": {
+        "shape_zv": 8,
+        "shape_zvd": 8,
+        "window_cost": 8
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "shaper_fix_pilot",
+      "executed_six_second_trajectories": 24,
+      "independent_task_count": 8,
+      "policy_counts": {
+        "shape_credit": 8,
+        "shape_fixed": 8,
+        "window_cost": 8
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "blade_support_pilot",
+      "executed_six_second_trajectories": 24,
+      "independent_task_count": 8,
+      "policy_counts": {
+        "blade_3": 8,
+        "blade_5": 8,
+        "window_cost": 8
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "blade_support_full",
+      "executed_six_second_trajectories": 72,
+      "independent_task_count": 24,
+      "policy_counts": {
+        "blade_3": 24,
+        "blade_5": 24,
+        "window_cost": 24
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "reserve_development",
+      "executed_six_second_trajectories": 32,
+      "independent_task_count": 32,
+      "policy_counts": {
+        "blade_r010": 32
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "calibration",
+      "executed_six_second_trajectories": 48,
+      "independent_task_count": 24,
+      "policy_counts": {
+        "blade_5": 24,
+        "window_cost": 24
+      },
+      "role": "old_calibration_now_observed_development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261108_v2",
+      "stage": "numerical_refinement",
+      "executed_six_second_trajectories": 8,
+      "independent_task_count": 2,
+      "policy_counts": {
+        "blade_5": 4,
+        "window_cost": 4
+      },
+      "role": "old_numerical_refinement",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261109_v3",
+      "stage": "terminal_counterexample",
+      "executed_six_second_trajectories": 3,
+      "independent_task_count": 3,
+      "policy_counts": {
+        "blade_terminal": 3
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261109_v3",
+      "stage": "terminal_full",
+      "executed_six_second_trajectories": 53,
+      "independent_task_count": 53,
+      "policy_counts": {
+        "blade_terminal": 53
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261109_v3",
+      "stage": "handoff_probe",
+      "executed_six_second_trajectories": 3,
+      "independent_task_count": 3,
+      "policy_counts": {
+        "blade_handoff": 3
+      },
+      "role": "development",
+      "retained": true
+    },
+    {
+      "root": "G1_控制性能修复_20261109_v3",
+      "stage": "handoff_full",
+      "executed_six_second_trajectories": 53,
+      "independent_task_count": 53,
+      "policy_counts": {
+        "blade_handoff": 53
+      },
+      "role": "development",
+      "retained": true
+    }
+  ],
+  "actual_development_trajectories": 336,
+  "old_calibration_and_refinement_trajectories": 56,
+  "new_version_baseline_byte_copies": 56,
+  "copies_not_counted_as_new_experiments": true,
+  "observed_unique_tasks_in_v3": 56,
+  "fresh_calibration_tasks_in_v3": 24,
+  "unseen_validation_tasks_in_v3": 80,
+  "budget_note": "Historical two-round/192-trajectory development limits were extended across structural revisions; do not claim strict adherence to the original development cap. The actual stage counts and failed candidates are retained. Fresh K24 and V80 roles, information contract, resources and numeric performance gates remain unchanged.",
+  "protocol_metadata_note": "Some fields in the frozen protocol are retained v2 design-history metadata (comparison_variants, development caps and date_jst). Effective v3 policies and roles are the selected_variant, stage manifests, split registry and timestamped process/freeze receipts. No outdated field is used to claim a fresh result."
+}

@@ -1,0 +1,85 @@
+{
+  "start_utc": "2026-11-18T03:47:38.431072+00:00",
+  "command": [
+    "E:\\matlab\\bin\\matlab.exe",
+    "-wait",
+    "-batch",
+    "g4_settings=settings;addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/B_联合预测控制与额定闭合_20261110_v12/g34_repair_20261113_v1/g4_cpp');g4_export_dc_v3('g4_dc_export_v3_20261118b');",
+    "-logfile",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\g4_dc_export_v3_20261118b.matlab.log"
+  ],
+  "inputs": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v3.m",
+      "sha256": "a64d8eb79027f0ba9fe353ad478c35329cc51f92bd36bd2d48795e0e03ee75f7"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\src\\setup_g1.m",
+      "sha256": "1d9f0ffe2faa4911a0d2b025b9d73cd8abd595764a27d3efdf42527914bea101"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\sample.m",
+      "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+coord\\case_config.m",
+      "sha256": "3cbefb83881caad1cda913f6703015d1cafabe7b6ec9cf9380c75b3cc6a035c0"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\parameters.m",
+      "sha256": "ac296d410b8495e35003eef3f4edee8e506c7bfefef1951bc12e3aa97723457d"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\reference.m",
+      "sha256": "3f7cc59b7e6834d2975700834f0a75ad31d1f54acb40657ae52f5e1bf0005d5b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\scenario_at.m",
+      "sha256": "abea73348143325b32d7118a5d28a6d2eb705d677ac27107e235b246db3cc8b9"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_experiment_protocol_root_v2.json",
+      "sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\g34_repair_20261113_v1\\g4_new_seed_registration_root_v1.json",
+      "sha256": "04c7787fdeb18cb5ffd6cb2b71a210ddda41ca8fc0b416204ff6669725ca52ad"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v3.py",
+      "sha256": "f6a19c60841fe400e9e34537155f83c1b874be0ab97f8797706d0a736707eaea"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dc_exogenous.py",
+      "sha256": "41e5da127f5631f21af36792340154cf939ee50822f473ced915b2a6204ab0ca"
+    }
+  ],
+  "environment": {
+    "TEMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "TMP": "E:\\B_G34_20261113_v1\\g4_cpp\\_temp",
+    "MATLAB_PREFDIR": "E:\\B_G34_20261113_v1\\g4_cpp\\_matlabprefs\\g4_dc_export_v3_20261118b"
+  },
+  "formal_V_S_generation_permitted": false,
+  "development_controller_or_motor_outcomes_generated": false,
+  "supersedes_failed_export_source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v2.m",
+    "sha256": "89a8e3c0a03b7a911479c40dbd803cdfcc72b8c6fe8217e02fa28491b9e98aa7"
+  },
+  "end_utc": "2026-11-18T03:47:52.888832+00:00",
+  "pid": 1160,
+  "actual_exit_code": 1,
+  "elapsed_s": 14.452999999999975,
+  "timed_out": false,
+  "audit_failure": "IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed",
+  "stages": [],
+  "native_log": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\g4_dc_export_v3_20261118b.matlab.log",
+    "sha256": "4777148a6b448d2504fdcb1e147247d7182c8a755a7b0c5f35bf5f0b1fc4dcbc"
+  },
+  "stdout": {
+    "path": "E:\\B_G34_20261113_v1\\g4_cpp\\g4_dc_export_v3_20261118b_matlab_stdout.log",
+    "sha256": "86f253462b0088e80b0a6118c859a209cfbc877fc4d5a512f6a63a1a86495e38"
+  },
+  "D_C_profile_export_pass": false,
+  "formal_G4_pass": false
+}

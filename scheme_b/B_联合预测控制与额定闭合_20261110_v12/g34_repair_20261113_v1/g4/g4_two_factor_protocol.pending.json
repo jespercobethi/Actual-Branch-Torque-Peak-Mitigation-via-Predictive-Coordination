@@ -1,0 +1,44 @@
+{
+  "schema": "B_G4_TWO_FACTOR_PENDING_V1",
+  "status": "NOT_RELEASED",
+  "motors": {
+    "M_ref": {
+      "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+      "model_content_sha256": "20d7790cde1eefebb8173174b375ad5b44fff2823fa006c10a498061a27bfd91",
+      "G2_pass": true,
+      "G3_conditional_pass": false,
+      "full_task_dynamic_map_validated": false,
+      "resource_contract_sha256": null
+    },
+    "M_new": null
+  },
+  "combinations": [
+    "M_ref/K_ref",
+    "M_ref/K_new",
+    "M_new/K_ref",
+    "M_new/K_new"
+  ],
+  "independent_task_count": 80,
+  "physical_trajectory_count": 320,
+  "four_classes_each": 20,
+  "seed_bases": null,
+  "four_combinations_equal_tuning_budget_frozen": false,
+  "task_physics_and_gates_frozen": false,
+  "seeds_frozen_before_formal_outcomes": false,
+  "independent_80_tasks_sealed": false,
+  "original_information_contract_verified": true,
+  "all_actual_protection_metrics_defined": false,
+  "formal_run_started": false,
+  "resource_equality_fields": [
+    "DC_bus",
+    "phase_peak_current",
+    "gear_ratio",
+    "material_family",
+    "space_envelope",
+    "mass_budget",
+    "cooling",
+    "duty",
+    "physical_protection"
+  ],
+  "semantics": "Distinct same-resource motors are required; Mf vs AH is not a motor-gain experiment"
+}

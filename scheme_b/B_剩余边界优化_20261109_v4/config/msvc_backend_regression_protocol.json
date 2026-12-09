@@ -1,0 +1,22 @@
+{
+  "status": "DECLARED_BEFORE_MSVC_CLOSED_LOOP_REGRESSION",
+  "utc": "2026-11-09T10:28:22.861339+00:00",
+  "cases": [
+    "S001",
+    "S005",
+    "S009",
+    "S013",
+    "V039",
+    "V067"
+  ],
+  "changed_policy": false,
+  "mathematical_source_changed": false,
+  "comparison": "Original14physical arrays must exactly equal frozen G1v3 actor on all6observedcases; case label/layout/timingdiagnostics not compared",
+  "native_interface": "Clang10MSVC, staticCRT, installedMATLABexplicitR2017bversion,Microsoftimportlibraries",
+  "compiler_still_not_in_MathWorks_supported_list": true,
+  "root_cause_claim": false,
+  "new_statistical_units": 0,
+  "natural_exit_required_zero": true,
+  "project_local_timing_header": "native/msvc_timing/windows.h",
+  "timing_header_only_exposes": "Win64BOOL QueryPerformanceCounter/Frequency(LARGE_INTEGER*) with compile-time8byte/4byte ABI checks"
+}

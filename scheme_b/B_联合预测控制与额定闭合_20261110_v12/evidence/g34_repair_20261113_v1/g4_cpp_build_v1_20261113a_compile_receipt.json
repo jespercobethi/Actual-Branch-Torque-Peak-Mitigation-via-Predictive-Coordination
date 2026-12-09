@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-13T03:11:52.049026+00:00",
+  "actual_exit_code": 0,
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "c++",
+    "-std=c++17",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-nostdlib++",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+    "-o",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_cpp_build_v1_20261113a\\g4_backend.dll"
+  ],
+  "elapsed_s": 29.453000000008615,
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_cpp_build_v1_20261113a\\compile.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+      "sha256": "ad32eb1f514892c16739a42412f56be339aa36892c5cc5588d3be9d45ab92638"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h",
+      "sha256": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b"
+    }
+  ],
+  "executable": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_cpp_build_v1_20261113a\\g4_backend.dll",
+  "executable_sha256": "cf326e32208fa45e79b3b045b9f1dc2812c6f02675ec2099df67f14e52ac9822",
+  "build_temp_cache_root": "E:\\B_G34_20261113_v1\\g4_cpp",
+  "C_project_cache_writes": false,
+  "formal_G4_tasks": 0,
+  "G4_pass": false
+}

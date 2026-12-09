@@ -1,0 +1,29 @@
+{
+  "status": "PRODUCER_ONLY_FIX_BEFORE_FIRST_CALIBRATION_TRAJECTORY",
+  "utc": "2026-11-08T18:32:31.943412+00:00",
+  "reason": "Heterogeneous registry rows decode as a MATLAB cell array; first entry failed before simulation. Subsequent native XML/add-on shutdown AV retained as failed process.",
+  "controller_and_model_hashes_unchanged": true,
+  "parameters_and_gates_unchanged": true,
+  "first_calibration_task_started": false,
+  "unseen_validation_accessed": false,
+  "original_manifest": "evidence/algorithm_frozen.json",
+  "original_manifest_sha256": "674a08180afec5955a5ac14ab730bf46716d6e3b92e329b8c891a9c9edf64bd0",
+  "preserved_attempt": "evidence/precalibration_launch_attempt01",
+  "changes": [
+    {
+      "path": "src/+g1final/run_cases.m",
+      "old_sha256": "bdaa9d850bc2a05057c76b6f96fda3f0aa16453e8c103fba858322fd78b99e7d",
+      "new_sha256": "88f3018fddaed31ea4b1af3be6ef23be900f9398de7450bbe2dd0106553e4ccd"
+    },
+    {
+      "path": "src/+g1final/run_refinement.m",
+      "old_sha256": "e38e6dcbc0700d97b2422f84aa39cc7a684806b6016db2906d65d889b0feed1e",
+      "new_sha256": "35ba1218638205ee779ef75e07947b61b8cea8e9727b68cb4788f17f405f32e9"
+    },
+    {
+      "path": "src/+g1final/run_windows.m",
+      "old_sha256": "93b93624d068a5f1fe276ca4642ae8329c0230bf785cbe74d1f846364d4fdccc",
+      "new_sha256": "b300de0a306ec5aa5f05a7396bf1796aaa81b45c3f62e6e4f038f0e2fd36bf77"
+    }
+  ]
+}

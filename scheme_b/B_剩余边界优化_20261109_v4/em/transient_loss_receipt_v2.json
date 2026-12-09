@@ -1,0 +1,205 @@
+{
+  "status": "FAILED_OR_PARTIAL",
+  "project": "E:\\B_remaining_optimization_20261109_v4\\em\\transient_losses_v2\\B4_rotating_loss.aedt",
+  "plan": {
+    "status": "DECLARED_BEFORE_TRANSIENT_SOLVES",
+    "rpm": 200,
+    "electrical_Hz": 10,
+    "pole_pairs": 3,
+    "stop_s": 0.3,
+    "last_cycle_start_s": 0.2,
+    "points": [
+      {
+        "name": "B4_NoLoad",
+        "current": 0.0,
+        "dt": 0.001,
+        "steel": 2.0,
+        "gap": 0.2
+      },
+      {
+        "name": "B4_Q80_TimeCoarse",
+        "current": 80.0,
+        "dt": 0.001,
+        "steel": 2.0,
+        "gap": 0.2
+      },
+      {
+        "name": "B4_Q80_TimeFine",
+        "current": 80.0,
+        "dt": 0.0005,
+        "steel": 2.0,
+        "gap": 0.2
+      },
+      {
+        "name": "B4_Q80_MeshFine",
+        "current": 80.0,
+        "dt": 0.0005,
+        "steel": 1.5,
+        "gap": 0.15
+      }
+    ],
+    "copper_bulk_conductivity_S_m": 58000000.0,
+    "slot_fill_assumed": 0.4,
+    "effective_stranded_conductivity_S_m": 23200000.0,
+    "PM_conductivity_assumed_S_m": 555555.5556,
+    "PM_conductivity_scope": "Generic numerical hypothesis from a different-grade official PyAEDT example; not material identification",
+    "steel_loss_coefficients_source": "910544df5e06be1550857e7e0f575e941458b882a6aeef18bc2840ea1aafcb74",
+    "kh": 190,
+    "kc": 0.822,
+    "ke": 0,
+    "core_loss_equivalent_manufacturing_cut_depth": "0mm",
+    "physical_lamination_thickness_verified": false,
+    "phase_R20_total_ohm": 0.0417319749216301,
+    "phase_R20_active_ohm": 0.02115987460815047,
+    "phase_R20_end_ohm": 0.020572100313479627,
+    "source_urls": [
+      "https://examples.aedt.docs.pyansys.com/version/dev/examples/low_frequency/motor/aedt_motor/pm_synchronous.html",
+      "https://aedt.docs.pyansys.com/version/stable/API/_autosummary/ansys.aedt.core.maxwell.Maxwell2d.assign_rotate_motion.html"
+    ],
+    "time_and_mesh_torque_relative_target": 0.02,
+    "loss_relative_target": 0.05,
+    "resistance_relative_target": 0.05,
+    "physical_rating_claim": false
+  },
+  "points": [],
+  "full_G2_physical_acceptance": false,
+  "PM_material_frames": [
+    {
+      "object": "PM0_L",
+      "coordinate_system": "B4_CS_PM0_L",
+      "initial_global_axis": [
+        0.9396926207859551,
+        0.3420201433255402,
+        0.0
+      ],
+      "dot_original": 0.9999999999999999
+    },
+    {
+      "object": "PM0_R",
+      "coordinate_system": "B4_CS_PM0_R",
+      "initial_global_axis": [
+        0.9396926207859551,
+        -0.3420201433255402,
+        0.0
+      ],
+      "dot_original": 0.9999999999999999
+    },
+    {
+      "object": "PM1_L",
+      "coordinate_system": "B4_CS_PM1_L",
+      "initial_global_axis": [
+        -0.1736481776667916,
+        -0.9848077530122326,
+        0.0
+      ],
+      "dot_original": 1.0000000000000002
+    },
+    {
+      "object": "PM1_R",
+      "coordinate_system": "B4_CS_PM1_R",
+      "initial_global_axis": [
+        -0.7660444431190769,
+        -0.6427876096864213,
+        0.0
+      ],
+      "dot_original": 0.9999999999999999
+    },
+    {
+      "object": "PM2_L",
+      "coordinate_system": "B4_CS_PM2_L",
+      "initial_global_axis": [
+        -0.7660444431189647,
+        0.6427876096865552,
+        0.0
+      ],
+      "dot_original": 1.0
+    },
+    {
+      "object": "PM2_R",
+      "coordinate_system": "B4_CS_PM2_R",
+      "initial_global_axis": [
+        -0.1736481776670367,
+        0.9848077530121893,
+        0.0
+      ],
+      "dot_original": 1.0
+    },
+    {
+      "object": "PM3_L",
+      "coordinate_system": "B4_CS_PM3_L",
+      "initial_global_axis": [
+        0.9396926207858618,
+        0.3420201433257969,
+        0.0
+      ],
+      "dot_original": 1.0
+    },
+    {
+      "object": "PM3_R",
+      "coordinate_system": "B4_CS_PM3_R",
+      "initial_global_axis": [
+        0.9396926207858618,
+        -0.3420201433257969,
+        0.0
+      ],
+      "dot_original": 1.0000000000000002
+    },
+    {
+      "object": "PM4_L",
+      "coordinate_system": "B4_CS_PM4_L",
+      "initial_global_axis": [
+        -0.1736481776670367,
+        -0.9848077530121893,
+        0.0
+      ],
+      "dot_original": 0.9999999999999999
+    },
+    {
+      "object": "PM4_R",
+      "coordinate_system": "B4_CS_PM4_R",
+      "initial_global_axis": [
+        -0.7660444431189498,
+        -0.642787609686573,
+        0.0
+      ],
+      "dot_original": 1.0000000000000002
+    },
+    {
+      "object": "PM5_L",
+      "coordinate_system": "B4_CS_PM5_L",
+      "initial_global_axis": [
+        -0.7660444431190947,
+        0.6427876096864001,
+        0.0
+      ],
+      "dot_original": 1.0
+    },
+    {
+      "object": "PM5_R",
+      "coordinate_system": "B4_CS_PM5_R",
+      "initial_global_axis": [
+        -0.1736481776667916,
+        0.9848077530122326,
+        0.0
+      ],
+      "dot_original": 1.0000000000000002
+    }
+  ],
+  "motion_boundary": "MotionSetup1",
+  "validated_model_code": 0,
+  "stage": "B4_NoLoad",
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\solve_rotating_losses.py\", line 74, in <module>\n    app.save_project();assert app.analyze_setup(point['name'],cores=2)\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 49226.\n",
+    "Project: *Global - Messages, [error]  While parsing expression: \"B4_Ipk*cos(2*pi*B4_fe*time+(3.140966620439789)rad)\", an error was found near character 47. Expected a mathematical operator while parsing this expression. Instead found this symbol: r.",
+    "Project: *Global - Messages, [error]  While parsing expression: \"B4_Ipk*cos(2*pi*B4_fe*time+(1.046571518046593)rad)\", an error was found near character 47. Expected a mathematical operator while parsing this expression. Instead found this symbol: r.",
+    "Project: *Global - Messages, [error]  While parsing expression: \"B4_Ipk*cos(2*pi*B4_fe*time+(5.235361722832984)rad)\", an error was found near character 47. Expected a mathematical operator while parsing this expression. Instead found this symbol: r.",
+    "Project: *Global - Messages, [error]  Simulation for B4_rotating_loss : H36P6 : B4_NoLoad has failed with execution error. ",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Parts B4_MotionBand and Airgap intersect. (12:10:44 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Solution Setup: No solution setups have been created. (12:10:44 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Parts B4_MotionBand and Airgap intersect. (12:10:50 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Simulation completed with execution error on server: Local Machine. (12:10:52 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 50.976357221603394
+}

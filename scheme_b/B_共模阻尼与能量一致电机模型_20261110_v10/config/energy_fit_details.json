@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-10T08:26:57.838943+00:00",
+  "current_scale_A": 80,
+  "normalized_potential": "Psi=80*sum(c_ab*(id/80)^a*(iq/80)^b); lambda=gradient(Psi); physical dq coenergy=1.5*Psi",
+  "Hessian_certificate": "All nine degree(2,2) Bernstein coefficient matrices positive definite is sufficient for every convex-combination Hessian on[-40,40]x[0,82]",
+  "minimum_eigenvalue_H": 1e-06,
+  "numeric_constraint_tolerance_H": 1e-10,
+  "objective": "Flux-vector-relative weighted least squares; no torque fitting",
+  "no_formal_interval_arithmetic_or_full_physical_map_certification": true
+}

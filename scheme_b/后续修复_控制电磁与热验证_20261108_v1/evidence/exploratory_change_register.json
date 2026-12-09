@@ -1,0 +1,23 @@
+{
+  "scope": "Exploratory development only. Original G0 sources and evidence unchanged.",
+  "geometry_preflight": {
+    "initial_draft_magnet_joint_radius_mm": 88,
+    "corrected_before_any_field_solve_mm": 76,
+    "reason": "88 mm violates the explicit 1.5 mm minimum bridge for the selected 42 mm arm; geometry constructor rejects it.",
+    "initializer_corrected_to_match_frozen_geometry": true
+  },
+  "em_failures_retained": [
+    "Attempt 1: background material absent before SetDesignSettings; fixed material creation order.",
+    "Attempt 2: winding contained unmeshed coil; retained vendor failure.",
+    "Attempt 3: explicit air subtraction alone did not fix unmeshed-coil error.",
+    "Attempt 4: force coil/PM SolveInside=true; field solve succeeded; old data_real accessor failed after solve. Existing solved fields were recovered with get_expression_data, without falsely counting the failed script as success."
+  ],
+  "electrical_angle": "Original alpha-J current angle 90 degrees was near the rotor d-axis; near-zero torque mesh results retained. Later dq axes are defined from open-circuit FE flux, not guessed from the mechanical pole center.",
+  "material_upgrade": "Installed RMxprt.amat has a 39-point DW465_50 B-H curve and loss-coefficient labels. A separate design_id v2 uses that library curve. It does not identify the real material batch; N38SHZ temperature records are not substituted for N38SH.",
+  "control_development": {
+    "round1": "Fixed same-state total, minimize nominal predicted peak: current and share degradation observed; reject comprehensive improvement claim.",
+    "round2": "Complementary measured elastic/momentum estimate, same-state commanded-current peak guard, 70 percent research-peak activation. Algorithm frozen before remaining 28 development tasks.",
+    "validation_not_used_for_tuning": true,
+    "further_method_tuning_under_this_two_round_protocol": false
+  }
+}

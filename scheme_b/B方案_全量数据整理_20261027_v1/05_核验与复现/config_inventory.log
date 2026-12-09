@@ -1,0 +1,20 @@
+[警告: 单独的尾部反斜杠 '\' 不是有效的控制字符。有关格式字符串中的有效控制字符的信息，请参阅 'doc sprintf'。] 
+[> 位置：matlab.io.internal.utility.validateAndEscapeCellStrings>escape (第 20 行)
+位置: matlab.io.internal.utility.validateAndEscapeCellStrings (第 14 行)
+位置: matlab.io.internal.shared/DelimitedTextInputs/set.Delimiter (第 57 行)
+位置: matlab.io.internal.functions/DetectImportOptionsText/getOptsFromDetection (第 121 行)
+位置: matlab.io.internal.functions/DetectImportOptionsText/getTextOpts (第 79 行)
+位置: matlab.io.internal.functions/DetectImportOptionsText/execute (第 34 行)
+位置: matlab.io.internal.functions/DetectImportOptions/execute (第 73 行)
+位置: matlab.io.internal.functions/ReadTable/execute (第 35 行)
+位置: matlab.io.internal.functions/ExecutableFunction/validateAndExecute (第 102 行)
+位置: readtable (第 495 行)
+位置: export_config_inventory (第 3 行)] 
+[警告: 在为表创建变量名称之前，对文件中的列标题进行了修改，以使其成为有效的 MATLAB 标识符。原始列标题保存在 VariableDescriptions 属性中。
+将 'VariableNamingRule' 设置为 'preserve' 以使用原始列标题作为表变量名称。] 
+{错误使用 tabular/dotParenReference (第 76 行)
+无法识别表变量名称 'version'。
+
+出错 export_config_inventory (第 10 行)
+ version=char(runs.version(i));stage=char(runs.stage(i));label=char(runs.label(i));caseid=char(runs.case_id(i));
+} 

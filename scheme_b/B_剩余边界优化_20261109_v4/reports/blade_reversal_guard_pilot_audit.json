@@ -1,0 +1,252 @@
+{
+  "status": "FINAL_GUARD_FAMILY_PILOT_AUDITED",
+  "candidates": [
+    {
+      "candidate": "blade_guard_050",
+      "guard_gain_s_inv": 0.5,
+      "stress_pilot_gain_percent": 4.7567252188206455,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.1868103197288833,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 3.2169734061620936,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.0021598338281636487,
+        "current_harm_pct_case": "S009",
+        "share_harm_pct": -1.043574065015096,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0047000000000000375,
+        "reverse_speed_worsening_deg_s": 0.1138390718774902
+      },
+      "eligible": false
+    },
+    {
+      "candidate": "blade_guard_100",
+      "guard_gain_s_inv": 1.0,
+      "stress_pilot_gain_percent": 4.249052453280311,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -2.4648938680966626,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 1.1803153534722277,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.0007788849400558462,
+        "current_harm_pct_case": "S009",
+        "share_harm_pct": -0.7398516510520592,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0029000000000000137,
+        "reverse_speed_worsening_deg_s": 0.06952168011826032
+      },
+      "eligible": false
+    },
+    {
+      "candidate": "blade_guard_200",
+      "guard_gain_s_inv": 2.0,
+      "stress_pilot_gain_percent": 3.0837320637477794,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -0.9029090590439992,
+        "peak_harm_pct_case": "V039",
+        "RMSE_harm_pct": -2.8254675369390747,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.00019005433260499416,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": -0.08571697020754998,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0006999999999999229,
+        "reverse_speed_worsening_deg_s": -0.01850894210250953
+      },
+      "eligible": false
+    },
+    {
+      "candidate": "blade_guard_400",
+      "guard_gain_s_inv": 4.0,
+      "stress_pilot_gain_percent": 0.2728637151418023,
+      "per_task_original_gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional_gates": {
+        "all_mean_peak_not_increased": false,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": 3.280402993280074,
+        "peak_harm_pct_case": "V039",
+        "RMSE_harm_pct": -10.142294929791296,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": -9.7903325113613e-05,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.4228702193997078,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.007099999999999995,
+        "reverse_speed_worsening_deg_s": -0.18243240278297002
+      },
+      "eligible": false
+    }
+  ],
+  "selected_for_full_observed_stress": null,
+  "new_development_trajectories": 24,
+  "independent_raw_metric_checks": 384,
+  "total_changed_controller_development": 114,
+  "total_with_two_zero_equivalence": 116,
+  "cap128_preserved": true,
+  "externally_sealed_artifacts": [
+    {
+      "path": "results\\blade_guard_050\\S001__blade_handoff.mat",
+      "sha256": "a4efa58a722369eded8dd40aeb9db7d006d31843dd817dbdab39f7522a4bb0ba"
+    },
+    {
+      "path": "results\\blade_guard_050\\S005__blade_handoff.mat",
+      "sha256": "c6ad5d079c024d2faab837c4b91f2625881dba9fe4f826929ff2cde53997349a"
+    },
+    {
+      "path": "results\\blade_guard_050\\S009__blade_handoff.mat",
+      "sha256": "33a33147cada4ee5f0f35323fd1315c0cf1aaaceecef6e5de32706a97a0ac0fb"
+    },
+    {
+      "path": "results\\blade_guard_050\\S013__blade_handoff.mat",
+      "sha256": "6242c3494059d201954f69d874fb400135f62c1e11cd5978343d309569d2e7de"
+    },
+    {
+      "path": "results\\blade_guard_050\\V039__blade_handoff.mat",
+      "sha256": "8d924276d0f337bf7964fca6ff16a17d53b2509a2d3c9c74c27d5c2133ac664e"
+    },
+    {
+      "path": "results\\blade_guard_050\\V067__blade_handoff.mat",
+      "sha256": "8041870381de923f4b234d3224515d78fdd7547b8b1e76210d56b997440e20ad"
+    },
+    {
+      "path": "results\\blade_guard_100\\S001__blade_handoff.mat",
+      "sha256": "c0297bd4eeac3c53c693bf7a26d6b5beb37dc040e09fe803ad047ce4a4087a75"
+    },
+    {
+      "path": "results\\blade_guard_100\\S005__blade_handoff.mat",
+      "sha256": "f16364636923e2f77f8ce74bd49751fe94bd55ec777a38bee4f0820da3e338e2"
+    },
+    {
+      "path": "results\\blade_guard_100\\S009__blade_handoff.mat",
+      "sha256": "38db86f985c4e4d20e5de63cbc3c184e1ae081d81e33949a35e6dd1fca1a649e"
+    },
+    {
+      "path": "results\\blade_guard_100\\S013__blade_handoff.mat",
+      "sha256": "1dfde5891121eb7c194fa6d7972a1b31652efddf95c55d851e9058ecebbefa5f"
+    },
+    {
+      "path": "results\\blade_guard_100\\V039__blade_handoff.mat",
+      "sha256": "f1c892d8e6a8c9e660611a2a340d7a357cc3ecacd2ce67926da2063f123d17df"
+    },
+    {
+      "path": "results\\blade_guard_100\\V067__blade_handoff.mat",
+      "sha256": "3ee08a9607eec58e9f044417bbf171dafe82b4339fcbdc7b6f76d3c398bf34af"
+    },
+    {
+      "path": "results\\blade_guard_200\\S001__blade_handoff.mat",
+      "sha256": "1cc2c9af2d2d814dcc25cbec6972c1fe18b1568bd5378629420887a0e43b3b00"
+    },
+    {
+      "path": "results\\blade_guard_200\\S005__blade_handoff.mat",
+      "sha256": "e70d6ac2af7229876ff988ea19ef2f719f0344998a8599f93e9c7d6793a345d0"
+    },
+    {
+      "path": "results\\blade_guard_200\\S009__blade_handoff.mat",
+      "sha256": "ba60c73f6aba4d07032b189108f134b6af93ca049a4bd61f1a273c9f93d49a47"
+    },
+    {
+      "path": "results\\blade_guard_200\\S013__blade_handoff.mat",
+      "sha256": "4c0c1e5eb15d7397018f837006965ef0927300b6ad2536480e8e3592a2d88f38"
+    },
+    {
+      "path": "results\\blade_guard_200\\V039__blade_handoff.mat",
+      "sha256": "4dca1648979d64ff3681f21b630eb0f8393cf6931737c0f835817ba948de762e"
+    },
+    {
+      "path": "results\\blade_guard_200\\V067__blade_handoff.mat",
+      "sha256": "37f91756511c848d6a21b9c3171a92791fee1b3b18d270b9ed210d190776cc7e"
+    },
+    {
+      "path": "results\\blade_guard_400\\S001__blade_handoff.mat",
+      "sha256": "9910597f21e5ff95d773e7927365b6f34a89202a6f4d595c7dd5122105866cf0"
+    },
+    {
+      "path": "results\\blade_guard_400\\S005__blade_handoff.mat",
+      "sha256": "2fb23ef1c69f5bd66147c104a8edcc6cea5610d761b31977ca2a25d28deb0a30"
+    },
+    {
+      "path": "results\\blade_guard_400\\S009__blade_handoff.mat",
+      "sha256": "f4857805dc75ceadc8973ce496ea1ac3433485767bdb5f44471f13928b8ce706"
+    },
+    {
+      "path": "results\\blade_guard_400\\S013__blade_handoff.mat",
+      "sha256": "1ca1c0cf45024927f48aec429835436e53c7d9b68caeebf16686d316f4160fec"
+    },
+    {
+      "path": "results\\blade_guard_400\\V039__blade_handoff.mat",
+      "sha256": "0994aa8b3f9cc6e3885581ea45be12bee9639feffe4d7082bef25d86bf2eced5"
+    },
+    {
+      "path": "results\\blade_guard_400\\V067__blade_handoff.mat",
+      "sha256": "dea55fc62238789fdfeffe9b762ace9828a7cfa9d39b4fc9d1bef55d6ff7d7fb"
+    }
+  ],
+  "producer_actual_exit": -1073740940,
+  "new_independent_control_validation": false,
+  "original_controller_still_adopted": true
+}

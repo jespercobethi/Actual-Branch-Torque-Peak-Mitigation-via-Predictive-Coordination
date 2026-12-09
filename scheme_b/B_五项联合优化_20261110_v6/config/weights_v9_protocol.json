@@ -1,0 +1,36 @@
+{
+  "status": "V9_FIXED_CONTROLLER_WEIGHT_GRID_BEFORE_RESULTS",
+  "utc": "2026-11-10T04:17:44.109573+00:00",
+  "method": "Retain original handoff structure and capacity-share QP; test common-loop bandwidth and relative-velocity damping weights",
+  "common_Wc_multipliers": [
+    0.8,
+    1,
+    1.2
+  ],
+  "relative_velocity_weight_multipliers": [
+    2,
+    4,
+    8
+  ],
+  "changed_parameters": [
+    "PG_COMMON_WC",
+    "PG_VELOCITY_W"
+  ],
+  "unchanged_resources": [
+    "all motor and blade parameters",
+    "all current/voltage/capacity bounds",
+    "PI gains",
+    "slew bounds",
+    "original raw reference",
+    "noise and schedules",
+    "impulse-account limits"
+  ],
+  "no_new_online_information": true,
+  "not_claimed_as_new_algorithm": true,
+  "maximum_changed_pilot": 54,
+  "maximum_changed_extension": 864,
+  "pilot_and_full96_rules": "Same unmodified complete per-task gates; no promotion before both formal primary and stress gates pass",
+  "new_interval80_not_used_for_control": true,
+  "independent_control_seed_bases_still_locked": true,
+  "finite_final_grid": true
+}

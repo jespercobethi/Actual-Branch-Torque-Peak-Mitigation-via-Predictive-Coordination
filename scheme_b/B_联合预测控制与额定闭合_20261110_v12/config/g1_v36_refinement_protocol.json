@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-12T10:32:34.384671+00:00",
+  "before_outcomes": true,
+  "reason": "Coarse search brackets peak/reversal tradeoff; refine internal recovery slack and earlier uniform derating activation without changing actual gates/resources",
+  "lookahead_s": 0.01,
+  "early_utilizations": [
+    0.6,
+    0.6125,
+    0.625
+  ],
+  "prediction_margins": [
+    0.00325,
+    0.0035,
+    0.00375,
+    0.004
+  ],
+  "selection": "All screen gates first, then maximum minimum normalized slack; one initial full192 extension",
+  "screen_new_independent_units": 0,
+  "case_rules_unchanged": true
+}

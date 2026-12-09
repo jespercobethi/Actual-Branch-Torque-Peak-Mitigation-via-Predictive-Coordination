@@ -1,0 +1,94 @@
+{
+  "status": "PASS_RK3_CURRENT_AND_RESISTANCE_PREFLIGHT",
+  "diagnostic_only": true,
+  "physical_current_phase_peak_A": 80,
+  "cores": 1,
+  "solver_budget_s": 300,
+  "rejected_prior_load_labels": [
+    "B4_Q80_TimeCoarse",
+    "B4_Q80_TimeFine"
+  ],
+  "rejection_reason": "MS-to-transient conversion reset windingCurrent to0mA; setting a design amplitude variable did not reconnect it",
+  "prior_no_load_solve_remains_valid": true,
+  "full_G2_acceptance": false,
+  "winding_readback": {
+    "PhaseA": {
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "Resistance": "0ohm",
+      "IsSolid": false
+    },
+    "PhaseB": {
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "Resistance": "0ohm",
+      "IsSolid": false
+    },
+    "PhaseC": {
+      "Current": "B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "Resistance": "0ohm",
+      "IsSolid": false
+    }
+  },
+  "time_integration_method_requested": "RungeKutta",
+  "solve_elapsed_s": 51.96075439453125,
+  "phase_current_checks": {
+    "A": {
+      "maximum_difference_A": 7.105427357601002e-14,
+      "actual_A": [
+        -79.9999843233003,
+        -79.8452673440295,
+        -79.3754375723846,
+        -78.5923492118296
+      ],
+      "expected_A": [
+        -79.99998432330032,
+        -79.84526734402952,
+        -79.37543757238467,
+        -78.59234921182963
+      ]
+    },
+    "B": {
+      "maximum_difference_A": 1.4921397450962104e-13,
+      "actual_A": [
+        40.0433650077382,
+        35.6156669818324,
+        31.0474101895998,
+        26.3566234535615
+      ],
+      "expected_A": [
+        40.04336500773826,
+        35.615666981832504,
+        31.047410189599947,
+        26.356623453561564
+      ]
+    },
+    "C": {
+      "maximum_difference_A": 1.7763568394002505e-13,
+      "actual_A": [
+        39.9566193155622,
+        44.2296003621971,
+        48.3280273827847,
+        52.2357257582681
+      ],
+      "expected_A": [
+        39.95661931556202,
+        44.229600362196955,
+        48.3280273827847,
+        52.23572575826804
+      ]
+    }
+  },
+  "FE_active_copper_loss_W": 203.134796231472,
+  "geometry_active_copper_loss_W": 203.13479623824452,
+  "active_R_relative_difference": 3.333999742949345e-11,
+  "torque_Nm": [
+    130.409202366657,
+    129.732407631216,
+    126.406470247706,
+    124.788496027513
+  ],
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 51482.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [info]  Normal completion of simulation on server: Local Machine. (05:52:32 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 96.09123349189758
+}

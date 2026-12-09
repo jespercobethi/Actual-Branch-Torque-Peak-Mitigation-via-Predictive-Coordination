@@ -1,0 +1,59 @@
+{
+  "utc": "2026-11-13T03:06:29.660564+00:00",
+  "status": "PASS_V2_NOMINAL_ACTUAL_AND_TEMPERATURE_CONTRACT",
+  "tests": [
+    {
+      "name": "winding_and_PM_temperature_separate",
+      "passed": true
+    },
+    {
+      "name": "split_temperature_constant_PM_energy",
+      "passed": true
+    },
+    {
+      "name": "unidentified_PM_temperature_exchange_rejected",
+      "passed": true
+    },
+    {
+      "name": "arbitrary_zero_datum_not_physical_identification",
+      "passed": true
+    },
+    {
+      "name": "actual_Rs_J_perturbation_allowed_with_nominal_controller",
+      "passed": true
+    },
+    {
+      "name": "nominal_and_actual_hashes_stay_distinct",
+      "passed": true
+    },
+    {
+      "name": "actual_model_not_in_public_controller_frame",
+      "passed": true
+    },
+    {
+      "name": "final_states_count_in_actual_current_metrics",
+      "passed": true
+    }
+  ],
+  "test_count": 8,
+  "test_actual_Rs_factor": 1.1,
+  "test_actual_J_factor": 0.8,
+  "sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_coenergy_v2.py",
+      "sha256": "b79a098b6afd0a144fe4b7eafa32bbd044ccfc300265ebfd9b2dd9a7fedadef3"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_fourway_driver_v2.py",
+      "sha256": "cb0b84ca41df795084cd6b202d96c1edece2a062efaa7c30ffae675498e2b3e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_test_nominal_realization_v2.py",
+      "sha256": "ab9c59f1289a01d024e22ce73072e9cc184b082071cad45cdc8a5a7115602297"
+    }
+  ],
+  "evidence_scope": "Pure synthetic interface test only; no actual field-model perturbation validity established",
+  "formal_G4_tasks": 0,
+  "G4_pass": false,
+  "fully_coupled_electrothermal_validation": false
+}

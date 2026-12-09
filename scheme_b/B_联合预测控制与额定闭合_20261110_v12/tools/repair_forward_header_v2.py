@@ -1,0 +1,4 @@
+from common import *
+header=ROOT/'native/recovery_peak_qp.h';text=header.read_text(encoding='utf-8');backup=ROOT/'native/recovery_peak_qp_attempt01.h';assert not backup.exists();backup.write_text(text,encoding='utf-8');assert text.count('g1_sum3(old)')==1;header.write_text(text.replace('g1_sum3(old)','(old[0]+old[1]+old[2])'),encoding='utf-8')
+build=(ROOT/'tools/build_joint_forward_qp_v27.py').read_text(encoding='utf-8').replace('B_G1_joint_forward_QP_20261111_v27','B_G1_joint_forward_QP_20261111_v27_v2').replace('joint_forward_qp_v27_protocol','joint_forward_qp_v27_v2_protocol');(ROOT/'tools/build_joint_forward_qp_v27_v2.py').write_text(build,encoding='utf-8')
+write(ROOT/'reports/forward_header_compile_fix.json',dict(utc=utc(),cause='Header usedg1_sum3 beforeqp_core declaration; no field/simulationoutcome produced',repair='Useexplicitthree-term suminsideindependentQPheader; preserveoriginalfailedheader; newworkdirectoryandprotocol. No formulationchange'))

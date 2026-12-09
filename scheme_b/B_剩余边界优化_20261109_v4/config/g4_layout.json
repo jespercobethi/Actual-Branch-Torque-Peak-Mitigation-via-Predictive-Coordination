@@ -1,0 +1,920 @@
+{
+  "parameters": [
+    {
+      "name": "N",
+      "source": "P.N",
+      "count": 3
+    },
+    {
+      "name": "J",
+      "source": "P.J",
+      "count": 3
+    },
+    {
+      "name": "K",
+      "source": "P.k",
+      "count": 3
+    },
+    {
+      "name": "C",
+      "source": "P.c",
+      "count": 3
+    },
+    {
+      "name": "B",
+      "source": "P.b",
+      "count": 3
+    },
+    {
+      "name": "PSI",
+      "source": "P.psi",
+      "count": 3
+    },
+    {
+      "name": "LD",
+      "source": "P.Ld",
+      "count": 3
+    },
+    {
+      "name": "LQ",
+      "source": "P.Lq",
+      "count": 3
+    },
+    {
+      "name": "KT",
+      "source": "P.Kt",
+      "count": 3
+    },
+    {
+      "name": "IMAX",
+      "source": "P.Imax",
+      "count": 3
+    },
+    {
+      "name": "SLEW",
+      "source": "P.slew",
+      "count": 3
+    },
+    {
+      "name": "JBETA",
+      "source": "P.Jbeta",
+      "count": 1
+    },
+    {
+      "name": "BBETA",
+      "source": "P.bbeta",
+      "count": 1
+    },
+    {
+      "name": "COMMON_WO",
+      "source": "P.common_wo",
+      "count": 1
+    },
+    {
+      "name": "COMMON_WC",
+      "source": "P.common_wc",
+      "count": 1
+    },
+    {
+      "name": "OBSERVER_WO",
+      "source": "P.observer_bandwidth",
+      "count": 1
+    },
+    {
+      "name": "POSITION_GAIN",
+      "source": "P.position_gain",
+      "count": 1
+    },
+    {
+      "name": "MAX_RATE",
+      "source": "P.max_pitch_rate",
+      "count": 1
+    },
+    {
+      "name": "GOV_GAIN",
+      "source": "P.governor_gain",
+      "count": 1
+    },
+    {
+      "name": "GOV_RECOVERY",
+      "source": "P.governor_recovery",
+      "count": 1
+    },
+    {
+      "name": "GOV_ACCEL",
+      "source": "P.governor_accel",
+      "count": 1
+    },
+    {
+      "name": "SHARE_W",
+      "source": "P.share_weight",
+      "count": 1
+    },
+    {
+      "name": "TORQUE_W",
+      "source": "P.torque_weight",
+      "count": 1
+    },
+    {
+      "name": "VELOCITY_W",
+      "source": "P.velocity_weight",
+      "count": 1
+    },
+    {
+      "name": "MOVE_W",
+      "source": "P.move_weight",
+      "count": 1
+    },
+    {
+      "name": "VELOCITY_SCALE",
+      "source": "P.velocity_scale",
+      "count": 1
+    },
+    {
+      "name": "USE_MOVEMENT",
+      "source": "P.use_movement",
+      "count": 1
+    },
+    {
+      "name": "USE_AW",
+      "source": "P.use_antiwindup",
+      "count": 1
+    },
+    {
+      "name": "POLES",
+      "source": "P.p",
+      "count": 1
+    },
+    {
+      "name": "UDC",
+      "source": "P.Udc",
+      "count": 1
+    },
+    {
+      "name": "KAW_I",
+      "source": "P.Kaw_i",
+      "count": 1
+    },
+    {
+      "name": "KP_I",
+      "source": "P.Kp_i",
+      "count": 3
+    },
+    {
+      "name": "KI_I",
+      "source": "P.Ki_i",
+      "count": 3
+    },
+    {
+      "name": "DT",
+      "source": "derived.DT",
+      "count": 1
+    },
+    {
+      "name": "JEQ",
+      "source": "derived.JEQ",
+      "count": 1
+    },
+    {
+      "name": "SCALE",
+      "source": "derived.SCALE",
+      "count": 1
+    },
+    {
+      "name": "ALPHA_OBS",
+      "source": "derived.ALPHA_OBS",
+      "count": 1
+    },
+    {
+      "name": "MOM_GAIN",
+      "source": "derived.MOM_GAIN",
+      "count": 1
+    },
+    {
+      "name": "ALPHA_LOAD",
+      "source": "derived.ALPHA_LOAD",
+      "count": 1
+    },
+    {
+      "name": "BETA_WINDOW",
+      "source": "derived.BETA_WINDOW",
+      "count": 1
+    },
+    {
+      "name": "SHAPE_DELAY",
+      "source": "derived.SHAPE_DELAY",
+      "count": 1
+    },
+    {
+      "name": "SHAPE_K",
+      "source": "derived.SHAPE_K",
+      "count": 1
+    },
+    {
+      "name": "RESERVE_NMS",
+      "source": "derived.RESERVE_NMS",
+      "count": 1
+    },
+    {
+      "name": "GUARD_REVERSE_RAD",
+      "source": "derived.GUARD_REVERSE_RAD",
+      "count": 1
+    },
+    {
+      "name": "NODES",
+      "source": "derived.NODES",
+      "count": 1
+    },
+    {
+      "name": "UTIL_START",
+      "source": "o.util_start",
+      "count": 1
+    },
+    {
+      "name": "UTIL_OFF",
+      "source": "o.util_off",
+      "count": 1
+    },
+    {
+      "name": "ACT_RAMP",
+      "source": "o.activation_ramp_s",
+      "count": 1
+    },
+    {
+      "name": "LIMIT",
+      "source": "o.limit_Nm",
+      "count": 1
+    },
+    {
+      "name": "GUARD_ERROR",
+      "source": "o.guard.raw_error_deg",
+      "count": 1
+    },
+    {
+      "name": "GUARD_UTIL",
+      "source": "o.guard.load_utilization_max",
+      "count": 1
+    },
+    {
+      "name": "VECTOR_TOL",
+      "source": "o.diagnostics.vector_tolerance_Nm",
+      "count": 1
+    },
+    {
+      "name": "TOTAL_TOL",
+      "source": "o.diagnostics.total_tolerance_Nm",
+      "count": 1
+    },
+    {
+      "name": "OUTPUT_TOL",
+      "source": "o.diagnostics.output_tolerance_Nm",
+      "count": 1
+    },
+    {
+      "name": "HANDOFF_FRACTION",
+      "source": "o.handoff_fraction",
+      "count": 1
+    },
+    {
+      "name": "NEGATIVE_CREDIT",
+      "source": "derived.NEGATIVE_CREDIT",
+      "count": 1
+    }
+  ],
+  "parameter_layout": [
+    {
+      "name": "N",
+      "start": 0,
+      "count": 3
+    },
+    {
+      "name": "J",
+      "start": 3,
+      "count": 3
+    },
+    {
+      "name": "K",
+      "start": 6,
+      "count": 3
+    },
+    {
+      "name": "C",
+      "start": 9,
+      "count": 3
+    },
+    {
+      "name": "B",
+      "start": 12,
+      "count": 3
+    },
+    {
+      "name": "PSI",
+      "start": 15,
+      "count": 3
+    },
+    {
+      "name": "LD",
+      "start": 18,
+      "count": 3
+    },
+    {
+      "name": "LQ",
+      "start": 21,
+      "count": 3
+    },
+    {
+      "name": "KT",
+      "start": 24,
+      "count": 3
+    },
+    {
+      "name": "IMAX",
+      "start": 27,
+      "count": 3
+    },
+    {
+      "name": "SLEW",
+      "start": 30,
+      "count": 3
+    },
+    {
+      "name": "JBETA",
+      "start": 33,
+      "count": 1
+    },
+    {
+      "name": "BBETA",
+      "start": 34,
+      "count": 1
+    },
+    {
+      "name": "COMMON_WO",
+      "start": 35,
+      "count": 1
+    },
+    {
+      "name": "COMMON_WC",
+      "start": 36,
+      "count": 1
+    },
+    {
+      "name": "OBSERVER_WO",
+      "start": 37,
+      "count": 1
+    },
+    {
+      "name": "POSITION_GAIN",
+      "start": 38,
+      "count": 1
+    },
+    {
+      "name": "MAX_RATE",
+      "start": 39,
+      "count": 1
+    },
+    {
+      "name": "GOV_GAIN",
+      "start": 40,
+      "count": 1
+    },
+    {
+      "name": "GOV_RECOVERY",
+      "start": 41,
+      "count": 1
+    },
+    {
+      "name": "GOV_ACCEL",
+      "start": 42,
+      "count": 1
+    },
+    {
+      "name": "SHARE_W",
+      "start": 43,
+      "count": 1
+    },
+    {
+      "name": "TORQUE_W",
+      "start": 44,
+      "count": 1
+    },
+    {
+      "name": "VELOCITY_W",
+      "start": 45,
+      "count": 1
+    },
+    {
+      "name": "MOVE_W",
+      "start": 46,
+      "count": 1
+    },
+    {
+      "name": "VELOCITY_SCALE",
+      "start": 47,
+      "count": 1
+    },
+    {
+      "name": "USE_MOVEMENT",
+      "start": 48,
+      "count": 1
+    },
+    {
+      "name": "USE_AW",
+      "start": 49,
+      "count": 1
+    },
+    {
+      "name": "POLES",
+      "start": 50,
+      "count": 1
+    },
+    {
+      "name": "UDC",
+      "start": 51,
+      "count": 1
+    },
+    {
+      "name": "KAW_I",
+      "start": 52,
+      "count": 1
+    },
+    {
+      "name": "KP_I",
+      "start": 53,
+      "count": 3
+    },
+    {
+      "name": "KI_I",
+      "start": 56,
+      "count": 3
+    },
+    {
+      "name": "DT",
+      "start": 59,
+      "count": 1
+    },
+    {
+      "name": "JEQ",
+      "start": 60,
+      "count": 1
+    },
+    {
+      "name": "SCALE",
+      "start": 61,
+      "count": 1
+    },
+    {
+      "name": "ALPHA_OBS",
+      "start": 62,
+      "count": 1
+    },
+    {
+      "name": "MOM_GAIN",
+      "start": 63,
+      "count": 1
+    },
+    {
+      "name": "ALPHA_LOAD",
+      "start": 64,
+      "count": 1
+    },
+    {
+      "name": "BETA_WINDOW",
+      "start": 65,
+      "count": 1
+    },
+    {
+      "name": "SHAPE_DELAY",
+      "start": 66,
+      "count": 1
+    },
+    {
+      "name": "SHAPE_K",
+      "start": 67,
+      "count": 1
+    },
+    {
+      "name": "RESERVE_NMS",
+      "start": 68,
+      "count": 1
+    },
+    {
+      "name": "GUARD_REVERSE_RAD",
+      "start": 69,
+      "count": 1
+    },
+    {
+      "name": "NODES",
+      "start": 70,
+      "count": 1
+    },
+    {
+      "name": "UTIL_START",
+      "start": 71,
+      "count": 1
+    },
+    {
+      "name": "UTIL_OFF",
+      "start": 72,
+      "count": 1
+    },
+    {
+      "name": "ACT_RAMP",
+      "start": 73,
+      "count": 1
+    },
+    {
+      "name": "LIMIT",
+      "start": 74,
+      "count": 1
+    },
+    {
+      "name": "GUARD_ERROR",
+      "start": 75,
+      "count": 1
+    },
+    {
+      "name": "GUARD_UTIL",
+      "start": 76,
+      "count": 1
+    },
+    {
+      "name": "VECTOR_TOL",
+      "start": 77,
+      "count": 1
+    },
+    {
+      "name": "TOTAL_TOL",
+      "start": 78,
+      "count": 1
+    },
+    {
+      "name": "OUTPUT_TOL",
+      "start": 79,
+      "count": 1
+    },
+    {
+      "name": "HANDOFF_FRACTION",
+      "start": 80,
+      "count": 1
+    },
+    {
+      "name": "NEGATIVE_CREDIT",
+      "start": 81,
+      "count": 1
+    }
+  ],
+  "state_layout": [
+    {
+      "name": "INITIALIZED",
+      "start": 0,
+      "count": 1
+    },
+    {
+      "name": "Z1",
+      "start": 1,
+      "count": 1
+    },
+    {
+      "name": "Z2",
+      "start": 2,
+      "count": 1
+    },
+    {
+      "name": "BETA_G",
+      "start": 3,
+      "count": 1
+    },
+    {
+      "name": "VG",
+      "start": 4,
+      "count": 1
+    },
+    {
+      "name": "AUTHORITY",
+      "start": 5,
+      "count": 1
+    },
+    {
+      "name": "PREVIOUS_U",
+      "start": 6,
+      "count": 3
+    },
+    {
+      "name": "OBSERVER_P",
+      "start": 9,
+      "count": 3
+    },
+    {
+      "name": "OBSERVER_F",
+      "start": 12,
+      "count": 3
+    },
+    {
+      "name": "TAU",
+      "start": 15,
+      "count": 3
+    },
+    {
+      "name": "ELASTIC_LPF",
+      "start": 18,
+      "count": 3
+    },
+    {
+      "name": "LOAD_LPF",
+      "start": 21,
+      "count": 1
+    },
+    {
+      "name": "MODE",
+      "start": 22,
+      "count": 1
+    },
+    {
+      "name": "ACTIVATION",
+      "start": 23,
+      "count": 1
+    },
+    {
+      "name": "CREDIT",
+      "start": 24,
+      "count": 1
+    },
+    {
+      "name": "STEP",
+      "start": 25,
+      "count": 1
+    },
+    {
+      "name": "PREVIOUS_PRED",
+      "start": 26,
+      "count": 3
+    },
+    {
+      "name": "HANDOFF_ARMED",
+      "start": 29,
+      "count": 1
+    }
+  ],
+  "diagnostic_layout": [
+    {
+      "name": "U",
+      "start": 0,
+      "count": 3
+    },
+    {
+      "name": "TAUHAT",
+      "start": 3,
+      "count": 3
+    },
+    {
+      "name": "VREF",
+      "start": 6,
+      "count": 1
+    },
+    {
+      "name": "REQUEST",
+      "start": 7,
+      "count": 1
+    },
+    {
+      "name": "TOTAL",
+      "start": 8,
+      "count": 1
+    },
+    {
+      "name": "RHO",
+      "start": 9,
+      "count": 3
+    },
+    {
+      "name": "SHORTFALL",
+      "start": 12,
+      "count": 1
+    },
+    {
+      "name": "SLEW_RELAXED",
+      "start": 13,
+      "count": 3
+    },
+    {
+      "name": "SUM_RESIDUAL",
+      "start": 16,
+      "count": 1
+    },
+    {
+      "name": "BOUND_VIOLATION",
+      "start": 17,
+      "count": 1
+    },
+    {
+      "name": "BETA_G",
+      "start": 18,
+      "count": 1
+    },
+    {
+      "name": "AUTHORITY",
+      "start": 19,
+      "count": 1
+    },
+    {
+      "name": "Z2",
+      "start": 20,
+      "count": 1
+    },
+    {
+      "name": "PREDICTIONS",
+      "start": 21,
+      "count": 15
+    },
+    {
+      "name": "CURRENT_EST_EXCESS",
+      "start": 36,
+      "count": 1
+    },
+    {
+      "name": "CONTEXT",
+      "start": 37,
+      "count": 1
+    },
+    {
+      "name": "RAW_ERROR_DEG",
+      "start": 38,
+      "count": 1
+    },
+    {
+      "name": "SPEED_DEG_S",
+      "start": 39,
+      "count": 1
+    },
+    {
+      "name": "SLOW_SUPPORT",
+      "start": 40,
+      "count": 1
+    },
+    {
+      "name": "CAPACITY_SUM",
+      "start": 41,
+      "count": 1
+    },
+    {
+      "name": "SLOW_UTIL",
+      "start": 42,
+      "count": 1
+    },
+    {
+      "name": "CONSISTENCY",
+      "start": 43,
+      "count": 1
+    },
+    {
+      "name": "VG",
+      "start": 44,
+      "count": 1
+    },
+    {
+      "name": "ACCEL",
+      "start": 45,
+      "count": 1
+    },
+    {
+      "name": "CANDIDATE_TOTAL",
+      "start": 46,
+      "count": 1
+    },
+    {
+      "name": "BASE_TOTAL",
+      "start": 47,
+      "count": 1
+    },
+    {
+      "name": "ACTIVATION",
+      "start": 48,
+      "count": 1
+    },
+    {
+      "name": "VECTOR_INTERVENED",
+      "start": 49,
+      "count": 1
+    },
+    {
+      "name": "TOTAL_INTERVENED",
+      "start": 50,
+      "count": 1
+    },
+    {
+      "name": "VECTOR_MAX",
+      "start": 51,
+      "count": 1
+    },
+    {
+      "name": "DELTA_U",
+      "start": 52,
+      "count": 3
+    },
+    {
+      "name": "DELTA_TOTAL",
+      "start": 55,
+      "count": 1
+    },
+    {
+      "name": "NOMINAL_EXCESS",
+      "start": 56,
+      "count": 1
+    },
+    {
+      "name": "SATISFIED",
+      "start": 57,
+      "count": 1
+    },
+    {
+      "name": "CHECKED_COUNT",
+      "start": 58,
+      "count": 1
+    },
+    {
+      "name": "FAST_SUPPORT",
+      "start": 59,
+      "count": 1
+    },
+    {
+      "name": "BASE_REQUEST",
+      "start": 60,
+      "count": 1
+    },
+    {
+      "name": "NEW_REQUEST",
+      "start": 61,
+      "count": 1
+    },
+    {
+      "name": "DAMPING",
+      "start": 62,
+      "count": 3
+    },
+    {
+      "name": "SHAPE_DELAY_S",
+      "start": 65,
+      "count": 1
+    },
+    {
+      "name": "SHAPED_TARGET",
+      "start": 66,
+      "count": 1
+    },
+    {
+      "name": "CREDIT",
+      "start": 67,
+      "count": 1
+    },
+    {
+      "name": "RAW_CAP_TOTAL",
+      "start": 68,
+      "count": 1
+    },
+    {
+      "name": "BLADE_ACCEL",
+      "start": 69,
+      "count": 1
+    },
+    {
+      "name": "BLADE_LOAD",
+      "start": 70,
+      "count": 1
+    },
+    {
+      "name": "TAU_TERMINAL",
+      "start": 71,
+      "count": 3
+    },
+    {
+      "name": "SOLVE_SECONDS",
+      "start": 74,
+      "count": 1
+    },
+    {
+      "name": "COMP_BLEND",
+      "start": 75,
+      "count": 1
+    },
+    {
+      "name": "PREDICTOR_LOAD",
+      "start": 76,
+      "count": 1
+    },
+    {
+      "name": "CREDIT_ACTIVE",
+      "start": 77,
+      "count": 1
+    }
+  ],
+  "state_dynamic_tail": "BETA_WINDOW past velocities then SHAPE_DELAY+1 prior capacity-clipped commands",
+  "node_count_supported": 5,
+  "measurement_order": [
+    "theta[3]",
+    "omega[3]",
+    "id[3]",
+    "iq[3]",
+    "beta",
+    "beta_dot"
+  ]
+}

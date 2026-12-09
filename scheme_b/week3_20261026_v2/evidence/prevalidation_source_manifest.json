@@ -1,0 +1,640 @@
+{
+  "frozen_utc": "2026-10-26T06:20:56.397584+00:00",
+  "status": "FROZEN_BEFORE_MAIN_VALIDATION",
+  "files": [
+    {
+      "path": "config/calibrated_margin.json",
+      "bytes": 511,
+      "sha256": "40d8cdd5022411bc8bfef69521bc06419ec68f8dd5480aae2cb6d91bca31351a"
+    },
+    {
+      "path": "config/fresh_sample_manifest.csv",
+      "bytes": 523,
+      "sha256": "0c4113d8a2b744f8e831f222da84e3fe1d8cd0aef9f1719d11869f7126fd922a"
+    },
+    {
+      "path": "config/job_counts.json",
+      "bytes": 86,
+      "sha256": "d54f876fa72bcf336629cb6318761051edbf221f6ead02a8f88ec260ae47df2e"
+    },
+    {
+      "path": "config/prepared_jobs.mat",
+      "bytes": 149832,
+      "sha256": "5cac125bed59828f368d4499f909c95cc2ec45e08f517f2f3e5a4a0b35c07ea1"
+    },
+    {
+      "path": "config/protocol.json",
+      "bytes": 3863,
+      "sha256": "2f1b5554842a9368a654c73586628fd7fecceda9c981f5254be14f3ac2426b97"
+    },
+    {
+      "path": "config/sample_manifest.csv",
+      "bytes": 1176,
+      "sha256": "058763b3e02cb08a63d840cff6fa49c99e5e39a015e58a23597ca28cc2e5fe8d"
+    },
+    {
+      "path": "config/week2_jobs.mat",
+      "bytes": 14841,
+      "sha256": "29543389b2502836039c81b71b45f21d1acbbc4c305743ba6ef7caf5722b9db2"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/allocate_window.m",
+      "bytes": 1307,
+      "sha256": "de15a9b2182d4fab16590770df9c96fa8827d23c461982b318187b1ce5e41ca0"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/assemble_output_constraints.m",
+      "bytes": 818,
+      "sha256": "0d302502b0c201080281dbdd9cce12edbce45cbb117237d192838ac1ec72b0d5"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/check_output_feasibility.m",
+      "bytes": 730,
+      "sha256": "227c5176ea2ee662a75a206da255c1ba25c508b6ebaa06c3a7ec5f7b31f49870"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/controller_step.m",
+      "bytes": 3235,
+      "sha256": "f2a470c5489e1683cf5f22f206f6d19c331de0a095bce3bffa919d58631c76de"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/evaluate.m",
+      "bytes": 2055,
+      "sha256": "ad02c0a11085bc44ea8160cd12c2861fb14f06e69805db2e5ac4c3f56a50af83"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/load_trace.m",
+      "bytes": 279,
+      "sha256": "e294238c4c125e6243b69abef5648a795465217ecd5486504245cc5445b5e82a"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/make_jobs.m",
+      "bytes": 1128,
+      "sha256": "150e50d4c22d07535811c6882ddef582997a6ca6f15f174595fe4c905cac57f4"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/predict_nodes.m",
+      "bytes": 277,
+      "sha256": "a5f6b222d38a49e7f35bb4e2e77ef3b13b7db378498682f9f2c0ed17451e2181"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/predictor_nodes.m",
+      "bytes": 670,
+      "sha256": "c1b63d6a367df76f22835c892d0a234b7398364221353e25a2e88d8e885e3885"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/simulate.m",
+      "bytes": 4628,
+      "sha256": "565675830965e5bb34b2ad1273d8b50ba568266982cdb16bd9e9a3663ea9d10a"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/solve_poly_qp3.m",
+      "bytes": 2629,
+      "sha256": "98e14bad8335f2c38673639dd4216d892328f4144609a1a4f9951dcaab65744e"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/validate_nominal_contract.m",
+      "bytes": 1085,
+      "sha256": "d9e1cb13c8ec94a644ca565601439f73580f17e2dcf11d61729ff12c7aff3730"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/window_objective.m",
+      "bytes": 538,
+      "sha256": "da67a0eed95453d3c10212e52e4a888e0ef9dd0bfb515d8a91fe91e237983574"
+    },
+    {
+      "path": "dependency/week2_matlab/+bweek2/write_json.m",
+      "bytes": 151,
+      "sha256": "e500a31e2f69892c816635aea5ecf85839224f42d7f820216d10e7bbd35d38c8"
+    },
+    {
+      "path": "dependency/week2_matlab/audit_feasible_excess.m",
+      "bytes": 1023,
+      "sha256": "c82a296a850a01ce5722ce64d023d6a05a81e8b7f6fdfffee8c58ab3d2601ade"
+    },
+    {
+      "path": "dependency/week2_matlab/maxwell_interface_probe.py",
+      "bytes": 1414,
+      "sha256": "b039217a8aa61b963899136c0d17db5b5e8930797241d67b928452da3ab93a02"
+    },
+    {
+      "path": "dependency/week2_matlab/maxwell_interface_probe_attempt02.py",
+      "bytes": 1732,
+      "sha256": "e01927595df226d2efd3600c6e898c0bc73058192def0b498bde2c28fa34d3d9"
+    },
+    {
+      "path": "dependency/week2_matlab/postprocess_week2.m",
+      "bytes": 7230,
+      "sha256": "de1d43205b1b283af34372a1f25ce19788468fde10ead7097559d74ed0f362c3"
+    },
+    {
+      "path": "dependency/week2_matlab/run_closed_loop.m",
+      "bytes": 3844,
+      "sha256": "24da4a38b43f9c5812100b202559f5d4b1a700db626d8cf5cbea8b476bd89347"
+    },
+    {
+      "path": "dependency/week2_matlab/run_parameter_contract_checks.m",
+      "bytes": 1957,
+      "sha256": "898b20b9e12f3212154eb3f2f37ef8d3f01de6e548311eb33b92e4c4bdcebe21"
+    },
+    {
+      "path": "dependency/week2_matlab/run_prediction_diagnostics.m",
+      "bytes": 7481,
+      "sha256": "b86bb1e7faaca50fcadb52b0c41d2f9fb13ce4433a508a99fe5cd2d658bd33b4"
+    },
+    {
+      "path": "dependency/week2_matlab/run_unit_checks.m",
+      "bytes": 4509,
+      "sha256": "216706a936a988cc7a48f6b31956a544de78edf46fd6f97d998f7bf433788c49"
+    },
+    {
+      "path": "dependency/week2_matlab/week2_environment.m",
+      "bytes": 537,
+      "sha256": "8e2f9168f3a6c8a6eac5e65c4a640ff442b7a0dd0a6853ad3a80f6918dcef9a5"
+    },
+    {
+      "path": "matlab/+bweek3/controller_step.m",
+      "bytes": 3305,
+      "sha256": "2ab99166a806d4fb75a8b1f18cb405f3896489a2041fae9cdd3ffac4a6ce1f1e"
+    },
+    {
+      "path": "matlab/+bweek3/decorate.m",
+      "bytes": 938,
+      "sha256": "1ff5ceb0df703cd8230c54ac284509fa6a98bd6c754e4a426de2f7801549b55a"
+    },
+    {
+      "path": "matlab/+bweek3/evaluate.m",
+      "bytes": 2516,
+      "sha256": "dfb97ee89b414e1d9f6c08d9b38f77ebb03843e13697bf4926d6130ed0529cc7"
+    },
+    {
+      "path": "matlab/+bweek3/held_error.m",
+      "bytes": 2641,
+      "sha256": "884ee0b8ad807a72118030fb7ce6749f5b8bc6297ec5b805383eab26b3397d36"
+    },
+    {
+      "path": "matlab/+bweek3/make_jobs.m",
+      "bytes": 680,
+      "sha256": "1377584e97421304c2e63f1da46d24b64c22143ddf1e88265472ed6e3025702b"
+    },
+    {
+      "path": "matlab/+bweek3/options.m",
+      "bytes": 586,
+      "sha256": "dc8163c9b48b07689d79bdc65852792d82055f9e28b99446e0cd13c202b0c099"
+    },
+    {
+      "path": "matlab/+bweek3/recover_allocate.m",
+      "bytes": 3989,
+      "sha256": "130d4e5c7c20dc2103deb9d4e84f2aabec295cd8772bffa71cd75caf13890180"
+    },
+    {
+      "path": "matlab/+bweek3/sample.m",
+      "bytes": 2361,
+      "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028"
+    },
+    {
+      "path": "matlab/+bweek3/setup.m",
+      "bytes": 214,
+      "sha256": "86fbae7f9c79929409fcf1bca23c88c0d702d36ec8a666dcdd82035c07eb09d8"
+    },
+    {
+      "path": "matlab/+bweek3/simulate.m",
+      "bytes": 4656,
+      "sha256": "cac1de40cdbebd359c7165e59ae6801081d3ee89a1ff0ba1c5160f012a143f5d"
+    },
+    {
+      "path": "matlab/+bweek3/verified_lp.m",
+      "bytes": 1382,
+      "sha256": "b906ea45cef594ed71fb746bc4baa22c39458e8b01ae80270976106b15bd97a4"
+    },
+    {
+      "path": "matlab/check_repaired_failures.m",
+      "bytes": 1567,
+      "sha256": "d27958bacb6f31d7f5746613426c13c4a7b95a1fe4bce1b8951859916c08d5b1"
+    },
+    {
+      "path": "matlab/check_week3.m",
+      "bytes": 4488,
+      "sha256": "ad48c275811238ef0afddb82e1f0c504ee377bfe56df34f7f18a076fe6e6ac1e"
+    },
+    {
+      "path": "matlab/prepare_jobs.m",
+      "bytes": 2057,
+      "sha256": "25f382dadc408483c1df084bd1aa952ed4282e38eb3bd91037d0b0a29f34990e"
+    },
+    {
+      "path": "matlab/prepare_repair_jobs.m",
+      "bytes": 1597,
+      "sha256": "626c1fe1752551f192475f63ec7c7172b143d55c49930e4951cb6ff0d105e2d0"
+    },
+    {
+      "path": "matlab/run_margin_audit.m",
+      "bytes": 2779,
+      "sha256": "84976d9a0906c3a8d62083d97d22c3ee549b9a38ee0710581cd0b0adca81df31"
+    },
+    {
+      "path": "matlab/run_week3_batch.m",
+      "bytes": 3382,
+      "sha256": "533412e9dbfc98f84b8b79d41b0e74ff54a10d8aef33fbc9e66beb381c005ba7"
+    },
+    {
+      "path": "vendor/source/+audit/code_manifest.m",
+      "bytes": 568,
+      "sha256": "af65c7587849cc4e9e56011626ac81e7bc80c85dfe8622414f1d07554b982277"
+    },
+    {
+      "path": "vendor/source/+audit/metrics.m",
+      "bytes": 1011,
+      "sha256": "bc4a3ace8e110e03d9c4926c95732b76c9a5b6a9ab03c03dfdbf517d858001ac"
+    },
+    {
+      "path": "vendor/source/+audit/select_path.m",
+      "bytes": 326,
+      "sha256": "0a247bc9533ff41b63e2ab14e19ddab42205bf2d5c36cc0ea41d3425779b5881"
+    },
+    {
+      "path": "vendor/source/+audit/start_run.m",
+      "bytes": 681,
+      "sha256": "13be37c4642932ae2b13708bf4a9480a859b847691e31b57a59e3ad31ef18e2c"
+    },
+    {
+      "path": "vendor/source/+baselines/projected_step.m",
+      "bytes": 937,
+      "sha256": "556ea156bfa044db1f685c328d96245c0e6aeee1980f7278e0d23f843d26e668"
+    },
+    {
+      "path": "vendor/source/+baselines/step.m",
+      "bytes": 2100,
+      "sha256": "e1583f705fa7262bc26821052a445b14462b4e7930f9a96d815f9fe7bb389dff"
+    },
+    {
+      "path": "vendor/source/+coord/allocate.m",
+      "bytes": 1703,
+      "sha256": "3df8d5c824ce7c6841f8580f5d385d4ce0fb0aa4da131a91052ab8792375c2fe"
+    },
+    {
+      "path": "vendor/source/+coord/allocate_capacity_feedforward.m",
+      "bytes": 1728,
+      "sha256": "51b9ccdf939097b41dd1bcdbe3341f382ee5fd11daede1dbb74e53b86f6c766b"
+    },
+    {
+      "path": "vendor/source/+coord/allocate_dynamic.m",
+      "bytes": 1401,
+      "sha256": "c7e16319fef228c4b03a7327932653dbb369fdc9bbeb162dc81653030ccab078"
+    },
+    {
+      "path": "vendor/source/+coord/allocate_observer_pi.m",
+      "bytes": 3061,
+      "sha256": "4428946d473a89fd514746342054e4a7d845f6304c8aa08f788973cbdb216c5d"
+    },
+    {
+      "path": "vendor/source/+coord/capacity_bounds.m",
+      "bytes": 642,
+      "sha256": "a762fc5912f126ef7a7d116f08297a1f3d4e61bba82b9c9d08beba41d3d234d8"
+    },
+    {
+      "path": "vendor/source/+coord/case_config.m",
+      "bytes": 1740,
+      "sha256": "3cbefb83881caad1cda913f6703015d1cafabe7b6ec9cf9380c75b3cc6a035c0"
+    },
+    {
+      "path": "vendor/source/+coord/defaults.m",
+      "bytes": 532,
+      "sha256": "834472e867998ad2b21196df192dc5f2927eab8ca59704aa800fbd3a8c30557a"
+    },
+    {
+      "path": "vendor/source/+coord/feasible_set.m",
+      "bytes": 1096,
+      "sha256": "dc381605cf7285aca4a3b898e549e8066eeec56de72c66d360ed50205f46c652"
+    },
+    {
+      "path": "vendor/source/+coord/local_linearization.m",
+      "bytes": 2240,
+      "sha256": "4fcc193637fc62c5fe4ddd5ed2d137da7c89db7b60fa216625783e87a6f9463d"
+    },
+    {
+      "path": "vendor/source/+coord/metrics.m",
+      "bytes": 1649,
+      "sha256": "8fe7c771bcdc9dac29c9154d2788c7da494c291f43a17eea7b522d903c3c0add"
+    },
+    {
+      "path": "vendor/source/+coord/momentum_observer.m",
+      "bytes": 647,
+      "sha256": "c98c701c3b391b2e9d49710c876b3392445bddd15f729382039564b9a3bb8897"
+    },
+    {
+      "path": "vendor/source/+coord/observer_diagnostic.m",
+      "bytes": 1436,
+      "sha256": "e05322ca441b5fa25d2eb9f04be9b1bca7b823cffbdab85d09ded008a44115c1"
+    },
+    {
+      "path": "vendor/source/+coord/plot_comparison.m",
+      "bytes": 1028,
+      "sha256": "3d4b7895c83531c3bc47f245537e9f3008477c7e94255d966c923d4ea1bae304"
+    },
+    {
+      "path": "vendor/source/+coord/plot_run.m",
+      "bytes": 1052,
+      "sha256": "ccb9806aa1d8e6fd4a6d97c087cd335208f7e012431a31ef3660a49cb0230c85"
+    },
+    {
+      "path": "vendor/source/+coord/predict_state.m",
+      "bytes": 353,
+      "sha256": "5d170c385b41d8e38b7b8744b8e121d4e0f6fc713b2683e36ded5b13ee2e8b32"
+    },
+    {
+      "path": "vendor/source/+coord/predictor.m",
+      "bytes": 719,
+      "sha256": "d159adf880dfb40fbaa3613bcffc4011ea40a903c33f136dd1a1d25212b856b0"
+    },
+    {
+      "path": "vendor/source/+coord/project_box_sum.m",
+      "bytes": 699,
+      "sha256": "30dde6b01359a2a251623d71b9d9886d7e896a273053573fc9dc8b3960977d97"
+    },
+    {
+      "path": "vendor/source/+coord/solve_box_qp.m",
+      "bytes": 1648,
+      "sha256": "952cfffbbf8d148515c6ebbb2cc5feff167147d2434b8e8997710ebbb3b82265"
+    },
+    {
+      "path": "vendor/source/+paper/compare_replay.m",
+      "bytes": 6602,
+      "sha256": "957b9a4aa3923fbccec4d53e29501ae9dd628d9de9db37bcbff9789dfdf8d5d4"
+    },
+    {
+      "path": "vendor/source/+paper/export_table.m",
+      "bytes": 1315,
+      "sha256": "8ae5bbfa329ba6818845d46eba8b83f4e2db0f1a2a484f9e48812ec568d29f78"
+    },
+    {
+      "path": "vendor/source/+paper/make_figures.m",
+      "bytes": 4314,
+      "sha256": "d9c3545d9978aaf69ba03ec5586dd5680f15ccbbe9e0c90c6d82008251767274"
+    },
+    {
+      "path": "vendor/source/+paper/make_pack.m",
+      "bytes": 8500,
+      "sha256": "9367241d0951cca3d68c67c9887c36f29d719d4516c694ed4ee04dde2ef75ffa"
+    },
+    {
+      "path": "vendor/source/+paper/pack_phase_comparison.m",
+      "bytes": 7789,
+      "sha256": "d3aeb287b5bdd50547a66ed49e13187dfd1ee193661e2628b8f96f6d1f20aff4"
+    },
+    {
+      "path": "vendor/source/+paper/replay_configs.m",
+      "bytes": 6900,
+      "sha256": "a3736ed163f4d833cefc0facb9352dded40d4e99519516b2c44f9042901b281b"
+    },
+    {
+      "path": "vendor/source/+pitch/compute_metrics.m",
+      "bytes": 691,
+      "sha256": "77a04a4d818e021b0b6884966119bddf4d8d09955be159f1395a0de1426065e5"
+    },
+    {
+      "path": "vendor/source/+pitch/controller_step.m",
+      "bytes": 3312,
+      "sha256": "8614d6c2158338f040c5d511972d08f695111371e51dda11fc10dcc889aaf39f"
+    },
+    {
+      "path": "vendor/source/+pitch/current_controller.m",
+      "bytes": 481,
+      "sha256": "48687362efb7342e9882b729e91275cdf6cb2c9c1a029ade3f6187bd617d67bd"
+    },
+    {
+      "path": "vendor/source/+pitch/energy.m",
+      "bytes": 201,
+      "sha256": "0b768466a45bbafa221b03fe343bb01ffb2679ffb8d6b818743f7d60f094f160"
+    },
+    {
+      "path": "vendor/source/+pitch/measurements.m",
+      "bytes": 233,
+      "sha256": "80ce4d0e750f82e4bdcfc511bccf4306c590d1c211ca9376c18167aa2b6148f2"
+    },
+    {
+      "path": "vendor/source/+pitch/parameters.m",
+      "bytes": 1548,
+      "sha256": "ac296d410b8495e35003eef3f4edee8e506c7bfefef1951bc12e3aa97723457d"
+    },
+    {
+      "path": "vendor/source/+pitch/plant_rhs.m",
+      "bytes": 804,
+      "sha256": "8de648e6b5992ae391842f6849245b3eb4881f8bcff687f7d7996d74484c8040"
+    },
+    {
+      "path": "vendor/source/+pitch/reference.m",
+      "bytes": 600,
+      "sha256": "3f7cc59b7e6834d2975700834f0a75ad31d1f54acb40657ae52f5e1bf0005d5b"
+    },
+    {
+      "path": "vendor/source/+pitch/scenario_at.m",
+      "bytes": 810,
+      "sha256": "abea73348143325b32d7118a5d28a6d2eb705d677ac27107e235b246db3cc8b9"
+    },
+    {
+      "path": "vendor/source/+pitch/simulate.m",
+      "bytes": 4208,
+      "sha256": "99ba07978c737ebdfb9495c41b301f7a301235f441e4d57ef79019dfb3227648"
+    },
+    {
+      "path": "vendor/source/+pitch/validate_config.m",
+      "bytes": 958,
+      "sha256": "8a24fa91038a906599589e8b03abede1fb86be29be6ea62a3ca8f4f1414fd52f"
+    },
+    {
+      "path": "vendor/source/+repro/compare_phase_statistics.m",
+      "bytes": 6024,
+      "sha256": "38ac54d4cf8345e406dcf58b48e50420af16741ec01dca7e2fba880c970f5e05"
+    },
+    {
+      "path": "vendor/source/+repro/compare_tables.m",
+      "bytes": 1415,
+      "sha256": "cc40158e895ea656c7afcc80a33628f56ff7260209a872b019c0c98504c3c96e"
+    },
+    {
+      "path": "vendor/source/+repro/defaults.m",
+      "bytes": 760,
+      "sha256": "b1db4eed5b513fd6363db32d5f816f342637605799ba6be836b723cb98098ba4"
+    },
+    {
+      "path": "vendor/source/+repro/formal_plan.m",
+      "bytes": 2261,
+      "sha256": "8de84d249b70c31b87410d41534ed6ccc92d08a1ec849ddec1baa9ed289a1b3b"
+    },
+    {
+      "path": "vendor/source/+repro/load_formal.m",
+      "bytes": 2918,
+      "sha256": "1c50fba24b5f41864c07861da55d41b7c4a94469bd29dad53f81c3ff63700dbc"
+    },
+    {
+      "path": "vendor/source/+repro/load_phase.m",
+      "bytes": 2734,
+      "sha256": "56ff5053299aca3a97526cdaf8252594f599a446e7cae3b56791f3063a3f6fd1"
+    },
+    {
+      "path": "vendor/source/+repro/phase_definition.m",
+      "bytes": 1933,
+      "sha256": "b5ab68a92b4379bf263f799263f0e78d64dee6b071110ac06bccb7a51b693bb1"
+    },
+    {
+      "path": "vendor/source/+repro/phase_order.m",
+      "bytes": 1158,
+      "sha256": "4ac5129844f09946de086def77dfaa53a7265acbf5803d438f2842ab1e7abfa1"
+    },
+    {
+      "path": "vendor/source/+repro/phase_plan.m",
+      "bytes": 4067,
+      "sha256": "3c459447915eaa2178f3a8c1d724d4ef564c927e2806737e6aa68e5fd0757623"
+    },
+    {
+      "path": "vendor/source/+repro/phase_statistics.m",
+      "bytes": 8783,
+      "sha256": "76017a2d8b68b8b05155f2a0a78df3c67cb2c82f4824d1b2f67032a3cdef1dae"
+    },
+    {
+      "path": "vendor/source/+repro/runtime_metadata.m",
+      "bytes": 351,
+      "sha256": "b2b0f65cda44e60de23081912c3d4e04ba41a79b00094f82aad31b48894ab12a"
+    },
+    {
+      "path": "vendor/source/+repro/source_manifest.m",
+      "bytes": 891,
+      "sha256": "767d425b32925ad7fd87ea9915668a255b87dedd6654cc0fa039f2ec44291943"
+    },
+    {
+      "path": "vendor/source/+repro/write_text.m",
+      "bytes": 205,
+      "sha256": "0504daf4a25fd95368485ccae1b937cd4249a1e401cdae9e17c06d282e7bd46b"
+    },
+    {
+      "path": "vendor/source/+study/ablation.m",
+      "bytes": 555,
+      "sha256": "02d875af7e9f74620ad6dcbcd83408e69cf492c4d7e00c51379ba02acd42c9e9"
+    },
+    {
+      "path": "vendor/source/+study/candidate.m",
+      "bytes": 566,
+      "sha256": "ad3c1888acaa7d6d3e625bf0a0a10bc58842d84e9105e1d70edeea46917b8c2a"
+    },
+    {
+      "path": "vendor/source/+study/empty_row.m",
+      "bytes": 957,
+      "sha256": "276a755da620a76396e5f409e190f7490cdc274eb2429fb7baaabf8f577cdc79"
+    },
+    {
+      "path": "vendor/source/+study/evaluate.m",
+      "bytes": 771,
+      "sha256": "bfcdcef7241aeb4a0f8316ef1739e610dc849899f062585c842e3efd5253de6d"
+    },
+    {
+      "path": "vendor/source/+study/independent_check.m",
+      "bytes": 1916,
+      "sha256": "6702e4f0cb9fb156c382d383ef8fc26af0c7874214d570ad759be4cb2d61efd4"
+    },
+    {
+      "path": "vendor/source/+study/local_linearization_selected.m",
+      "bytes": 2250,
+      "sha256": "cffe9372b08372a9e2f1ef27553d12146fe39081035a9203063c36ceb0d72cff"
+    },
+    {
+      "path": "vendor/source/+study/methods.m",
+      "bytes": 254,
+      "sha256": "de171bfe2b2ccc1ed330bd59db2b7840dfa07142e94797b7d93a11a335645de8"
+    },
+    {
+      "path": "vendor/source/+study/plot_statistics.m",
+      "bytes": 3951,
+      "sha256": "444e4a3c28d7e7b158c657ab478ee3f47a24f2d45b71b6b5046de22b1ba9158a"
+    },
+    {
+      "path": "vendor/source/+study/pool.m",
+      "bytes": 294,
+      "sha256": "1721026ec1559566cbff0a2347885eb2af6c58fb726296f2c1f6f285db59cc64"
+    },
+    {
+      "path": "vendor/source/+study/preflight.m",
+      "bytes": 2795,
+      "sha256": "afb7d7c3cce7f9d5ca24e923a30c78c2c2ac1a49df05cbb495fddfe497e56cd9"
+    },
+    {
+      "path": "vendor/source/+study/reference_interval.m",
+      "bytes": 391,
+      "sha256": "32cb3672363d4ae35a3d52606d0748f19f24ae3c7f993c713a3f06ce81405612"
+    },
+    {
+      "path": "vendor/source/+study/reference_rhs.m",
+      "bytes": 601,
+      "sha256": "81604ad1c015ccade7d7044b48f574361edbcef0e8647fb2db994e457808e47d"
+    },
+    {
+      "path": "vendor/source/+study/resume_batch.m",
+      "bytes": 4272,
+      "sha256": "5d89e93bd7335ea3b241024b0e060982589709d015518fa2e69b4535e3cefcce"
+    },
+    {
+      "path": "vendor/source/+study/run_batch.m",
+      "bytes": 9413,
+      "sha256": "34a9f54868cf9fd157477fd1d4aa4e9fd6dcf7f0df2fd6f7c46a63560533f079"
+    },
+    {
+      "path": "vendor/source/+study/run_one.m",
+      "bytes": 721,
+      "sha256": "2beda94a27dee8bfe59ef407b0045e92175b2b9544206193441b323001edfb23"
+    },
+    {
+      "path": "vendor/source/+study/sample.m",
+      "bytes": 1709,
+      "sha256": "7c2ccde06501ebf48e02d7713b691965eb636d956fa69dd01bf6a0875794b0d7"
+    },
+    {
+      "path": "vendor/source/+study/sample_manifest.m",
+      "bytes": 632,
+      "sha256": "dc2528f558b1c353785a1813d7c4b90422cf35899e327b0d76243606c445c80e"
+    },
+    {
+      "path": "vendor/source/+study/statistics.m",
+      "bytes": 9643,
+      "sha256": "d96c7c4c6edc147310f4f52a3ff307bd2ff3fc9750b72eef491dc9f0d8ffbbc0"
+    },
+    {
+      "path": "vendor/source/+study/summarize_ablation.m",
+      "bytes": 2154,
+      "sha256": "1b7c17f0e80eae0cf0e183a579aa5e77180095e48427e09d9bb09951b8e19850"
+    }
+  ],
+  "calibration_sources": [
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C001__window_cost.mat",
+      "sha256": "faba71d08bfdd9d4358eeeac94cf808a88b63215f7315368713be2b2c3eaa84e"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C002__window_cost.mat",
+      "sha256": "8b1647ad11c67a02177cf9f9986beebe874f8bfcbdbbf29b8a6db7a09badf709"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C003__window_cost.mat",
+      "sha256": "96d0606e04172a69570572aa31cfbc41a3b6db39f5dc13ed52471891b3129e8a"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C004__window_cost.mat",
+      "sha256": "02977999e02ed86d62f0b53cbbfc78332f2721b5f8a8dc0b2ebb422613934fe7"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C005__window_cost.mat",
+      "sha256": "518309869dab4ca5683646562aa66eb073e9cc2dc7b3e92d92023a0da99db478"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C006__window_cost.mat",
+      "sha256": "b132678f4deda625f500b34f5acfab2c9c2dadadd9ddf808ed44b9546dadb2e0"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C007__window_cost.mat",
+      "sha256": "47f638ea5c09ab781e28b661ec285d95bc8a33ebf5ca32a0f82084a3274106d7"
+    },
+    {
+      "path": "D:\\三电机设计与实际支路峰值约束\\week3_20261026_v1\\results\\calibration\\calibration_C008__window_cost.mat",
+      "sha256": "acc2a347c2a280854dcff0756025d14e22eb0528f8cf37f01e7421e585b5ea36"
+    }
+  ]
+}

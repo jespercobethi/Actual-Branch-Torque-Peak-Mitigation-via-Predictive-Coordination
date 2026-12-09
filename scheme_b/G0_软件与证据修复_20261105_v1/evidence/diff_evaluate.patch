@@ -1,0 +1,14 @@
+--- frozen/matlab/+bweek4/evaluate.m
++++ repair/matlab/+bweek4/evaluate.m
+@@ -1,5 +1,11 @@
+ function row=evaluate(r,variant,o)
+ row=bweek3.evaluate(r,variant,o);d=r.motion;
++row.vector_intervened_updates=sum([d.w4_vector_intervened]);
++row.vector_intervention_unknown_updates=sum(~[d.w4_vector_intervention_known]);
++row.total_intervened_updates=sum([d.w4_total_intervened]);
++row.nominal_output_violating_updates=sum(~[d.w4_nominal_output_satisfied]);
++row.tightened_output_violating_updates=sum(~[d.w4_tightened_output_satisfied]);
++row.output_enforced_updates=sum([d.w4_output_constraints_enforced]);
+ row.candidate_numeric_failures=sum([d.w4_candidate_numerical_failure]);
+ row.admitted_updates=sum([d.w4_admitted]);row.task_block_updates=sum([d.w4_task_block]);row.monitor_block_updates=sum([d.w4_monitor_block]);
+ row.executed_total_change_impulse_Nms=sum(abs([d.w4_applied_total_change_Nm]))*r.cfg.numerics.motion_period;

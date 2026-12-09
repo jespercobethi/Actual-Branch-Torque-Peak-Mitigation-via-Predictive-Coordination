@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-11T12:03:28.455588+00:00",
+  "before_outcomes": true,
+  "work": "C:\\Users\\xuan1\\Documents\\B_G1_lead_modal_damping_20261111_v31",
+  "hypothesis": "Fastloadleadimprovespeakbutreverse-speedminimumreflectslaterelasticenergyexchange. Addcausalrelativemodevelocitydampingtoexistingloadlead/shaper instead of alwaysraisingmotorcommandsduringreverse.",
+  "formula": "deltaT=-activation*2*zeta*wn*sum(J*N^2)*(massweightedmotor_output_speed-measuredblade_speed), wn=sqrt(sum(k)*(1/sum(J*N^2)+1/Jbeta))",
+  "zeta": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "recovery_enabled": [
+    false,
+    true
+  ],
+  "util_start": 0.625,
+  "lead_fraction": 1.0,
+  "protected_minimax_blend": 0.75,
+  "original_ledger_box_slew_PI_rawreference_information_and_actual_gates_unchanged": true,
+  "balancedcapacity_exactbaseline": true,
+  "scope": "Nominalcommonmodedampingdiagnosticisnotnonlinearglobalsafetyproof",
+  "screen_oldS16_plusV039_V067_plus3namedfailures": true,
+  "maximum_screen": 126,
+  "maximum_one_old96extension": 96,
+  "next_independent_bases_still_locked": [
+    3398100,
+    3398200,
+    3398300
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "categories": {
+    "Torque": [
+      "Moving1.LoadTorque",
+      "Moving1.Torque",
+      "RotorTorque.Torque"
+    ],
+    "Speed": [
+      "Moving1.Speed"
+    ],
+    "Position": [
+      "Moving1.Position"
+    ],
+    "Winding": [
+      "L(PhaseA,PhaseA)",
+      "L(PhaseA,PhaseB)",
+      "L(PhaseA,PhaseC)",
+      "L(PhaseB,PhaseA)",
+      "L(PhaseB,PhaseB)",
+      "L(PhaseB,PhaseC)",
+      "L(PhaseC,PhaseA)",
+      "L(PhaseC,PhaseB)",
+      "L(PhaseC,PhaseC)",
+      "FluxLinkage(PhaseA)",
+      "InducedVoltage(PhaseA)",
+      "InputCurrent(PhaseA)",
+      "FluxLinkage(PhaseB)",
+      "InducedVoltage(PhaseB)",
+      "InputCurrent(PhaseB)",
+      "FluxLinkage(PhaseC)",
+      "InducedVoltage(PhaseC)",
+      "InputCurrent(PhaseC)"
+    ],
+    "Loss": [
+      "CoreLoss",
+      "CoreLoss(RotorSteel)",
+      "CoreLoss(Stator)",
+      "EddyCurrentLoss",
+      "EddyCurrentLoss(RotorSteel)",
+      "EddyCurrentLoss(Stator)",
+      "ExcessLoss",
+      "ExcessLoss(RotorSteel)",
+      "ExcessLoss(Stator)",
+      "HysteresisLoss",
+      "HysteresisLoss(RotorSteel)",
+      "HysteresisLoss(Stator)",
+      "PerWindingStrandedLoss(PhaseA)",
+      "PerWindingStrandedLoss(PhaseB)",
+      "PerWindingStrandedLoss(PhaseC)",
+      "SolidLoss",
+      "SolidLoss(PM0_R)",
+      "SolidLoss(PM1_L)",
+      "StrandedLoss",
+      "StrandedLossAC",
+      "StrandedLossR"
+    ],
+    "Misc. Solution": [
+      "DeltaT",
+      "EnergyError",
+      "TemporalError"
+    ],
+    "Demag Percentage": [
+      "VolumePercentageAbove10Percent",
+      "VolumePercentageAbove20Percent",
+      "VolumePercentageAbove30Percent",
+      "VolumePercentageAbove40Percent",
+      "VolumePercentageAbove50Percent",
+      "VolumePercentageAbove60Percent",
+      "VolumePercentageAbove70Percent",
+      "VolumePercentageAbove80Percent",
+      "VolumePercentageAbove90Percent"
+    ],
+    "Design": [
+      "Area(Stator)",
+      "Area(RotorSteel)",
+      "Area(PM0_R)",
+      "Area(PM1_L)",
+      "Area(Coil00T)",
+      "Area(Coil00B)",
+      "Area(Coil01T)",
+      "Area(Coil01B)",
+      "Area(Coil02T)",
+      "Area(Coil03T)",
+      "Area(Coil04T)",
+      "Area(Coil05T)",
+      "Area(Coil06T)",
+      "Area(Coil31B)",
+      "Area(Coil32B)",
+      "Area(Coil33B)",
+      "Area(Coil34B)",
+      "Area(Coil35B)",
+      "Area(AirGap)",
+      "Area(OuterAir)",
+      "Area(G2_MotionBand)"
+    ],
+    "Expression Cache": [],
+    "Expression Converge": []
+  }
+}

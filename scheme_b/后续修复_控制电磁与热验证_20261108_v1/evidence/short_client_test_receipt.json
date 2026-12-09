@@ -1,0 +1,64 @@
+{
+  "contract": "dc6c7cc09094844da3718190c4db8c0f7cb9398079b604a25a7395ea12ffb2e3",
+  "legacy_per_trajectory_MATLAB_native_route_fixed": false,
+  "clients": [
+    {
+      "response": {
+        "id": "5ae3c3fc9a2244769ba9a286850549b3",
+        "command": "probe",
+        "contract": "dc6c7cc09094844da3718190c4db8c0f7cb9398079b604a25a7395ea12ffb2e3",
+        "worker_pid": 35824,
+        "status": "SUCCESS",
+        "solution": 1
+      },
+      "command": "probe",
+      "duration_s": 2.3169621,
+      "actual_exit_code": 0
+    },
+    {
+      "response": {
+        "id": "34492aab19d9493c9047aa067e5a38b0",
+        "command": "simulate_smoke",
+        "contract": "dc6c7cc09094844da3718190c4db8c0f7cb9398079b604a25a7395ea12ffb2e3",
+        "worker_pid": 35824,
+        "status": "SUCCESS",
+        "mat_sha256": "8d0f81b2adb93bd61dbf2cb5eb6ac828e25fa44e71b55b5bb2c85155148a6869",
+        "samples": 2501,
+        "actual_tau_peak_Nm": 19935.00752135271
+      },
+      "command": "simulate_smoke",
+      "duration_s": 2.9590404,
+      "actual_exit_code": 0
+    },
+    {
+      "response": {
+        "id": "4d5dd3001eb642e8aa51f2f1c3398b9a",
+        "command": "logical_error",
+        "contract": "dc6c7cc09094844da3718190c4db8c0f7cb9398079b604a25a7395ea12ffb2e3",
+        "worker_pid": 35824,
+        "status": "TASK_ERROR",
+        "error_identifier": "repair:expectedShortClient",
+        "error_message": "B_SHORT_CLIENT_EXPECTED_ERROR"
+      },
+      "command": "logical_error",
+      "duration_s": 0.4292083,
+      "actual_exit_code": 1
+    },
+    {
+      "response": {
+        "id": "c5ffa76280e74f19a6448399c89eb3fc",
+        "command": "shutdown",
+        "contract": "dc6c7cc09094844da3718190c4db8c0f7cb9398079b604a25a7395ea12ffb2e3",
+        "worker_pid": 35824,
+        "status": "SUCCESS",
+        "worker_exit_pending": true
+      },
+      "command": "shutdown",
+      "duration_s": 0.2442051,
+      "actual_exit_code": 0
+    }
+  ],
+  "worker_actual_exit_code": 0,
+  "scope": "Short CLI clients and one persistent original MATLAB worker; probe, full-state smoke trajectory, error propagation, natural shutdown",
+  "status": "PASS_DECLARED_SHORT_CLIENT_BRIDGE"
+}

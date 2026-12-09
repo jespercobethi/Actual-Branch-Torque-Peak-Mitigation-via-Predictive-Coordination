@@ -1,0 +1,14 @@
+from common import *
+import subprocess,os
+assert read(ROOT/'reports/recoverymargin_extension_decisions.json')['selected']['joint_pass']
+assert read(ROOT/'reports/recoverymargin_counterexample_decisions.json')['decisions'][0]['regression_only_non_degradation_pass']
+text=(ROOT/'native/recovery_margin_controller.c').read_text(encoding='utf-8');anchor=' alpha=fmax(0,1-fabs(request-undamped.T)';assert text.count(anchor)==1
+audit=''' chosen.bounderr=0;for(i=0;i<3;i++)chosen.bounderr=fmax(chosen.bounderr,fmax(chosen.lo[i]-chosen.U[i],chosen.U[i]-chosen.hi[i]));
+ if(chosen.bounderr>1e-4)mexErrMsgIdAndTxt("bfinal:ResourceAudit","Executedcommandoutsideoriginalboxorslew");
+''';text=text.replace(anchor,audit+anchor);(ROOT/'native/final_controller_v25.c').write_text(text,encoding='utf-8')
+(ROOT/'runtime/controller_final_v25.c').write_text((ROOT/'runtime/controller_recovery_margin.c').read_text(encoding='utf-8').replace('../native/recovery_margin_controller.c','../native/final_controller_v25.c'),encoding='utf-8');(ROOT/'csim/final_v25_simulator.c').write_text((ROOT/'csim/recovery_margin_simulator.c').read_text(encoding='utf-8').replace('../runtime/controller_recovery_margin.c','../runtime/controller_final_v25.c').replace('B25OUT01','B26OUT01'),encoding='utf-8')
+compiler=read(OLD/'evidence/native_compiler.json')['compiler'];env=dict(os.environ,ZIG_GLOBAL_CACHE_DIR='E:/B_G1_native_build_20261108_v2_hardened_v2/zig_global_cache',ZIG_LOCAL_CACHE_DIR=str(WORK/'build/cache_final'));flags=['-DV17_UTIL=.625','-DV17_CHARGE=0','-DV11_LEAD=1','-DV6_BLEND=.75','-DV7_SHARE_ALLOW=.05','-DV6_FUSED=0','-DV18_REVERSE=.2','-DV18_RECOVERY=1','-DV21_MARGIN=.003'];exe=WORK/'build/final_v25.exe';cmd=[compiler,'cc','-target','x86_64-windows-gnu','-O2','-fno-fast-math','-ffp-contract=off',*flags,'-I',str(ROOT/'runtime'),str(ROOT/'csim/final_v25_simulator.c'),'-o',str(exe)];p=subprocess.run(cmd,capture_output=True,timeout=180,env=env);assert p.returncode==0,p.stderr.decode(errors='replace')
+paths=[ROOT/'native'/n for n in ['final_controller_v25.c','recovery_layout.h','minimax_peak.h','share_fraction.h','qp_core.h','handoff_layout.h','handoff_current_mex.c']]+[ROOT/'runtime/controller_final_v25.c',ROOT/'runtime/mex.h',ROOT/'csim/final_v25_simulator.c',ROOT/'config/recovery_margin_v25_protocol.json']
+write(ROOT/'evidence/final_v25_build.json',dict(utc=utc(),name='recoverymargin_u625_m30',exe=str(exe),sha256=sha(exe),command=cmd,actual_exit_code=0,flags=flags,files=[dict(path=str(p),sha256=sha(p)) for p in paths],audit_change='Recalculate executedbox/slew residualafterconvexrecovery; invariantassertion only, no decisionchange'))
+(ROOT/'tools/final_v25_binary.py').write_text((OLD/'tools/csim_binary.py').read_text(encoding='utf-8').replace('B4OUT001','B26OUT01'),encoding='utf-8')
+print('FINAL_BACKEND_BUILT',flush=True)

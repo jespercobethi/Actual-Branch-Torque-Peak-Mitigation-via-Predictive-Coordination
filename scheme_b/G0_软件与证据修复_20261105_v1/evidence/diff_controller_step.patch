@@ -1,0 +1,64 @@
+--- frozen/matlab/+bweek4/controller_step.m
++++ repair/matlab/+bweek4/controller_step.m
+@@ -11,7 +11,7 @@
+  [iq,s,d]=bweek3.controller_step(y,ref,reported,P,s,dt,mapped,h,o);
+  extra.base_total_Nm=d.w3_base_total_Nm;
+  if strcmp(variant,'govern_full'),extra.candidate_total_Nm=d.feasible;extra.blend=1;extra.admitted=abs(d.w3_governance_delta_Nm)>.02;extra.candidate_slack_Nm=d.w3_minimum_uniform_slack_Nm;end
+- q=bweek4.context(y,ref,P,d.estimated_branch_torque,d.disturbance_accel,previous_prediction,reported);margin=o.margin_Nm;
++ q=bweek4.context(y,ref,P,d.estimated_branch_torque,d.disturbance_accel,previous_prediction,reported,o.guard);margin=o.margin_Nm;
+ else
+  J=P.Jbeta+sum(P.J.*P.N.^2);v=(P.Jbeta*y.beta_dot+sum(P.J.*P.N.*y.omega))/J;
+  Ua=P.N.*1.5*P.p.*(P.psi.*y.iq+(P.Ld-P.Lq).*y.id.*y.iq);friction=sum(P.b.*P.N.*y.omega)+P.bbeta*y.beta_dot;
+@@ -35,7 +35,7 @@
+  if strcmp(variant,'request_replay'),request=o.replay.request(step);end
+  ip=reported;if ~P.use_capacity,ip=P.Imax;end
+  cap=coord.capacity_bounds(ip,ip,P);[at,av]=bweek2.predict_nodes(y,tauhat,-J*s.z2,P,s.nodes);
+- q=bweek4.context(y,ref,P,tauhat,s.z2,previous_prediction,reported);margin=o.margin_Nm;
++ q=bweek4.context(y,ref,P,tauhat,s.z2,previous_prediction,reported,o.guard);margin=o.margin_Nm;
+  if contains(variant,'context'),margin=repmat(o.context_margin(q.id,:),3,1);end
+  [Ub,base]=bweek2.allocate_window(request,s.previous,cap,P,dt,at,av,s.nodes,Inf);
+  [Uc,candidate]=bweek3.recover_allocate(request,s.previous,cap,P,dt,at,av,s.nodes,o.limit_Nm,margin,true);
+@@ -43,7 +43,7 @@
+  U=Uc;alloc=candidate;blend=1;
+  if strcmp(variant,'shadow'),U=Ub;alloc=base;blend=0;end
+  if startsWith(variant,'guard')
+-  extra.task_block=q.raw_error_deg>o.guard.raw_error_deg||q.speed_deg_s<-o.guard.reverse_speed_deg_s||q.utilization>o.guard.load_utilization_max;
++  extra.task_block=q.task_block;
+   extra.monitor_block=strcmp(variant,'guard_context')&&isfinite(q.consistency_Nm)&&q.consistency_Nm>o.monitor_threshold(q.id);
+   if extra.task_block||extra.monitor_block||candidate.numeric_failure,blend=0;
+   else
+@@ -86,5 +86,34 @@
+ d.w4_applied_total_change_Nm=d.feasible-extra.base_total_Nm;
+ d.w4_execution_tightened_excess_Nm=max([0;reshape(abs(d.b_node_predictions)+margin-o.limit_Nm,[],1)]);
+ d.w4_candidate_numerical_failure=false;if exist('candidate','var'),d.w4_candidate_numerical_failure=candidate.numeric_failure;end
++% G0 reporting repair: evaluate the final executed prediction, not the base allocator.
++checked=bweek4.output_diagnostics(d.b_node_predictions,o.limit_Nm,margin,o.diagnostics.output_tolerance_Nm);
++d.w4_allocator_limit_Nm=d.b_output_limit_Nm;
++d.b_output_limit_Nm=checked.limit_Nm;
++d.b_nominal_output_excess_Nm=checked.nominal_excess_Nm;
++d.w3_tightened_excess_Nm=checked.tightened_excess_Nm;
++d.w3_final_tight_hard_feasible=checked.tightened_satisfied&&~d.w3_numeric_failure;
++d.w4_nominal_output_satisfied=checked.nominal_satisfied;
++d.w4_tightened_output_satisfied=checked.tightened_satisfied;
++d.w4_checked_constraint_count=checked.checked_inequalities;
++d.w4_output_constraints_requested=~strcmp(variant,'window_cost')&&~strcmp(variant,'shadow');
++d.w4_output_constraints_enforced=false;
++d.w4_constraint_mode='checked_not_enforced';
++if ismember(variant,{'govern_full','authority_base','reference_replay','request_replay'})
++ d.w4_constraint_mode='candidate_uniform_slack';
++ d.w4_output_constraints_enforced=~d.w3_numeric_failure&&d.w3_minimum_uniform_slack_Nm<=o.diagnostics.output_tolerance_Nm;
++end
++d.w4_total_intervened=extra.admitted; % Retain legacy total-change semantics.
++d.w4_vector_intervention_known=true;d.w4_vector_intervened=false;d.w4_vector_delta_max_Nm=0;
++if exist('Ub','var')
++ effect=bweek4.intervention_metrics(U,Ub,extra.blend,o.diagnostics.vector_tolerance_Nm,o.diagnostics.total_tolerance_Nm);
++ d.w4_vector_intervened=effect.vector_intervened;d.w4_vector_delta_max_Nm=effect.vector_difference_max_Nm;
++elseif strcmp(variant,'govern_full')
++ % A vector baseline is unavailable on this delegate path; never misreport unknown as zero.
++ d.w4_vector_intervention_known=false;d.w4_vector_delta_max_Nm=NaN;
++end
++d.w4_vector_tolerance_Nm=o.diagnostics.vector_tolerance_Nm;d.w4_total_tolerance_Nm=o.diagnostics.total_tolerance_Nm;
++d.w4_diagnostic_schema='G0_v1';
++
+ s.w4_previous_prediction=d.b_node_predictions(:,1);s.w4_step=step;
+ end

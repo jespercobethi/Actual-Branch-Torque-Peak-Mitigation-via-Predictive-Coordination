@@ -1,0 +1,30 @@
+function d=format_diag(z,cache,variant)
+g=cache.diag;
+pred=reshape(z(g.PREDICTIONS),3,5);satisfied=logical(z(g.SATISFIED));
+d=struct('U_requested',z(g.U)','estimated_branch_torque',z(g.TAUHAT)','vref',z(g.VREF),'request',z(g.REQUEST),...
+ 'feasible',z(g.TOTAL),'rho',z(g.RHO)','shortfall',z(g.SHORTFALL),'fallback',false,'failure','',...
+ 'slew_relaxed',logical(z(g.SLEW_RELAXED))','tau_prediction',z(g.TAU_TERMINAL)','sum_residual',z(g.SUM_RESIDUAL),...
+ 'bound_violation',z(g.BOUND_VIOLATION),'solve_seconds',z(g.SOLVE_SECONDS),'beta_governed',z(g.BETA_G),...
+ 'authority',z(g.AUTHORITY),'disturbance_accel',z(g.Z2),'b_node_predictions',pred,'b_output_infeasible',false,...
+ 'b_output_fallback',false,'b_nominal_output_excess_Nm',z(g.NOMINAL_EXCESS),'b_output_limit_Nm',cache.output_limit_Nm,...
+ 'b_constraint_count',0,'b_variant',variant,'b_current_estimated_excess_Nm',z(g.CURRENT_EST_EXCESS));
+d.w3_variant=variant;d.w3_margin_Nm=zeros(3,5);d.w3_recovery_used=false;d.w3_governance_enabled=false;
+d.w3_governance_delta_Nm=0;d.w3_base_total_Nm=z(g.TOTAL);d.w3_minimum_uniform_slack_Nm=0;d.w3_slack_budget_Nm=0;
+d.w3_total_interval_Nm=[NaN NaN];d.w3_interval_computed=false;d.w3_final_tight_hard_feasible=satisfied;
+d.w3_tightened_excess_Nm=z(g.NOMINAL_EXCESS);d.w3_relaxed_residual_Nm=0;d.w3_numeric_failure=false;d.w3_phase1_exit=0;
+d.w4_context=z(g.CONTEXT);d.w4_raw_error_deg=z(g.RAW_ERROR_DEG);d.w4_speed_deg_s=z(g.SPEED_DEG_S);
+d.w4_support_estimate_Nm=z(g.SLOW_SUPPORT);d.w4_support_capacity_Nm=z(g.CAPACITY_SUM);d.w4_support_utilization=z(g.SLOW_UTIL);
+d.w4_consistency_residual_Nm=z(g.CONSISTENCY);d.w4_margin_Nm=zeros(3,5);d.w4_reference_vg=z(g.VG);d.w4_reference_accel=z(g.ACCEL);
+d.w4_candidate_total_Nm=z(g.CANDIDATE_TOTAL);d.w4_candidate_slack_Nm=NaN;d.w4_base_total_Nm=z(g.BASE_TOTAL);
+d.w4_blend=z(g.ACTIVATION);d.w4_admitted=logical(z(g.VECTOR_INTERVENED));d.w4_task_block=false;d.w4_monitor_block=false;
+d.w4_velocity_budget_active=false;d.w4_applied_total_change_Nm=z(g.DELTA_TOTAL);d.w4_execution_tightened_excess_Nm=z(g.NOMINAL_EXCESS);
+d.w4_candidate_numerical_failure=false;d.w4_allocator_limit_Nm=Inf;d.w4_nominal_output_satisfied=satisfied;
+d.w4_tightened_output_satisfied=satisfied;d.w4_checked_constraint_count=z(g.CHECKED_COUNT);d.w4_output_constraints_requested=false;
+d.w4_output_constraints_enforced=false;d.w4_constraint_mode='checked_not_enforced';d.w4_total_intervened=logical(z(g.TOTAL_INTERVENED));
+d.w4_vector_intervention_known=true;d.w4_vector_intervened=logical(z(g.VECTOR_INTERVENED));d.w4_vector_delta_max_Nm=z(g.VECTOR_MAX);
+d.w4_vector_tolerance_Nm=cache.vector_tolerance_Nm;d.w4_total_tolerance_Nm=cache.total_tolerance_Nm;d.w4_diagnostic_schema='G1_native_v1';
+d.g1_activation=z(g.ACTIVATION);d.g1_fast_load_estimate_Nm=z(g.FAST_SUPPORT);d.g1_base_request_Nm=z(g.BASE_REQUEST);
+d.g1_new_request_Nm=z(g.NEW_REQUEST);d.g1_damping_Nm=z(g.DAMPING)';d.g1_vector_change_Nm=z(g.DELTA_U)';
+d.g1_shape_delay_s=z(g.SHAPE_DELAY_S);d.g1_shaped_total_Nm=z(g.SHAPED_TARGET);d.g1_credit_Nms=z(g.CREDIT);
+d.g1_raw_cap_total_Nm=z(g.RAW_CAP_TOTAL);d.g1_blade_accel_est_rad_s2=z(g.BLADE_ACCEL);d.g1_blade_load_est_Nm=z(g.BLADE_LOAD);
+end

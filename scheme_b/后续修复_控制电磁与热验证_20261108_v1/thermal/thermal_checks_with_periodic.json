@@ -1,0 +1,80 @@
+{
+  "status": "CONDITIONAL_THERMAL_NUMERICS_VERIFIED_REAL_RATING_OPEN",
+  "design_id": "H36P6_V140_20261108_v1",
+  "specific_heat_assumptions_J_kg_K": {
+    "copper": 385,
+    "steel": 460,
+    "magnet": 450
+  },
+  "derived_capacitance_J_K": [
+    2793.2818636799993,
+    20943.84512227901,
+    18653.059364468074,
+    12000.0
+  ],
+  "Rs_20C_phase_ohm": 0.0417319749216301,
+  "Rs_temperature_feedback_enabled": true,
+  "geometry_mass_linked": true,
+  "energy_balance_residual_J": 9.295763447880745e-07,
+  "temperature_step_refinement_max_C": 3.7623237858497305e-11,
+  "independent_Radau_comparison_max_C": 2.5579538487363607e-13,
+  "periodic_last_cycle_delta_C": 0.07243646500626966,
+  "periodic_converged": false,
+  "cold_duty_max_C": [
+    59.22082896132239,
+    54.399517907649496,
+    51.40129182648549,
+    50.80895867341684
+  ],
+  "hot_duty_max_C": [
+    75.18771388817439,
+    70.32652490261245,
+    70.06602134238611,
+    70.0
+  ],
+  "continuous_conditional_limits": [
+    {
+      "cooling_multiplier": 0.5,
+      "conditional_phase_peak_A": 52.796268261108864,
+      "conditional_phase_RMS_A": 37.332599308774164,
+      "limit_C": 120,
+      "basis": "ASSUMED_STEADY_BOUNDARIES_AND_NON_COPPER_LOSSES"
+    },
+    {
+      "cooling_multiplier": 1,
+      "conditional_phase_peak_A": 69.0831007071142,
+      "conditional_phase_RMS_A": 48.849128975393626,
+      "limit_C": 120,
+      "basis": "ASSUMED_STEADY_BOUNDARIES_AND_NON_COPPER_LOSSES"
+    },
+    {
+      "cooling_multiplier": 2,
+      "conditional_phase_peak_A": 82.23024579288379,
+      "conditional_phase_RMS_A": 58.145564418784694,
+      "limit_C": 120,
+      "basis": "ASSUMED_STEADY_BOUNDARIES_AND_NON_COPPER_LOSSES"
+    }
+  ],
+  "conditional_limit_C": 120,
+  "conditional_limit_evidence": "NAMED_ASSUMPTION_NOT_INSULATION_RATING",
+  "non_copper_losses_evidence": "ASSUMED_NOT_MEASURED_OR_FE_EXTRACTED",
+  "full_G3_numerical_rating_pass": false,
+  "experimental_thermal_validation_complete": false,
+  "checks_passed": 7,
+  "remaining": [
+    "measured thermal calibration and holdout",
+    "verified real duty and cooling",
+    "FEA or measured iron/PM/mechanical losses",
+    "documented material temperature limits"
+  ],
+  "periodic_exact_fixed_point_verified": true,
+  "periodic_fixed_point_closure_C": 1.1723955140041653e-13,
+  "periodic_transition_spectral_radius": 0.9908637335623924,
+  "periodic_steady_max_C": [
+    64.60180397566182,
+    59.52622147561204,
+    59.309182805406536,
+    55.02456566681548
+  ],
+  "finite_120_cycle_convergence_retained": false
+}

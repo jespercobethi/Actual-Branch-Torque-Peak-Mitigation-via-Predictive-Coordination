@@ -1,0 +1,1 @@
+addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261109_v3/src');setup_g1();benchmark_handoff('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G1_控制性能修复_20261109_v3','protocol_handoff.json','blade_handoff');

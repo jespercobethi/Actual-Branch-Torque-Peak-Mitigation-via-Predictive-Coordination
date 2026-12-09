@@ -1,0 +1,41 @@
+{
+  "status": "PASS_STAGED_B10_SOURCES_REBUILT_AND_ALL_W001_PRODUCTS_EQUIVALENT",
+  "compile_exit": 0,
+  "simulation_exit": 0,
+  "maximum_differences": {
+    "x": 0.0,
+    "tau": 0.0,
+    "Te": 0.0,
+    "energy": 0.0,
+    "measurements": 0.0,
+    "voltage": 0.0,
+    "raw_voltage": 0.0,
+    "iq_requested": 0.0,
+    "iq_applied": 0.0,
+    "saturated": 0.0,
+    "sampled_power": 0.0,
+    "monitor": 0.0,
+    "correction": 0.0,
+    "outer_lower": 0.0,
+    "outer_upper": 0.0,
+    "held_tau": 0.0,
+    "held_current_check": 0.0,
+    "calibrated_lower": 0.0,
+    "calibrated_upper": 0.0,
+    "domain_code": 0.0
+  },
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I",
+    "E:\\B_commonmode_energy_model_20261110_v10\\delivery\\runtime",
+    "E:\\B_commonmode_energy_model_20261110_v10\\delivery\\csim\\merged_monitor_simulator.c",
+    "-o",
+    "E:\\B_commonmode_energy_model_20261110_v10\\delivery_QA\\rebuilt.exe"
+  ]
+}

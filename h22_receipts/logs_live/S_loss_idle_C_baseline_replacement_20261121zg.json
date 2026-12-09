@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-21T08:02:48.8697131+00:00",
+  "before": {
+    "utc": "2026-11-21T16:02:46.5099928+08:00",
+    "pid": 77944,
+    "stage": "zero_q_grid",
+    "status": "waiting_for_resources",
+    "detail": {
+      "physical_free_GiB": 0.468,
+      "C_free_GiB": 75.087,
+      "C_session_change_GiB": -9.132,
+      "C_pagefile_allocated_MiB": 16397.0,
+      "E_free_GiB": 357.28,
+      "native_slots_in_use": 0,
+      "paused": false
+    }
+  },
+  "last_node": {
+    "utc": "2026-11-21T13:09:25.777142+08:00",
+    "completed_cases": 7,
+    "accepted_cases": 3,
+    "planned_cases": 16,
+    "active_label": "h22a_full_loss_grid_T120_Dp2_Qp0_Rn200_M2_A1600_audited_zero_q",
+    "status": "stopped_with_evidence_preserved",
+    "blocked_at": "h22a_full_loss_grid_T120_Dp2_Qp0_Rn200_M2_A1600_audited_zero_q",
+    "error": "RuntimeError('PHYSICAL_RAM_HEADROOM_BELOW_3_GIB')"
+  },
+  "active_native_at_replacement": 0,
+  "project_and_waveform_disk": "E:",
+  "previous_verified_vendor_scratch": "D:\\Temp",
+  "idle_ram_guard_kept_GiB": 3,
+  "system_storage_configuration_changed": false
+}

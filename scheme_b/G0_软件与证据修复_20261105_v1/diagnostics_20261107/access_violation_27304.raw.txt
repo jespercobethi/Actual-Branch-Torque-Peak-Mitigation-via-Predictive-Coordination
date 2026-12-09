@@ -1,0 +1,86 @@
+
+--------------------------------------------------------------------------------
+             Access violation detected at 2026-11-07 13:44:47 +0900
+--------------------------------------------------------------------------------
+
+Configuration:
+  Crash Decoding           : Disabled - No sandbox or build area path
+  Crash Mode               : continue (default)
+  Default Encoding         : GBK
+  Deployed                 : false
+  Graphics Driver          : Unknown hardware 
+  Graphics card 1          : Hainan YouQu Info Tech ( 0x0 ) Todesk Virtual Display Adapter Version 16.44.2.509 (2023-4-24)
+  Graphics card 2          : Advanced Micro Devices, Inc. ( 0x1002 ) AMD Radeon 780M Graphics Version 32.0.11038.3 (2024-8-13)
+  Graphics card 3          : NVIDIA ( 0x10de ) NVIDIA GeForce RTX 4060 Laptop GPU Version 32.0.15.9579 (2026-3-4)
+  Java Version             : Java 1.8.0_202-b08 with Oracle Corporation Java HotSpot(TM) 64-Bit Server VM mixed mode
+  MATLAB Architecture      : win64
+  MATLAB Entitlement ID    : 6257193
+  MATLAB Root              : E:\matlab
+  MATLAB Version           : 9.11.0.1769968 (R2021b)
+  OpenGL                   : hardware
+  Operating System         : Microsoft Windows 11 家庭版 中文版
+  Process ID               : 27304
+  Processor ID             : x86 Family 175 Model 117 Stepping 2, AuthenticAMD
+  Session Key              : fd883223-c4f5-48b8-9ddf-6c2c2dbc8847
+  Window System            : Version 10.0 (Build 26200)
+
+Fault Count: 1
+
+
+Abnormal termination:
+Access violation
+
+Current Thread: 'OrderedWorkQ' id 42960
+
+Register State (from fault):
+  RAX = 0000000000000000  RBX = 000000f29e18a000
+  RCX = 00007ffad81df1a8  RDX = 00000000fffffffa
+  RSP = 000000f2aa2fbc90  RBP = 000000f2aa2fbd29
+  RSI = 00000000fffffffa  RDI = 00007ffad81df1a8
+ 
+   R8 = 0000000000000000   R9 = 00007ffad81df1b0
+  R10 = 0000000000000001  R11 = 0000000000000001
+  R12 = 0000000000000000  R13 = 0000000000000000
+  R14 = 0000000000000000  R15 = 0001640d3885ca42
+ 
+  RIP = 00007ffbed0da12d  EFL = 00010213
+ 
+   CS = 0033   FS = 0053   GS = 002b
+
+Stack Trace (from fault):
+[  0] 0x00007ffbed0da12d                      C:\Windows\SYSTEM32\ntdll.dll+00106797 RtlRaiseException+00000893
+[  1] 0x00007ffbed0dbd1f                      C:\Windows\SYSTEM32\ntdll.dll+00113951 RtlSleepConditionVariableCS+00001087
+[  2] 0x00007ffbed0dcf92                      C:\Windows\SYSTEM32\ntdll.dll+00118674 RtlEnterCriticalSection+00000242
+[  3] 0x00007ffad8112747                    E:\matlab\bin\win64\libxml2.dll+00403271 xmlGetGlobalState+00000231
+[  4] 0x00007ffad80c857e                    E:\matlab\bin\win64\libxml2.dll+00099710 _xmlDefaultSAXHandler+00000030
+[  5] 0x00007ffad80f91f2                    E:\matlab\bin\win64\libxml2.dll+00299506 xmlFreeParserCtxt+00000322
+[  6] 0x00007ffad82051b1              E:\matlab\bin\win64\libmwxmlutils.dll+00020913 mw::xmlutils::LibXML2String::toXmlChar+00011489
+[  7] 0x00007ffbcfc210ea             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00004330
+[  8] 0x00007ffbcfc22ca6             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00011430 _NLG_Return2+00006998
+[  9] 0x00007ffbcfc221fd             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00008701 _NLG_Return2+00004269
+[ 10] 0x00007ffbcfc240e9             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00016617 _CxxFrameHandler4+00000169
+[ 11] 0x00007ffbed22652f                      C:\Windows\SYSTEM32\ntdll.dll+01467695 _chkstk+00000287
+[ 12] 0x00007ffbed0ddd30                      C:\Windows\SYSTEM32\ntdll.dll+00122160 RtlUnwindEx+00000768
+[ 13] 0x00007ffbcfc23d76             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00015734 _NLG_Return2+00011302
+[ 14] 0x00007ffbcfc21635             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00005685 _NLG_Return2+00001253
+[ 15] 0x00007ffbcfc219e6             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00006630 _NLG_Return2+00002198
+[ 16] 0x00007ffbcfc2232b             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00009003 _NLG_Return2+00004571
+[ 17] 0x00007ffbcfc240e9             E:\matlab\bin\win64\VCRUNTIME140_1.dll+00016617 _CxxFrameHandler4+00000169
+[ 18] 0x00007ffbed2264af                      C:\Windows\SYSTEM32\ntdll.dll+01467567 _chkstk+00000159
+[ 19] 0x00007ffbed184065                      C:\Windows\SYSTEM32\ntdll.dll+00802917 RtlWow64GetCurrentMachine+00001621
+[ 20] 0x00007ffbed0d9f3d                      C:\Windows\SYSTEM32\ntdll.dll+00106301 RtlRaiseException+00000397
+[ 21] 0x00007ffbea59408a                 C:\Windows\System32\KERNELBASE.dll+00802954 RaiseException+00000138
+[ 22] 0x00007ffba594274e                   E:\matlab\bin\win64\MSVCP140.dll+00010062 __ExceptionPtrRethrow+00000350
+[ 23] 0x00007ffad806e52e     E:\matlab\bin\win64\libmwflhttpclient_core.dll+00058670 foundation::httpclient_core::noRetriesStrategy+00000158
+[ 24] 0x00007ffad807434c     E:\matlab\bin\win64\libmwflhttpclient_core.dll+00082764 foundation::httpclient_core::HttpClient::makeRequest+00000508
+[ 25] 0x00007ffad8208439              E:\matlab\bin\win64\libmwxmlutils.dll+00033849 mw::xmlutils::LibXML2Utils::readDOMDocumentFromUrl+00000297
+[ 26] 0x00007ffad32f03e6       E:\matlab\bin\win64\addons_registry_core.dll+00263142 addOns::AddOnNotFoundInFolderRegistryException::what+00002518
+[ 27] 0x00007ffad32d92bc       E:\matlab\bin\win64\addons_registry_core.dll+00168636 mwboost::serialization::singleton_module::unlock+00083516
+[ 28] 0x00007ffad330cf56       E:\matlab\bin\win64\addons_registry_core.dll+00380758 addOns::AddOnNotFoundInFolderRegistryException::what+00120134
+[ 29] 0x00007ffad330fffa       E:\matlab\bin\win64\addons_registry_core.dll+00393210 addOns::AddOnNotFoundInFolderRegistryException::what+00132586
+[ 30] 0x00007ffad33127f9       E:\matlab\bin\win64\addons_registry_core.dll+00403449 addOns::AddOnNotFoundInFolderRegistryException::what+00142825
+[ 31] 0x00007ffba5489baa E:\matlab\bin\win64\mwboost_thread-vc142-mt-x64-1_72.dll+00039850 mwboost::thread::swap+00000074
+[ 32] 0x00007ffbeab0cd30                   C:\Windows\System32\ucrtbase.dll+00183600 wcsrchr+00000336
+[ 33] 0x00007ffbeb76dda7                   C:\Windows\System32\KERNEL32.DLL+00187815 BaseThreadInitThunk+00000023
+[ 34] 0x00007ffbed13ee4c                      C:\Windows\SYSTEM32\ntdll.dll+00519756 RtlUserThreadStart+00000044
+

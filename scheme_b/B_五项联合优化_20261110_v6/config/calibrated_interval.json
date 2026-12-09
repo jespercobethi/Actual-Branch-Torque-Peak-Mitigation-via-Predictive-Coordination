@@ -1,0 +1,688 @@
+{
+  "status": "FROZEN_AFTER_OBSERVED96_CALIBRATION_BEFORE_NEW80_OUTCOMES",
+  "utc": "2026-11-10T03:51:12.062618+00:00",
+  "gamma": 1.1269175240250433,
+  "rule": "Single gamma=1.02*maximum absolute normalized residual across every calibration task, branch, horizon and held-input window; fixed eta1 point predictor",
+  "maximum_calibration_score": 1.1048211019853365,
+  "calibration_unique_tasks": 96,
+  "calibration_tasks": [
+    {
+      "case_id": "Q001",
+      "windows": 57,
+      "maximum_normalized_error": 0.9134835744519598,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q001.bin",
+      "sha256": "2e15f71dc1857a429292e6a6c30551474309e22df2a9f0bb04e1ae49a24a3ff5"
+    },
+    {
+      "case_id": "Q002",
+      "windows": 57,
+      "maximum_normalized_error": 0.8525308631586442,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q002.bin",
+      "sha256": "fec3f47987eb55b81afc3305340483eb67fdea3bbc521f34b29d7111572d8f49"
+    },
+    {
+      "case_id": "Q003",
+      "windows": 57,
+      "maximum_normalized_error": 0.9006688812576461,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q003.bin",
+      "sha256": "4cf716a9fab0a2233b115fb60a3e7b291be89a53588d4703a8ed6d0c6ce396fb"
+    },
+    {
+      "case_id": "Q004",
+      "windows": 57,
+      "maximum_normalized_error": 0.8489558942984964,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q004.bin",
+      "sha256": "b5ef137a06db70b3ffa9eabfbbde82f24f398e5e47e55bf0f27c2c68cdf6b861"
+    },
+    {
+      "case_id": "Q005",
+      "windows": 57,
+      "maximum_normalized_error": 0.6786634447149728,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q005.bin",
+      "sha256": "76f7e397bf031da80df154ec364af174b88857028aa47819bbb3040bb0d14de0"
+    },
+    {
+      "case_id": "Q006",
+      "windows": 57,
+      "maximum_normalized_error": 0.8368597691896964,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q006.bin",
+      "sha256": "f311dfa14227d3d11284bcb32fb17f882c9d299923babb048b2698d4965b81b7"
+    },
+    {
+      "case_id": "Q007",
+      "windows": 57,
+      "maximum_normalized_error": 0.6319955858612057,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q007.bin",
+      "sha256": "fd1fdb865bca149e793effa707418e5297ae64b44bc59a5c106f5bce93a7cae4"
+    },
+    {
+      "case_id": "Q008",
+      "windows": 57,
+      "maximum_normalized_error": 0.6873277877356019,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q008.bin",
+      "sha256": "674e9cd695a6f2897f8a7317ddcba4a1416a6ed047408dcc0b7f798564843e17"
+    },
+    {
+      "case_id": "Q009",
+      "windows": 57,
+      "maximum_normalized_error": 0.7729986827303168,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q009.bin",
+      "sha256": "38f9db8ce4485e0a26795ff40864663e91cce4e9e1e04ba2b83aa47de1cd2cf8"
+    },
+    {
+      "case_id": "Q010",
+      "windows": 57,
+      "maximum_normalized_error": 0.84199220061596,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q010.bin",
+      "sha256": "db2d02b3eda350275487bd838234b9025188730a7317032be1343df3af38a4d5"
+    },
+    {
+      "case_id": "Q011",
+      "windows": 57,
+      "maximum_normalized_error": 0.7478181428969801,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q011.bin",
+      "sha256": "7ad5db7d704cc0c06512726bbb9de52891e4c3e6bd830c671c54201d90b9dd02"
+    },
+    {
+      "case_id": "Q012",
+      "windows": 57,
+      "maximum_normalized_error": 0.790086200508846,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q012.bin",
+      "sha256": "f23e2c5d058ecfb81e42c9694bc0f528c556938320d514dbd1642713b3b55d89"
+    },
+    {
+      "case_id": "Q013",
+      "windows": 57,
+      "maximum_normalized_error": 0.8055368869118773,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q013.bin",
+      "sha256": "80596af66bd971d20dd8f07a93b2908b28b01dabdd077c1fdfb0e583a67204f8"
+    },
+    {
+      "case_id": "Q014",
+      "windows": 57,
+      "maximum_normalized_error": 0.8460046560173392,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q014.bin",
+      "sha256": "731d222a9e87c40d11a48b1ed850abe7a621983d7c284e0b6858279b023825e9"
+    },
+    {
+      "case_id": "Q015",
+      "windows": 57,
+      "maximum_normalized_error": 0.8890752027525427,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q015.bin",
+      "sha256": "27e347a0e312be7d6113b6dbfbb566921c852ba00c3d97ce8457e32721cd49e5"
+    },
+    {
+      "case_id": "Q016",
+      "windows": 57,
+      "maximum_normalized_error": 0.8878549794438816,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\Q016.bin",
+      "sha256": "4bf11af048a2b871f6d234a9e12660127a5610ea8a5af3d1698bd298de93f2b5"
+    },
+    {
+      "case_id": "R001",
+      "windows": 40,
+      "maximum_normalized_error": 0.6116913637654549,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R001.bin",
+      "sha256": "c2ab394ad308cece2b0be0d64b24a93ef1bbcd48ef75cc95529d73353508d014"
+    },
+    {
+      "case_id": "R002",
+      "windows": 46,
+      "maximum_normalized_error": 0.5873887668994333,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R002.bin",
+      "sha256": "e8ad2bfeb1002acac0fd99df776d9574528c772378389b61320567f179441ec7"
+    },
+    {
+      "case_id": "R003",
+      "windows": 57,
+      "maximum_normalized_error": 0.7344162442685951,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R003.bin",
+      "sha256": "fc7664bea63792d59057b6daab5d71f53e78b1ae9b9dd2f1ca683421340eb8ec"
+    },
+    {
+      "case_id": "R004",
+      "windows": 46,
+      "maximum_normalized_error": 0.5190152252995904,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R004.bin",
+      "sha256": "f824ec71e9421b912580b1b0cc5cae34c29c72df0109c7958bd035265522f325"
+    },
+    {
+      "case_id": "R005",
+      "windows": 40,
+      "maximum_normalized_error": 0.5153975210564925,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R005.bin",
+      "sha256": "698b6e0294b6c6b768d042d9b8aa3bb6ed7d58bbc8a93b205ea85bee11caab8d"
+    },
+    {
+      "case_id": "R006",
+      "windows": 46,
+      "maximum_normalized_error": 0.4772871925532806,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R006.bin",
+      "sha256": "3d2c8399f81a319d1bb36e3a3e8eff752acb34904b4fc83fc242bbeb79133801"
+    },
+    {
+      "case_id": "R007",
+      "windows": 58,
+      "maximum_normalized_error": 0.8883036035772851,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R007.bin",
+      "sha256": "3bd4d18f9d63b5e4b577704d048f855678bb32dc54aeb3ea2c35c9024081d48c"
+    },
+    {
+      "case_id": "R008",
+      "windows": 46,
+      "maximum_normalized_error": 0.5749089202595685,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R008.bin",
+      "sha256": "5cb6c850ab890ee564f2a03371bfa3dafd25684add940776d9fefc5683557987"
+    },
+    {
+      "case_id": "R009",
+      "windows": 40,
+      "maximum_normalized_error": 0.5101426927529081,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R009.bin",
+      "sha256": "2d1061ccff0fa1f6e10af725955ee5f74e79d84028765d08df13b35b14fdc23d"
+    },
+    {
+      "case_id": "R010",
+      "windows": 46,
+      "maximum_normalized_error": 0.635964516328721,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R010.bin",
+      "sha256": "8881556d41d41d304893c603a466fef9e15b30452650977f62590269bf4f84ae"
+    },
+    {
+      "case_id": "R011",
+      "windows": 58,
+      "maximum_normalized_error": 0.8605051165532642,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R011.bin",
+      "sha256": "be68ca9634d7f28737bfca412c04ef292405f6d49b5ce20ce7108031218d88ae"
+    },
+    {
+      "case_id": "R012",
+      "windows": 46,
+      "maximum_normalized_error": 0.6762779434064671,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R012.bin",
+      "sha256": "13496fe0bd1141fcb175aaf7510cc40f57369323998a65243eb6cd3b5ac4a323"
+    },
+    {
+      "case_id": "R013",
+      "windows": 40,
+      "maximum_normalized_error": 0.6666144770577823,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R013.bin",
+      "sha256": "05e7b4fa4ef3fd7d73634d6f4fe46f979d4bab8b5ecc6d3520a9cfc75e273f42"
+    },
+    {
+      "case_id": "R014",
+      "windows": 46,
+      "maximum_normalized_error": 0.6986439918638128,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R014.bin",
+      "sha256": "a9e08321d7363972b719965c6c102d533d3164eec523037e42d25435d11f7ad0"
+    },
+    {
+      "case_id": "R015",
+      "windows": 58,
+      "maximum_normalized_error": 0.8714227811672338,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R015.bin",
+      "sha256": "45ed24abfbc2a782a682adb175b3b3f71b5a06ab98eb9f5c021701770788a9ec"
+    },
+    {
+      "case_id": "R016",
+      "windows": 46,
+      "maximum_normalized_error": 0.5303974977663304,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R016.bin",
+      "sha256": "13d71421713004593919f6ca4f9ee5aaae6e7671fe4dadcc06bc07db1ff54dc8"
+    },
+    {
+      "case_id": "R017",
+      "windows": 40,
+      "maximum_normalized_error": 0.5747887652191439,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R017.bin",
+      "sha256": "591aba79a4476b990c87d3dbd506b3bf3d898a23fd5dcdb5a367cd9e59c89fe1"
+    },
+    {
+      "case_id": "R018",
+      "windows": 46,
+      "maximum_normalized_error": 0.7102506529598712,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R018.bin",
+      "sha256": "00e3e3dde85b836e2a3d40e2e76163b02d4163922270c33500826270214b7715"
+    },
+    {
+      "case_id": "R019",
+      "windows": 58,
+      "maximum_normalized_error": 0.77337043339435,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R019.bin",
+      "sha256": "9ffca70cc6ec88cef3cb35f02d8f0477292c2524b913a5130b5473b3a680bf81"
+    },
+    {
+      "case_id": "R020",
+      "windows": 46,
+      "maximum_normalized_error": 0.6032442912496173,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R020.bin",
+      "sha256": "0c097399aea28e4ec335de38b7a93f8b3cc151feab8c711a2c4663365ba77e11"
+    },
+    {
+      "case_id": "R021",
+      "windows": 40,
+      "maximum_normalized_error": 0.5680547468931526,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R021.bin",
+      "sha256": "95031ad259baaac6e14328c0c614a205410f8ed592536e0ed7cdcff2fc805822"
+    },
+    {
+      "case_id": "R022",
+      "windows": 46,
+      "maximum_normalized_error": 0.6242110784552323,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R022.bin",
+      "sha256": "8cee5a860fbd3a708113b426e6a8f6c2b79bb9de0bf8b03e6f66c10f59ad4bbd"
+    },
+    {
+      "case_id": "R023",
+      "windows": 57,
+      "maximum_normalized_error": 0.6142472310612193,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R023.bin",
+      "sha256": "d93745a61b0f2b51830b0f5ffae66358925c27da6b06c5d18ac1590e32860cb2"
+    },
+    {
+      "case_id": "R024",
+      "windows": 46,
+      "maximum_normalized_error": 0.6024268850269335,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\R024.bin",
+      "sha256": "51063e08ef969caa07382138dac055d03db292f10f60709dc4f54f32d9393af8"
+    },
+    {
+      "case_id": "T001",
+      "windows": 57,
+      "maximum_normalized_error": 0.8656838032289947,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T001.bin",
+      "sha256": "b7a5794fabd0a130a85b6dbb508d2ef566331b0ed3cf92668ea234cf6a19676e"
+    },
+    {
+      "case_id": "T002",
+      "windows": 57,
+      "maximum_normalized_error": 0.8631659946917346,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T002.bin",
+      "sha256": "578860cbb8e436ce2387d0619378418b965736122af4385a0deae27c86898d0a"
+    },
+    {
+      "case_id": "T003",
+      "windows": 57,
+      "maximum_normalized_error": 0.8273584156352638,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T003.bin",
+      "sha256": "e54012a3b668d0dcc4c941f62faefefd957b58da4e16a9adf7b53dc7e7ea7a93"
+    },
+    {
+      "case_id": "T004",
+      "windows": 57,
+      "maximum_normalized_error": 0.9144620025049967,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T004.bin",
+      "sha256": "f4129f5e443e53382960e965ccea378f0fa4161126b8566dc02b5e658af55b05"
+    },
+    {
+      "case_id": "T005",
+      "windows": 57,
+      "maximum_normalized_error": 0.8317910310290612,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T005.bin",
+      "sha256": "0a2a0bb0ab1fa2af6476b1c41871c5c3cc8050f03707580925d1982d5bbbf895"
+    },
+    {
+      "case_id": "T006",
+      "windows": 57,
+      "maximum_normalized_error": 0.7907048568118287,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T006.bin",
+      "sha256": "d308b4708e2f092df3d2ee65f0696f836051b4c55e2cdfb8d03b76ac0f0a7df5"
+    },
+    {
+      "case_id": "T007",
+      "windows": 57,
+      "maximum_normalized_error": 0.6981334753741696,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T007.bin",
+      "sha256": "32102775cdb5ec6d4d4a913bf9a850b6a11808451d5128d5c2bb659b760ba36d"
+    },
+    {
+      "case_id": "T008",
+      "windows": 57,
+      "maximum_normalized_error": 0.6143805550465499,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T008.bin",
+      "sha256": "dbdad2616bdea17f3f14b0193b2af3207957b4205953cfaa6d9bd8aefc17dad7"
+    },
+    {
+      "case_id": "T009",
+      "windows": 57,
+      "maximum_normalized_error": 0.8257119879513055,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T009.bin",
+      "sha256": "48c369c4e247b7c0e3b41c65c0e277f32f3297b0187409e26c5495699bd26feb"
+    },
+    {
+      "case_id": "T010",
+      "windows": 57,
+      "maximum_normalized_error": 0.8470971505790617,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T010.bin",
+      "sha256": "64f6dde0812557012917e5d70199a857765594a84620f0a267bfdc6b4d395a39"
+    },
+    {
+      "case_id": "T011",
+      "windows": 57,
+      "maximum_normalized_error": 1.1048211019853365,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T011.bin",
+      "sha256": "32d2304c2bbdc7408232191d5af5fe0a47e9a6f52f1a7e529c8e490cebc0d5a9"
+    },
+    {
+      "case_id": "T012",
+      "windows": 57,
+      "maximum_normalized_error": 0.782337108481198,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T012.bin",
+      "sha256": "3c97eacc1b63d1a0fd700ed2454be55af7b349c41cbcd9d45799beac0b3668ea"
+    },
+    {
+      "case_id": "T013",
+      "windows": 57,
+      "maximum_normalized_error": 0.9056170109593767,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T013.bin",
+      "sha256": "e7f1361b59e48d57f4ce9bc7dc8552994c20a243789fa5d0fcdc5db135ad238e"
+    },
+    {
+      "case_id": "T014",
+      "windows": 57,
+      "maximum_normalized_error": 0.8151637694495771,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T014.bin",
+      "sha256": "f63fc44ef82ca30323fb7044db5018e1d6c244e30735d94abe81a5efe5b693fa"
+    },
+    {
+      "case_id": "T015",
+      "windows": 57,
+      "maximum_normalized_error": 0.8636686872424523,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T015.bin",
+      "sha256": "f408c8d75f57fe3b65e738ef57b4fa5e8425106524763bae1a18d64cb1063c64"
+    },
+    {
+      "case_id": "T016",
+      "windows": 57,
+      "maximum_normalized_error": 0.839097096904251,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\T016.bin",
+      "sha256": "b2e6576734ac4b4d1863ff102750e63fcbe8083e0c3368f1ddf73c1d15d69657"
+    },
+    {
+      "case_id": "W001",
+      "windows": 40,
+      "maximum_normalized_error": 0.4713372706891362,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W001.bin",
+      "sha256": "7517f73f1f1d509189aa6e083220b11ef953caa8b7d09ca299130addada93bf9"
+    },
+    {
+      "case_id": "W002",
+      "windows": 46,
+      "maximum_normalized_error": 0.6189191336584847,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W002.bin",
+      "sha256": "2ee4efc4ac53aeb7400cbe427dc195cf3e3c12a671817b3d8209f5fe20da392f"
+    },
+    {
+      "case_id": "W003",
+      "windows": 58,
+      "maximum_normalized_error": 0.7218936904790594,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W003.bin",
+      "sha256": "370b6961aae39704d41737fb85c6be8490fc84a191f2690bc3d1b63ca83b4f3d"
+    },
+    {
+      "case_id": "W004",
+      "windows": 46,
+      "maximum_normalized_error": 0.4798277321372232,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W004.bin",
+      "sha256": "ad9f26ee329c4593021814ee2dc8d6fd81230c9823b7db6e7fd0162619a72ac4"
+    },
+    {
+      "case_id": "W005",
+      "windows": 40,
+      "maximum_normalized_error": 0.4536133199522274,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W005.bin",
+      "sha256": "cc5e22d3f486acec1ea40485afea0c8f2a5acb1494af6b106b998f03f3d5b794"
+    },
+    {
+      "case_id": "W006",
+      "windows": 45,
+      "maximum_normalized_error": 0.5799555351950993,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W006.bin",
+      "sha256": "3e6c909c1d455fa17aeaf51046dd8d350c3f60caafae985ad8befd6dd742b9f8"
+    },
+    {
+      "case_id": "W007",
+      "windows": 58,
+      "maximum_normalized_error": 0.8070211836665271,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W007.bin",
+      "sha256": "537f178edf668eba097c66fa2d6a1b15f4701ae34a97ac44d6ed5660253f77d7"
+    },
+    {
+      "case_id": "W008",
+      "windows": 46,
+      "maximum_normalized_error": 0.5335716782062102,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W008.bin",
+      "sha256": "9742e75cdd42523c55afbfd391bf4de17d5637fcf80b7f55d435d2aa717eb469"
+    },
+    {
+      "case_id": "W009",
+      "windows": 40,
+      "maximum_normalized_error": 0.4407288988528019,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W009.bin",
+      "sha256": "e470549c65660e076de6154aa6405b1e5e29ab3c11ace2e7f84bb926b68300b8"
+    },
+    {
+      "case_id": "W010",
+      "windows": 46,
+      "maximum_normalized_error": 0.453685576826648,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W010.bin",
+      "sha256": "145f4303bfd05e0ae59dffaa09ff3546e18cfae7245305760f56b2a2b6d513e9"
+    },
+    {
+      "case_id": "W011",
+      "windows": 58,
+      "maximum_normalized_error": 0.8176386654924054,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W011.bin",
+      "sha256": "8af28a7610c82852d54db829a415ff5f885c67eea96d6e7adab2b8019c5ebf24"
+    },
+    {
+      "case_id": "W012",
+      "windows": 46,
+      "maximum_normalized_error": 0.5886041603821359,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W012.bin",
+      "sha256": "7bcf7f65f463372a0438a58a39e9ebe1ba7e1adafaf82c166e85bbf386a62f65"
+    },
+    {
+      "case_id": "W013",
+      "windows": 40,
+      "maximum_normalized_error": 0.6779195291114487,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W013.bin",
+      "sha256": "e124637eed26cbb0a4ec22d382a8ed98336cef6cafe17d0ebbec1b70e1bf0d35"
+    },
+    {
+      "case_id": "W014",
+      "windows": 46,
+      "maximum_normalized_error": 0.5873529119769725,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W014.bin",
+      "sha256": "8a440d0d29e26ebfca7d76c70a505a2e75e52277c5c1dd3d14bb339085f4133d"
+    },
+    {
+      "case_id": "W015",
+      "windows": 58,
+      "maximum_normalized_error": 0.7973572131784389,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W015.bin",
+      "sha256": "e79e3d8d097775c93bf5395816be899963c57af38514ffea8593ee114c176d56"
+    },
+    {
+      "case_id": "W016",
+      "windows": 46,
+      "maximum_normalized_error": 0.5091536893171908,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W016.bin",
+      "sha256": "4816e811b9ff7f92a299c6c747241c690232da6f675c356fc5d5f6ea0309d5fe"
+    },
+    {
+      "case_id": "W017",
+      "windows": 40,
+      "maximum_normalized_error": 0.5149886235156875,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W017.bin",
+      "sha256": "b542dbb73bd3a0d08cf50af1e78610c8a52d7962044261000ebb758d8133980b"
+    },
+    {
+      "case_id": "W018",
+      "windows": 46,
+      "maximum_normalized_error": 0.6988616728348305,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W018.bin",
+      "sha256": "83bef23c64b55def5a52edb1607de489529b6211935ca76ce5764bb9806af4a2"
+    },
+    {
+      "case_id": "W019",
+      "windows": 58,
+      "maximum_normalized_error": 0.7586704876568661,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W019.bin",
+      "sha256": "7c69bc82b76305c4d2da93514346aa0072f0b95c147514f01a84064c5ad45733"
+    },
+    {
+      "case_id": "W020",
+      "windows": 45,
+      "maximum_normalized_error": 0.6926070747362567,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W020.bin",
+      "sha256": "d199455629dbe573c39dd5bf3b0979a78580eec51770bf50be314063320d06c4"
+    },
+    {
+      "case_id": "W021",
+      "windows": 40,
+      "maximum_normalized_error": 0.6025807753748352,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W021.bin",
+      "sha256": "88fc8b7efd7769e6a0ca9f5956ccf979f663156ccc4f3d879eff6e7904414c32"
+    },
+    {
+      "case_id": "W022",
+      "windows": 46,
+      "maximum_normalized_error": 0.6261022839342724,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W022.bin",
+      "sha256": "70fbfb0a4c97a06252c74bd837d4259fd7eec675dec8ce8e73112f2c8808df75"
+    },
+    {
+      "case_id": "W023",
+      "windows": 58,
+      "maximum_normalized_error": 0.8740164750740295,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W023.bin",
+      "sha256": "7f75adc26bc9c746b422ea16b18594692589c652dae3aedeafceae3b62569d72"
+    },
+    {
+      "case_id": "W024",
+      "windows": 46,
+      "maximum_normalized_error": 0.671878749437477,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W024.bin",
+      "sha256": "9c410c66f1ff98c9eaeceebd5fb9c7bb8be41e3e17d2455acb22eecc60110055"
+    },
+    {
+      "case_id": "W025",
+      "windows": 40,
+      "maximum_normalized_error": 0.6353252988404604,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W025.bin",
+      "sha256": "faed6a43b7cbb9a2a29ea7a42bbff12a71e0e4d0b69bfe003f2d27a4e14ae418"
+    },
+    {
+      "case_id": "W026",
+      "windows": 46,
+      "maximum_normalized_error": 0.6245983429953881,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W026.bin",
+      "sha256": "1c1cf020ffb4255abd41d337be42366753c196bc1b985415cdf103b39daa5706"
+    },
+    {
+      "case_id": "W027",
+      "windows": 58,
+      "maximum_normalized_error": 0.7807734399485821,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W027.bin",
+      "sha256": "6e2d31830f6aa05e33a0dd854de8ce0e3624a81c670b1521fbc356044526b903"
+    },
+    {
+      "case_id": "W028",
+      "windows": 46,
+      "maximum_normalized_error": 0.4284610572413462,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W028.bin",
+      "sha256": "deb2eec55142d7a70e8fa3ce03d24858815a366d661816400eec303cb85b2c87"
+    },
+    {
+      "case_id": "W029",
+      "windows": 40,
+      "maximum_normalized_error": 0.6549072089278054,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W029.bin",
+      "sha256": "fa06a5e0c9df95d60387b3804964b72681ff043b7d9df3c81b8d516e11b42931"
+    },
+    {
+      "case_id": "W030",
+      "windows": 45,
+      "maximum_normalized_error": 0.6527316356756842,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W030.bin",
+      "sha256": "eab7d1d0d4bf8fcbc14642e4eda6e08aadb27b5ffe0ac31b88fce7b2b8e19c7b"
+    },
+    {
+      "case_id": "W031",
+      "windows": 58,
+      "maximum_normalized_error": 0.7657690964436731,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W031.bin",
+      "sha256": "ecde010b7dbbf8996ca29600728c3b0c0067a8fe184a44b603f107007a58874b"
+    },
+    {
+      "case_id": "W032",
+      "windows": 46,
+      "maximum_normalized_error": 0.589383735455571,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W032.bin",
+      "sha256": "ff30b1332eb5b227e9bc8a42193bbe6127695f7fda5a3fda886bf25664446899"
+    },
+    {
+      "case_id": "W033",
+      "windows": 40,
+      "maximum_normalized_error": 0.5281284376232609,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W033.bin",
+      "sha256": "db8e67ded53e526a62ad797990c22dac6a82bde6fd3d6059640208e894b3b0ed"
+    },
+    {
+      "case_id": "W034",
+      "windows": 46,
+      "maximum_normalized_error": 0.5547636972743799,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W034.bin",
+      "sha256": "c461b902a4f06abb20833b34e1317e96a78c1c313d0744723048845102097032"
+    },
+    {
+      "case_id": "W035",
+      "windows": 58,
+      "maximum_normalized_error": 0.8404987228402271,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W035.bin",
+      "sha256": "33b3093ae16a1101e293e92054e249f49a3513274929ee7ac55729f3de25fee9"
+    },
+    {
+      "case_id": "W036",
+      "windows": 46,
+      "maximum_normalized_error": 0.382577943328549,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W036.bin",
+      "sha256": "f970a3dd87b316433fdbf26aa6553554bd5df7476247fddcec6960b813afc311"
+    },
+    {
+      "case_id": "W037",
+      "windows": 39,
+      "maximum_normalized_error": 0.38094508550034506,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W037.bin",
+      "sha256": "3e480b7530f1a952bc440ef3c213563860fbb17cbe40f25e4e3870c900bf8881"
+    },
+    {
+      "case_id": "W038",
+      "windows": 46,
+      "maximum_normalized_error": 0.4830806323296142,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W038.bin",
+      "sha256": "8ec9104e4febba09120595b5ac30def270b5c44ec6a1c5aa3c10d42a24adc065"
+    },
+    {
+      "case_id": "W039",
+      "windows": 58,
+      "maximum_normalized_error": 0.6329841366268978,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W039.bin",
+      "sha256": "80102a47cc46878cba305bd80f594fcdc9877dff9c5b3d8864fb791099858dfe"
+    },
+    {
+      "case_id": "W040",
+      "windows": 46,
+      "maximum_normalized_error": 0.46969805326813685,
+      "source": "E:\\B_remaining_optimization_20261109_v4\\csim\\outputs_verified\\W040.bin",
+      "sha256": "9d61990c7ff7ac24c57569fd3c5d4eac865fd7b05f79695b778b46712645d9ef"
+    }
+  ],
+  "new80_outcomes_observed": false,
+  "formal_distribution_free_coverage_claim": false,
+  "original_tight_failures_not_erased": true,
+  "point_predictor_unchanged": true,
+  "old_margins_sha256": "3d0e227a1cf82ffc32565d3268bd9e9f74599fa5b40781a244b1caf1b28c5a2b",
+  "protocol_sha256": "4cd8eb2ddf562d13e7f334b05300fb17fef0cf804c62df2138bb01699d1aa97c"
+}

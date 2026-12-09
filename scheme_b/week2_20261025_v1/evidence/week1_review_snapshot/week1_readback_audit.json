@@ -1,0 +1,244 @@
+{
+  "status": "CSV_READBACK_PASS",
+  "rows": {
+    "events": 1200,
+    "cases": 400,
+    "pairs": 200
+  },
+  "source_checks": {
+    "max_tau_peak_vs_original_csv_error_Nm": 0.0,
+    "max_Te_peak_vs_stage1_error_Nm": 0.0
+  },
+  "percent_differences": {
+    "mean_of_pair_percentages": 1.9126083700066485,
+    "percentage_of_means": 1.5524413263873216,
+    "minimum": -1.92031674698983,
+    "minimum_case_index": 97,
+    "maximum": 8.65490594877251,
+    "maximum_case_index": 46,
+    "dynamic_greater": 151.0
+  },
+  "recorded_peak_ratio": {
+    "mean": 1.3271117830862094,
+    "max": 1.55637028719648
+  },
+  "zero_crossing_flag": {
+    "positive_count": 1194.0,
+    "definition": "Any sign change before peak; zeros replaced by +1; no amplitude or recent-time gate."
+  },
+  "slopes": {
+    "max_20ms_secant_Nms": 492657.304782447,
+    "max_grid_derivative_Nms": 1439749.94248019
+  },
+  "receipts": [
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\requirements_summary.json",
+      "exists": true,
+      "expected": "130760fd2114311aa5b5065fcb41a9fad6ee7af76e2668922ff4e413a7b4e043",
+      "actual": "130760fd2114311aa5b5065fcb41a9fad6ee7af76e2668922ff4e413a7b4e043",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\stage1_validation.json",
+      "exists": true,
+      "expected": "bf956d0778fe148efb768d2b35624f3a988649b36299be12c2fdec1a4cda17c4",
+      "actual": "bf956d0778fe148efb768d2b35624f3a988649b36299be12c2fdec1a4cda17c4",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\baseline_motor_reference.json",
+      "exists": true,
+      "expected": "abd6f481ab800e7d59c0dc70053d9ab10e33faf803f3d7b7352b88ff0b3248ba",
+      "actual": "abd6f481ab800e7d59c0dc70053d9ab10e33faf803f3d7b7352b88ff0b3248ba",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\参数来源与处置台账.csv",
+      "exists": true,
+      "expected": "8c77d0a4f5ce25c692963b1162a4c9e8751ab987f509fcc89f79fe2512944f4f",
+      "actual": "8c77d0a4f5ce25c692963b1162a4c9e8751ab987f509fcc89f79fe2512944f4f",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\source_trajectory_manifest.json",
+      "exists": true,
+      "expected": "8b8d1d12e1f7c17fbfc3150195b17cb9082cc36667adee9340a042bb0d9cb75b",
+      "actual": "8b8d1d12e1f7c17fbfc3150195b17cb9082cc36667adee9340a042bb0d9cb75b",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\branch_requirements.csv",
+      "exists": true,
+      "expected": "8533eed289acc82b11f7c88967da9ab8a3f92d7371c2b6ccfa68ee754b0fbb7d",
+      "actual": "8533eed289acc82b11f7c88967da9ab8a3f92d7371c2b6ccfa68ee754b0fbb7d",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\window_requirements.csv",
+      "exists": true,
+      "expected": "d8ac4e5e9c9fda7531f12d387776edddb67c6631126c6126630d18e1d7582404",
+      "actual": "d8ac4e5e9c9fda7531f12d387776edddb67c6631126c6126630d18e1d7582404",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\motor_design_stage1\\results_v1\\frozen_metric_checks.csv",
+      "exists": true,
+      "expected": "02cadb3741e86d80337ed532e75fd8c2bca1772d45a7926214e5c8822662688b",
+      "actual": "02cadb3741e86d80337ed532e75fd8c2bca1772d45a7926214e5c8822662688b",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\00_总览与共同实验协议.md",
+      "exists": true,
+      "expected": "cc41cd3dc859a5e7f88af6e8c70f1157301cef51d8ad20afc92d942efe937a94",
+      "actual": "cc41cd3dc859a5e7f88af6e8c70f1157301cef51d8ad20afc92d942efe937a94",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\B_实际支路转矩峰值约束.md",
+      "exists": true,
+      "expected": "818586a76395ef85da18d8a667c9d179cc4554756fe32b9912a0bfd92507e9ec",
+      "actual": "818586a76395ef85da18d8a667c9d179cc4554756fe32b9912a0bfd92507e9ec",
+      "equal": true
+    },
+    {
+      "kind": "inputs",
+      "path": "E:\\ChatGPT\\第二论文\\research_workflows_20261022\\replan_evidence_20261024\\planning_evidence.json",
+      "exists": true,
+      "expected": "aa6037ac4ad7bb030ddd0918fa51f865f28ac4ede566aabb439cab4608a35f5e",
+      "actual": "aa6037ac4ad7bb030ddd0918fa51f865f28ac4ede566aabb439cab4608a35f5e",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\01_数据依据与峰值事件定位.md",
+      "exists": true,
+      "expected": "75d192bfa56cd857bef6be1fd5f34563cfa6bbf32cc94a12fd6d1e0e90c3277d",
+      "actual": "75d192bfa56cd857bef6be1fd5f34563cfa6bbf32cc94a12fd6d1e0e90c3277d",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\02_电机单位审计.md",
+      "exists": true,
+      "expected": "03deecb5670399c655d87258a8226536a484a4481ce04ab4a7cac50e23cce785",
+      "actual": "03deecb5670399c655d87258a8226536a484a4481ce04ab4a7cac50e23cce785",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\03_任务谱与限值来源登记.md",
+      "exists": true,
+      "expected": "95bfd9fceccf77c254ec67a65163946a4cfef6f59ccd0cca644a71a193691e79",
+      "actual": "95bfd9fceccf77c254ec67a65163946a4cfef6f59ccd0cca644a71a193691e79",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\04_设计接口与参数契约.md",
+      "exists": true,
+      "expected": "f21cbfe2cb4781420a69b6f081cee35ea5ba25eff9be48f9fd94da0346da922b",
+      "actual": "f21cbfe2cb4781420a69b6f081cee35ea5ba25eff9be48f9fd94da0346da922b",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\05_额定路线对照_R_ref与R_task.md",
+      "exists": true,
+      "expected": "9f02eee9533ffd7662bcf9ab471fee758e8abae575462199e9d6b8a3e892d59f",
+      "actual": "9f02eee9533ffd7662bcf9ab471fee758e8abae575462199e9d6b8a3e892d59f",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\06_未定项与M_f可并行开发范围.md",
+      "exists": true,
+      "expected": "fa66894c3b0adc66ca536899fd00a4eac549ad7f665ea56dbe3704414a9a2ad8",
+      "actual": "fa66894c3b0adc66ca536899fd00a4eac549ad7f665ea56dbe3704414a9a2ad8",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\README_第一周交付索引.md",
+      "exists": true,
+      "expected": "d317dbcf6331617310df6b898fee0d9fd5b6f58925a3b3eebc3100c3893ae178",
+      "actual": "d317dbcf6331617310df6b898fee0d9fd5b6f58925a3b3eebc3100c3893ae178",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_parameter_spread.csv",
+      "exists": true,
+      "expected": "c9ab4682f6f91d95c1c00044ef45c3999855a25e8979a450b404142977bd034d",
+      "actual": "c9ab4682f6f91d95c1c00044ef45c3999855a25e8979a450b404142977bd034d",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_case_summary.csv",
+      "exists": true,
+      "expected": "230951eab575f93d2a8238672753c0d7d2f783f6bb784308168db53e3bf523c6",
+      "actual": "230951eab575f93d2a8238672753c0d7d2f783f6bb784308168db53e3bf523c6",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_pair_comparison.csv",
+      "exists": true,
+      "expected": "2f76e8992dc73b645dd36753f20c2ad7e7d1b885ed273faa30c08a0f2b858527",
+      "actual": "2f76e8992dc73b645dd36753f20c2ad7e7d1b885ed273faa30c08a0f2b858527",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_peak_summary.json",
+      "exists": true,
+      "expected": "74cb17c6456d01e90bef6484a15ef3fb87fc373f187b7b173d60f67c5573afc7",
+      "actual": "74cb17c6456d01e90bef6484a15ef3fb87fc373f187b7b173d60f67c5573afc7",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_tau_peak_events.csv",
+      "exists": true,
+      "expected": "b84c66cec6a40f241518f44819e25a117f0a7324d5008a40149beff97ec6fb9c",
+      "actual": "b84c66cec6a40f241518f44819e25a117f0a7324d5008a40149beff97ec6fb9c",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\data\\week1_unit_audit.json",
+      "exists": true,
+      "expected": "a4bfbc8d50c34f15915959019085a9b0ea77165fcaf66f5ac137e04cb87a2172",
+      "actual": "a4bfbc8d50c34f15915959019085a9b0ea77165fcaf66f5ac137e04cb87a2172",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\matlab\\week1_peak_event_localization.m",
+      "exists": true,
+      "expected": "c1e33d00300dd88af43dc02f238121d2a8703c6630f47cb21482343631014c40",
+      "actual": "c1e33d00300dd88af43dc02f238121d2a8703c6630f47cb21482343631014c40",
+      "equal": true
+    },
+    {
+      "kind": "outputs",
+      "path": "D:\\三电机设计与实际支路峰值约束\\matlab\\week1_unit_audit.m",
+      "exists": true,
+      "expected": "88b510ffa1319a6c14bcf30dfeab0e45ed0ed158cffcae0cbdb43460c8e5ae50",
+      "actual": "88b510ffa1319a6c14bcf30dfeab0e45ed0ed158cffcae0cbdb43460c8e5ae50",
+      "equal": true
+    }
+  ],
+  "interpretation_scope": "No new simulation. CSV reconciliation and source-code definition audit only. Causal and predictive claims not established by these checks."
+}

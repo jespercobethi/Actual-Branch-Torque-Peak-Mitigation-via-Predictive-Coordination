@@ -1,0 +1,33 @@
+{
+  "processes": [
+    {
+      "fixture_scope": "Deliberately invalid cloned cfg after preflight; not a scientific trajectory or formal G0 run",
+      "source_sha256": "5BC73990AD5843E4AA51FF225AE84FD8738FBE80E82F6AC3EAB64795C4E0AC80",
+      "version": "before",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tests\\task_exception_propagation_20261107\\before\\logs\\injected_exception.log",
+      "failed_receipts": 1,
+      "timeout": false,
+      "done_receipts": 0,
+      "trajectory_MATs": 0,
+      "exit_code": 0
+    },
+    {
+      "fixture_scope": "Deliberately invalid cloned cfg after preflight; not a scientific trajectory or formal G0 run",
+      "source_sha256": "AE8D8EDCC02694A04A551AE86966D69A553F2216BD8FC44C6E423A04E130817F",
+      "version": "after",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tests\\task_exception_propagation_20261107\\after\\logs\\injected_exception.log",
+      "failed_receipts": 1,
+      "timeout": false,
+      "done_receipts": 0,
+      "trajectory_MATs": 0,
+      "exit_code": 1
+    }
+  ],
+  "passed": 2,
+  "before_error_was_swallowed": true,
+  "checks": 2,
+  "no_scientific_data_committed": true,
+  "full_G0_pass": false,
+  "after_error_propagated": true,
+  "original_project_config_changed": false
+}

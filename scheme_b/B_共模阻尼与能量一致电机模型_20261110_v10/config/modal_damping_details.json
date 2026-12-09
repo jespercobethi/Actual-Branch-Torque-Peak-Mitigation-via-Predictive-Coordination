@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-10T08:24:22.227736+00:00",
+  "estimated_excess_gate": "clip((abs(sum(fused_tau))-abs(filtered_blade_load))/(.1*max(abs(filtered_blade_load),100)),0,1), require same sign",
+  "damping_applied_before_original_impulse_and_total_capacity_clipping": true,
+  "diagnostic_slots_62_to64": "Applied total-target correction times current capacity shares; not a counterfactual full-trajectory input difference",
+  "ideal_three_state_linearization_only": true,
+  "no_claim_of_global_nonlinear_stability": true
+}

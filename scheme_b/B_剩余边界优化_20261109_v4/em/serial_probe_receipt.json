@@ -1,0 +1,22 @@
+{
+  "status": "SHORT_PROBE_FAILED",
+  "diagnostic_only": true,
+  "full_G2_acceptance": false,
+  "stop_s": 0.003,
+  "time_step_s": 0.001,
+  "cores": 1,
+  "async_launch": true,
+  "declared_solver_timeout_s": 180,
+  "source_project_sha256": "ef46d14fc49e171bd9953756dd7674a37f358c0950fa4557b815b2940dd31027",
+  "running_v4_touched": false,
+  "validation": 1,
+  "analyze_submission": true,
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\serial_short_probe.py\", line 21, in <module>\n    data=app.post.get_solution_data(expressions=['Moving1.Torque'],setup_sweep_name='Probe3ms : Transient',report_category='Transient');assert data\n                                                                                                                                               ^^^^\nAssertionError\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 59035.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [info]  Normal completion of simulation on server: Local Machine. (01:43:36 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Script macro error: No trace data for quantity: Moving1.Torque (01:43:38 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 71.59235739707947
+}

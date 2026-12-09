@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-11T16:17:55.278650+00:00",
+  "before_frame_replay": true,
+  "policy": "shortdelay_s900",
+  "mex": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_acceptance_shortdelay_20261112_r1\\build\\b_round20261112_mex.mexw64",
+  "mex_sha256": "e8a31ba72ff6d4480ed0dfcaa5e63de9836bec92907c87d486ab9254f66cd0cb",
+  "mex_function": "b_round20261112_mex",
+  "mex_compile_command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DMATLAB_MEX_FILE",
+    "-DV17_UTIL=.625",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=1",
+    "-DV6_BLEND=.75",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-DV18_REVERSE=.2",
+    "-DV18_RECOVERY=1",
+    "-DV21_MARGIN=.003",
+    "-DV34_DELAY_SCALE=0.9",
+    "-I",
+    "E:/matlab/extern/include",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\native\\shorter_delay_controller.c",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmex.lib",
+    "E:\\matlab\\extern\\lib\\win64\\microsoft\\libmx.lib",
+    "-o",
+    "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_acceptance_shortdelay_20261112_r1\\build\\b_round20261112_mex.mexw64"
+  ],
+  "actual_exit_code": 0,
+  "actor_source_sha256": "ca9086928daabb006652cccd81e6c856b02139163c0973b17ff92acb0d77c3c0",
+  "nominal_cache": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\nominal_cache.mat",
+  "nominal_cache_sha256": "7e298d257cf8af173a0e3c903f5a4c58070a30d4de2eaea07326d8c825c7c3e0",
+  "cache_contains_only_public_nominal_parameters": true,
+  "wrapper": "bround20261112.step(raw14,reference2,receivedcapacity3,state)",
+  "raw14_order": "theta1,omega1,id1,iq1,...,theta3,omega3,id3,iq3,beta,beta_dot",
+  "frame_tasks": [
+    [
+      "S001",
+      "S005",
+      "S009"
+    ],
+    [
+      "S013",
+      "V039",
+      "V067"
+    ]
+  ],
+  "frame_tolerances": {
+    "iq_A": 1e-06,
+    "diagnostics": 0.001
+  },
+  "frame_timing_not_full_stack_deadline": true
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\����B����������������ʵ��֧·ת�ط�ֵԼ��Э��\G0_������֤���޸�_20261105_v1\diagnostics_20261107\inspect_dump.py", line 21, in <module>
+    dbg.load_dump(str(dump))
+  File "D:\����B����������������ʵ��֧·ת�ط�ֵԼ��Э��\G0_������֤���޸�_20261105_v1\diagnostics_20261107\.venv\Lib\site-packages\pybag\crashdbg.py", line 9, in load_dump
+    self._client.OpenDumpFile(name)
+  File "D:\����B����������������ʵ��֧·ת�ط�ֵԼ��Э��\G0_������֤���޸�_20261105_v1\diagnostics_20261107\.venv\Lib\site-packages\pybag\dbgeng\idebugclient.py", line 172, in OpenDumpFile
+    raise exception.E_NOTIMPL_Error
+pybag.dbgeng.exception.E_NOTIMPL_Error
+

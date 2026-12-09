@@ -1,0 +1,324 @@
+{
+  "variant": "fast_g25_k50",
+  "qualified": false,
+  "minimum_normalized_slack": -0.2288244859915664,
+  "groups": {
+    "stress": {
+      "variant": "fast_g25_k50",
+      "paired_tasks": 16,
+      "heavy_tasks": 4,
+      "heavy_mean_peak_reduction_percent": 5.054620379814989,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 5.052883596032842,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -3.637435513545151,
+        "peak_harm_pct_case": "S006",
+        "RMSE_harm_pct": -0.28654844753153164,
+        "RMSE_harm_pct_case": "S012",
+        "current_harm_pct": 0.0005402838751722427,
+        "current_harm_pct_case": "S002",
+        "share_harm_pct": -1.3059804253978236,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0018000000000000238,
+        "reverse_speed_worsening_deg_s": 0.04462285958108403
+      },
+      "mean_baseline_peak_Nm": 82025.0748217449,
+      "mean_candidate_peak_Nm": 77872.55936421896,
+      "baseline_completion_count": 16,
+      "candidate_completion_count": 16,
+      "baseline_tail_settled_count": 16,
+      "candidate_tail_settled_count": 16,
+      "case_details": [
+        {
+          "case": "S001",
+          "new_failure": false,
+          "peak_ratio": 0.9597754223231197,
+          "raw_RMSE_ratio": 0.9456809067654598,
+          "share_RMS_ratio": 0.9869401957460218,
+          "reverse_extra_s": -0.0030999999999998806
+        },
+        {
+          "case": "S002",
+          "new_failure": false,
+          "peak_ratio": 0.9615146809828653,
+          "raw_RMSE_ratio": 0.9415018494056157,
+          "share_RMS_ratio": 0.9676422854992065,
+          "reverse_extra_s": -0.0023999999999999577
+        },
+        {
+          "case": "S003",
+          "new_failure": false,
+          "peak_ratio": 0.9549282837706649,
+          "raw_RMSE_ratio": 0.9261593841269735,
+          "share_RMS_ratio": 0.9497896007184886,
+          "reverse_extra_s": -0.5579000000000001
+        },
+        {
+          "case": "S004",
+          "new_failure": false,
+          "peak_ratio": 0.9552538165030383,
+          "raw_RMSE_ratio": 0.9379186393876849,
+          "share_RMS_ratio": 0.9737642286015855,
+          "reverse_extra_s": -0.2789999999999999
+        },
+        {
+          "case": "S005",
+          "new_failure": false,
+          "peak_ratio": 0.9568182006199133,
+          "raw_RMSE_ratio": 0.9493734578666967,
+          "share_RMS_ratio": 0.9511453734010589,
+          "reverse_extra_s": -0.3233999999999999
+        },
+        {
+          "case": "S006",
+          "new_failure": false,
+          "peak_ratio": 0.9636256448645485,
+          "raw_RMSE_ratio": 0.9411427433282097,
+          "share_RMS_ratio": 0.962025062630314,
+          "reverse_extra_s": -0.0042999999999999705
+        },
+        {
+          "case": "S007",
+          "new_failure": false,
+          "peak_ratio": 0.9538669611263032,
+          "raw_RMSE_ratio": 0.9371794702192948,
+          "share_RMS_ratio": 0.9597850543288606,
+          "reverse_extra_s": -0.0034999999999999476
+        },
+        {
+          "case": "S008",
+          "new_failure": false,
+          "peak_ratio": 0.9288075573819936,
+          "raw_RMSE_ratio": 0.9509060859987059,
+          "share_RMS_ratio": 0.9549054049772219,
+          "reverse_extra_s": -0.43389999999999995
+        },
+        {
+          "case": "S009",
+          "new_failure": false,
+          "peak_ratio": 0.944119465889041,
+          "raw_RMSE_ratio": 0.95539205818001,
+          "share_RMS_ratio": 0.9647448304982459,
+          "reverse_extra_s": -0.0020999999999998797
+        },
+        {
+          "case": "S010",
+          "new_failure": false,
+          "peak_ratio": 0.9408961351765835,
+          "raw_RMSE_ratio": 0.9713793683946416,
+          "share_RMS_ratio": 0.9687960362301441,
+          "reverse_extra_s": 0.0018000000000000238
+        },
+        {
+          "case": "S011",
+          "new_failure": false,
+          "peak_ratio": 0.937595588825643,
+          "raw_RMSE_ratio": 0.9721585222715344,
+          "share_RMS_ratio": 0.9573201801118074,
+          "reverse_extra_s": -0.00039999999999995595
+        },
+        {
+          "case": "S012",
+          "new_failure": false,
+          "peak_ratio": 0.9241566478750496,
+          "raw_RMSE_ratio": 0.9971345155246847,
+          "share_RMS_ratio": 0.9350206446914612,
+          "reverse_extra_s": 0.0018000000000000238
+        },
+        {
+          "case": "S013",
+          "new_failure": false,
+          "peak_ratio": 0.9517613197423425,
+          "raw_RMSE_ratio": 0.9298425747714343,
+          "share_RMS_ratio": 0.948525432276039,
+          "reverse_extra_s": -0.2005
+        },
+        {
+          "case": "S014",
+          "new_failure": false,
+          "peak_ratio": 0.9501719163837148,
+          "raw_RMSE_ratio": 0.9186063680419605,
+          "share_RMS_ratio": 0.9662749048624183,
+          "reverse_extra_s": -0.474
+        },
+        {
+          "case": "S015",
+          "new_failure": false,
+          "peak_ratio": 0.9514938224360753,
+          "raw_RMSE_ratio": 0.9240259947964509,
+          "share_RMS_ratio": 0.9518530295977576,
+          "reverse_extra_s": -0.4773999999999998
+        },
+        {
+          "case": "S016",
+          "new_failure": false,
+          "peak_ratio": 0.9544836787284159,
+          "raw_RMSE_ratio": 0.9213214353574161,
+          "share_RMS_ratio": 0.9590607891781848,
+          "reverse_extra_s": -0.42269999999999996
+        }
+      ]
+    },
+    "primary_pilot": {
+      "variant": "fast_g25_k50",
+      "paired_tasks": 2,
+      "heavy_tasks": 2,
+      "heavy_mean_peak_reduction_percent": 6.53819989755714,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 6.53090810156392,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": true,
+      "development_or_validation_performance_pass": true,
+      "worst": {
+        "peak_harm_pct": -6.319405508230435,
+        "peak_harm_pct_case": "V067",
+        "RMSE_harm_pct": -4.076975624669521,
+        "RMSE_harm_pct_case": "V067",
+        "current_harm_pct": -0.0008848750608025924,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -6.571046025183547,
+        "share_harm_pct_case": "V067",
+        "reverse_extra_s": -0.5308999999999999,
+        "reverse_speed_worsening_deg_s": -0.06673024596042554
+      },
+      "mean_baseline_peak_Nm": 83326.01186261425,
+      "mean_candidate_peak_Nm": 77877.99064037435,
+      "baseline_completion_count": 2,
+      "candidate_completion_count": 2,
+      "baseline_tail_settled_count": 2,
+      "candidate_tail_settled_count": 2,
+      "case_details": [
+        {
+          "case": "V039",
+          "new_failure": false,
+          "peak_ratio": 0.932575893051026,
+          "raw_RMSE_ratio": 0.9043906685948876,
+          "share_RMS_ratio": 0.8649208314221981,
+          "reverse_extra_s": -0.5308999999999999
+        },
+        {
+          "case": "V067",
+          "new_failure": false,
+          "peak_ratio": 0.9368059449176956,
+          "raw_RMSE_ratio": 0.9592302437533048,
+          "share_RMS_ratio": 0.9342895397481645,
+          "reverse_extra_s": -0.6317999999999999
+        }
+      ]
+    },
+    "observed_failed": {
+      "variant": "fast_g25_k50",
+      "paired_tasks": 3,
+      "heavy_tasks": 3,
+      "heavy_mean_peak_reduction_percent": 5.711679862817887,
+      "heavy_mean_of_paired_reductions_descriptive_percent": 4.982607153814164,
+      "gate_formula": "100*(1-mean(candidate heavy peak)/mean(paired baseline heavy peak)), same as frozen build_week4_summary.py",
+      "primary_existing_gates": {
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "primary_existing_gate_pass": true,
+      "additional_performance_gates": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "additional_performance_pass": false,
+      "development_or_validation_performance_pass": false,
+      "worst": {
+        "peak_harm_pct": 0.0,
+        "peak_harm_pct_case": "F17_V049",
+        "RMSE_harm_pct": 0.30055692737924744,
+        "RMSE_harm_pct_case": "F25_S011",
+        "current_harm_pct": 0.0,
+        "current_harm_pct_case": "F17_V049",
+        "share_harm_pct": 0.0,
+        "share_harm_pct_case": "F17_V049",
+        "reverse_extra_s": 0.0020999999999999908,
+        "reverse_speed_worsening_deg_s": 0.06144122429957832
+      },
+      "mean_baseline_peak_Nm": 71284.25012085572,
+      "mean_candidate_peak_Nm": 67212.72196134207,
+      "baseline_completion_count": 3,
+      "candidate_completion_count": 3,
+      "baseline_tail_settled_count": 3,
+      "candidate_tail_settled_count": 3,
+      "case_details": [
+        {
+          "case": "F17_V049",
+          "new_failure": false,
+          "peak_ratio": 1.0,
+          "raw_RMSE_ratio": 1.0,
+          "share_RMS_ratio": 1.0,
+          "reverse_extra_s": 0.0
+        },
+        {
+          "case": "F17_S012",
+          "new_failure": false,
+          "peak_ratio": 0.9425310198101619,
+          "raw_RMSE_ratio": 0.9619132461037528,
+          "share_RMS_ratio": 0.9816007803935654,
+          "reverse_extra_s": 0.0010000000000000009
+        },
+        {
+          "case": "F25_S011",
+          "new_failure": false,
+          "peak_ratio": 0.9079907655754133,
+          "raw_RMSE_ratio": 1.0030055692737925,
+          "share_RMS_ratio": 0.9620528881580682,
+          "reverse_extra_s": 0.0020999999999999908
+        }
+      ],
+      "regression_pass": false,
+      "artificial_class_labels_not_new_heavy_gain_evidence": true
+    }
+  }
+}

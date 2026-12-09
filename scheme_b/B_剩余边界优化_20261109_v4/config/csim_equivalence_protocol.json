@@ -1,0 +1,14 @@
+{
+ "status":"DECLARED_BEFORE_CLOSED_LOOP_C_PORT_RESULTS",
+ "scope":"96known software-regression cases; sameoriginal14state Mf, fixedcontroller and frozen task/noise/scenario. No newstatisticalunits or newcontrolgain claim.",
+ "controller":"Unmodified frozen Cactor/current/monitor sources, fixed-memory APIshim; physical simulator separate from nominal controller arguments",
+ "forbidden_controller_inputs":["true plantparameters","future load/capacity profiles","future true states/torques/current commands"],
+ "numeric_tolerances_absolute":{"motor_angle_rad":1e-7,"motor_speed_rad_s":1e-6,"dq_current_A":1e-5,"blade_angle_rad":1e-9,"blade_speed_rad_s":1e-8,"shaft_torque_Nm":0.001,"motor_torque_Nm":0.001,"voltage_V":0.00001,"energy_J":0.0001,"power_W":0.01,"forecast_Nm":0.01,"first_completion_time_s":0.0001},
+ "physical_task_performance_gate_thresholds_changed":false,
+ "completion_failure_and_censoring_flags_must_match":true,
+ "timebase":"Ts100us,outer1ms,originalRK4substeps; externalinput/profileheldovereachmicrointerval asoriginalMATLAB",
+ "holding_windows":"Sameoriginalevent-alignedstarts; originalheldouterUwithphysicalPI/localcap/voltage/noisereplay,301samplesat100us",
+ "byte_exact_not_claimed_unless_measured":true,
+ "original_MATLAB_heap_failures_reclassified":false,
+ "physical_motor_or_hardware_validation_claim":false
+}

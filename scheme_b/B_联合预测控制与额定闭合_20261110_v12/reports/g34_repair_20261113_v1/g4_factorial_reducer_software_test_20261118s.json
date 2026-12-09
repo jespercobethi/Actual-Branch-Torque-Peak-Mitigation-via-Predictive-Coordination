@@ -1,0 +1,42 @@
+{
+  "schema": "B_G4_FACTORIAL_SYNTHETIC_METRICS_REGRESSION_V1",
+  "utc": "2026-11-18T13:47:17.071032+00:00",
+  "results": {
+    "validation": {
+      "factor_effects": {
+        "four_cell_mean": {
+          "V20_ref": 102.5,
+          "V20_new": 95.5,
+          "V21_ref": 100.5,
+          "V21_new": 92.5
+        },
+        "motor_main_effect": -2.5,
+        "controller_main_effect": -7.5,
+        "motor_controller_interaction": -1.0
+      },
+      "expected_positive_full_panel": true,
+      "unpaired_rejected": true,
+      "one_task_degradation_retained": true
+    },
+    "stress": {
+      "factor_effects": {
+        "four_cell_mean": {
+          "V20_ref": 102.5,
+          "V20_new": 95.5,
+          "V21_ref": 100.5,
+          "V21_new": 92.5
+        },
+        "motor_main_effect": -2.5,
+        "controller_main_effect": -7.5,
+        "motor_controller_interaction": -1.0
+      },
+      "expected_positive_full_panel": true,
+      "unpaired_rejected": true,
+      "one_task_degradation_retained": true
+    }
+  },
+  "synthetic_test_only": true,
+  "real_models_run": 0,
+  "real_V_or_S_tasks_run": 0,
+  "G4_pass": false
+}

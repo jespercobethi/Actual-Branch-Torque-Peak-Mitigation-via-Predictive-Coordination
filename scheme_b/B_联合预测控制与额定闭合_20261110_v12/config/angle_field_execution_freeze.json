@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-10T16:17:40.916315+00:00",
+  "before_outcomes": true,
+  "model_sha256": "34aa27bd5b82a300633e4fa0778d06d89264807f60c4200b499dbcb2dfc071f3",
+  "source_sha256": "fcea4f3dede24bc743ec9f76d4dd3c26e3bac9c8cadb4b8e70290263c0530714",
+  "points": [
+    [
+      0,
+      80,
+      0
+    ],
+    [
+      0,
+      80,
+      1
+    ],
+    [
+      0,
+      80,
+      -1
+    ],
+    [
+      -10,
+      50,
+      0.5
+    ],
+    [
+      10,
+      50,
+      -0.5
+    ]
+  ],
+  "maximum_passes": 12,
+  "energy_target_percent": 0.5,
+  "maximum_s_per_point": 900,
+  "rotor_geometry_and_PM_global_directions_rotate_mechanical": true,
+  "current_frame_rotates_electrical": true,
+  "baseline_torque_reference_Nm": 130.577653737,
+  "baseline_torque_relative_limit": 0.01,
+  "baseline_flux_limit": 0.03
+}

@@ -1,0 +1,23 @@
+{
+  "status": "V11_STRUCTURAL_LOAD_LEAD_DECLARED_BEFORE_RESULTS",
+  "utc": "2026-11-10T08:42:46.375056+00:00",
+  "reason": "Positive common damping reduced torsional motion but did not meet peak target on observed96; retain all rejected V10 candidates",
+  "formula": "delta_total=activation*eta*(raw_blade_load-filtered_blade_load), before original total/impulse clipping",
+  "raw_load_source": "Existing fused torque minus nominal blade inertia times causal measured acceleration minus nominal blade friction; already used by the original filtered estimator",
+  "lead_fractions": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "downstream_allocations": [
+    "original",
+    "fixed_share_e05_g75"
+  ],
+  "estimator_and_forecast": "Filtered load retained as state estimate; high-pass residual is an action compensation, not asserted as a new true-load measurement",
+  "DC_compensation_zero": true,
+  "high_frequency_gain_bounded": true,
+  "maximum_changed_pilot": 36,
+  "maximum_changed_extension": 576,
+  "all_original_task_resource_information_and_gates_unchanged": true,
+  "no_new_independent_control_data_observed": true
+}

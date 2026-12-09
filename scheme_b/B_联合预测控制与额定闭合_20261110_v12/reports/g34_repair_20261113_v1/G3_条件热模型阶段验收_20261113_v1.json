@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-13T02:57:29.636139+00:00",
+  "status": "PASS_FINITE_CONDITIONAL_G3_THERMAL_NUMERICAL_STAGE",
+  "G3_numerical_pass": true,
+  "G3_real_thermal_rating_pass": false,
+  "G4_pass": false,
+  "model": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v1.json",
+  "model_sha256": "bd685831499e22070a4bdc49cf1ffbfc084f2add6281ad4cacf93d2697514717",
+  "mat": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\G3_AH_conditional_envelope_v1.mat",
+  "mat_sha256": "651c0a65c1ce1a14b2164fff95dfb4cd3e3dd88d4e5bdba4daba5b3c321e3d99",
+  "maximum_steady_mesh_delta_C": 0.005238806153002429,
+  "maximum_independent_rise_relative_error": 0.00011574187346536658,
+  "maximum_duty_mesh_delta_C": 0.0012632982511036062,
+  "maximum_duty_step_delta_C": 0.09247903303148064,
+  "maximum_BE_vs_exact_delta_C": 0.0011079684257495614,
+  "canonical_hold_Iq_A": 76.08209941476544,
+  "arbitrary_angle_hold_conservative_Iq_A": 60.81374007757966,
+  "source_records": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal.py",
+      "sha256": "5bfe47d75e54be5cc3150a4f2595aded5170754dc42e4642d0bc77f9d09d0149"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_model_v2.py",
+      "sha256": "b8786451bfb8509ecfe8e3a0c8ffe68a3a5d679ed4116d64d8d4b13f0c81ab0f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelopes.py",
+      "sha256": "96ac92fc89fb0b16075ec81762cd903801d5b1daacba33c51d738b2027fcef6e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_thermal_protocol_v1.json",
+      "sha256": "cfd29b6b3e4fd2a1c0cfbdcd11f3ff5c3d49842f43a8f761004cc238833d2318"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g3_envelope_protocol_v1.json",
+      "sha256": "b6e86159872853a97e2bcac5db2c0fa2167c0d3adeff4354d8c8e4c68e3eaaf2"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_thermal_v1.json",
+      "sha256": "0960712946acdcccbe821b3131b70a068dda303b0e45dfd573e6926d4226e8ad"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_envelopes_v1.json",
+      "sha256": "0e789637d1fe9e0ff7fdda482436037aae0c3a61f009df77ba0f21bc93f1d096"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g2_em_repair_20261113_v1\\G2_N38AH_verified_model.json",
+      "sha256": "20d7790cde1eefebb8173174b375ad5b44fff2823fa006c10a498061a27bfd91"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T20_Q80_Space3_stop_000200000us\\A4_T20_Q80_Space3_waveforms.csv",
+      "sha256": "dbac9ac78fc2d34b98ff03d1e2e897ec279592f5411ef42dae6e8ef76d4432f6"
+    },
+    {
+      "path": "E:\\B_G2_em_20261113_v1\\raw_agent_v4_tight\\A4_T120_Q80_Space3_stop_000200000us\\A4_T120_Q80_Space3_waveforms.csv",
+      "sha256": "df8b1688e8a4f35e773bd6ecc6c74ec1768398ca0b516655f764bef2fcf36fa8"
+    }
+  ],
+  "G1_G2_unchanged": true,
+  "source_scope": [
+    "Finite80A/200rpm rotation and named6on54off/zero-speed designs only",
+    "40C ambient,100C uniform hot start,120C maximum are named assumptions",
+    "Actual duty cycle and physical thermal limits remain unmeasured",
+    "All-three-phases80A heat is a conservative source envelope, not a physical balanced-current operating point",
+    "1C reserve retained in continuous current limits",
+    "No extrapolation to500rpm,other designs or actual hardware"
+  ]
+}

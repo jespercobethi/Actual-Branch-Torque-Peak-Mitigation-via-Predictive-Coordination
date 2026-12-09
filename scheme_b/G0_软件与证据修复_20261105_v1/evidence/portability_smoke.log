@@ -1,0 +1,10 @@
+START preflight worker=1 PID=12048
+PREFLIGHT_ONLY_COMPLETE
+START observed_baselines worker=1 1/8 observed_R003__window_cost
+DONE observed_R003__window_cost peak=89044.4 rmse=0.24874 admit=0 numeric=0 candidate_fail=0 15.4s
+WORKER_COMPLETE observed_baselines 1 25.8s
+START preflight worker=1 PID=16768
+PREFLIGHT_ONLY_COMPLETE
+START observed_baselines worker=1 1/8 observed_R003__window_cost
+DONE observed_R003__window_cost peak=89044.4 rmse=0.24874 admit=0 numeric=0 candidate_fail=0 13.9s
+WORKER_COMPLETE observed_baselines 1 23.9s

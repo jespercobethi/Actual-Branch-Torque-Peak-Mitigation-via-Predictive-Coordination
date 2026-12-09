@@ -1,0 +1,18 @@
+{
+  "schema": "G0_guard_calibration_v1",
+  "canonical_source": "protocol.json:guard",
+  "units": {
+    "raw_error_deg": "deg",
+    "reverse_speed_deg_s": "deg/s",
+    "load_utilization_max": "ratio"
+  },
+  "thresholds": {
+    "raw_error_deg": 0.05,
+    "reverse_speed_deg_s": 0.05,
+    "load_utilization_max": 0.85,
+    "max_fraction_of_base_total_change": 0.05,
+    "nominal_common_velocity_degradation_deg_s": 0.02,
+    "monitor_inflation": 1.1
+  },
+  "semantics": "Strict greater than boundaries; shared classification/admission; calibration signature required"
+}

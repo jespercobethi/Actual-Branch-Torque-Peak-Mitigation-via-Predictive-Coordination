@@ -1,0 +1,133 @@
+{
+  "utc": "2026-11-12T17:55:57.535591+00:00",
+  "before_remaining_AH_outcomes": true,
+  "design_id": "H36P6_N38AH_DW465_310x180_G2_20261113_V2",
+  "temperatures_C": [
+    20,
+    120
+  ],
+  "mesh_levels": [
+    [
+      5,
+      0.5
+    ],
+    [
+      3,
+      0.33
+    ],
+    [
+      2,
+      0.2
+    ]
+  ],
+  "core_points": [
+    [
+      "OC",
+      0,
+      0
+    ],
+    [
+      "Q80",
+      0,
+      80
+    ],
+    [
+      "D60minus",
+      -2,
+      60
+    ],
+    [
+      "D60plus",
+      2,
+      60
+    ],
+    [
+      "Q60minus",
+      0,
+      58
+    ],
+    [
+      "Q60plus",
+      0,
+      62
+    ]
+  ],
+  "extra_fine_points": [
+    [
+      "Q60",
+      0,
+      60
+    ],
+    [
+      "Q40",
+      0,
+      40
+    ],
+    [
+      "Dneg40",
+      -40,
+      0
+    ],
+    [
+      "Dneg80",
+      -80,
+      0
+    ],
+    [
+      "Cross",
+      -40,
+      60
+    ],
+    [
+      "Qneg80",
+      0,
+      -80
+    ]
+  ],
+  "heldout_temperature_C": 80,
+  "heldout_points": [
+    [
+      "OC",
+      0,
+      0
+    ],
+    [
+      "Q80",
+      0,
+      80
+    ],
+    [
+      "Cross",
+      -40,
+      60
+    ],
+    [
+      "D60minus",
+      -2,
+      60
+    ],
+    [
+      "D60plus",
+      2,
+      60
+    ],
+    [
+      "Q60minus",
+      0,
+      58
+    ],
+    [
+      "Q60plus",
+      0,
+      62
+    ]
+  ],
+  "temperature_prediction": "Linear interpolation of20C/120C exports; no refit from80C",
+  "flux_torque_mesh_limit": 0.02,
+  "each_L_diagonal_mesh_limit": 0.03,
+  "incremental_matrix_reciprocity_limit": 0.05,
+  "temperature_holdout_relative_limit": 0.05,
+  "all_probe_norms_within80A": true,
+  "cores": 4,
+  "material_curve_and_G1_unchanged": true
+}

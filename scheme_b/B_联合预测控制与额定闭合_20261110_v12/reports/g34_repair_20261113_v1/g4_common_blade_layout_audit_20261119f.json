@@ -1,0 +1,96 @@
+{
+  "schema": "B_G4_USER_LAYOUT_AND_COMMON_BLADE_SOFTWARE_AUDIT_V1",
+  "utc": "2026-11-19T02:55:00.579032+00:00",
+  "image": {
+    "path": "..\\reports\\g34_repair_20261113_v1\\G4_单叶片叶根端视_用户参考_20261119.png",
+    "sha256": "8bf458ebc447965d77485dcfc0ba450528e807412007bfbec865581faa7c1594"
+  },
+  "scope": "Conceptual one-blade end view along the pitch axis; no dimension or hardware validation.",
+  "outer_ring": "Fixed relative to hub. Each pinion, reducer casing and stator support is carried by the hub side.",
+  "inner_ring": "Internal gear/inner ring attached to one blade. It is the common pitch output.",
+  "branch_axis_label": "Installation azimuth sets drawing locations only. Each motor map uses its own shaft angle.",
+  "common_blade_state_indices_1_based": [
+    13,
+    14
+  ],
+  "topology": [
+    "separate motor",
+    "separate reducer",
+    "separate pinion",
+    "common internal ring"
+  ],
+  "three_branches": [
+    {
+      "branch": 1,
+      "view_placement": "top",
+      "clockwise_mount_center_azimuth_deg": 0,
+      "states_in_1_based_record": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sample_branch_torque_Nm": [
+        604.0,
+        0.0,
+        0.0
+      ],
+      "blade_acceleration_rad_s2": 0.00604,
+      "nominal_local_rotor_electrical_angle_test_error_Nm": 0.0
+    },
+    {
+      "branch": 2,
+      "view_placement": "lower_right",
+      "clockwise_mount_center_azimuth_deg": 120,
+      "states_in_1_based_record": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "sample_branch_torque_Nm": [
+        0.0,
+        604.0,
+        0.0
+      ],
+      "blade_acceleration_rad_s2": 0.00604,
+      "nominal_local_rotor_electrical_angle_test_error_Nm": 0.0
+    },
+    {
+      "branch": 3,
+      "view_placement": "lower_left",
+      "clockwise_mount_center_azimuth_deg": 240,
+      "states_in_1_based_record": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_branch_torque_Nm": [
+        0.0,
+        0.0,
+        604.0
+      ],
+      "blade_acceleration_rad_s2": 0.00604,
+      "nominal_local_rotor_electrical_angle_test_error_Nm": 0.0
+    }
+  ],
+  "compile_receipt": {
+    "path": "..\\evidence\\g34_repair_20261113_v1\\g4_signed_cycle_build_20261118a_compile_receipt.json",
+    "sha256": "b4920f627008a8c05734f39c5feb8df5dd358f3f3cb43dd8c25f9db8f1f509a4"
+  },
+  "protocol": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_experiment_protocol_root_v2.json",
+    "sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427"
+  },
+  "source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_common_blade_layout_audit_v1.py",
+    "sha256": "e8b56f90b32f281c72955c01e18b211e483c54419b4860c95d0fd2333e8034d0"
+  },
+  "physical_mounting_feasibility_validated": false,
+  "rotor_mesh_phase_identified_from_installation_positions": false,
+  "all_existing_programs_and_thresholds_unchanged": true,
+  "synthetic_software_test_only": true,
+  "G4_pass": false,
+  "content_sha256": "5ce579a583f0ee645b8e4954a5d61f3a620d1e5e1055c3accefc797cfd7db8f0"
+}

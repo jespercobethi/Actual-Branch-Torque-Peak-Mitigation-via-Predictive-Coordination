@@ -1,0 +1,549 @@
+{
+  "utc": "2026-11-10T08:50:06.484091+00:00",
+  "candidate_builds": [
+    {
+      "name": "lead_f250_p0",
+      "lead_fraction": 0.25,
+      "protected_minimax": false,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f250_p0_v11.exe",
+      "sha256": "28ef378f7673cab39ebb857b5913c26011e67a3c2f4ace4939f799dc7c76c1e3",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=0.25",
+        "-DV6_BLEND=0",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f250_p0_v11.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "lead_f500_p0",
+      "lead_fraction": 0.5,
+      "protected_minimax": false,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f500_p0_v11.exe",
+      "sha256": "39ec0fc378071063a6cb96dfd0471b377393424839ab2dddd7e6287b1d26a548",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=0.5",
+        "-DV6_BLEND=0",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f500_p0_v11.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "lead_f1000_p0",
+      "lead_fraction": 1.0,
+      "protected_minimax": false,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f1000_p0_v11.exe",
+      "sha256": "c1eae7cd8be864153d6dc13d1a3c1707af3fba802df8d5ed692b6c0b190e6e65",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=1.0",
+        "-DV6_BLEND=0",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f1000_p0_v11.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "lead_f250_p1",
+      "lead_fraction": 0.25,
+      "protected_minimax": true,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f250_p1_v11.exe",
+      "sha256": "e7f8ffa0636f28ea4598e994386627b3dabd9dc4c06b6245f905772afdb672cc",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=0.25",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f250_p1_v11.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "lead_f500_p1",
+      "lead_fraction": 0.5,
+      "protected_minimax": true,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f500_p1_v11.exe",
+      "sha256": "d6c8c682f7d2394e17e900520c21c796a984404248f97a4bc1e63eb1448f8119",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=0.5",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f500_p1_v11.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "lead_f1000_p1",
+      "lead_fraction": 1.0,
+      "protected_minimax": true,
+      "exe": "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f1000_p1_v11.exe",
+      "sha256": "a8b9f23ebb810f7e7b0f06158030f467eaebfe9293fb00a7da2d6218a54edcc4",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV11_LEAD=1.0",
+        "-DV6_BLEND=0.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_共模阻尼与能量一致电机模型_20261110_v10\\csim\\lead_simulator.c",
+        "-o",
+        "E:\\B_commonmode_energy_model_20261110_v10\\build\\lead_f1000_p1_v11.exe"
+      ],
+      "actual_exit_code": 0
+    }
+  ],
+  "source_manifest_sha256": "737a233feb6e99ce59806585d5093606fbe95d7b1835992d53ed2cedcee5a7d2",
+  "inputs": [
+    {
+      "case_id": "S001",
+      "sha256": "ab6fc2512d689cd167d88f1d51b0e3d7390a15c3312e5ffd2a5c59270def30e6"
+    },
+    {
+      "case_id": "S002",
+      "sha256": "33a47394a848e3740999729022eb3396eb8e05cce2361330af58ef473a6b86a0"
+    },
+    {
+      "case_id": "S003",
+      "sha256": "330cfde851fcac5e772feb78e07cc5c3b0cccd5393d402050400fff2dff30559"
+    },
+    {
+      "case_id": "S004",
+      "sha256": "c1b8858c12e763c65b0b0b729da616a34e24823eec17063ddc2722ba9c20a12d"
+    },
+    {
+      "case_id": "S005",
+      "sha256": "220fe26094951df9a72df81defd562ec19746ec2b3f5dd72d7915c98eaab07d8"
+    },
+    {
+      "case_id": "S006",
+      "sha256": "c95580036aaed7b3517b35df952fa0d7f1fef876afb453437d584f730dfb70d1"
+    },
+    {
+      "case_id": "S007",
+      "sha256": "60636ae1b4b5b736a3c3a802e3483008642e49c8791ef859e782e2868ccb27a7"
+    },
+    {
+      "case_id": "S008",
+      "sha256": "f21ef9c7576b19f308a9b763377d07925ff0dcf871959a35a802bb3e2031451f"
+    },
+    {
+      "case_id": "S009",
+      "sha256": "d2bcc2e10ed05fc0bae771be1ec830e09f805c323c86345bf69c0aa968f32385"
+    },
+    {
+      "case_id": "S010",
+      "sha256": "30b00d3c352cdcb0c11ebc1221f85716de0b58b50b8fd27b793d5e0da28093f9"
+    },
+    {
+      "case_id": "S011",
+      "sha256": "dd58aafd33e439ad0a7898024882075ad17d6f1f5a0cb44531db1c4886c2d132"
+    },
+    {
+      "case_id": "S012",
+      "sha256": "aa621be4de128048b1f97f27c2d367f484230edd0da80d74e389e4996930ece4"
+    },
+    {
+      "case_id": "S013",
+      "sha256": "023edb5bd5afead7db1fdb2012389672a8c099d144a20b6c75e0d32ddf5df07c"
+    },
+    {
+      "case_id": "S014",
+      "sha256": "a881f4c7a6053bffe83cdfcb991ca1c5d076ea43b7be8d5202ac3b9f7bb21fcf"
+    },
+    {
+      "case_id": "S015",
+      "sha256": "bcee080c3d3e08b1abaa0940418757c2122e4b307f8613d1102c5b321c7f6ae9"
+    },
+    {
+      "case_id": "S016",
+      "sha256": "ff49d0ef166630518ffb2604128ca048b203f5be04a2dbb9fb155a297f35b283"
+    },
+    {
+      "case_id": "V001",
+      "sha256": "5546a2bcb304589f38209dd9cf517254947d13bb0162b974b8a4d8244417637a"
+    },
+    {
+      "case_id": "V002",
+      "sha256": "c6f6fe59a874da57e71d2ad1c50a03a964daf3171710306ca5cb4a5c3f6693ba"
+    },
+    {
+      "case_id": "V003",
+      "sha256": "45e2e0354a14530d7e8cdc1e9fdf9f26fe2223577fe26e5004ee78968dc7e079"
+    },
+    {
+      "case_id": "V004",
+      "sha256": "04c93e494bc50210fd25ff73ea6cbfc4887194e119492111e431ec789c78c815"
+    },
+    {
+      "case_id": "V005",
+      "sha256": "20fa107fe9758174951f35315b6c91a728f29bf53020a83256d74541e7edc802"
+    },
+    {
+      "case_id": "V006",
+      "sha256": "c9ccf9aa7372549c81b0bd5b4326e6557c0bfff33a87138cdd6f56e706470d23"
+    },
+    {
+      "case_id": "V007",
+      "sha256": "15999255571d334963dd2445a0991ccf132d488dc6590ae8de33a6f43fb914d5"
+    },
+    {
+      "case_id": "V008",
+      "sha256": "03c0f0f1fb2576a36daf3f17ce185f3c8ce4b831d8b56ed539bc2ddf956a0c7e"
+    },
+    {
+      "case_id": "V009",
+      "sha256": "ecf21164413a2ef4ef41ba6b67798fc4c176d122d3c87e1ed9e412850f736089"
+    },
+    {
+      "case_id": "V010",
+      "sha256": "9311b788ab79d0f6a53ca52e71cae4df83b6b82e3b8b6853f3ba94c726fcdf3f"
+    },
+    {
+      "case_id": "V011",
+      "sha256": "d7581947f8210d397e253e2e306e23acafb263f6af8d52bc826642bdb261517f"
+    },
+    {
+      "case_id": "V012",
+      "sha256": "c62b1c4933336179d0fda1ce8e4d88f6e7183150fa5e7450dbd99fde486b1d5c"
+    },
+    {
+      "case_id": "V013",
+      "sha256": "0b4530ef19529a689ba2235d4771df3a3c45fd1342793b2b9f3de72d9428c076"
+    },
+    {
+      "case_id": "V014",
+      "sha256": "1c0aafac9651a7a0e979d801537af01fb2da0be4207c5fc8dc6b21fe62eb5078"
+    },
+    {
+      "case_id": "V015",
+      "sha256": "43c6baf8096849c7581ce0f0711b9a79e1c59ea3a0580b73f099277708f596a0"
+    },
+    {
+      "case_id": "V016",
+      "sha256": "9c2145f1693ba55dd152522f59ef41ab77e959aafd2ef9eb9255dd597c40da26"
+    },
+    {
+      "case_id": "V017",
+      "sha256": "f1259a9f6dcc41a26bac8753e1067355db9849b6169ec9d30b511b72da839972"
+    },
+    {
+      "case_id": "V018",
+      "sha256": "10840cf89df7545d83d616e5a2beeca0785a7faedcb2f6167eb85eeb6b58bdbf"
+    },
+    {
+      "case_id": "V019",
+      "sha256": "4dfab4d2788fa7f8351c153d1996d6e6bfea22a610e8ae33284ae99dcc8582d6"
+    },
+    {
+      "case_id": "V020",
+      "sha256": "1a029999709e599f49657a564bf53690702a61866ddcd2ec356b2b08bfd99c0a"
+    },
+    {
+      "case_id": "V021",
+      "sha256": "74a6c131793594173784b552aa50e8942f2748256aea006c09a75579a8dfdb3d"
+    },
+    {
+      "case_id": "V022",
+      "sha256": "54a7f911e71aad884b787c4022712c1f7da7abd2886e7cd0ce922247cda9eb69"
+    },
+    {
+      "case_id": "V023",
+      "sha256": "d7161469135d554ad00fb92204f936ba3796885b0c0582c7d10900cdf8afc5a3"
+    },
+    {
+      "case_id": "V024",
+      "sha256": "f5fcf05ecfdf112d11c47e6ede47cc31d0566565af4d7384a6bd7090ba0a88b6"
+    },
+    {
+      "case_id": "V025",
+      "sha256": "f4b170fed85d41882d5163434872644820b1d62d08d5305a16013bda1c8a5e38"
+    },
+    {
+      "case_id": "V026",
+      "sha256": "fdb12f275432503012bdcc8722057ce6a70d4af7ca62ce4ea7cf7717c4c30bc6"
+    },
+    {
+      "case_id": "V027",
+      "sha256": "9af776d44324c199417186aa3ad0c4aff79471c730b03f1d6205b9ac06aa4520"
+    },
+    {
+      "case_id": "V028",
+      "sha256": "72b4e7b1c87d706950ef7235090329afa980a552e935f6eb3d0939340631974b"
+    },
+    {
+      "case_id": "V029",
+      "sha256": "b97de31c3dc571a2094d23e3f9b7e8c5b12f9f5378653bf8e92b1c3e7ef0ab69"
+    },
+    {
+      "case_id": "V030",
+      "sha256": "1d7573a3ecf62472e11238fbf492bdf5b6635bd9f55d88c088cb55e1c5f778eb"
+    },
+    {
+      "case_id": "V031",
+      "sha256": "015dd94e7ca74cbf50572d92a8a5c88a12cb355530c3e6c72606704809776324"
+    },
+    {
+      "case_id": "V032",
+      "sha256": "9f211e86201ff8db4b25ed42a55caf130f971f23d0ee43b10eca5264594a80de"
+    },
+    {
+      "case_id": "V033",
+      "sha256": "394806e1d1517e68bc95206be90eb74b6bb072a23dddd82c3f055c3e223eb6c7"
+    },
+    {
+      "case_id": "V034",
+      "sha256": "6b583110448cda6b797c8854c8a50090c6c4c4b4fe9da276b69fe1fd7c19670f"
+    },
+    {
+      "case_id": "V035",
+      "sha256": "ac6ee47d8b3ba0476330bfcfeb326c6c3ddc6f4620e691610553d9bd8a92274e"
+    },
+    {
+      "case_id": "V036",
+      "sha256": "06ad88824b5aa78d2afccbf652956f4f54188e638d3b0482c4f2a9644b3d4648"
+    },
+    {
+      "case_id": "V037",
+      "sha256": "77ee13f9af492d30e529383862af155d32f2c188f7470607e7e9a557b20ccdc7"
+    },
+    {
+      "case_id": "V038",
+      "sha256": "924052e7858c28176e6272fc90e80c32f6d0f19a8dc64ae9f197b190f3c9d419"
+    },
+    {
+      "case_id": "V039",
+      "sha256": "c91b84a3184bc32347d0fee9b922cf5fd58c801413418fa1a7ac8af14b9895dd"
+    },
+    {
+      "case_id": "V040",
+      "sha256": "d9b70cf2508f4f6eb5d36e9e86b18a981d2cb6a23bdb76fc6d15467d53c79a4e"
+    },
+    {
+      "case_id": "V041",
+      "sha256": "71dd0c63811205b576bb8553aba9e8f4fe1e14390c526d63b5b9091729f405e6"
+    },
+    {
+      "case_id": "V042",
+      "sha256": "64fe0e924dfcf8dd3a428df6cbab7f3980532008a87381d8d4194d6fbc532d93"
+    },
+    {
+      "case_id": "V043",
+      "sha256": "446e11574858d370498f2c57eb6e2699f0fe9e582e1260a0d04253346f84dcce"
+    },
+    {
+      "case_id": "V044",
+      "sha256": "260f88a26940aa42c50a76ec9841d82e1c30ab09dd408d2430ebc9413dba64ef"
+    },
+    {
+      "case_id": "V045",
+      "sha256": "8129abba3ac12e9aa2eed3868d7f7a3f2d96885154592098b3646feb87d31ae3"
+    },
+    {
+      "case_id": "V046",
+      "sha256": "d269fa67f39429e82b25a049dfeec1dfea44ba9cec692966f4fa1da68f7eb14f"
+    },
+    {
+      "case_id": "V047",
+      "sha256": "e931edabed656f7615c6373c2a8629a2cc20a3001cd9795d2affb226b8cf8b2c"
+    },
+    {
+      "case_id": "V048",
+      "sha256": "e2d9c503b930a7882f93935eb3aceff78ee16a74cddcc95bc76128049cdd9704"
+    },
+    {
+      "case_id": "V049",
+      "sha256": "5acc39341168e0317414f23d03f78e844ff743bff281a3cf64163fa1d825b3f3"
+    },
+    {
+      "case_id": "V050",
+      "sha256": "352047daf403ba6f23c9955d3ebc01e0947bf6100e6afa83abfd823d38e0952d"
+    },
+    {
+      "case_id": "V051",
+      "sha256": "34936a2cc468150b80694a2f6508f174772ce4b360381a300d2a2be785196810"
+    },
+    {
+      "case_id": "V052",
+      "sha256": "45b58d6a8342d5e72b9e7731ea609c22c4587b091109c8df47a959bc429d932e"
+    },
+    {
+      "case_id": "V053",
+      "sha256": "9b56d0c146cb7df42a5817fb10998391161622a702d4ce0c18e8b324713e8a14"
+    },
+    {
+      "case_id": "V054",
+      "sha256": "a175ddd1d9ad7241f12479663f152d33053ec1ec91fd25a24efece28fe132a75"
+    },
+    {
+      "case_id": "V055",
+      "sha256": "6153eb7555455c81b9c2f6a3d060146612427853096e8f688c9888bd52ccd45d"
+    },
+    {
+      "case_id": "V056",
+      "sha256": "4142b8fb3fa0de70b0a1140e8e5fc57cf9f302333e5fbe1a6b3398a8576ac0e4"
+    },
+    {
+      "case_id": "V057",
+      "sha256": "490e82b9a0d771fb45dabc6b2d09b60cca1a7ef9ab2eefe4427f4f3022fa8232"
+    },
+    {
+      "case_id": "V058",
+      "sha256": "b6ea3fc0616452cf12d442d55ceff49fd0e0d6adb06cb9a58f06df775a88cc35"
+    },
+    {
+      "case_id": "V059",
+      "sha256": "47cfbf8698f93e285a6cdc938b7e076c128cd49560070a2bea3f549b64003b5e"
+    },
+    {
+      "case_id": "V060",
+      "sha256": "b22fea26a4726baf0046661d68dfd5546b90037a672a3a4c0c75374fb8f3ebb3"
+    },
+    {
+      "case_id": "V061",
+      "sha256": "bc76b4daa3ab6069cc06e2d8bae8b4a70b3561bc12377ce8358eb3ef0255127a"
+    },
+    {
+      "case_id": "V062",
+      "sha256": "e15bdaf372b5269799c0829d825cc1a10e67b6be3eb3f237a0babf775ae19f9c"
+    },
+    {
+      "case_id": "V063",
+      "sha256": "7a175e8c774a817291bbaf61c6da5afb5f8e27089401636e61d6460617da0ae1"
+    },
+    {
+      "case_id": "V064",
+      "sha256": "ef7e17def40c792a23d941a9655bb10accbb7280617945fab34ce80dd16301fc"
+    },
+    {
+      "case_id": "V065",
+      "sha256": "d84adc17fbf0af99e6ce750ca4c4c4b2d59e4a2796cb55a99970e84f4df28e1b"
+    },
+    {
+      "case_id": "V066",
+      "sha256": "9a94fa79b2e396eccb64d97184df9f69a957a7544b451f973bdfa436df65eefa"
+    },
+    {
+      "case_id": "V067",
+      "sha256": "4918026e1915d4dbb33e08f40a42e32db28644cbae2f07dc5539474a7c6b9d53"
+    },
+    {
+      "case_id": "V068",
+      "sha256": "54828c1ec6fcd98b164b434d56691cd7d49d67a0ac408b7cacdca0774e0ef853"
+    },
+    {
+      "case_id": "V069",
+      "sha256": "f7f09eb791a2a882f97a2ec8c55786f9c4bae3d1dbeb47d86157d3fcbfc107c3"
+    },
+    {
+      "case_id": "V070",
+      "sha256": "66b95aebf181f6d08913a24d90d8bada6ef2474372323fa6e037679cf591042c"
+    },
+    {
+      "case_id": "V071",
+      "sha256": "d7911f11eab2989a822ed3833fe8f7692732f3e9bef421f0f6b51ee3a3ccd646"
+    },
+    {
+      "case_id": "V072",
+      "sha256": "69f1a8bbaa0c67dcd973e921f4b8bd2e29108a5d782dd420062cc922d8fce39f"
+    },
+    {
+      "case_id": "V073",
+      "sha256": "f9f6306de3cbe6385485cd67efbeaac988ee652470f2bbf8a1169d559a1183b3"
+    },
+    {
+      "case_id": "V074",
+      "sha256": "ec5a4a7a3ab4bc934b70341c33f416b34c84d547e60bdd75e02528e60914813a"
+    },
+    {
+      "case_id": "V075",
+      "sha256": "3059caf52213c30ce52590fe6f44380bbee695bbf7b9109f25226634aee54ff8"
+    },
+    {
+      "case_id": "V076",
+      "sha256": "43bf39bf2dfbec50fefdfc7f558bb1b0e8cf8ac27ece06a47d5c8b9f2e539786"
+    },
+    {
+      "case_id": "V077",
+      "sha256": "c3f07d55f03779595fd4ef1b3126a5452fef9f5460c1c7051e1edc74897e95d0"
+    },
+    {
+      "case_id": "V078",
+      "sha256": "50218f2809a00cfde33087535ef4c54d8649348c59bf862bebae67e959a98c48"
+    },
+    {
+      "case_id": "V079",
+      "sha256": "34fdd37139367f80f97721a6fcd4f015dfd6d40ac4409a657edf69f33ae62f5b"
+    },
+    {
+      "case_id": "V080",
+      "sha256": "d6e09d44e10e92789d230814a88e8f8138cd4c50ad7bed45827ac5b4c1a73b7f"
+    }
+  ],
+  "before_extension": true
+}

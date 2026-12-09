@@ -1,0 +1,42 @@
+{
+  "utc": "2026-11-18T04:09:30.377025+00:00",
+  "command": [
+    "E:/B_G1_toolchain_20261108_v2/zig-windows-x86_64-0.13.0/zig.exe",
+    "c++",
+    "-std=c++17",
+    "-shared",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-nostdlib++",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_fast_helpers_signed_v1.cpp",
+    "-o",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_signed_loss.dll"
+  ],
+  "actual_exit_code": 0,
+  "elapsed_s": 1.8429999999998472,
+  "dll": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_signed_loss.dll",
+  "dll_sha256": "0f0589004a8f3eee8064f5a37d286f9adefc4a938f28ab24c59fcb94cefea2a7",
+  "sources": {
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_fast_v1.cpp": "90fd4771638b06c4ae87a62e712fd1bf4d0fdc0ad339dff15d1da78868455a3f",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_signed_loss_kernel_v1.h": "9e916747d31a544ce70c79d2e1d117e9fc45b68d2d6f10121d762878ad0009fa",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend_fast_v1.cpp": "5e533038ba49b394bf22b6ac4db920dd0ef92888afa60fa6cc1547d1e69afbea",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_fast_v1.cpp": "a79ca7bbf3f894711c2d422eac9c3f47c60ba5a340c1bc96083c78e8caad0b7e",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_helpers_v1.cpp": "b905cde467e6524bd8479b1452ad197aa96a61beafc8d0808cea56fa53cd5c77",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_dissipative_signed_v1.cpp": "d7f34cfe24309bad56b961d45c22c10b19fbbc2d1e527be7014287994d687cdc",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_regression_signed_v1.cpp": "5de446dbb34cdcce8c01f2d1bf28ce6d9fc82e1bc3360668b460c33acc51fd55",
+    "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\g4_fast_helpers_signed_v1.cpp": "3581735354a25aec760da5d11c5d14cce5f44ec181d69b57ab73b58c60b695ce"
+  },
+  "log": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_signed_build_20261118a\\compile.log",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inherited_physics_solver_equations_unchanged": true,
+  "physical_loss_model_accepted": false,
+  "G4_pass": false
+}

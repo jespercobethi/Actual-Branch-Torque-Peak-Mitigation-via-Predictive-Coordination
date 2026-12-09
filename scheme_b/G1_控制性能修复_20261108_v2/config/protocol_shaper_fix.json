@@ -1,0 +1,146 @@
+{
+  "version": "G1_modal_capacity_order_fix_v3b",
+  "date_jst": "2026-11-08",
+  "user_request": "开始修复G1：同资源原始任务下通过新独立验证降峰与不退化门槛",
+  "predecessor": "后续修复_控制电磁与热验证_20261108_v1; G1 failed on heavy reduction/share/latency",
+  "method_revision_authorized_by_current_request": true,
+  "plant": "exact frozen M_f with original 14-state/current/voltage/capacity/noise/RK4 model",
+  "resource_changes": false,
+  "external_reference_changes": false,
+  "controller_information": [
+    "measured theta/omega/id/iq/beta/beta_dot",
+    "received capacity report",
+    "nominal parameters and current/reference history"
+  ],
+  "forbidden_online": [
+    "plant true parameters",
+    "true branch torque",
+    "future load/capacity schedules",
+    "offline baseline trajectories"
+  ],
+  "nodes_s": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "limit_Nm": 80000,
+  "guard": {
+    "raw_error_deg": 0.05,
+    "reverse_speed_deg_s": 0.05,
+    "load_utilization_max": 0.85
+  },
+  "diagnostics": {
+    "output_tolerance_Nm": 0.02,
+    "vector_tolerance_Nm": 0.02,
+    "total_tolerance_Nm": 0.02
+  },
+  "rounds_max": 2,
+  "development_trajectory_budget_per_round": 96,
+  "pilot_cases": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    11,
+    19,
+    31
+  ],
+  "pilot_variants": [
+    "window_cost",
+    "fast_supply",
+    "damped_supply"
+  ],
+  "fast_observer_bandwidth_rad_s": 120,
+  "activation_utilization_start": 0.85,
+  "activation_utilization_full": 1.0,
+  "damping_rate_s_inv": 8,
+  "initial_development_goal": "original full task/peak gates before calibration; no claims from development as independent validation",
+  "calibration_tasks": 24,
+  "validation_tasks": 80,
+  "stress_tasks": 16,
+  "validation_status": "LOCKED_NOT_RUN",
+  "freeze_before_validation": [
+    "source",
+    "gains",
+    "calibration",
+    "metrics",
+    "tolerances",
+    "tasks",
+    "runtime"
+  ],
+  "primary_existing_gate": {
+    "heavy_mean_peak_reduction_min": 0.05,
+    "per_case_peak_harm_max": 0.01,
+    "per_case_raw_rmse_harm_max": 0.05,
+    "new_failure_max": 0,
+    "new_completion_censoring_max": 0,
+    "numerical_failures_max": 0
+  },
+  "additional_performance_gates": {
+    "all_mean_peak_harm_max": 0,
+    "per_case_actual_current_peak_harm_max": 0.01,
+    "per_case_capacity_share_rms_harm_max": 0.05,
+    "reverse_duration_extra_s_max": 0.01,
+    "reverse_speed_worsening_deg_s_max": 0.05,
+    "excess_integral_or_duration_harm": "no increase within frozen integration-resolution tolerance",
+    "online_latency_p99_ms_max": 0.8,
+    "online_latency_max_ms": 1,
+    "latency_sample_updates": 10000
+  },
+  "completion": {
+    "angle_deg": 0.05,
+    "speed_deg_s": 0.05,
+    "hold_s": 0.2
+  },
+  "additional_absolute_tolerances": "Set by pre-validation integration refinement; no post-validation adjustment",
+  "candidate_selection": "Meet original task/peak and additional non-inferiority gates on all development tasks; otherwise no final validation",
+  "calibration": "Policy-specific held-input residual audit only, never transferred from baseline as a guarantee",
+  "runtime": "One original MATLAB long session per stage; capture actual natural OS exit; dedicated ASCII prefs; no GUI/manual exit",
+  "stage": {
+    "split": "development",
+    "indices": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      11,
+      19,
+      31
+    ],
+    "variants": [
+      "window_cost",
+      "shape_fixed",
+      "shape_credit"
+    ]
+  },
+  "protocol_extension": "Explicitly supersedes the v2 method-round cap, keeps total development trajectory budget <=192 and every original performance gate. Basic tracking/completion works, but peak excitation requires a structural modal screen. No holdout outcomes accessed.",
+  "total_development_trajectory_budget": 192,
+  "calibration_or_validation_accessed": false,
+  "modal_formula": {
+    "wn": "sqrt(sum(k)*(1/sum(J*N^2)+1/Jbeta))",
+    "zeta": "sum(c)*(1/sum(J*N^2)+1/Jbeta)/(2*wn)",
+    "delay": "round(pi/(wn*sqrt(1-zeta^2))/motion_period)",
+    "K": "exp(-zeta*pi/sqrt(1-zeta^2))",
+    "ZV": "[1 K]/(1+K)",
+    "ZVD": "[1 2K K^2]/(1+K)^2"
+  },
+  "novelty_boundary": "Classical ZV/ZVD input shaping is an existing method. This is a disclosed candidate combination with same-resource capacity-coordinated pitch control, not a claim to invent input shaping.",
+  "primary_sources": [
+    "https://web.mit.edu/shaping/www/singerpubs.html",
+    "https://www.sciencedirect.com/science/article/pii/S0005109803003832"
+  ],
+  "online_inputs_and_delay": "Past clipped supply commands only; causal FIR on actuator command, never on original external beta reference",
+  "invalid_claims": [
+    "uncertain-plant robust safety from nominal input shaper",
+    "real-machine validation",
+    "reference-task relaxation"
+  ],
+  "revision_reason": "The first modal implementation fed the already slew-limited supply, relative to previous shaped execution, into its FIR. That recursively rate-limited its own target and greatly reduced supply. Fix: capacity-only clipping before FIR, enforce the original physical slew once after FIR. Compare with a nonnegative same-state baseline-relative command impulse account.",
+  "retained_negative_stage": "modal_pilot",
+  "full_G1_gate_unchanged": true,
+  "development_budget_total": 192
+}

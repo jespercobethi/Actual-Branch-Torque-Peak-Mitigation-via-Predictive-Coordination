@@ -1,0 +1,112 @@
+{
+  "utc": "2026-11-19T11:54:27.997555+00:00",
+  "status": "H22_NATIVE_THERMAL_PASS_AWAITING_WIDE_DOMAIN_S_MODEL",
+  "native_results": [
+    {
+      "role": "h22a_T20_q94_M1_coarse",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M1_coarse_rated_readback.json",
+        "sha256": "a4cb291bc3d21ae1d64538716830933549b39b7bc4e73baa0aa7045e8c00f580"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23760.568954818464,
+        "shaft_Nm": 195.6006206811304,
+        "required_DC_V": 373.96450045445897,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T20_q94_M1_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M1_fine_rated_readback.json",
+        "sha256": "8a4bb854a5bbf5acbb2afa37dd3cc40546f27cdc33160138a258ae4966f805e7"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23760.06569575662,
+        "shaft_Nm": 195.59647777592275,
+        "required_DC_V": 374.0738597785453,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T20_q94_M2_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T20_q94_M2_fine_rated_readback.json",
+        "sha256": "cf3661c591a2049c1f5b97b2f1af7a8e4e5ab4b247096fca408fe56a95ca45d6"
+      },
+      "measured": {
+        "temperature_C": 20,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          94
+        ],
+        "shaft_W": 23748.185317644948,
+        "shaft_Nm": 195.49867669477067,
+        "required_DC_V": 374.1940035302188,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T120_q102_M2_fine",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T120_q102_M2_fine_rated_readback.json",
+        "sha256": "053bbb231780a20602c3d72e89731f853a16e3631dbe43e314aa88d5f44232f9"
+      },
+      "measured": {
+        "temperature_C": 120,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          102
+        ],
+        "shaft_W": 23234.52600046394,
+        "shaft_Nm": 191.27015500194832,
+        "required_DC_V": 376.51453527307837,
+        "gate": true
+      }
+    },
+    {
+      "role": "h22a_T80_q98p8_M1_holdout",
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22a_T80_q98p8_M1_holdout_rated_readback.json",
+        "sha256": "262e8600b6d975e78a1c347d4d0ccd6a606128684223de0614eecb5a129fd6c6"
+      },
+      "measured": {
+        "temperature_C": 80,
+        "rpm": 1160,
+        "current_dq_A": [
+          -52,
+          98.8
+        ],
+        "shaft_W": 23567.208683033066,
+        "shaft_Nm": 194.00884948877325,
+        "required_DC_V": 376.1100539913151,
+        "gate": true
+      }
+    }
+  ],
+  "G4_pass": false,
+  "conditional_rating": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\electromagnetic\\h22_native_and_thermal_summary.json",
+    "sha256": "5546d331a7abf454e968e50da77019658ca0d00bd1d0932ff9fc54aa83878488"
+  },
+  "S_trajectories_generated": 0,
+  "S_release_blocking_items": [
+    "H22 verified signed dq/speed/temperature maps for the full task bounds",
+    "H22 closed-loop actor nominal cache bound to the new assembly and drive",
+    "finite contact dynamics in new branch mapping checked before S release"
+  ]
+}

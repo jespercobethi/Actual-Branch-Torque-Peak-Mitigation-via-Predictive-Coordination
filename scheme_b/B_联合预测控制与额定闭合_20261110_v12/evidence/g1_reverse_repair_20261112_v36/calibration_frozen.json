@@ -1,0 +1,368 @@
+{
+  "utc": "2026-11-12T10:46:48.879314+00:00",
+  "status": "NEW24_AND_PREVIOUS_OBSERVED_DIAGNOSTICS_FROZEN_BEFORE_NEW80_16",
+  "policy": "risk_s45_e1000_a10",
+  "policy_sha256": "a4953f8ec348492c68d7165d311098b5fca3d521fb5a696dd8e86f4d3c7a0fb1",
+  "legacy_margin_Nm": [
+    [
+      18914.26510888077,
+      18130.969010783694,
+      17046.078640869877,
+      18148.56146257806,
+      21551.94228031205
+    ],
+    [
+      23305.312438658544,
+      22621.062652483874,
+      21023.83828704952,
+      19799.991651388274,
+      22859.097673096418
+    ]
+  ],
+  "complementary_margin_Nm": [
+    [
+      6024.189420951581,
+      6692.52712524122,
+      7599.068380975708,
+      13488.744979718058,
+      21756.54397068333
+    ],
+    [
+      8890.542005971629,
+      9058.386685915531,
+      9587.425528969641,
+      15130.447926632904,
+      23073.935292282804
+    ]
+  ],
+  "narrow_radius_Nm": [
+    [
+      5301.286690437391,
+      5889.423870212274,
+      6687.180175258623,
+      11870.095582151891,
+      19145.758694201333
+    ],
+    [
+      7823.676965255034,
+      7971.3802836056675,
+      8436.934465493285,
+      13314.794175436955,
+      20305.063057208867
+    ]
+  ],
+  "maximum_training_absolute_residual_Nm": [
+    [
+      [
+        14003.15933991168,
+        13422.94000798792,
+        12619.317511755464,
+        13435.971453761525,
+        15956.994281712628
+      ],
+      [
+        17255.78699159892,
+        16748.935298136203,
+        15565.8061385552,
+        14659.253075102424,
+        16925.257535626974
+      ]
+    ],
+    [
+      [
+        4413.5722420311595,
+        4903.686558510229,
+        5568.4834793821865,
+        9887.579651793243,
+        15950.632245167779
+      ],
+      [
+        6515.5641377125285,
+        6638.650236338057,
+        7026.612054577738,
+        11091.495146197463,
+        16916.719214340723
+      ]
+    ]
+  ],
+  "domain_min": [
+    [
+      -0.009999674652986769,
+      -0.34376701886253597,
+      35.9,
+      79.9,
+      -0.06706243311511521,
+      -81.51874518130572,
+      -5.9862962404473326,
+      -4056.6800527557716,
+      -0.09386657216643668,
+      -1378.1458438560055
+    ],
+    [
+      -0.2458870358048012,
+      -6.0280992550204955,
+      35.9,
+      79.9,
+      -0.05117742205340559,
+      -117.0666234375548,
+      -7.9748789428646765,
+      -7560.513682196399,
+      -0.11278499065721091,
+      -1513.6372459303348
+    ]
+  ],
+  "domain_max": [
+    [
+      0.059996421182854455,
+      3.131476339345941,
+      84.1,
+      80.1,
+      0.6876867642662673,
+      886.7061969943628,
+      64.84925864492067,
+      44613.48058031349,
+      0.9825322938308034,
+      15149.60428241606
+    ],
+    [
+      2.6549137703812,
+      4.1703260403174784,
+      84.1,
+      80.1,
+      1.2353480333163076,
+      1277.9367804899457,
+      88.41379236783725,
+      85332.91425037716,
+      1.3229229116100334,
+      16644.672066372128
+    ]
+  ],
+  "actor_or_acceptance_threshold_tuned": false,
+  "new_calibration_tasks": 24,
+  "previous_observed_tasks": 96,
+  "nominal_diagnostic_only": true,
+  "physical_global_or_probability_guarantee": false,
+  "domain_codes": {
+    "within": 0,
+    "outside": 1,
+    "unknown": 2
+  },
+  "input_cases": [
+    {
+      "case": "K001",
+      "cohort": "calibration",
+      "plant_seed": 3399101,
+      "noise_seed": 3399100001,
+      "original_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+      "executed_sha256": "071d5367dc032380c792643760e393025c4f811d616144b764f58cfdaed7c923",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K002",
+      "cohort": "calibration",
+      "plant_seed": 3399102,
+      "noise_seed": 3399100002,
+      "original_sha256": "9ceb9401097b0bcbb8a909cc28d358af00f96a22fbd71a202a0d48800ea96547",
+      "executed_sha256": "9ceb9401097b0bcbb8a909cc28d358af00f96a22fbd71a202a0d48800ea96547",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K003",
+      "cohort": "calibration",
+      "plant_seed": 3399103,
+      "noise_seed": 3399100003,
+      "original_sha256": "9683913a521f5dbc7afea511ece6205c6551bd2e39d27373e3393f81412428dd",
+      "executed_sha256": "9683913a521f5dbc7afea511ece6205c6551bd2e39d27373e3393f81412428dd",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K004",
+      "cohort": "calibration",
+      "plant_seed": 3399104,
+      "noise_seed": 3399100004,
+      "original_sha256": "adc42388eeb82739d22e91764ed2f9c5d18cf1014d805e6230eb32cc49937ead",
+      "executed_sha256": "adc42388eeb82739d22e91764ed2f9c5d18cf1014d805e6230eb32cc49937ead",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K005",
+      "cohort": "calibration",
+      "plant_seed": 3399105,
+      "noise_seed": 3399100005,
+      "original_sha256": "d163f93f41285a8101ad6ca18e4c093bb88c61095f1a6cc6e7d6c37726f8b959",
+      "executed_sha256": "d163f93f41285a8101ad6ca18e4c093bb88c61095f1a6cc6e7d6c37726f8b959",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K006",
+      "cohort": "calibration",
+      "plant_seed": 3399106,
+      "noise_seed": 3399100006,
+      "original_sha256": "1241fa3cfca22f07cf3b972706905c2eb60d944fc31a19c4ed49d0d6471efa55",
+      "executed_sha256": "1241fa3cfca22f07cf3b972706905c2eb60d944fc31a19c4ed49d0d6471efa55",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K007",
+      "cohort": "calibration",
+      "plant_seed": 3399107,
+      "noise_seed": 3399100007,
+      "original_sha256": "d253d39d8b23cb01ec47008a51063cd5f1ea27e8eaf40af21d012fffdfc1d32f",
+      "executed_sha256": "d253d39d8b23cb01ec47008a51063cd5f1ea27e8eaf40af21d012fffdfc1d32f",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K008",
+      "cohort": "calibration",
+      "plant_seed": 3399108,
+      "noise_seed": 3399100008,
+      "original_sha256": "9b833801b9cf7b41e5b743c052f93c8397b8539c4ce29b0987708b7a70386ec1",
+      "executed_sha256": "9b833801b9cf7b41e5b743c052f93c8397b8539c4ce29b0987708b7a70386ec1",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K009",
+      "cohort": "calibration",
+      "plant_seed": 3399109,
+      "noise_seed": 3399100009,
+      "original_sha256": "38c185182f9139393c741d9c23afce03aa62e41f4622cb36dca4224c34c6ee74",
+      "executed_sha256": "38c185182f9139393c741d9c23afce03aa62e41f4622cb36dca4224c34c6ee74",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K010",
+      "cohort": "calibration",
+      "plant_seed": 3399110,
+      "noise_seed": 3399100010,
+      "original_sha256": "00ae471008d46add8a23426422ad997c683827c29ca08fbc7ef8cea9debeb6e6",
+      "executed_sha256": "00ae471008d46add8a23426422ad997c683827c29ca08fbc7ef8cea9debeb6e6",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K011",
+      "cohort": "calibration",
+      "plant_seed": 3399111,
+      "noise_seed": 3399100011,
+      "original_sha256": "cc400042cfcc22e706c8100d5b41e1834eef513e470773139eabff83f3324301",
+      "executed_sha256": "cc400042cfcc22e706c8100d5b41e1834eef513e470773139eabff83f3324301",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K012",
+      "cohort": "calibration",
+      "plant_seed": 3399112,
+      "noise_seed": 3399100012,
+      "original_sha256": "297b14a100aa795bb2dca3cf206462fe94604da444318cca10b4b330d3da0095",
+      "executed_sha256": "297b14a100aa795bb2dca3cf206462fe94604da444318cca10b4b330d3da0095",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K013",
+      "cohort": "calibration",
+      "plant_seed": 3399113,
+      "noise_seed": 3399100013,
+      "original_sha256": "464ec29ed0c5824597d6daaa54793456f4d5180d4cd984d04400a1dc02769760",
+      "executed_sha256": "464ec29ed0c5824597d6daaa54793456f4d5180d4cd984d04400a1dc02769760",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K014",
+      "cohort": "calibration",
+      "plant_seed": 3399114,
+      "noise_seed": 3399100014,
+      "original_sha256": "c379d323bf20f532c1fb3ccd881b63f2b4205b183d36e562683ffd6ad0f35adf",
+      "executed_sha256": "c379d323bf20f532c1fb3ccd881b63f2b4205b183d36e562683ffd6ad0f35adf",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K015",
+      "cohort": "calibration",
+      "plant_seed": 3399115,
+      "noise_seed": 3399100015,
+      "original_sha256": "7b83eb9a6949c0beddba0a947503f50a17841c165ade55d5df067b0248bfb735",
+      "executed_sha256": "7b83eb9a6949c0beddba0a947503f50a17841c165ade55d5df067b0248bfb735",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K016",
+      "cohort": "calibration",
+      "plant_seed": 3399116,
+      "noise_seed": 3399100016,
+      "original_sha256": "08d1136a474c17cc23edf7526b2c626d0bc53b5bf50e7405170deeb425f2bb43",
+      "executed_sha256": "08d1136a474c17cc23edf7526b2c626d0bc53b5bf50e7405170deeb425f2bb43",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K017",
+      "cohort": "calibration",
+      "plant_seed": 3399117,
+      "noise_seed": 3399100017,
+      "original_sha256": "1768c6dbb083e08b63e65a381badb2ecaa11aac9b2dee6b50954b2da934ed549",
+      "executed_sha256": "1768c6dbb083e08b63e65a381badb2ecaa11aac9b2dee6b50954b2da934ed549",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K018",
+      "cohort": "calibration",
+      "plant_seed": 3399118,
+      "noise_seed": 3399100018,
+      "original_sha256": "12ce20c4ea6f2f07e4d6341c547ebdd152556143acddfcbb00d7aca0b2f0ae62",
+      "executed_sha256": "12ce20c4ea6f2f07e4d6341c547ebdd152556143acddfcbb00d7aca0b2f0ae62",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K019",
+      "cohort": "calibration",
+      "plant_seed": 3399119,
+      "noise_seed": 3399100019,
+      "original_sha256": "3ce6370b08d6d79c71d7aba2e754ae9119c84a6d8e133d4828af7d732584e0a7",
+      "executed_sha256": "3ce6370b08d6d79c71d7aba2e754ae9119c84a6d8e133d4828af7d732584e0a7",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K020",
+      "cohort": "calibration",
+      "plant_seed": 3399120,
+      "noise_seed": 3399100020,
+      "original_sha256": "066483705e82bc8162ead79173df8c573a2cb9717e7399ffde52a3a5ea0d069d",
+      "executed_sha256": "066483705e82bc8162ead79173df8c573a2cb9717e7399ffde52a3a5ea0d069d",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K021",
+      "cohort": "calibration",
+      "plant_seed": 3399121,
+      "noise_seed": 3399100021,
+      "original_sha256": "ad3b3e84f9d127f23b96343e734d187220102bf1850d8b433d1613846f51bea4",
+      "executed_sha256": "ad3b3e84f9d127f23b96343e734d187220102bf1850d8b433d1613846f51bea4",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K022",
+      "cohort": "calibration",
+      "plant_seed": 3399122,
+      "noise_seed": 3399100022,
+      "original_sha256": "68b2a9e9a3ce978da2c78140e3babf7066d2dd2c77f699ada50123db9c83bd74",
+      "executed_sha256": "68b2a9e9a3ce978da2c78140e3babf7066d2dd2c77f699ada50123db9c83bd74",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K023",
+      "cohort": "calibration",
+      "plant_seed": 3399123,
+      "noise_seed": 3399100023,
+      "original_sha256": "0e0fd44d325927f23eef5d4679f4b4d377421285667534dd43aa89cab3c6e981",
+      "executed_sha256": "0e0fd44d325927f23eef5d4679f4b4d377421285667534dd43aa89cab3c6e981",
+      "only_diagnostic_margins_changed": false
+    },
+    {
+      "case": "K024",
+      "cohort": "calibration",
+      "plant_seed": 3399124,
+      "noise_seed": 3399100024,
+      "original_sha256": "a55e2797d4a069a444f023e1a82c07c9f10856548777a900e7cc6e70e6d376b8",
+      "executed_sha256": "a55e2797d4a069a444f023e1a82c07c9f10856548777a900e7cc6e70e6d376b8",
+      "only_diagnostic_margins_changed": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_STAGED_SOURCES_REBUILT_AND_FULL_W001_EQUIVALENT",
+  "compile_exit": 0,
+  "simulation_exit": 0,
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-I",
+    "E:\\B_five_optimization_20261110_v6\\release_C_v6\\runtime",
+    "E:\\B_five_optimization_20261110_v6\\release_C_v6\\csim\\fast_monitor_simulator.c",
+    "-o",
+    "E:\\B_five_optimization_20261110_v6\\C_demo_build_QA\\rebuilt.exe"
+  ],
+  "maximum_differences": {
+    "x": 0.0,
+    "tau": 0.0,
+    "Te": 0.0,
+    "energy": 0.0,
+    "measurements": 0.0,
+    "voltage": 0.0,
+    "raw_voltage": 0.0,
+    "iq_requested": 0.0,
+    "iq_applied": 0.0,
+    "saturated": 0.0,
+    "sampled_power": 0.0,
+    "monitor": 0.0,
+    "correction": 0.0,
+    "outer_lower": 0.0,
+    "outer_upper": 0.0,
+    "held_tau": 0.0,
+    "held_current_check": 0.0
+  },
+  "recompiled_sha256": "26efc4bf0f27cf6fde6464d5fe7ce522f6a7b9908ce1cb775c229e5111bda62f"
+}

@@ -1,0 +1,17 @@
+{
+  "design_id": "H36P6_V140_20261108_v1",
+  "scope": "HYPOTHETICAL_NEW_REFERENCE_NOT_SENIOR_ORIGINAL_MACHINE",
+  "solver_executed": false,
+  "field_solve_verified": false,
+  "full_G2_pass": false,
+  "project": "E:\\B_remaining_20261108_v1\\em\\H36P6_conditional.aedt",
+  "stages": [],
+  "status": "FAILED_OR_BLOCKED",
+  "failed_stage": "desktop",
+  "error": "Failed to execute gRPC AEDT command: SetDesignSettings",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\internal\\grpc_plugin_dll_class.py\", line 125, in __Invoke__\n    ret = _retry_ntimes(\n          ^^^^^^^^^^^^^^\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 736, in _retry_ntimes\n    raise AttributeError(f\"Error in Executing Method {function.__name__}.\")\nAttributeError: Error in Executing Method InvokeAedtObjMethod.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\em\\build_conditional_em.py\", line 25, in <module>\n    app.modeler.model_units='mm';app.model_depth='180mm'\n                                 ^^^^^^^^^^^^^^^\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\maxwell.py\", line 4064, in model_depth\n    self.change_design_settings({\"ModelDepth\": value})\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 265, in wrapper\n    return raise_exception_or_return_false(e)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 234, in raise_exception_or_return_false\n    raise e\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\generic\\general_methods.py\", line 250, in wrapper\n    out = user_function(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\application\\design.py\", line 3722, in change_design_settings\n    self.odesign.SetDesignSettings(arg)\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\internal\\grpc_plugin_dll_class.py\", line 148, in DynamicFunc\n    return self.__Invoke__(methodName, args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\.venv\\Lib\\site-packages\\ansys\\aedt\\core\\internal\\grpc_plugin_dll_class.py\", line 138, in __Invoke__\n    raise GrpcApiError(f\"Failed to execute gRPC AEDT command: {funcName}\")\nansys.aedt.core.internal.errors.GrpcApiError: Failed to execute gRPC AEDT command: SetDesignSettings\n",
+  "message_error": "'NoneType' object has no attribute 'recreate_application'",
+  "project_sha256": "d9c25ea77fa69abfe3b18dc0bf65d3b84c6fb08c68fd3a8ae426b727cffda83e",
+  "project_bytes": 4271,
+  "elapsed_seconds": 23.152634620666504
+}

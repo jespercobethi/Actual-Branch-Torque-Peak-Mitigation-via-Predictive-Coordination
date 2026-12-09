@@ -1,0 +1,20 @@
+{
+  "status": "PASS_WITH_RECORDED_WEEK1_TIMESTAMP_UPDATE",
+  "scope": "M_f implementation and development evidence; not efficacy, robust safety, or new motor-design validation",
+  "implementation_checks": 605,
+  "full_frozen_regressions": 6,
+  "development_trajectories": 40,
+  "nominal_feasibility_snapshots": 108,
+  "week1_files_byte_identical": 15,
+  "week1_summary_only_generated_time_changed": 1,
+  "frozen_source_files_byte_identical": 73,
+  "maxwell_design_interface": "FAILED_UNRESOLVED",
+  "original_45_row_aggregate_retained": true,
+  "correct_unique_metric_rows": 40,
+  "reproduction_wrapper": "PowerShell parse and DryRun passed; full numerical stages already executed individually; wrapper not rerun for 40 duplicate simulations",
+  "figures_visually_checked": [
+    "actual_peak_comparison.png",
+    "R003_infeasibility.png",
+    "prediction_oracle_contrasts.png"
+  ]
+}

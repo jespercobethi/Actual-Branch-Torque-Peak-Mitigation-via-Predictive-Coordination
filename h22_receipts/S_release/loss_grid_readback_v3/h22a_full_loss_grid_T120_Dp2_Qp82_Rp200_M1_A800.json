@@ -1,0 +1,159 @@
+{
+  "job": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\model_jobs\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800.json",
+    "sha256": "4cb3f6fc0345a3e0f46433001ab240b26d39856f520cd551b90b2b7f18e7879e"
+  },
+  "case": {
+    "label": "h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800",
+    "tilt_deg": 20,
+    "temperature_C": 120,
+    "rpm": 200,
+    "id_A": 2,
+    "iq_A": 82,
+    "time_step_s": 0.00025,
+    "mesh": {
+      "steel_mm": 5,
+      "gap_mm": 0.5
+    },
+    "time_window_s": [
+      0.1,
+      0.2
+    ],
+    "samples": {
+      "stator_core_W": {
+        "mean": 34.285882029892655,
+        "minimum": 28.5851332462641,
+        "maximum": 38.3790559350525
+      },
+      "rotor_core_W": {
+        "mean": 0.584782216723416,
+        "minimum": 0.53168278842428,
+        "maximum": 0.640275410406349
+      },
+      "PM_eddy_W": {
+        "mean": 1.0750255406354017,
+        "minimum": 0.0364599540936852,
+        "maximum": 3.27328202090642
+      },
+      "native_winding_W": {
+        "mean": 237.97505458067462,
+        "minimum": 237.975054531226,
+        "maximum": 237.975054630123
+      },
+      "native_moving_torque_Nm": {
+        "mean": 109.25002214231239,
+        "minimum": 89.3712787182998,
+        "maximum": 119.759635862069
+      },
+      "total_core_W": {
+        "mean": 34.87066424661607,
+        "minimum": 29.1560071633139,
+        "maximum": 38.9849052387276
+      }
+    },
+    "flux_mean_dq_Wb": [
+      0.3039202795602554,
+      0.31769856463657226
+    ],
+    "winding_geometric_mean_W": 469.339690909091,
+    "phase_current_peak_A": 82.0243378990743,
+    "field_balance_relative": 0.008380411680587061,
+    "field_induction_electrical_W": 2308.548727372787,
+    "field_mechanical_W": 2288.1271131120725,
+    "periodicity_relative": {
+      "Moving1.Torque": 8.613696686684232e-07,
+      "CoreLoss": 3.726691942808007e-06,
+      "SolidLoss": 5.24836122388275e-05,
+      "StrandedLoss": 1.194314651192523e-16
+    },
+    "core_partition_residual_W": 9.692247004977617e-14,
+    "PM_partition_residual_W": 1.021405182655144e-14,
+    "position_error_rad": 1.000044491661356e-10,
+    "native_motion_validation": {
+      "position_error_rad": 1.000044491661356e-10,
+      "step_error_rad": 1.0002298728856163e-10,
+      "signed_rpm_from_raw_angle": 200.00000000000102,
+      "full_turn_jumps": 0,
+      "two_independent_angle_lifts_agree_rad": 1.3877787807814457e-17,
+      "raw_position_unchanged": true
+    },
+    "dq_command_error_max_A": [
+      2.4600772530192216e-08,
+      6.000391294946894e-10
+    ],
+    "H_snapshot_bound": {
+      "present": true,
+      "status": "FINITE_SAVED_NATIVE_EXTREMA_ONLY",
+      "coverage_pass": true,
+      "minimum_margin_A_m": 599861.3219971363,
+      "sample_count": 34
+    },
+    "gates": {
+      "current_and_position_binding": true,
+      "periodicity": true,
+      "field_balance": true,
+      "loss_sign_and_native_object_partition": true
+    },
+    "finite_case_numeric_pass": true,
+    "native_axis_value_hashes_exact": true,
+    "moving_torque_contains_PM_eddy": true,
+    "geometric_copper_separate": true,
+    "raw_waveform": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\native_waveforms.csv",
+      "sha256": "3ee5395c94f8f01676999ec30bede9d3c83a58979281703ba4ab852ee6e2da7c"
+    },
+    "native_axes": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\native_quantity_axes.json",
+      "sha256": "ae18ef1f954a823f2550efbcc6220130d568f03137bbbe945547a27f5caefa47"
+    },
+    "native_project": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800.aedt",
+      "sha256": "df15d6b6ad98821f51cfee22e0708e79c0b4a34563296d39fe91bf40db174d8a"
+    },
+    "worker_result": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\worker_result.json",
+      "sha256": "63fe338a5f3fc97664257c2e7d02fe8c9cbb55843157d2b2c2cc1c1bf02f0e9f"
+    },
+    "watchdog_result": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\control\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\watchdog_result.json",
+      "sha256": "6fdc5c32536be456a6c3ba82ac74407a86577740c6cf0a340d8703d6ff408f99"
+    }
+  },
+  "mesh": 1,
+  "configuration": {
+    "label": "h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800",
+    "rpm": 200,
+    "dt_s": 0.00025,
+    "stop_s": 0.2,
+    "project": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800.aedt",
+      "sha256": "df15d6b6ad98821f51cfee22e0708e79c0b4a34563296d39fe91bf40db174d8a"
+    },
+    "profiles": [
+      {
+        "source": {
+          "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\models\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800\\h22a_full_loss_grid_T120_Dp2_Qp82_Rp200_M1_A800.aedtresults\\G2Sector.results\\DV214_S190_V0.profile",
+          "sha256": "fa02a03b9a7442de6197a997df3c36304ebe480069c959c9a4900d5b87c58a7f"
+        },
+        "native_cores": 1,
+        "initial_triangles": 5762
+      }
+    ],
+    "original_motion_and_current_axes_checked": true,
+    "exact_decimal_time_readback": [
+      {
+        "key": "TimeStep",
+        "saved_s": "0.00025",
+        "expected_s": "0.00025",
+        "abs_delta_s": 0.0
+      },
+      {
+        "key": "StopTime",
+        "saved_s": "0.2",
+        "expected_s": "0.2",
+        "abs_delta_s": 0.0
+      }
+    ]
+  },
+  "phase": "grid"
+}

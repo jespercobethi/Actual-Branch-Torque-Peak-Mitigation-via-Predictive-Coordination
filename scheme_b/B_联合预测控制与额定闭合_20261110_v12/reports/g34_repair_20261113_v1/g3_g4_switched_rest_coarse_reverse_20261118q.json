@@ -1,0 +1,227 @@
+{
+  "utc": "2026-11-18T13:42:37.067376+00:00",
+  "schema": "B_G3_G4_SWITCHED_REST_CONDITIONAL_SCREEN_V1",
+  "input_screen": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_g4_coarse_reverse_with_positive_fine_20261118p.json",
+    "sha256": "d150cb5b9de15d3e6869a18c316cb28493465603f76d3cb07ceb9edc35e7c0ce"
+  },
+  "previous_conservative_rest_bound": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\reports\\g34_repair_20261113_v1\\g3_g4_rest_heat_coarse_reverse_20261118q.json",
+    "sha256": "dc52b53cb6389f658a09812aba9ee3f3fe667ea17798e49215c01c9b783ccdf6"
+  },
+  "native_source_full_range_bound": false,
+  "assumptions": {
+    "on_s": 6,
+    "rest_s": 54,
+    "rest_abs_phase_limit_A": 20.0,
+    "rest_external_heat_W": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ambient_C": 40,
+    "hot_start_C": 100,
+    "limit_C": 120,
+    "reserve_C": 1.0,
+    "cooling_multiplier": 0.5
+  },
+  "motors": [
+    {
+      "tilt_deg": 20,
+      "all_cycles_temperature_bound_C": 112.67231045756463,
+      "margin_to_assumed_limit_C": 7.327689542435365,
+      "grid_comparison_C": 0.0025115650232692133,
+      "details": [
+        {
+          "spacing_m": 0.0006,
+          "nodes": 507,
+          "samples": [
+            {
+              "step_s": 0.5,
+              "intersample_padding_by_segment_C": [
+                0.1094995100639415,
+                0.006357933520914008
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72321278529435,
+              "periodic_max_upper_C": 69.61907456351946,
+              "uniform_hot_first_cycle_upper_C": 101.72957071881527,
+              "hot_all_cycles_upper_C": 112.66979889254137,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7232127852943435,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.27675647831893e-15,
+              "periodic_residual_C": 1.7763568394002505e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.014884126694603594,
+              "thermal_steady_residual": 1.7053025658242404e-11
+            },
+            {
+              "step_s": 0.25,
+              "intersample_padding_by_segment_C": [
+                0.05474975503197075,
+                0.003178966760457004
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72321278529394,
+              "periodic_max_upper_C": 69.56432480848758,
+              "uniform_hot_first_cycle_upper_C": 101.7263917520544,
+              "hot_all_cycles_upper_C": 112.61504913750949,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7232127852939385,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.27675647831893e-15,
+              "periodic_residual_C": 4.263256414560601e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.007593241381023574,
+              "thermal_steady_residual": 1.7053025658242404e-11
+            }
+          ],
+          "time_delta_C": 0.05474975503187807,
+          "copper_rest_total_W": 61.38806896551724,
+          "maximum_checked_hot_all_cycles_upper_C": 112.66979889254137,
+          "numerical_checks_pass": true
+        },
+        {
+          "spacing_m": 0.0003,
+          "nodes": 1889,
+          "samples": [
+            {
+              "step_s": 0.5,
+              "intersample_padding_by_segment_C": [
+                0.10949951006394154,
+                0.0063579335209140095
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72477414784666,
+              "periodic_max_upper_C": 69.62158030428634,
+              "uniform_hot_first_cycle_upper_C": 101.73113208136758,
+              "hot_all_cycles_upper_C": 112.67231045756463,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7247741478466594,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.086630785351872e-14,
+              "periodic_residual_C": 1.4210854715202004e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.015251407128445749,
+              "thermal_steady_residual": 2.887645678129047e-11
+            },
+            {
+              "step_s": 0.25,
+              "intersample_padding_by_segment_C": [
+                0.05474975503197077,
+                0.0031789667604570047
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72477414784642,
+              "periodic_max_upper_C": 69.56683054925446,
+              "uniform_hot_first_cycle_upper_C": 101.72795311460688,
+              "hot_all_cycles_upper_C": 112.61756070253276,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7247741478464178,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.086630785351872e-14,
+              "periodic_residual_C": 5.3290705182007514e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.007742814935454589,
+              "thermal_steady_residual": 2.887645678129047e-11
+            }
+          ],
+          "time_delta_C": 0.05474975503187807,
+          "copper_rest_total_W": 61.38806896551726,
+          "maximum_checked_hot_all_cycles_upper_C": 112.67231045756463,
+          "numerical_checks_pass": true
+        }
+      ],
+      "specified_condition_pass": true
+    },
+    {
+      "tilt_deg": 21,
+      "all_cycles_temperature_bound_C": 112.69020552112703,
+      "margin_to_assumed_limit_C": 7.309794478872973,
+      "grid_comparison_C": 0.002511887251429812,
+      "details": [
+        {
+          "spacing_m": 0.0006,
+          "nodes": 507,
+          "samples": [
+            {
+              "step_s": 0.5,
+              "intersample_padding_by_segment_C": [
+                0.1094995100639415,
+                0.006357933520914008
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72339674491823,
+              "periodic_max_upper_C": 69.7090263679395,
+              "uniform_hot_first_cycle_upper_C": 101.72975467843915,
+              "hot_all_cycles_upper_C": 112.6876936338756,
+              "first_cycle_end_below_uniform_initial_by_C": -1.723396744918226,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.27675647831893e-15,
+              "periodic_residual_C": 7.105427357601002e-15,
+              "BE_vs_exact_max_trajectory_difference_C": 0.014871695666322182,
+              "thermal_steady_residual": 1.2221335055073723e-11
+            },
+            {
+              "step_s": 0.25,
+              "intersample_padding_by_segment_C": [
+                0.05474975503197075,
+                0.003178966760457004
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72339674491784,
+              "periodic_max_upper_C": 69.65427661290764,
+              "uniform_hot_first_cycle_upper_C": 101.7265757116783,
+              "hot_all_cycles_upper_C": 112.63294387884375,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7233967449178351,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.27675647831893e-15,
+              "periodic_residual_C": 3.907985046680551e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.0075869061740476695,
+              "thermal_steady_residual": 1.2221335055073723e-11
+            }
+          ],
+          "time_delta_C": 0.054749755031849645,
+          "copper_rest_total_W": 61.38806896551724,
+          "maximum_checked_hot_all_cycles_upper_C": 112.6876936338756,
+          "numerical_checks_pass": true
+        },
+        {
+          "spacing_m": 0.0003,
+          "nodes": 1889,
+          "samples": [
+            {
+              "step_s": 0.5,
+              "intersample_padding_by_segment_C": [
+                0.10949951006394154,
+                0.0063579335209140095
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72495740301301,
+              "periodic_max_upper_C": 69.71153243616399,
+              "uniform_hot_first_cycle_upper_C": 101.73131533653392,
+              "hot_all_cycles_upper_C": 112.69020552112703,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7249574030130006,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.086630785351872e-14,
+              "periodic_residual_C": 1.4210854715202004e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.015238684568330996,
+              "thermal_steady_residual": 1.765299018074984e-11
+            },
+            {
+              "step_s": 0.25,
+              "intersample_padding_by_segment_C": [
+                0.05474975503197077,
+                0.0031789667604570047
+              ],
+              "hot_sampled_first_cycle_max_C": 101.72495740301275,
+              "periodic_max_upper_C": 69.6567826811321,
+              "uniform_hot_first_cycle_upper_C": 101.72813636977321,
+              "hot_all_cycles_upper_C": 112.63545576609513,
+              "first_cycle_end_below_uniform_initial_by_C": -1.7249574030127448,
+              "first_cycle_dominates_all_later_cycles": false,
+              "eigen_residual": 1.086630785351872e-14,
+              "periodic_residual_C": 6.039613253960852e-14,
+              "BE_vs_exact_max_trajectory_difference_C": 0.007736353149759623,
+              "thermal_steady_residual": 1.765299018074984e-11
+            }
+          ],
+          "time_delta_C": 0.05474975503189228,
+          "copper_rest_total_W": 61.38806896551726,
+          "maximum_checked_hot_all_cycles_upper_C": 112.69020552112703,
+          "numerical_checks_pass": true
+        }
+      ],
+      "specified_condition_pass": true
+    }
+  ],
+  "all_specified_conditions_pass": true,
+  "real_thermal_rating_pass": false,
+  "G4_pass": false
+}

@@ -1,0 +1,158 @@
+{
+  "status": "CAUSAL_DIAGNOSTIC_MONITOR_NOT_AN_ACTUATOR_CHANGE",
+  "weight": 1,
+  "nodes_s": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "margins_Nm": {
+    "1": {
+      "0.001": 3855.858634902499,
+      "0.005": 4727.942647571524,
+      "0.01": 6150.15184992799,
+      "0.02": 10235.490555737653,
+      "0.03": 16494.30769862901
+    },
+    "2": {
+      "0.001": 6935.989588941722,
+      "0.005": 7181.577409869065,
+      "0.01": 7569.42025641392,
+      "0.02": 11746.556871124154,
+      "0.03": 17562.411677417556
+    }
+  },
+  "calibration_trajectories": 120,
+  "calibration_scope": "Old K24,V80 andS16 now observed calibration for this new monitor",
+  "monitor_study_sha256": "a31e2ac555c68b355ec26de2156789e5d4757068de1106a1146de96fc61769b4",
+  "independent_random_tasks": 40,
+  "independent_random_base": 3384300,
+  "independent_stress_tasks": 16,
+  "independent_stress_base": 3384400,
+  "original_actor_binary_unchanged": true,
+  "no_probability_or_hard_safety_certificate": true,
+  "expanded_legacy_margins_Nm": {
+    "1": {
+      "0.001": 14370.97987680993,
+      "0.005": 13908.214152724211,
+      "0.01": 13152.393127720552,
+      "0.02": 13711.15602363441,
+      "0.03": 16486.272518852293
+    },
+    "2": {
+      "0.001": 18078.56633529342,
+      "0.005": 17333.879262425442,
+      "0.01": 15774.307121908172,
+      "0.02": 15524.942599934351,
+      "0.03": 17496.411531272082
+    }
+  },
+  "historical_K24_legacy_margins_Nm": {
+    "1": {
+      "0.001": 14370.557922348431,
+      "0.005": 13700.563665505202,
+      "0.01": 12422.39743791321,
+      "0.02": 10980.248104110979,
+      "0.03": 14749.596311880541
+    },
+    "2": {
+      "0.001": 15874.729591105002,
+      "0.005": 15411.94514338919,
+      "0.01": 14322.151063755482,
+      "0.02": 11928.849735441981,
+      "0.03": 14923.883842661531
+    }
+  },
+  "observed_feature_domains": {
+    "1": {
+      "raw_error_deg": {
+        "expanded_min": -0.004989885470927071,
+        "expanded_max": 0.05488874017019777
+      },
+      "blade_speed_deg_s": {
+        "expanded_min": -0.3347518654350504,
+        "expanded_max": 3.0884870639506863
+      },
+      "received_capacity_min_A": {
+        "expanded_min": 35.999999999999,
+        "expanded_max": 84.000000000001
+      },
+      "received_capacity_max_A": {
+        "expanded_min": 79.999999999999,
+        "expanded_max": 80.000000000001
+      },
+      "slow_support_utilization": {
+        "expanded_min": -0.06177284681668704,
+        "expanded_max": 0.6795013149735574
+      },
+      "consistency_residual_Nm": {
+        "expanded_min": -65.1672621964916,
+        "expanded_max": 716.8398841613977
+      },
+      "measured_dq_peak_A": {
+        "expanded_min": -4.934723293789508,
+        "expanded_max": 54.28195623167459
+      },
+      "estimated_branch_torque_peak_Nm": {
+        "expanded_min": -4081.18182933807,
+        "expanded_max": 44893.00012271876
+      },
+      "fast_support_utilization": {
+        "expanded_min": -0.062378227567675096,
+        "expanded_max": 0.686160503234426
+      },
+      "monitor_correction_1ms_Nm": {
+        "expanded_min": -1208.8271335351385,
+        "expanded_max": 13297.098468886516
+      }
+    },
+    "2": {
+      "raw_error_deg": {
+        "expanded_min": -0.20362107013857858,
+        "expanded_max": 2.277219913191678
+      },
+      "blade_speed_deg_s": {
+        "expanded_min": -5.458753636072515,
+        "expanded_max": 3.908801077165246
+      },
+      "received_capacity_min_A": {
+        "expanded_min": 35.999999999999,
+        "expanded_max": 84.000000000001
+      },
+      "received_capacity_max_A": {
+        "expanded_min": 79.999999999999,
+        "expanded_max": 80.000000000001
+      },
+      "slow_support_utilization": {
+        "expanded_min": -0.023737237394463893,
+        "expanded_max": 1.2122212147966958
+      },
+      "consistency_residual_Nm": {
+        "expanded_min": -89.2198824823312,
+        "expanded_max": 982.1373481560282
+      },
+      "measured_dq_peak_A": {
+        "expanded_min": -6.815912897414901,
+        "expanded_max": 88.17755940399647
+      },
+      "estimated_branch_torque_peak_Nm": {
+        "expanded_min": -7161.934458036923,
+        "expanded_max": 86349.77505377049
+      },
+      "fast_support_utilization": {
+        "expanded_min": -0.11576040066481846,
+        "expanded_max": 1.3070952469122172
+      },
+      "monitor_correction_1ms_Nm": {
+        "expanded_min": -1531.2129916382125,
+        "expanded_max": 16861.218173900415
+      }
+    }
+  },
+  "domain_rule": "Calibration ranges expanded by10%span; unknown feature is never zero; range membership does not imply deterministic validity",
+  "expanded_calibration_feature_windows": 5840,
+  "actor_status": "FROZEN_V3_ACTOR_RETAINED; exploratory peak controllers are not deployed",
+  "fresh_scope": "56 fresh predictor-audit tasks; not a new80paired control-performance acceptance"
+}

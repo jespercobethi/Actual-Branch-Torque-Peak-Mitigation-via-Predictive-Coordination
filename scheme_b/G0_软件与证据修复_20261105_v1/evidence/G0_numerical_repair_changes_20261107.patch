@@ -1,0 +1,438 @@
+--- frozen/matlab/+bweek4/context.m
++++ repaired/matlab/+bweek4/context.m
+@@ -1,9 +1,12 @@
+-function q=context(y,ref,P,tauhat,disturbance,previous_prediction,reported)
++function q=context(y,ref,P,tauhat,disturbance,previous_prediction,reported,guard)
++% Context and admission share one versioned guard configuration.
++assert(nargin==8,'bweek4:guardContract','Pass the validated guard configuration');
+ J=P.Jbeta+sum(P.J.*P.N.^2);friction=sum(P.b.*P.N.*y.omega)+P.bbeta*y.beta_dot;
+ support=-J*disturbance+friction;capacity=sum(abs(reported).*P.N.*P.Kt);
+ q.raw_error_deg=abs(ref.beta-y.beta)*180/pi;q.speed_deg_s=y.beta_dot*180/pi;
+ q.support_Nm=support;q.capacity_Nm=capacity;q.utilization=abs(support)/max(capacity,1);
+-q.id=1+double(q.utilization>.85||q.raw_error_deg>.05||q.speed_deg_s<-.05);
++q.task_block=q.utilization>guard.load_utilization_max||q.raw_error_deg>guard.raw_error_deg||q.speed_deg_s<-guard.reverse_speed_deg_s;
++q.id=1+double(q.task_block);
+ q.consistency_Nm=NaN;
+ if ~isempty(previous_prediction),q.consistency_Nm=max(abs(tauhat(:)-previous_prediction(:)));end
+ end
+
+--- frozen/matlab/+bweek4/contract_signature.m
++++ repaired/matlab/+bweek4/contract_signature.m
+@@ -0,0 +1,11 @@
++function [signature,payload]=contract_signature(p)
++required={'raw_error_deg','reverse_speed_deg_s','load_utilization_max','max_fraction_of_base_total_change','nominal_common_velocity_degradation_deg_s','monitor_inflation'};
++assert(all(isfield(p.guard,required)),'bweek4:guardContract','Missing guard configuration');
++values=struct2cell(p.guard);assert(all(cellfun(@(v)isnumeric(v)&&isscalar(v)&&isfinite(v)&&v>=0,values)));
++assert(p.guard.load_utilization_max>0&&p.guard.max_fraction_of_base_total_change<=1&&p.guard.monitor_inflation>=1);
++assert(isfield(p,'empirical_margin_inflation')&&p.empirical_margin_inflation>=1);
++payload=struct('schema','G0_guard_calibration_v1','guard',orderfields(p.guard),'nodes_s',p.nodes_s(:)',...
++ 'empirical_margin_inflation',p.empirical_margin_inflation);
++bytes=unicode2native(jsonencode(payload),'UTF-8');engine=System.Security.Cryptography.SHA256.Create();cleanup=onCleanup(@()engine.Dispose());
++signature=lower(reshape(dec2hex(uint8(engine.ComputeHash(uint8(bytes))),2)',1,[]));
++end
+
+--- frozen/matlab/+bweek4/controller_step.m
++++ repaired/matlab/+bweek4/controller_step.m
+@@ -11,7 +11,7 @@
+  [iq,s,d]=bweek3.controller_step(y,ref,reported,P,s,dt,mapped,h,o);
+  extra.base_total_Nm=d.w3_base_total_Nm;
+  if strcmp(variant,'govern_full'),extra.candidate_total_Nm=d.feasible;extra.blend=1;extra.admitted=abs(d.w3_governance_delta_Nm)>.02;extra.candidate_slack_Nm=d.w3_minimum_uniform_slack_Nm;end
+- q=bweek4.context(y,ref,P,d.estimated_branch_torque,d.disturbance_accel,previous_prediction,reported);margin=o.margin_Nm;
++ q=bweek4.context(y,ref,P,d.estimated_branch_torque,d.disturbance_accel,previous_prediction,reported,o.guard);margin=o.margin_Nm;
+ else
+  J=P.Jbeta+sum(P.J.*P.N.^2);v=(P.Jbeta*y.beta_dot+sum(P.J.*P.N.*y.omega))/J;
+  Ua=P.N.*1.5*P.p.*(P.psi.*y.iq+(P.Ld-P.Lq).*y.id.*y.iq);friction=sum(P.b.*P.N.*y.omega)+P.bbeta*y.beta_dot;
+@@ -35,7 +35,7 @@
+  if strcmp(variant,'request_replay'),request=o.replay.request(step);end
+  ip=reported;if ~P.use_capacity,ip=P.Imax;end
+  cap=coord.capacity_bounds(ip,ip,P);[at,av]=bweek2.predict_nodes(y,tauhat,-J*s.z2,P,s.nodes);
+- q=bweek4.context(y,ref,P,tauhat,s.z2,previous_prediction,reported);margin=o.margin_Nm;
++ q=bweek4.context(y,ref,P,tauhat,s.z2,previous_prediction,reported,o.guard);margin=o.margin_Nm;
+  if contains(variant,'context'),margin=repmat(o.context_margin(q.id,:),3,1);end
+  [Ub,base]=bweek2.allocate_window(request,s.previous,cap,P,dt,at,av,s.nodes,Inf);
+  [Uc,candidate]=bweek3.recover_allocate(request,s.previous,cap,P,dt,at,av,s.nodes,o.limit_Nm,margin,true);
+@@ -43,7 +43,7 @@
+  U=Uc;alloc=candidate;blend=1;
+  if strcmp(variant,'shadow'),U=Ub;alloc=base;blend=0;end
+  if startsWith(variant,'guard')
+-  extra.task_block=q.raw_error_deg>o.guard.raw_error_deg||q.speed_deg_s<-o.guard.reverse_speed_deg_s||q.utilization>o.guard.load_utilization_max;
++  extra.task_block=q.task_block;
+   extra.monitor_block=strcmp(variant,'guard_context')&&isfinite(q.consistency_Nm)&&q.consistency_Nm>o.monitor_threshold(q.id);
+   if extra.task_block||extra.monitor_block||candidate.numeric_failure,blend=0;
+   else
+@@ -86,5 +86,34 @@
+ d.w4_applied_total_change_Nm=d.feasible-extra.base_total_Nm;
+ d.w4_execution_tightened_excess_Nm=max([0;reshape(abs(d.b_node_predictions)+margin-o.limit_Nm,[],1)]);
+ d.w4_candidate_numerical_failure=false;if exist('candidate','var'),d.w4_candidate_numerical_failure=candidate.numeric_failure;end
++% G0 reporting repair: evaluate the final executed prediction, not the base allocator.
++checked=bweek4.output_diagnostics(d.b_node_predictions,o.limit_Nm,margin,o.diagnostics.output_tolerance_Nm);
++d.w4_allocator_limit_Nm=d.b_output_limit_Nm;
++d.b_output_limit_Nm=checked.limit_Nm;
++d.b_nominal_output_excess_Nm=checked.nominal_excess_Nm;
++d.w3_tightened_excess_Nm=checked.tightened_excess_Nm;
++d.w3_final_tight_hard_feasible=checked.tightened_satisfied&&~d.w3_numeric_failure;
++d.w4_nominal_output_satisfied=checked.nominal_satisfied;
++d.w4_tightened_output_satisfied=checked.tightened_satisfied;
++d.w4_checked_constraint_count=checked.checked_inequalities;
++d.w4_output_constraints_requested=~strcmp(variant,'window_cost')&&~strcmp(variant,'shadow');
++d.w4_output_constraints_enforced=false;
++d.w4_constraint_mode='checked_not_enforced';
++if ismember(variant,{'govern_full','authority_base','reference_replay','request_replay'})
++ d.w4_constraint_mode='candidate_uniform_slack';
++ d.w4_output_constraints_enforced=~d.w3_numeric_failure&&d.w3_minimum_uniform_slack_Nm<=o.diagnostics.output_tolerance_Nm;
++end
++d.w4_total_intervened=extra.admitted; % Retain legacy total-change semantics.
++d.w4_vector_intervention_known=true;d.w4_vector_intervened=false;d.w4_vector_delta_max_Nm=0;
++if exist('Ub','var')
++ effect=bweek4.intervention_metrics(U,Ub,extra.blend,o.diagnostics.vector_tolerance_Nm,o.diagnostics.total_tolerance_Nm);
++ d.w4_vector_intervened=effect.vector_intervened;d.w4_vector_delta_max_Nm=effect.vector_difference_max_Nm;
++elseif strcmp(variant,'govern_full')
++ % A vector baseline is unavailable on this delegate path; never misreport unknown as zero.
++ d.w4_vector_intervention_known=false;d.w4_vector_delta_max_Nm=NaN;
++end
++d.w4_vector_tolerance_Nm=o.diagnostics.vector_tolerance_Nm;d.w4_total_tolerance_Nm=o.diagnostics.total_tolerance_Nm;
++d.w4_diagnostic_schema='G0_v1';
++
+ s.w4_previous_prediction=d.b_node_predictions(:,1);s.w4_step=step;
+ end
+
+--- frozen/matlab/+bweek4/evaluate.m
++++ repaired/matlab/+bweek4/evaluate.m
+@@ -1,5 +1,11 @@
+ function row=evaluate(r,variant,o)
+ row=bweek3.evaluate(r,variant,o);d=r.motion;
++row.vector_intervened_updates=sum([d.w4_vector_intervened]);
++row.vector_intervention_unknown_updates=sum(~[d.w4_vector_intervention_known]);
++row.total_intervened_updates=sum([d.w4_total_intervened]);
++row.nominal_output_violating_updates=sum(~[d.w4_nominal_output_satisfied]);
++row.tightened_output_violating_updates=sum(~[d.w4_tightened_output_satisfied]);
++row.output_enforced_updates=sum([d.w4_output_constraints_enforced]);
+ row.candidate_numeric_failures=sum([d.w4_candidate_numerical_failure]);
+ row.admitted_updates=sum([d.w4_admitted]);row.task_block_updates=sum([d.w4_task_block]);row.monitor_block_updates=sum([d.w4_monitor_block]);
+ row.executed_total_change_impulse_Nms=sum(abs([d.w4_applied_total_change_Nm]))*r.cfg.numerics.motion_period;
+
+--- frozen/matlab/+bweek4/intervention_metrics.m
++++ repaired/matlab/+bweek4/intervention_metrics.m
+@@ -0,0 +1,7 @@
++function q=intervention_metrics(U,Ub,blend,vector_tolerance,total_tolerance)
++assert(numel(U)==3&&numel(Ub)==3&&all(isfinite([U(:);Ub(:)])));
++q.vector_difference_max_Nm=max(abs(U(:)-Ub(:)));
++q.total_difference_Nm=sum(U)-sum(Ub);
++q.vector_intervened=blend>0&&q.vector_difference_max_Nm>vector_tolerance;
++q.total_intervened=blend>0&&abs(q.total_difference_Nm)>total_tolerance;
++end
+
+--- frozen/matlab/+bweek4/options.m
++++ repaired/matlab/+bweek4/options.m
+@@ -1,6 +1,8 @@
+ function o=options(root,variant,cfg)
+ p=jsondecode(fileread(fullfile(root,'config/protocol.json')));m=jsondecode(fileread(fullfile(root,'config/week3_margin.json')));
++signature=bweek4.validate_calibration_contract(root,p);
+ o=struct('limit_Nm',p.limit_Nm,'margin_Nm',repmat(m.margin_Nm(:)',3,1),'audit_margin_Nm',repmat(m.margin_Nm(:)',3,1),'guard',p.guard);
++o.contract_signature=signature;o.diagnostics=p.g0_diagnostics;
+ o.context_margin=[];o.monitor_threshold=[Inf Inf];
+ if contains(variant,'context')||strcmp(variant,'guard_global')
+  c=jsondecode(fileread(fullfile(root,'config/context_calibration.json')));assert(strcmp(c.status,'FROZEN_FROM_CALIBRATION_ONLY'));
+
+--- frozen/matlab/+bweek4/output_diagnostics.m
++++ repaired/matlab/+bweek4/output_diagnostics.m
+@@ -0,0 +1,11 @@
++function q=output_diagnostics(pred,limit,margin,tolerance)
++% Check FINAL executed nominal prediction; no solver or controller state mutation.
++assert(isscalar(limit)&&isfinite(limit)&&limit>0&&isscalar(tolerance)&&tolerance>=0);
++assert(isequal(size(pred),size(margin))&&all(isfinite([pred(:);margin(:)]))&&all(margin(:)>=0));
++q.limit_Nm=limit;q.tolerance_Nm=tolerance;
++q.nominal_excess_Nm=max([0;abs(pred(:))-limit]);
++q.tightened_excess_Nm=max([0;reshape(abs(pred)+margin-limit,[],1)]);
++q.nominal_satisfied=q.nominal_excess_Nm<=tolerance;
++q.tightened_satisfied=q.tightened_excess_Nm<=tolerance;
++q.checked_inequalities=2*numel(pred);
++end
+
+--- frozen/matlab/+bweek4/sha256_file.m
++++ repaired/matlab/+bweek4/sha256_file.m
+@@ -0,0 +1,6 @@
++function hex=sha256_file(path)
++% Stream through the installed Windows .NET crypto API; no JVM or large JNI copy.
++stream=System.IO.File.OpenRead(path);closeStream=onCleanup(@()stream.Close());
++engine=System.Security.Cryptography.SHA256.Create();closeEngine=onCleanup(@()engine.Dispose());
++v=uint8(engine.ComputeHash(stream));hex=lower(reshape(dec2hex(v,2)',1,[]));
++end
+
+--- frozen/matlab/+bweek4/validate_calibration_contract.m
++++ repaired/matlab/+bweek4/validate_calibration_contract.m
+@@ -0,0 +1,10 @@
++function signature=validate_calibration_contract(root,p)
++signature=bweek4.contract_signature(p);
++file=fullfile(root,'config/calibration_contract.json');assert(isfile(file),'bweek4:calibrationContract','Calibration binding is missing; explicit migration/calibration required');
++q=jsondecode(fileread(file));
++assert(strcmp(signature,q.guard_signature),'bweek4:calibrationContract','Guard/context configuration changed: recalibration required');
++assert(strcmp(bweek4.sha256_file(fullfile(root,'config/context_calibration.json')),q.context_sha256),...
++ 'bweek4:calibrationContract','Context calibration data changed');
++assert(strcmp(bweek4.sha256_file(fullfile(root,'config/week3_margin.json')),q.week3_margin_sha256),...
++ 'bweek4:calibrationContract','Legacy margin data changed');
++end
+
+--- frozen/matlab/+g0/artifacts.m
++++ repaired/matlab/+g0/artifacts.m
+@@ -0,0 +1,5 @@
++function a=artifacts(folder,label,kind)
++a.mat=fullfile(folder,[label '.mat']);a.done=fullfile(folder,[label '_DONE.json']);a.failed=fullfile(folder,[label '_FAILED.json']);
++if strcmp(kind,'trajectory'),suffix='_metrics.csv';else,assert(strcmp(kind,'window'));suffix='_errors.csv';end
++a.csv=fullfile(folder,[label suffix]);a.csvpartial=fullfile(folder,[label '.partial' suffix]);
++end
+
+--- frozen/matlab/+g0/batch_entry.m
++++ repaired/matlab/+g0/batch_entry.m
+@@ -0,0 +1,4 @@
++function batch_entry(varargin)
++% Explicitly reject the experimental function/evalin launch route.
++error('g0:RejectedFunctionEntry','Function/evalin batch wrappers are excluded after native exit failures. Use direct base-level -batch commands.');
++end
+
+--- frozen/matlab/+g0/commit_task.m
++++ repaired/matlab/+g0/commit_task.m
+@@ -0,0 +1,12 @@
++function rec=commit_task(root,folder,label,kind)
++% Commit marker is written LAST. The MAT is the durable transaction payload.
++a=g0.artifacts(folder,label,kind);assert(~isfile(a.done),'g0:overwrite','Refuse overwrite committed task');
++[T,z]=g0.read_artifact_table(a.mat,kind);writetable(T,a.csvpartial);movefile(a.csvpartial,a.csv,'f');g0.validate_pair(a.mat,a.csv,kind);
++rec=struct('status','DONE','label',label,'kind',kind,'manifest_id',g0.manifest_id(root));
++if strcmp(kind,'trajectory')
++ rec.wall_seconds=z.row.wall_seconds;rec.regression=z.regression;rec.numeric_failure_steps=z.row.numeric_failure_steps;
++ rec.candidate_numeric_failures=z.row.candidate_numeric_failures;rec.legacy_failure=z.row.legacy_software_failure;
++else,rec.rows=height(T);end
++rec.mat_sha256=g0.sha256(a.mat);rec.csv_sha256=g0.sha256(a.csv);rec.mat_bytes=dir(a.mat).bytes;rec.csv_bytes=dir(a.csv).bytes;
++g0.write_json(a.done,rec);
++end
+
+--- frozen/matlab/+g0/manifest_id.m
++++ repaired/matlab/+g0/manifest_id.m
+@@ -0,0 +1,4 @@
++function id=manifest_id(root)
++f=fullfile(root,'evidence/run_manifest.json');assert(isfile(f),'g0:manifest','Missing run manifest');
++z=jsondecode(fileread(f));id=z.manifest_id;assert(ischar(id)&&~isempty(id));
++end
+
+--- frozen/matlab/+g0/read_artifact_table.m
++++ repaired/matlab/+g0/read_artifact_table.m
+@@ -0,0 +1,10 @@
++function [T,z]=read_artifact_table(path,kind)
++if strcmp(kind,'trajectory')
++ z=load(path,'r','row','regression');assert(isfield(z,'r')&&isfield(z,'row')&&isfield(z,'regression'),'g0:mat','Incomplete trajectory MAT');
++ assert(isstruct(z.r)&&isfield(z.r,'x')&&isfield(z.r,'t')&&size(z.r.x,1)==numel(z.r.t)&&all(isfinite(z.r.x(:))),'g0:mat','Invalid physical trajectory');
++ T=struct2table(z.row);assert(height(T)==1);
++else
++ z=load(path,'T','C','windows','src');assert(isfield(z,'T')&&isfield(z,'C')&&isfield(z,'windows')&&isfield(z,'src'),'g0:mat','Incomplete window MAT');
++ assert(istable(z.T)&&height(z.T)>0&&all(z.C.passed),'g0:mat','Invalid window audit');T=z.T;
++end
++end
+
+--- frozen/matlab/+g0/sha256.m
++++ repaired/matlab/+g0/sha256.m
+@@ -0,0 +1,3 @@
++function out=sha256(path)
++out=bweek4.sha256_file(path);
++end
+
+--- frozen/matlab/+g0/task_ready.m
++++ repaired/matlab/+g0/task_ready.m
+@@ -0,0 +1,21 @@
++function ready=task_ready(root,folder,label,kind)
++% A filename alone never means completed. No FAILED task is silently retried.
++a=g0.artifacts(folder,label,kind);ready=false;
++assert(~isfile(a.failed),'g0:failedTask','FAILED receipt exists; explicit reviewed retry/new run required: %s',a.failed);
++if isfile(a.done)
++ r=jsondecode(fileread(a.done));assert(strcmp(r.manifest_id,g0.manifest_id(root)),'g0:manifestMismatch','Task manifest mismatch');
++ assert(isfile(a.mat)&&isfile(a.csv),'g0:committedMissing','Committed artifact missing; do not silently skip or rerun');
++ assert(strcmp(r.mat_sha256,g0.sha256(a.mat))&&strcmp(r.csv_sha256,g0.sha256(a.csv)),'g0:committedCorrupt','Committed artifact hash mismatch');
++ g0.validate_pair(a.mat,a.csv,kind);ready=true;return
++end
++if isfile(a.mat)
++ % Interrupted AFTER atomic MAT commit but BEFORE CSV/DONE: regenerate from MAT.
++ try,g0.read_artifact_table(a.mat,kind);
++ catch ME
++  error('g0:uncommittedCorrupt','Uncommitted MAT invalid; preserve for reviewed recovery: %s (%s)',a.mat,ME.message);
++ end
++ g0.commit_task(root,folder,label,kind);ready=true;fprintf('RECOVERED_ARTIFACTS %s\n',label);
++elseif isfile(a.csv)
++ error('g0:orphanCSV','CSV without durable MAT; preserve for reviewed recovery: %s',a.csv);
++end
++end
+
+--- frozen/matlab/+g0/validate_all.m
++++ repaired/matlab/+g0/validate_all.m
+@@ -0,0 +1,16 @@
++function validate_all(root)
++z=load(fullfile(root,'config/prepared_jobs.mat'));
++for s=fieldnames(z.stages)',g0.validate_stage(root,s{1});end
++for s={'calibration','validation'}
++ tasks=z.stages.(s{1});out=fullfile(root,'results',[s{1} '_windows']);
++ for k=1:numel(tasks),a=g0.artifacts(out,tasks{k}.label,'window');assert(isfile(a.done),'g0:incomplete','Missing window DONE');assert(g0.task_ready(root,out,tasks{k}.label,'window'));end
++ assert(numel(dir(fullfile(out,'*_DONE.json')))==numel(tasks),'g0:duplicate','Unexpected window labels');
++end
++c=jsondecode(fileread(fullfile(root,'results/controller_checks.json')));assert(c.all_passed&&c.checks==214);
++a=jsondecode(fileread(fullfile(root,'results/validation_trajectory_checks.json')));assert(a.all_inputs_pass&&a.trajectories==96);
++for f={'all_metrics.csv','summary_by_split_method.csv','predeclared_decision_gate.csv','week4_summary.json','window_coverage_summary.csv','motor_task_spectrum.csv'}
++ assert(isfile(fullfile(root,'results',f{1})),'g0:incomplete','Missing derived output %s',f{1});
++end
++g0.write_json(fullfile(root,'evidence/PIPELINE_DONE.json'),struct('status','DONE','manifest_id',g0.manifest_id(root),'trajectories',176,'window_audits',104,'controller_checks',214));
++fprintf('G0_PIPELINE_VERIFIED 176 trajectories; 104 window audits; 214 checks\n');
++end
+
+--- frozen/matlab/+g0/validate_pair.m
++++ repaired/matlab/+g0/validate_pair.m
+@@ -0,0 +1,14 @@
++function validate_pair(matpath,csvpath,kind)
++T=g0.read_artifact_table(matpath,kind);C=readtable(csvpath,'VariableNamingRule','preserve');
++assert(height(C)==height(T)&&isequal(C.Properties.VariableNames,T.Properties.VariableNames),'g0:csv','MAT/CSV shape or fields differ');
++for key=T.Properties.VariableNames
++ a=T.(key{1});b=C.(key{1});
++ if isnumeric(a)||islogical(a)
++  assert((isnumeric(b)||islogical(b))&&isequal(size(a),size(b)),'g0:csv','CSV numeric type mismatch');
++  aa=double(a);bb=double(b);ok=(isnan(aa)&isnan(bb))|(isinf(aa)&aa==bb)|(abs(aa-bb)<=2e-12*max(1,abs(aa)));
++  assert(all(ok(:)),'g0:csv','MAT/CSV numeric mismatch in %s',key{1});
++ else
++  assert(isequal(string(a),string(b)),'g0:csv','MAT/CSV text mismatch in %s',key{1});
++ end
++end
++end
+
+--- frozen/matlab/+g0/validate_stage.m
++++ repaired/matlab/+g0/validate_stage.m
+@@ -0,0 +1,8 @@
++function validate_stage(root,stage)
++z=load(fullfile(root,'config/prepared_jobs.mat'));tasks=z.stages.(stage);out=fullfile(root,'results',stage);
++for k=1:numel(tasks)
++ q=tasks{k};a=g0.artifacts(out,q.label,'trajectory');assert(isfile(a.done),'g0:incomplete','Missing DONE: %s',q.label);assert(g0.task_ready(root,out,q.label,'trajectory'));
++end
++assert(numel(dir(fullfile(out,'*_DONE.json')))==numel(tasks),'g0:duplicate','Unexpected task labels');assert(isempty(dir(fullfile(out,'*_FAILED.json'))),'g0:failed','Failed task present');
++fprintf('STAGE_VERIFIED %s %d\n',stage,numel(tasks));
++end
+
+--- frozen/matlab/+g0/write_json.m
++++ repaired/matlab/+g0/write_json.m
+@@ -0,0 +1,3 @@
++function write_json(path,data)
++tmp=[path '.partial'];fid=fopen(tmp,'w','n','UTF-8');assert(fid>0);fprintf(fid,'%s',jsonencode(data));fclose(fid);movefile(tmp,path,'f');
++end
+
+--- frozen/matlab/freeze_week4_calibration.m
++++ repaired/matlab/freeze_week4_calibration.m
+@@ -17,9 +17,12 @@
+  v=R.consistency_Nm(R.context==c);if isempty(v),v=R.consistency_Nm;end
+  threshold(c)=p.guard.monitor_inflation*max(v);
+ end
+-report=struct('status','FROZEN_FROM_CALIBRATION_ONLY','nodes_s',h,'margin_Nm',1.10*mx,'global_margin_Nm',1.10*globalmax,...
++report=struct('status','FROZEN_FROM_CALIBRATION_ONLY','nodes_s',h,'margin_Nm',p.empirical_margin_inflation*mx,'global_margin_Nm',p.empirical_margin_inflation*globalmax,...
+  'consistency_threshold_Nm',threshold,'node_window_rows_per_context',counts,'calibration_trajectories',8,...
+  'scope','Empirical context envelopes and observable consistency thresholds only. No safety or probability guarantee; future validation does not update these values.');
+ writetable(T,fullfile(root,'results/calibration_window_errors.csv'));writetable(R,fullfile(root,'results/calibration_observable_residuals.csv'));
+-bweek2.write_json(out,report);disp(report);
++bweek2.write_json(out,report);
++binding=struct('guard_signature',bweek4.contract_signature(p),'context_sha256',bweek4.sha256_file(out),...
++ 'week3_margin_sha256',bweek4.sha256_file(fullfile(root,'config/week3_margin.json')),'provenance','EXPLICIT_NEW_CALIBRATION');
++bweek2.write_json(fullfile(root,'config/calibration_contract.json'),binding);disp(report);
+ end
+
+--- frozen/matlab/prepare_g0_run.m
++++ repaired/matlab/prepare_g0_run.m
+@@ -0,0 +1,42 @@
++function prepare_g0_run(projectroot,runroot,referenceroot)
++% Called AFTER source/config copy, BEFORE any new simulation.
++assert(isfolder(projectroot)&&isfolder(runroot)&&isfolder(referenceroot),'g0:paths','Required roots missing');
++old='D:\三电机设计与实际支路峰值约束';changed={};
++for f={'prepared_jobs.mat','protocol.json'}
++ path=fullfile(runroot,'config',f{1});assert(isfile(path),'g0:dependency','Missing %s',path);
++ if endsWith(f{1},'.mat'),a=load(path);else,a=jsondecode(fileread(path));end
++ b=rebase(a,old,projectroot);
++ if endsWith(f{1},'.mat')
++  expected=b;expected.protocol.week3_root=referenceroot;b.protocol.week3_root=referenceroot;
++  assert(isequaln(b,expected));save(path,'-struct','b','-v7');assert(isequaln(load(path),b));
++ else,b.week3_root=referenceroot;g0.write_json(path,b);end
++ changed{end+1}=f{1};
++end
++z=load(fullfile(runroot,'config/prepared_jobs.mat'));dependencies={};
++for k=1:numel(z.stages.observed_baselines)
++ q=z.stages.observed_baselines{k};mapped='window_cost';if strcmp(q.variant,'govern_full'),mapped='govern_empirical';end
++ ref=referenceroot;if startsWith(q.cfg.b_case_id,'R')&&strcmp(mapped,'window_cost'),ref=strrep(ref,'week3_20261026_v2','week3_20261026_v1');end
++ path=fullfile(ref,'results/main',[q.cfg.w4_old_prefix '_' q.cfg.b_case_id '__' mapped '.mat']);
++ assert(isfile(path),'g0:dependency','Missing historical regression MAT before simulation: %s',path);
++ d=dir(path);dependencies{end+1}=struct('path',path,'bytes',d.bytes,'sha256',g0.sha256(path));
++end
++for f={'week3_margin.json','context_calibration.json','job_counts.json','protocol.json','prepared_jobs.mat'}
++ assert(isfile(fullfile(runroot,'config',f{1})),'g0:dependency','Missing required configuration');
++end
++assert(numel(z.stages.validation)==96&&numel(z.stages.calibration)==8,'g0:counts','Unexpected job counts');
++p=jsondecode(fileread(fullfile(runroot,'config/protocol.json')));
++calibration_signature=bweek4.validate_calibration_contract(runroot,p);
++g0.write_json(fullfile(runroot,'evidence/dependency_manifest.json'),struct('dependencies',{dependencies},'count',numel(dependencies),'all_exist',true));
++g0.write_json(fullfile(runroot,'evidence/path_rebase_receipt.json'),struct('old_prefix',old,'project_root',projectroot,'reference_root',referenceroot,'changed_files',{changed},'numeric_and_nonmatching_values_preserved',true,'calibration_signature',calibration_signature));
++fprintf('PREFLIGHT_PASS dependencies=%d\n',numel(dependencies));
++end
++function out=rebase(in,old,new)
++out=in;
++if isstruct(in)
++ f=fieldnames(in);for k=1:numel(in),for j=1:numel(f),out(k).(f{j})=rebase(in(k).(f{j}),old,new);end;end
++elseif iscell(in),for k=1:numel(in),out{k}=rebase(in{k},old,new);end
++elseif ischar(in),out=strrep(strrep(in,old,new),strrep(old,'\','/'),strrep(new,'\','/'));
++elseif isstring(in),out=replace(replace(in,string(old),string(new)),string(strrep(old,'\','/')),string(strrep(new,'\','/')));
++end
++if isnumeric(in)||islogical(in),assert(isequaln(in,out),'g0:rebase','Numeric configuration changed');end
++end
+
+--- frozen/matlab/run_week4_batch.m
++++ repaired/matlab/run_week4_batch.m
+@@ -5,7 +5,7 @@
+ for k=1:min(numel(tasks),last_id)
+  if mod(k-1,nworkers)~=worker-1,continue;end
+  q=tasks{k};done=fullfile(out,[q.label '_DONE.json']);failed=fullfile(out,[q.label '_FAILED.json']);
+- if isfile(done)||isfile(failed),continue;end
++ if g0.task_ready(root,out,q.label,'trajectory'),continue;end
+  fprintf('START %s worker=%d %d/%d %s\n',stage,worker,k,numel(tasks),q.label);
+  try
+   o=bweek4.options(root,q.variant,q.cfg);timer=tic;r=bweek4.simulate(q.cfg,q.variant,h,o);wall=toc(timer);row=bweek4.evaluate(r,q.variant,o);row.wall_seconds=wall;row.task_id=k;
+@@ -23,13 +23,12 @@
+    assert(regression.state_difference<1e-8&&regression.tau_difference_Nm<1e-6,'bweek4:shadow','Shadow intervention changed baseline');
+   end
+   tmp=fullfile(out,[q.label '.partial.mat']);save(tmp,'r','row','regression','-v7');movefile(tmp,fullfile(out,[q.label '.mat']));
+-  writetable(struct2table(row),fullfile(out,[q.label '_metrics.csv']));
+-  bweek2.write_json(done,struct('status','DONE','label',q.label,'wall_seconds',wall,'regression',regression,...
+-   'numeric_failure_steps',row.numeric_failure_steps,'candidate_numeric_failures',row.candidate_numeric_failures,'legacy_failure',row.legacy_software_failure));
++  g0.commit_task(root,out,q.label,'trajectory');
+   fprintf('DONE %s peak=%.1f rmse=%.5f admit=%d numeric=%d candidate_fail=%d %.1fs\n',q.label,row.tau_peak_Nm,row.angle_rmse_deg,row.admitted_updates,row.numeric_failure_steps,row.candidate_numeric_failures,wall);
+  catch ME
+-  bweek2.write_json(failed,struct('status','FAILED','identifier',ME.identifier,'message',ME.message,'report',getReport(ME,'extended','hyperlinks','off')));
++  g0.write_json(failed,struct('status','FAILED','manifest_id',g0.manifest_id(root),'identifier',ME.identifier,'message',ME.message,'report',getReport(ME,'extended','hyperlinks','off')));
+   fprintf('FAILED %s %s\n',q.label,ME.message);
++  rethrow(ME); % Preserve the task evidence and propagate failure to the owning process.
+  end
+  assert(toc(clock)<45*60,'bweek4:timeout','Stage exceeded fixed 45 minute budget');
+ end
+
+--- frozen/matlab/run_week4_window_audit.m
++++ repaired/matlab/run_week4_window_audit.m
+@@ -4,7 +4,8 @@
+ out=fullfile(root,'results',[stage '_windows']);if ~isfolder(out),mkdir(out);end
+ for k=1:numel(tasks)
+  if mod(k-1,nworkers)~=worker-1,continue;end
+- q=tasks{k};dest=fullfile(out,[q.label '.mat']);if isfile(dest),continue;end
++ q=tasks{k};dest=fullfile(out,[q.label '.mat']);if g0.task_ready(root,out,q.label,'window'),continue;end
++ try
+  src=fullfile(root,'results',stage,[q.label '.mat']);a=load(src,'r');r=a.r;
+  [rows,windows,checks]=bweek3.held_error(r,h);T=struct2table([rows{:}]);C=struct2table([checks{:}]);assert(all(C.passed));
+  context=zeros(height(T),1);applied=zeros(height(T),1);
+@@ -13,7 +14,12 @@
+   context(j)=r.motion(mi).w4_context;applied(j)=r.motion(mi).w4_margin_Nm(1,node);
+  end
+  T.context=context;T.applied_margin_Nm=applied;T.applied_margin_covered=T.max_abs_error_Nm<=applied+.02;
+- save(dest,'T','C','windows','src','-v7');writetable(T,fullfile(out,[q.label '_errors.csv']));
++ tmp=fullfile(out,[q.label '.partial.mat']);save(tmp,'T','C','windows','src','-v7');movefile(tmp,dest,'f');
++ g0.commit_task(root,out,q.label,'window');
+  fprintf('WINDOW_AUDIT %s %d/%d %s rows=%d\n',stage,k,numel(tasks),q.label,height(T));
++ catch ME
++  g0.write_json(fullfile(out,[q.label '_FAILED.json']),struct('status','FAILED','manifest_id',g0.manifest_id(root),'identifier',ME.identifier,'report',getReport(ME,'extended','hyperlinks','off')));
++  rethrow(ME);
++ end
+ end
+ end

@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-13T10:00:09.379900+00:00",
+  "status": "THERMAL_RESOURCE_SCREEN_PROTOCOL_BEFORE_NEW_LOSS_DATA",
+  "phase_current_or_dq_coverage_A": 83.0,
+  "actual_R20_ratio_max": 1.1,
+  "actual_rotor_b_max_Nm_s_rad": 0.0026,
+  "maximum_abs_rpm": 500.0,
+  "maximum_b_omega2_W": 7.128047623008979,
+  "mechanical_source_model_envelope_W": 10.0,
+  "source_loss_screen": "For each motor use native signed-speed/current/temperature source records, preserve sampled-source assumptions and interpolation scope",
+  "ambient_C": 40.0,
+  "worst_cooling_multiplier": 0.5,
+  "noncu_multiplier": 1.2,
+  "named_cycle_on_s": 6.0,
+  "named_cycle_rest_s": 54.0,
+  "uniform_initial_temperature_C": [
+    40.0,
+    100.0
+  ],
+  "temperature_limit_C": 120.0,
+  "no_measured_certification": true,
+  "thermal_G4_release": false
+}

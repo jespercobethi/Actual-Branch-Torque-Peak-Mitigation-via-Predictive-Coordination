@@ -1,0 +1,784 @@
+{
+  "status": "COMPLETE_CONDITIONAL_SPATIAL_DESIGN_CHECK",
+  "utc": "2026-11-10T16:32:51.952138+00:00",
+  "checks": {
+    "all_spatial_mean_below120": true,
+    "all_periodic_upper_below120": true,
+    "all_independent_mean_rise_within10percent": false,
+    "all_last_mesh_deltas_below1C": true
+  },
+  "all_checks_pass": false,
+  "rows": [
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 100.08990677172059,
+      "winding_hotspot_mean_C": 109.06974844310191,
+      "external_nodes_C": [
+        90.74896749347978,
+        85.88373364871899,
+        78.43730126435898
+      ],
+      "hotR120_periodic_global_upper_C": 112.5066564312039,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 107.78665007096828,
+      "independent_winding_mean_rise_relative_difference": 0.1135436445257243,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.1993961379630491e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.009790657411627223
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 101.337685743946,
+      "winding_hotspot_mean_C": 110.35102045868938,
+      "external_nodes_C": [
+        91.96190659928689,
+        87.09172763536601,
+        79.39883827762279
+      ],
+      "hotR120_periodic_global_upper_C": 113.54581530196113,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 109.06313638197534,
+      "independent_winding_mean_rise_relative_difference": 0.11186069794602602,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 5.357492227631155e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.009612344499125777
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 102.58546471617134,
+      "winding_hotspot_mean_C": 111.6322924742768,
+      "external_nodes_C": [
+        93.17484570509397,
+        88.29972162201298,
+        80.36037529088657
+      ],
+      "hotR120_periodic_global_upper_C": 114.58497417271835,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 110.33962269298237,
+      "independent_winding_mean_rise_relative_difference": 0.11023883381712601,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 5.7127635955112055e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.009440410479070769
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 78.38100593788221,
+      "winding_hotspot_mean_C": 86.77813450609818,
+      "external_nodes_C": [
+        69.64621183597012,
+        65.10016754844173,
+        58.0793212403916
+      ],
+      "hotR120_periodic_global_upper_C": 92.24308166482534,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 85.14240276651046,
+      "independent_winding_mean_rise_relative_difference": 0.14977928542262434,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.3305801732931286e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.014456289282458538
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 79.08572098568051,
+      "winding_hotspot_mean_C": 87.50176560568063,
+      "external_nodes_C": [
+        70.33125017926004,
+        65.78824553121565,
+        58.5315885946411
+      ],
+      "hotR120_periodic_global_upper_C": 92.86695812925532,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 85.86234908432013,
+      "independent_winding_mean_rise_relative_difference": 0.1477601613074912,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 5.8122395785176195e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.01423606545759605
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 79.79043603347883,
+      "winding_hotspot_mean_C": 88.22539670526307,
+      "external_nodes_C": [
+        71.01628852254997,
+        66.47632351398958,
+        58.98385594889061
+      ],
+      "hotR120_periodic_global_upper_C": 93.49083459368534,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 86.58229540212982,
+      "independent_winding_mean_rise_relative_difference": 0.14580344978750134,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.4726887204451486e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.014022450632116167
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 68.46398709510181,
+      "winding_hotspot_mean_C": 76.59492177039536,
+      "external_nodes_C": [
+        60.006091081265296,
+        55.60585836097014,
+        48.77942747589763
+      ],
+      "hotR120_periodic_global_upper_C": 82.11129428163659,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 74.818613582008,
+      "independent_winding_mean_rise_relative_difference": 0.18250659153728777,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.7853275241795927e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.018479018721689066
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 68.92062071249518,
+      "winding_hotspot_mean_C": 77.06381240596933,
+      "external_nodes_C": [
+        60.44997480097149,
+        56.05642930243704,
+        48.99905123187573
+      ],
+      "hotR120_periodic_global_upper_C": 82.527529542903,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 75.28482651291094,
+      "independent_winding_mean_rise_relative_difference": 0.18036664564829447,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.2647660696529783e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.018245242478216107
+    },
+    {
+      "mesh_spacing_m": 0.0006,
+      "nx": 12,
+      "ny": 21,
+      "distributed_cells": 504,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 69.37725432988854,
+      "winding_hotspot_mean_C": 77.53270304154327,
+      "external_nodes_C": [
+        60.89385852067767,
+        56.50700024390394,
+        49.218674987853845
+      ],
+      "hotR120_periodic_global_upper_C": 82.94376480416942,
+      "maximum_ripple_amplitude_C": 0.0007359381486867119,
+      "LPTN_winding_C": 75.75103944381388,
+      "independent_winding_mean_rise_relative_difference": 0.17828251186772745,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.1652900866465643e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.01801730730039912
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 100.07460848790177,
+      "winding_hotspot_mean_C": 109.0746199708346,
+      "external_nodes_C": [
+        90.74683687625685,
+        85.8818279646926,
+        78.43569549126134
+      ],
+      "hotR120_periodic_global_upper_C": 112.51463536562156,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 107.78665007096828,
+      "independent_winding_mean_rise_relative_difference": 0.11376932736744627,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.2448708730516955e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.002616194765431929
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 101.32233040053714,
+      "winding_hotspot_mean_C": 110.3559101562625,
+      "external_nodes_C": [
+        91.95976803528053,
+        87.08981484351281,
+        79.39722651530714
+      ],
+      "hotR120_periodic_global_upper_C": 113.55379423637935,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 109.06313638197534,
+      "independent_winding_mean_rise_relative_difference": 0.11208303571134164,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 3.218758592993254e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.0025685498032846934
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 102.57005231317211,
+      "winding_hotspot_mean_C": 111.63720034168948,
+      "external_nodes_C": [
+        93.17269919430419,
+        88.29780172233299,
+        80.35875753935292
+      ],
+      "hotR120_periodic_global_upper_C": 114.59295310713611,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 110.33962269298237,
+      "independent_winding_mean_rise_relative_difference": 0.11045794791539885,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.361399881716352e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.002522609179723161
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 78.36754841137792,
+      "winding_hotspot_mean_C": 86.78356076214092,
+      "external_nodes_C": [
+        69.64504386373687,
+        65.09919744444566,
+        58.07861496071174
+      ],
+      "hotR120_periodic_global_upper_C": 92.25106059923742,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 85.14240276651046,
+      "independent_winding_mean_rise_relative_difference": 0.1500773981875541,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.6716406864579767e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0038627384544406957
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 79.07223314366236,
+      "winding_hotspot_mean_C": 87.50720408534742,
+      "external_nodes_C": [
+        70.33007957595791,
+        65.78727324188472,
+        58.53088072393841
+      ],
+      "hotR120_periodic_global_upper_C": 92.87493706366784,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 85.86234908432013,
+      "independent_winding_mean_rise_relative_difference": 0.14805425531461136,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 3.424815986363683e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0038039001172716098
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 79.7769178759465,
+      "winding_hotspot_mean_C": 88.23084740855327,
+      "external_nodes_C": [
+        71.01511528817892,
+        66.47534903932375,
+        58.98314648716506
+      ],
+      "hotR120_periodic_global_upper_C": 93.49881352809786,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 86.58229540212982,
+      "independent_winding_mean_rise_relative_difference": 0.14609364925954613,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 8.327560863108374e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.003746827370891142
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 68.45133129750619,
+      "winding_hotspot_mean_C": 76.60056122040976,
+      "external_nodes_C": [
+        60.00532479231662,
+        55.6052781523058,
+        48.77909537427906
+      ],
+      "hotR120_periodic_global_upper_C": 82.11927321604632,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 74.818613582008,
+      "independent_winding_mean_rise_relative_difference": 0.18287006946744186,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 5.9685589803848416e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0049374286395005
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 68.90794583685401,
+      "winding_hotspot_mean_C": 77.06946035720071,
+      "external_nodes_C": [
+        60.44920735687667,
+        56.05584821913422,
+        48.99871862962891
+      ],
+      "hotR120_periodic_global_upper_C": 82.53550847731266,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 75.28482651291094,
+      "independent_winding_mean_rise_relative_difference": 0.1807258616879862,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 6.920686246303376e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.004874974101327174
+    },
+    {
+      "mesh_spacing_m": 0.0003,
+      "nx": 23,
+      "ny": 41,
+      "distributed_cells": 1886,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 69.36456037620192,
+      "winding_hotspot_mean_C": 77.53835949399189,
+      "external_nodes_C": [
+        60.89308992143671,
+        56.50641828596264,
+        49.218341884978756
+      ],
+      "hotR120_periodic_global_upper_C": 82.9517437385792,
+      "maximum_ripple_amplitude_C": 0.000736034680596815,
+      "LPTN_winding_C": 75.75103944381388,
+      "independent_winding_mean_rise_relative_difference": 0.17863757717167647,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.6569856597925536e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.004814079827340961
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 100.07042097430366,
+      "winding_hotspot_mean_C": 109.0721609127763,
+      "external_nodes_C": [
+        90.74625367434078,
+        85.8813063324803,
+        78.43525595198736
+      ],
+      "hotR120_periodic_global_upper_C": 112.51289943540198,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 107.78665007096828,
+      "independent_winding_mean_rise_relative_difference": 0.11383110226845869,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.0406787371030077e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.000676861315429054
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 101.3181272683369,
+      "winding_hotspot_mean_C": 110.35344192640149,
+      "external_nodes_C": [
+        91.959182658136,
+        87.08929126571492,
+        79.39678533663809
+      ],
+      "hotR120_periodic_global_upper_C": 113.55205830615866,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 109.06313638197534,
+      "independent_winding_mean_rise_relative_difference": 0.1121438949833126,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 2.1245227799226996e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.0006645342774229476
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 102.56583356237027,
+      "winding_hotspot_mean_C": 111.63472294002669,
+      "external_nodes_C": [
+        93.17211164193131,
+        88.29727619894962,
+        80.35831472128889
+      ],
+      "hotR120_periodic_global_upper_C": 114.59121717691531,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 110.33962269298237,
+      "independent_winding_mean_rise_relative_difference": 0.1105179247910251,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 3.2654781656482612e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0006526482099251167
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 78.36386474524832,
+      "winding_hotspot_mean_C": 86.78149964058647,
+      "external_nodes_C": [
+        69.64472416013624,
+        65.09893190239619,
+        58.07842163406382
+      ],
+      "hotR120_periodic_global_upper_C": 92.24932466904163,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 85.14240276651046,
+      "independent_winding_mean_rise_relative_difference": 0.15015899920796624,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.5347723092418164e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0009993752670190731
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 79.06854117940809,
+      "winding_hotspot_mean_C": 87.50513832074361,
+      "external_nodes_C": [
+        70.32975915216704,
+        65.7870071016537,
+        58.53068696178722
+      ],
+      "hotR120_periodic_global_upper_C": 92.87320113347145,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 85.86234908432013,
+      "independent_winding_mean_rise_relative_difference": 0.1481347562991441,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 9.762857189343777e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.000984151932773543
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 79.77321761356791,
+      "winding_hotspot_mean_C": 88.22877700090078,
+      "external_nodes_C": [
+        71.01479414419788,
+        66.47508230091125,
+        58.982952289510635
+      ],
+      "hotR120_periodic_global_upper_C": 93.49707759790125,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 86.58229540212982,
+      "independent_winding_mean_rise_relative_difference": 0.14617308421110106,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 7.30437932361383e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0009693854292437778
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "winding_mean_C": 68.44786707943322,
+      "winding_hotspot_mean_C": 76.59867087622254,
+      "external_nodes_C": [
+        60.00511503927995,
+        55.60511933423925,
+        48.779004469506
+      ],
+      "hotR120_periodic_global_upper_C": 82.117537285858,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 74.818613582008,
+      "independent_winding_mean_rise_relative_difference": 0.1829695627475175,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.7621459846850485e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0012774309169066445
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "winding_mean_C": 68.90447639662833,
+      "winding_hotspot_mean_C": 77.06756716340502,
+      "external_nodes_C": [
+        60.44899728764673,
+        56.055689161656574,
+        48.99862758782099
+      ],
+      "hotR120_periodic_global_upper_C": 82.53377254712431,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 75.28482651291094,
+      "independent_winding_mean_rise_relative_difference": 0.1808241883787641,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 1.6612489162071142e-11,
+      "M_matrix_positive_vector_margin_W_K": 0.0012612717065836297
+    },
+    {
+      "mesh_spacing_m": 0.00015,
+      "nx": 45,
+      "ny": 81,
+      "distributed_cells": 7290,
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "winding_mean_C": 69.36108571382341,
+      "winding_hotspot_mean_C": 77.53646345058749,
+      "external_nodes_C": [
+        60.89287953601351,
+        56.50625898907391,
+        49.21825070613598
+      ],
+      "hotR120_periodic_global_upper_C": 82.95000780839068,
+      "maximum_ripple_amplitude_C": 0.0007367969484258579,
+      "LPTN_winding_C": 75.75103944381388,
+      "independent_winding_mean_rise_relative_difference": 0.178734767699073,
+      "mean_model_below120": true,
+      "periodic_upper_below120": true,
+      "comparison_within10percent": false,
+      "power_residual_W": 9.407585821463726e-12,
+      "M_matrix_positive_vector_margin_W_K": 0.0012455162100304075
+    }
+  ],
+  "meshes": [
+    {
+      "spacing": 0.0006,
+      "n": 504,
+      "active_cells": [
+        12,
+        21
+      ],
+      "end_cells": [
+        12,
+        21
+      ]
+    },
+    {
+      "spacing": 0.0003,
+      "n": 1886,
+      "active_cells": [
+        23,
+        41
+      ],
+      "end_cells": [
+        23,
+        41
+      ]
+    },
+    {
+      "spacing": 0.00015,
+      "n": 7290,
+      "active_cells": [
+        45,
+        81
+      ],
+      "end_cells": [
+        45,
+        81
+      ]
+    }
+  ],
+  "refinements": [
+    {
+      "cooling": 0.5,
+      "noncu_multiplier": 0.8,
+      "hotspot_delta_C": 0.0024590580583065957,
+      "upper_delta_C": 0.0017359302195814053
+    },
+    {
+      "cooling": 0.5,
+      "noncu_multiplier": 1.0,
+      "hotspot_delta_C": 0.0024682298610088083,
+      "upper_delta_C": 0.001735930220689852
+    },
+    {
+      "cooling": 0.5,
+      "noncu_multiplier": 1.2,
+      "hotspot_delta_C": 0.0024774016627873152,
+      "upper_delta_C": 0.0017359302208035388
+    },
+    {
+      "cooling": 1.0,
+      "noncu_multiplier": 0.8,
+      "hotspot_delta_C": 0.002061121554447709,
+      "upper_delta_C": 0.0017359301957924345
+    },
+    {
+      "cooling": 1.0,
+      "noncu_multiplier": 1.0,
+      "hotspot_delta_C": 0.002065764603813136,
+      "upper_delta_C": 0.0017359301963892904
+    },
+    {
+      "cooling": 1.0,
+      "noncu_multiplier": 1.2,
+      "hotspot_delta_C": 0.002070407652496442,
+      "upper_delta_C": 0.0017359301966024532
+    },
+    {
+      "cooling": 2.0,
+      "noncu_multiplier": 0.8,
+      "hotspot_delta_C": 0.001890344187216897,
+      "upper_delta_C": 0.0017359301883175249
+    },
+    {
+      "cooling": 2.0,
+      "noncu_multiplier": 1.0,
+      "hotspot_delta_C": 0.0018931937956949696,
+      "upper_delta_C": 0.0017359301883459466
+    },
+    {
+      "cooling": 2.0,
+      "noncu_multiplier": 1.2,
+      "hotspot_delta_C": 0.001896043404400416,
+      "upper_delta_C": 0.0017359301885164768
+    }
+  ],
+  "source_losses_sha256": "02df61678d5617dab3c99b57d6145d006d74d0b62edce9c4e77ebf4ec3736fd6",
+  "protocol_sha256": "7f25f1730731a7c940d62621cae540fd5c7b3b59586d43db70826a88f08e43e5",
+  "design_sha256": "d337532fc3d51040cee51664650ed24b7724777141b2736b08b50f61a260f4ff",
+  "derived_geometry": {
+    "design_id": "H36P6_DW465lib_20261108_v2__F50_COOL27_24",
+    "evidence": "CONDITIONAL_GEOMETRIC_CALCULATION_NOT_FE_PARAMETER_EXPORT",
+    "phase_series_turns": 36,
+    "parallel_paths": 1,
+    "wire_area_m2": 1.3199999999999997e-05,
+    "phase_wire_length_m": 25.56,
+    "Rs_phase_20C_ohm": 0.03338557993730408,
+    "copper_mass_kg": 9.069096959999996,
+    "stator_steel_mass_kg": 45.8276804323809,
+    "rotor_steel_mass_kg": 37.13038764035356,
+    "magnet_mass_kg": 3.742199999999999,
+    "rotor_inertia_kg_m2": 0.24963034630483427,
+    "winding_factor": {
+      "A": 0.9330127018922193,
+      "B": 0.9330127018922193,
+      "C": 0.9330127018922193
+    },
+    "Ld_H": null,
+    "Lq_H": null,
+    "psi_Wb": null,
+    "loss_maps": null,
+    "eligible_for_controller_parameter_replacement": false
+  },
+  "real_thermal_experimental_acceptance": false,
+  "physical_material_temperature_or_cooling_identified": false
+}

@@ -1,0 +1,191 @@
+{
+  "schema": "g0_authorized_resume_v1",
+  "event_id": "20261107T043518Z",
+  "created_utc": "2026-11-07T04:35:20.858831+00:00",
+  "user_confirmed_manual_interruption": true,
+  "user_requested_resume": true,
+  "manifest_id": "5b694334a134e26d2f1a7b2a7db5655892d576523b9c45e79d5815edcc087b9c",
+  "producer_runner_unchanged": true,
+  "producer_code_and_config_unchanged": true,
+  "archived_attempt": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v9_original_guarded_jvm_20261107\\resume_history\\user_interrupt_20261107T043518Z",
+  "verified_committed_tasks": [
+    {
+      "stage": "ablations",
+      "label": "observed_R003__authority_base",
+      "task_id": 2,
+      "mat_sha256": "5e038809c88303e51065ecf1c0021a4047e3551564632decd4f31d180f5f2161",
+      "csv_sha256": "dcd11c3b1b3f0884e35d10b8b1d92e8713e5bea191268cf3e981b7ecb82a77e1"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R003__reference_replay",
+      "task_id": 3,
+      "mat_sha256": "d5a0717c7d06e74d2b556bf25958b46f5537dde73b5e2139c150d8ebe1cb299c",
+      "csv_sha256": "810443657cd5298c9c0b02df20cd848d6686a977448b412cbaec7907c01f0abd"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R003__request_replay",
+      "task_id": 4,
+      "mat_sha256": "a6d0a14a9c5e3988ec5fbe860f128d329acb48c0d2167c035ded8cd4bd428281",
+      "csv_sha256": "0b7ae2287a9155730fdd627cd8fb54cb8fa2ed7e63d519c12798221786d96e87"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R003__shadow",
+      "task_id": 1,
+      "mat_sha256": "1ad246d25524bc09c9528e0be04898269187d3bc0b830ad07e1d562272a4e484",
+      "csv_sha256": "a4983a66149f6348321324945231e37f5a80c94d03cb52467707fc5546ba379c"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R047__authority_base",
+      "task_id": 6,
+      "mat_sha256": "c76d0314b4e7d4899000845555fc853298b045c9115797de8a6189df548137fc",
+      "csv_sha256": "b4f41172a651ea4587e22942d2ab2f7163ea0fc558200c262cf61061e991f99a"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R047__reference_replay",
+      "task_id": 7,
+      "mat_sha256": "575c50680fd39397a5b2ed237cccf44afa56dac44da31124b281cf6658faf48f",
+      "csv_sha256": "449e7bad1571ae3a6c11fb6293bf27415f9f02ade278a905b9bf0147455468ad"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R047__request_replay",
+      "task_id": 8,
+      "mat_sha256": "126cb253153219d78871c22675e5c6a887597148107a18ad63fd2a210458d8fd",
+      "csv_sha256": "da592cd4a88463f8f0ba3b61693b0458787a434fda4c070d0a77cb4763ecea6c"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_R047__shadow",
+      "task_id": 5,
+      "mat_sha256": "165a02ee45d4963c613b2a33be03aafa6d653b8d5210eb717f10659706325d4f",
+      "csv_sha256": "200aff114b30b2c3a897771101c361a203cf5f92970b2eeecc740bfbf4ae3b16"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W003__authority_base",
+      "task_id": 10,
+      "mat_sha256": "dac464101e4e7763b336c7a046a0a21a045b4982de62aa50c9e20c80c39d4311",
+      "csv_sha256": "ff82c3807547d95157ef36be5593ed053551ec6911422d65af841ad011050b37"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W003__reference_replay",
+      "task_id": 11,
+      "mat_sha256": "739c88b5c08e412d4895d32651299bd7e71526e651048842fa219e30d8b7df35",
+      "csv_sha256": "cae7daff2c66a3a25af3b581dff622f7b9fe65159bb6aed58ef529be17a509e9"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W003__request_replay",
+      "task_id": 12,
+      "mat_sha256": "415cc1afc98cc0609e68fa2b01176e1e2183e8741c12750ed676d8734d102259",
+      "csv_sha256": "b90d2e384d5a67ceb62a53f0a8fe6f25e5b91d1119cc266d01ed84a3d8b9d8f9"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W003__shadow",
+      "task_id": 9,
+      "mat_sha256": "1dfe9e4461da9c59e2d099d6a6a6b220fce001e377c82fcc8b317ae30d9d69f4",
+      "csv_sha256": "ff390db9e9d252ceebe25880961ea946cc4473bab6f1d0de159629490727f170"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W007__authority_base",
+      "task_id": 14,
+      "mat_sha256": "acda55497c34f3c8284bc14ad68805a8c4ccc3b1edb5d1fcf789953a3a141901",
+      "csv_sha256": "3853f0848eac33eba99d923fd8b8329ed57b721dc99182b8554b4d4c870b5dc5"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W007__reference_replay",
+      "task_id": 15,
+      "mat_sha256": "ddbf5d2d623d45db76ede7cd980e6db6011987f5e3bc510b6f1ce62bc5f9205c",
+      "csv_sha256": "59b44f1f0983f843075b742525cffc333813a9d792e34eaf2743c80e9b05343c"
+    },
+    {
+      "stage": "ablations",
+      "label": "observed_W007__shadow",
+      "task_id": 13,
+      "mat_sha256": "a4cdf5dc08b38a6ff132cd73239f22469d8a2f6cb09decc1daf8bd7e78cc6c3c",
+      "csv_sha256": "57742ce0ac3349822cf3e73d79a6e23e68eb39b4a3f7121e358a94246015cb49"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_R003__govern_full",
+      "task_id": 2,
+      "mat_sha256": "4823da8a06fdd55be761128e4d8de76402407c20efd881430de4e67f10bc69b0",
+      "csv_sha256": "cb226e6ba23222d756a363686caf3803674eb8e0a786d0f2da7f84ba2e9db7de"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_R003__window_cost",
+      "task_id": 1,
+      "mat_sha256": "0a1fdd06b57d5dbb3ed077268289ef86332739427dd616082395d0315fa2c8d1",
+      "csv_sha256": "fe1e18961df75c794821bb4099585d3c0c731d332f2411a78f94f443ee01bf0f"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_R047__govern_full",
+      "task_id": 4,
+      "mat_sha256": "26faf1902a2b109d7708860080d69d9244e46344e2e4b2d3cc9b3e2c4da4fd77",
+      "csv_sha256": "082b587707a949c55f3b84238f21f6c394727025930c2d96416163967611e2e7"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_R047__window_cost",
+      "task_id": 3,
+      "mat_sha256": "075f5a16bb458d735ef22da36a8c06840ca7e9bdea1aab7d170d59ebec6fc9e4",
+      "csv_sha256": "71755c2f1889cd9eb930720db19c2a18b17937dd19467835858fd838e0f95e42"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_W003__govern_full",
+      "task_id": 6,
+      "mat_sha256": "0b65b9583793f42c379bda8fcdc5073e64173c045b1baa021b6015e01fc70b54",
+      "csv_sha256": "4c6061e38cb918605b60a3ecc733790d0f17f1e0f7c472b888a7fb1df84af5f2"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_W003__window_cost",
+      "task_id": 5,
+      "mat_sha256": "e5c5b2965c871d2e93fc5a3f79046ea7224a53fd2ad7b93720bb119d1275656f",
+      "csv_sha256": "4fe1143a1eff0e2096f5d342569e57798f6249260414781ad39edfa6ed23cd4a"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_W007__govern_full",
+      "task_id": 8,
+      "mat_sha256": "659a2e01d2e7a3d1bcf69ec0f2b0ac5e4c5fd73f8bcdf1d9e59a4fe681a205d1",
+      "csv_sha256": "50984b259e165dac8a19f3b90ebc3cb88b53b2ecd8af5c162b1a281b4c0017e0"
+    },
+    {
+      "stage": "observed_baselines",
+      "label": "observed_W007__window_cost",
+      "task_id": 7,
+      "mat_sha256": "0f2f34425d223e03213c95affbb8d2d8bfc836d06ea58ea68cda23e1dad4f369",
+      "csv_sha256": "e6629a98b9dd97ad45d3defbb733237272a9e6c9d241a30d09dec6fe1f028bdb"
+    }
+  ],
+  "verified_uncommitted_mats": [
+    {
+      "stage": "ablations",
+      "label": "observed_W007__request_replay",
+      "task_id": 16,
+      "mat_sha256": "3fa6a3de9771f1d5566a5a89b1f0b458f034742b717c26b796f5d2dbd5408898",
+      "complete_mat_verified": true,
+      "states": [
+        60001,
+        14
+      ],
+      "motion_updates": 6000
+    }
+  ],
+  "numerical_acceptance_gate_unchanged": true,
+  "no_new_trajectories_from_other_attempts_or_probes": true,
+  "acceptance_provenance_update_required": "The existing final report counts only DONE log lines and must also audit verified same-manifest skip/recovery events after an authorized interruption"
+}

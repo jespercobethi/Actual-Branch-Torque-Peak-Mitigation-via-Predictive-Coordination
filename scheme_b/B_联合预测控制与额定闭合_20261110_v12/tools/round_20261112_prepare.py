@@ -1,0 +1,15 @@
+from common import *
+from storage_no_C import *
+import shutil
+RID='round_20261112_r1';RP=ROOT/'reports'/RID;EP=ROOT/'evidence'/RID;RP.mkdir(exist_ok=False);EP.mkdir(exist_ok=False)
+pause=read(ROOT/'config/experiment_pause_20261111.json');assert pause['status']=='USER_PAUSED';write(EP/'pause_before_resume.json',pause)
+choice=read(ROOT/'reports/shortdelay_screen_decisions.json')['selected'];assert choice['qualified'] and choice['variant']=='shortdelay_s900'
+bundle=read(ROOT/'evidence/shortdelay_build.json');build=next(q for q in bundle['builds'] if q['name']==choice['variant']);assert sha(build['exe'])==build['sha256']
+for q in read(ROOT/'evidence/shortdelay_source_freeze.json')['files']:assert sha(q['path'])==q['sha256']
+baseline=read(ROOT/'evidence/window_cost_build.json');assert sha(baseline['exe'])==baseline['sha256'] and read(ROOT/'reports/window_cost_equivalence96.json')['all_pass']
+storage=storage_config();W=output_path(Path(storage['future_work_root'])/'B_acceptance_shortdelay_20261112_r1');assert not W.exists();assert shutil.disk_usage(W.anchor).free>40*2**30;W.mkdir(parents=True)
+files=[ROOT/'reports/shortdelay_screen_decisions.json',ROOT/'reports/shortdelay_screen_metrics.csv',ROOT/'evidence/shortdelay_build.json',ROOT/'evidence/shortdelay_source_freeze.json',ROOT/'evidence/window_cost_build.json',ROOT/'reports/window_cost_equivalence96.json',ROOT/'reports/80A_200rpm_200V_设计级条件仿真验收证书_v3.json']
+plan=dict(utc=utc(),round_id=RID,work=str(W),reports=str(RP),evidence=str(EP),policy=choice['variant'],build=build,baseline=baseline,screen_folder=str(Path(bundle['work'])/'screen'),policy_source_freeze=str(ROOT/'evidence/shortdelay_source_freeze.json'),selected_before_this_round=True,one_policy_one_round_only=True,no_actor_or_gate_tuning_after_round_start=True,budget_expected_GiB=[17,26],budget_reserve_GiB=30,minimum_E_free_GiB=10,seed_bases=dict(calibration=3398100,primary=3398200,stress=3398300),counts=dict(calibration=24,primary=80,stress=16),new_independent_data_must_follow_old96_joint_pass=True,performance_gates='Originalevaluate_gates.py unchanged; alloriginalandadditionalnondegradationgates',runtime=dict(p99_ms=.8,max_ms=1,case_ids=['V003','V007','V039','V067','S003','S011'],trials_per_case=2,all_first_cycles_included=True,filter_outliers=False,retry_select_best=False,hardware_WCET=False),no_new_FEA=True,original_Mf_resource_PI_task_information_contract_unchanged=True,new_experimental_outputs_only_D_E=True,frozen_context=[dict(path=str(p),sha256=sha(p)) for p in files],E_free_before_bytes=shutil.disk_usage(W.anchor).free,source_C_workspaces_absent=all(not Path(q['old']).exists() for q in storage['path_mappings']))
+assert plan['source_C_workspaces_absent'];write(ROOT/'config'/f'{RID}.json',plan);write(EP/'round_start.json',plan)
+pause.update(status='ACTIVE_BY_USER_ONE_ROUND',resume_utc=utc(),resume_request='一轮完成剩余验证：约17–26 GiB，建议E盘预留30 GiB。先完成这个',active_round=RID,scope='Completeonefrozenpolicyverificationround; do notstartanotheroptimizationround');write(ROOT/'config/experiment_pause_20261111.json',pause)
+print('RESUMED_ONE_ROUND '+str(W),flush=True)

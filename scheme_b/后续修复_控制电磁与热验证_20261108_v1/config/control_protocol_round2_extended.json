@@ -1,0 +1,86 @@
+{
+  "version": "B_remaining_repair_round2",
+  "date_jst": "2026-11-08",
+  "scope": "Hypothetical original M_f model; new conditional design is a separate track",
+  "nodes_s": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "limit_Nm": 80000,
+  "development_rounds_max": 2,
+  "development_cases": 32,
+  "first_batch_cases": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "variants": [
+    "window_cost",
+    "fixed_total_minimax",
+    "task_first_minimax"
+  ],
+  "first_round_variants": [
+    "window_cost",
+    "task_first_minimax"
+  ],
+  "controller_information": [
+    "measured motor angles/speeds/dq currents/blade angle and speed",
+    "received current-reference capacity report",
+    "nominal parameters",
+    "raw current reference"
+  ],
+  "forbidden": [
+    "true plant parameters",
+    "future load/capacity events",
+    "true branch torque",
+    "future baseline commands"
+  ],
+  "minimax": {
+    "secondary_headroom_Nm": 20,
+    "output_nominal_guard_only": true,
+    "predictor": "existing nominal 11-state finite current-bandwidth model",
+    "total_policy": "same-state baseline total preserved exactly",
+    "solver": "linprog epigraph then existing convex polygon quadratic tie-break"
+  },
+  "new_validation_allowed": false,
+  "protection_track": "separate explicitly changed-plant scenario, never compared to unprotected baseline as controller gain",
+  "old_gates_unchanged": true,
+  "round": 2,
+  "changes": [
+    "nominal complementary elastic/momentum prediction estimate",
+    "same-state commanded-current peak guard",
+    "minimax only above 70 percent of 80 kNm research boundary"
+  ],
+  "activation_peak_fraction": 0.7,
+  "same_state_current_guard": true,
+  "trigger": "Round1 D001 actual current +4.26%, D003 peak +1.25%; no final validation observed",
+  "extension": "Same frozen round2 algorithm, remaining pre-registered DEVELOPMENT tasks only"
+}

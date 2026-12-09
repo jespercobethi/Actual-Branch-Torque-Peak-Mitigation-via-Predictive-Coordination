@@ -1,0 +1,47 @@
+{
+  "status": "NEW_V5_STRUCTURAL_DEVELOPMENT_FROZEN_BEFORE_RUN",
+  "utc": "2026-11-09T14:52:27.063229+00:00",
+  "authorization": "User renewed continue while original annotation optimization remains active. V4finite19candidate study is closed with all114changed trajectories retained; V5is a separate declared stage.",
+  "base": "Observed observer_60, fixed original handoff actor/allocator; no resource or external reference change",
+  "gains": [
+    0.5,
+    1.0
+  ],
+  "horizon_s": 0.03,
+  "predicted_state": "Nominal11state fixed held-input model; complementary initial torque and existing fast measured blade-load estimate",
+  "floor": "min(-.05deg/s,clipped current RAWreference speed+original position_gain*(RAWreference_angle-measured_beta)); permits legitimate return toward target",
+  "correction": "gain*max(0,floor-predicted_beta_dot)/nominal_beta_dot_sensitivity_along_capacity_share; ORIGINALcommand-impulse/capacity/slewlimits still applied; record residual infeasibility",
+  "new_online_information": false,
+  "inactive_velocity_forecast_recorded_as_unknown_not_zero": true,
+  "forbidden": [
+    "true plant parameters",
+    "true branch torque",
+    "future external schedules",
+    "offline comparator trajectories"
+  ],
+  "pilot_cases": [
+    "S001",
+    "S005",
+    "S009",
+    "S013",
+    "V039",
+    "V067"
+  ],
+  "zero_gain_regression_cases": [
+    "S001"
+  ],
+  "screening": "Advance each candidate only if all per-case original task/peak/current/share/reversal/excess/numerical gates pass on6. Do not substitute the4representatives for the formal heavy subgroup.",
+  "selected_development": "Run all remaining observedS16 andV80 for eligible candidates, compare formal4stress-heavy cases and20random-heavy cases under original gates. Select among jointlypassing candidates by stress-heavy gain,then primary-heavygain,then smaller guard gain. No further gain tuning.",
+  "maximum_observed_development_trajectories": 193,
+  "stop_without_adoption_if_no_jointly_eligible": true,
+  "current_new40_interval_tasks_not_used_for_control_development": true,
+  "new_policy_requires_new_calibration_and_independent_validation": true,
+  "future_locked_seed_bases": {
+    "calibration": 3396100,
+    "primary80": 3396200,
+    "stress16": 3396300
+  },
+  "original_thresholds_unchanged": true,
+  "nominal_velocity_projection_not_physical_safety_certificate": true,
+  "source_original_actor_sha256": "0025766b77d2a4e69f9c5d303f2b87cb018a864197bc0b89ff01535d5d83b658"
+}

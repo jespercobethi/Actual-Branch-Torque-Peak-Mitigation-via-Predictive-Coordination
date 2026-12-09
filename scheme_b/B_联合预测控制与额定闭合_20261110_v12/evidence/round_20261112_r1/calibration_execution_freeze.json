@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-11T16:11:50.297486+00:00",
+  "before_outcomes": true,
+  "planned": [
+    [
+      "K",
+      24,
+      "calibration",
+      3398100
+    ]
+  ],
+  "policy_sha256": "1858dc7105abe58279d21be2015ce23257fce37c119a9a7c4d70bb9454416046",
+  "entry_sha256": "188677353a7c33762dcb4e3fec487cc01b508edf842d5767ba12fb1ca305f369",
+  "variants": [
+    "window_cost",
+    "shortdelay_s900"
+  ],
+  "metric_evaluator_sha256": "6147a04932d08de4581bf7beb23b906ed4744a112a7fbd7c49001a2500548fe4",
+  "original_gates_and_tolerances_unchanged": true,
+  "calibration_rule": "max(originalmargin,1.10*maximumheldnodeabsoluteerror+1Nm); diagnosticsonly"
+}

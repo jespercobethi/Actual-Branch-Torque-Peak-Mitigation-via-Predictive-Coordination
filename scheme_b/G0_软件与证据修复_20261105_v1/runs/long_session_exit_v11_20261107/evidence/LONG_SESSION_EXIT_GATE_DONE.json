@@ -1,0 +1,65 @@
+{
+  "verification_source_hashes_match": true,
+  "producer_and_config_hashes_match": true,
+  "native_vendor_root_cause_resolved": false,
+  "protocol_sha256": "a06baf18ed485e3e67266c3d81d4bb292b7d14e45413d8c87c8c5db0f32c3209",
+  "required_exit_codes": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "full_G0_pass": false,
+  "status": "DECLARED_LONG_SESSION_NUMERICAL_AND_EXIT_GATE_PASS",
+  "legacy_short_process_route_supported": false,
+  "processes": [
+    {
+      "timeout": false,
+      "finished_utc": "2026-11-07T10:31:51.4889934Z",
+      "started_utc": "2026-11-07T08:50:22.4222223Z",
+      "expected_exit_code": 0,
+      "name": "full_numerical_producer",
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\long_session_exit_v11_20261107\\logs\\long_producer.log",
+      "pid": 38908
+    },
+    {
+      "timeout": false,
+      "finished_utc": "2026-11-07T10:38:55.3382611Z",
+      "started_utc": "2026-11-07T10:31:51.5318378Z",
+      "expected_exit_code": 0,
+      "name": "readback_1",
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\long_session_exit_v11_20261107\\logs\\readback_1.log",
+      "pid": 34608
+    },
+    {
+      "timeout": false,
+      "finished_utc": "2026-11-07T10:45:47.2031253Z",
+      "started_utc": "2026-11-07T10:38:55.4091770Z",
+      "expected_exit_code": 0,
+      "name": "readback_2",
+      "exit_code": 0,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\long_session_exit_v11_20261107\\logs\\readback_2.log",
+      "pid": 42376
+    },
+    {
+      "timeout": false,
+      "finished_utc": "2026-11-07T10:45:59.3468659Z",
+      "started_utc": "2026-11-07T10:45:47.2715953Z",
+      "expected_exit_code": 1,
+      "name": "expected_error",
+      "exit_code": 1,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\long_session_exit_v11_20261107\\logs\\expected_error.log",
+      "pid": 26944
+    }
+  ],
+  "completed_utc": "2026-11-07T10:45:59.3966027Z",
+  "actual_exit_codes": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "manifest_id": "2bc07a057374aa0a135a8e136907822dbc4e880a81ae5987160987e12a62f9a4"
+}

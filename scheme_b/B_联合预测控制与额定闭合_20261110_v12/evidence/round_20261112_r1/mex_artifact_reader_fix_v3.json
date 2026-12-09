@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-11T16:26:15.077065+00:00",
+  "cause": "Thedevelopmentartifactarraymixesreusedandnewrecordswithdifferentfields; R2021bdecodesitasacellarray. PreviousreplaystoppedbeforeMEXcall.",
+  "repair": "Providehomogeneous6expectedartifactrecords, exactsamefiles/cases/SHA, andcheckSHAbeforeread",
+  "actor_binary_or_source_or_parameters_or_metrics_changed": false,
+  "all_failed_harness_attempts_retained": true,
+  "files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\src\\+bround20261112\\test_mex_session_v3.m",
+      "sha256": "1020732ea2a472d522481ec942401d8e20597b23b5b43136e514b8c3bb735ccb"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\evidence\\round_20261112_r1\\mex_expected_frames_v3.json",
+      "sha256": "55f140ace2fba4cda4313eb854ee3d1a7bfe5d9c019d33e4769b771de260b453"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\tools\\round_20261112_r1_mex_session1_v3_entry.m",
+      "sha256": "2dbd66fdb8b3f02417b25acb4c67db51e75db2f118aadac4dbc857d666597a7f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\tools\\round_20261112_r1_mex_session2_v3_entry.m",
+      "sha256": "7daba6bfeb16ef6d23f76a5da1b9db77f1fa087f146cfbd8b5e698000279aa8c"
+    }
+  ]
+}

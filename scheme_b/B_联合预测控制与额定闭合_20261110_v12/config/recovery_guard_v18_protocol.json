@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-10T16:56:12.398751+00:00",
+  "before_outcomes": true,
+  "reason": "V17new96reached5percent but failed current/track/reverse gates; retain failure and retire split",
+  "early_activation": "Only when a currently received branch capacity is<99.9percent nominal. With full nominal capacities all interventions remain off and actor is exact originalwindow_cost.",
+  "recovery": "If raw reference requires forward motion and measured blade speed<-fraction*nominalmaxRate, smoothly raise shaped total toward current slew-box upper sum, still clipped to the ORIGINAL executed impulse account.",
+  "reverse_start_max_rate_fractions": [
+    0.25,
+    0.4
+  ],
+  "reverse_ramp_max_rate_fraction": 0.05,
+  "recovery_action_blends": [
+    0.5,
+    1.0
+  ],
+  "early_util": 0.675,
+  "lead_fraction": 1.0,
+  "protected_minimax_blend": 0.75,
+  "no_new_sensor_true_parameter_future_or_offline_baseline": true,
+  "resources_PI_task_and_original_ledger_bounds_unchanged": true,
+  "maximum_old_pilot": 24,
+  "maximum_counterexample_regression": 8,
+  "maximum_old96extension": 384,
+  "prior_failed96_not_fresh_validation": true,
+  "new_independent_seeds_locked": [
+    3397100,
+    3397200,
+    3397300
+  ]
+}

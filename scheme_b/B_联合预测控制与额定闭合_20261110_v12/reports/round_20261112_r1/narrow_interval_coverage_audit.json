@@ -1,0 +1,100 @@
+{
+  "utc": "2026-11-11T16:41:08.725000+00:00",
+  "selected_nodes": 23495,
+  "selected_nodes_by_domain": {
+    "within": 22405,
+    "outside": 610,
+    "unknown": 480
+  },
+  "uncovered_nodes": 10,
+  "uncovered_by_domain": {
+    "within": 10,
+    "outside": 0,
+    "unknown": 0
+  },
+  "failures": [
+    {
+      "case": "V059",
+      "start_s": 2.653,
+      "horizon_ms": 20,
+      "context": 1,
+      "scope": "within",
+      "maximum_outside_Nm": 482.6306274108683
+    },
+    {
+      "case": "V059",
+      "start_s": 2.653,
+      "horizon_ms": 30,
+      "context": 1,
+      "scope": "within",
+      "maximum_outside_Nm": 794.7271858714957
+    },
+    {
+      "case": "V059",
+      "start_s": 3.1950000000000003,
+      "horizon_ms": 20,
+      "context": 2,
+      "scope": "within",
+      "maximum_outside_Nm": 298.0927212396855
+    },
+    {
+      "case": "V059",
+      "start_s": 3.1950000000000003,
+      "horizon_ms": 30,
+      "context": 2,
+      "scope": "within",
+      "maximum_outside_Nm": 779.3796631123332
+    },
+    {
+      "case": "S003",
+      "start_s": 1.727,
+      "horizon_ms": 10,
+      "context": 2,
+      "scope": "within",
+      "maximum_outside_Nm": 71.39957423465239
+    },
+    {
+      "case": "S003",
+      "start_s": 2.625,
+      "horizon_ms": 1,
+      "context": 2,
+      "scope": "within",
+      "maximum_outside_Nm": 142.38366703380598
+    },
+    {
+      "case": "S003",
+      "start_s": 2.625,
+      "horizon_ms": 5,
+      "context": 2,
+      "scope": "within",
+      "maximum_outside_Nm": 39.80975217458035
+    },
+    {
+      "case": "S016",
+      "start_s": 4.175,
+      "horizon_ms": 1,
+      "context": 1,
+      "scope": "within",
+      "maximum_outside_Nm": 847.072524796316
+    },
+    {
+      "case": "S016",
+      "start_s": 4.175,
+      "horizon_ms": 5,
+      "context": 1,
+      "scope": "within",
+      "maximum_outside_Nm": 559.3848029204555
+    },
+    {
+      "case": "S016",
+      "start_s": 4.2,
+      "horizon_ms": 1,
+      "context": 1,
+      "scope": "within",
+      "maximum_outside_Nm": 478.1772116130304
+    }
+  ],
+  "outer_union_uncovered": 0,
+  "calibration_or_gamma_or_domain_changed_after_validation": false,
+  "finite_replay_scope_not_global_guarantee": true
+}

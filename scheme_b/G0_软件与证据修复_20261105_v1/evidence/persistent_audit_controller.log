@@ -1,0 +1,24 @@
+READONLY_AUDIT frozen=8/176 fresh_pairs=8
+READONLY_AUDIT frozen=16/176 fresh_pairs=16
+READONLY_AUDIT frozen=24/176 fresh_pairs=24
+READONLY_AUDIT frozen=32/176 fresh_pairs=32
+READONLY_AUDIT frozen=40/176 fresh_pairs=40
+READONLY_AUDIT frozen=48/176 fresh_pairs=48
+READONLY_AUDIT frozen=56/176 fresh_pairs=56
+READONLY_AUDIT frozen=64/176 fresh_pairs=64
+READONLY_AUDIT frozen=72/176 fresh_pairs=72
+READONLY_AUDIT frozen=80/176 fresh_pairs=80
+READONLY_AUDIT frozen=88/176 fresh_pairs=88
+READONLY_AUDIT frozen=96/176 fresh_pairs=96
+READONLY_AUDIT frozen=104/176 fresh_pairs=104
+READONLY_AUDIT frozen=112/176 fresh_pairs=112
+READONLY_AUDIT frozen=120/176 fresh_pairs=120
+READONLY_AUDIT frozen=128/176 fresh_pairs=128
+READONLY_AUDIT frozen=136/176 fresh_pairs=136
+READONLY_AUDIT frozen=144/176 fresh_pairs=144
+READONLY_AUDIT frozen=152/176 fresh_pairs=152
+READONLY_AUDIT frozen=160/176 fresh_pairs=160
+READONLY_AUDIT frozen=168/176 fresh_pairs=168
+READONLY_AUDIT frozen=176/176 fresh_pairs=176
+{"status": "NUMERICAL_ARRAY_SUBGATE_PASS_OVERALL_G0_OPEN", "frozen_trajectories": 176, "frozen_guard_validation_trajectories": 64, "frozen_legacy_false_tight_feasible": 9974, "frozen_legacy_false_raw_feasible": 840, "fresh_trajectories_compared": 176, "physical_array_checks": 2992, "controller_array_checks": 2816, "nonexact_arrays": 0, "fresh_diagnostic_mismatches": 0, "fresh_new_false_feasible": 0, "physical_or_control_parameters_retuned": false, "persistent_single_process_production": true, "individual_simulation_exit_codes_assessed": false, "process_exit_stability_verified": false, "full_176_rerun_completed": true, "full_G0_pass": false, "evidence_scope": "Independent exact array and diagnostic comparison of all 176 fresh persistent-session trajectories. Overall G0 remains open because process exit stability is not assessed.", "finished_utc": "2026-11-07T06:00:48.033021+00:00"}
+{"status": "NUMERICAL_SUBGATE_PASS_NATIVE_EXIT_GATE_OPEN", "manifest_id": "1e66f5f80e07a65f4f66abe28d47e64b00a6435343a91de712c9944d04431644", "trajectories": 176, "physical_array_checks": 2992, "controller_array_checks": 2816, "all_signal_arrays_exact": true, "non_diagnostic_metric_checks": 16544, "non_diagnostic_metric_mismatches": 0, "corrected_diagnostic_metric_changes": 379, "diagnostic_mismatches": 0, "reproduced_legacy_tight_false_feasible": 9974, "reproduced_legacy_raw_false_feasible": 840, "new_false_feasible": 0, "controller_checks": 214, "window_audits": 104, "derived_checks": 1205, "derived_all_passed": true, "producer_source_and_configuration_hashes_match": true, "production_mode": "Single persistent original MATLAB session, JVM enabled, no automatic exit", "individual_worker_exit_stability_assessed": false, "native_process_exit_gate_closed": false, "full_G0_pass": false, "performance_improvement_claimed": false, "electromagnetic_design_complete": false, "thermal_rating_complete": false, "completed_utc": "2026-11-07T06:00:54.310269+00:00"}

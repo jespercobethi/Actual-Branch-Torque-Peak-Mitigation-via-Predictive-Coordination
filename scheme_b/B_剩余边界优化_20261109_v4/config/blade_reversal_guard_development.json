@@ -1,0 +1,46 @@
+{
+  "status": "DECLARED_BEFORE_FINAL_GUARD_FAMILY",
+  "utc": "2026-11-09T09:19:25.388563+00:00",
+  "gains_s_inv": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "activation_protocol": "config/observer_60.json",
+  "measured_velocity_threshold_deg_s": -0.05,
+  "velocity_average": "Existing causal5sample blade-history buffer; no new sensor or true parameter",
+  "formula": "Only during active shaping: shaped += gain*J_nominal*max(0,-mean(beta_dot_history)-0.05*pi/180), then ORIGINAL impulse account, capacity and physical slew clipping",
+  "pilot_cases": [
+    "S001",
+    "S005",
+    "S009",
+    "S013",
+    "V039",
+    "V067"
+  ],
+  "pilot_trajectories": 24,
+  "zero_guard_regression": 1,
+  "selection": "All original noninferiority gates plus >=5% four-representative stress mean reduction. Choose maximum reduction among eligible gains, with smaller gain on an exact tie. No further tuning.",
+  "optional_selected_stress_cases": [
+    "S002",
+    "S003",
+    "S004",
+    "S006",
+    "S007",
+    "S008",
+    "S010",
+    "S011",
+    "S012",
+    "S014",
+    "S015",
+    "S016"
+  ],
+  "family_and_extension_maximum": 37,
+  "total_control_development_cap_including_two_zero_regressions": 128,
+  "measured_reversal_guard_is_not_a_hard_velocity_certificate": true,
+  "resource_or_reference_changes": false,
+  "new_independent_validation": false,
+  "no_new_candidates_after_this_family": true,
+  "past_15_candidates_retained_and_rejected": true
+}

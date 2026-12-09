@@ -1,0 +1,67 @@
+{
+  "utc": "2026-11-10T17:03:47.252007+00:00",
+  "builds": [
+    {
+      "name": "bounded_m25",
+      "enabled": true,
+      "margin": 0.0025,
+      "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\bounded_m25.exe",
+      "sha256": "f91f6e95092bff41cf69c9b1f6a59f0a90c41629aa1d0e80c99e0513d8339ee9",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=.675",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=1",
+        "-DV6_BLEND=.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV18_REVERSE=.2",
+        "-DV18_RECOVERY=1",
+        "-DV21_MARGIN=0.0025",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\bounded_margin_simulator.c",
+        "-o",
+        "E:\\B_joint_prediction_rating_20261110_v12\\build\\bounded_m25.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "bounded_m50",
+      "enabled": true,
+      "margin": 0.005,
+      "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\bounded_m50.exe",
+      "sha256": "b5aa7eaf8de2465339f8d949fb95c7a480ecb0492e952a8c23fdfb00b87c0e8e",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=.675",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=1",
+        "-DV6_BLEND=.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV18_REVERSE=.2",
+        "-DV18_RECOVERY=1",
+        "-DV21_MARGIN=0.005",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\bounded_margin_simulator.c",
+        "-o",
+        "E:\\B_joint_prediction_rating_20261110_v12\\build\\bounded_m50.exe"
+      ],
+      "actual_exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-13T03:00:50.028973+00:00",
+  "before_outcomes": true,
+  "current_Ipk_A": 80.0,
+  "frozen_copper_C": 120.0,
+  "reserve_C": 1.0,
+  "equation": "i_j^2=Ipk^2/2*(1+cos(2theta+2delta_j)); theta_T=theta0+theta_cos*cos2theta+theta_sin*sin2theta",
+  "exact_maximum": "max_theta theta_T_cell = theta0 + hypot(theta_cos,theta_sin)",
+  "domain": "Balanced three-wire sinusoidal-current vector at fixed zero-speed electrical angle; each phase current<=80A",
+  "old_all_three_phase_peaks": "Retain as generic independent-phase source bound, not the tight balanced-current bound",
+  "temperature_limit_C": 120.0,
+  "ambient_C": 40.0,
+  "real_thermal_rating_pass": false
+}

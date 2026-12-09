@@ -1,0 +1,65 @@
+{
+  "status": "STANDALONE_C_RUNTIME_EQUIVALENCE_AND_FIRST_PERIOD_INCLUSIVE_TIMING_PASS",
+  "backend": "WINDOWS_FIXED_MEMORY_C_REPLAY_PROTOTYPE",
+  "same_frozen_control_equations": true,
+  "controller_or_monitor_gains_changed": false,
+  "trials": [
+    {
+      "trial": 1,
+      "p99_ms": 0.004000008106,
+      "maximum_ms": 0.1996999979,
+      "first_period_ms": 0.002900004387,
+      "second_instance_first_period_ms": 0.003300011158,
+      "pass_": true
+    },
+    {
+      "trial": 2,
+      "p99_ms": 0.003699958324,
+      "maximum_ms": 0.2710999846,
+      "first_period_ms": 0.002799987793,
+      "second_instance_first_period_ms": 0.003000020981,
+      "pass_": true
+    },
+    {
+      "trial": 3,
+      "p99_ms": 0.003700017929,
+      "maximum_ms": 0.2250000238,
+      "first_period_ms": 0.002900004387,
+      "second_instance_first_period_ms": 0.002699971199,
+      "pass_": true
+    }
+  ],
+  "measured_periods": 30000,
+  "p99_ms": 0.003799974918,
+  "maximum_ms": 0.2710999846,
+  "mean_ms": 0.002361673393018367,
+  "first_periods_excluded": 0,
+  "outliers_removed": 0,
+  "numeric_diagnostics_consumed_in_all_trials": true,
+  "gateways_noinline": true,
+  "compiler_memory_barrier": true,
+  "priority_or_affinity_changes": false,
+  "equivalence": {
+    "status": "STANDALONE_FROZEN_EQUATION_REPLAY_COMPLETE",
+    "equivalence_pass": true,
+    "outer_replay_updates": 10000,
+    "current_replay_updates": 100000,
+    "maximum_iq_difference_A": 8.494538406011998e-11,
+    "maximum_actor_prediction_difference_Nm": 3.338936949148774e-08,
+    "maximum_monitor_prediction_difference_Nm": 3.343302523717284e-08,
+    "maximum_physical_voltage_difference_V": 2.482840599782321e-10,
+    "measured_updates": 30000,
+    "warmup_updates": 10000,
+    "all_first_periods_included": true,
+    "MATLAB_pipeline_relabelled": false,
+    "hardware_WCET_certified": false
+  },
+  "hardware_WCET_certified": false,
+  "MATLAB_producer_exit_failure_relabelled": false,
+  "limitations": [
+    "Replay inputs are frozen hypothetical MATLAB sensor/actuator traces",
+    "Numerical plantODE and physical ADC/PWM/bus hardware are outside the timer",
+    "Single-thread serial prototype; concurrency/interrupt behavior unverified",
+    "This exported backend does not repair the nativeMATLAB producer exit defect"
+  ]
+}

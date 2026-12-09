@@ -1,0 +1,47 @@
+{
+  "checks": 10,
+  "passed": 10,
+  "scope": "Runtime provenance and rejection checks; fixtures contain no executable software and no simulated trajectories",
+  "details": [
+    {
+      "name": "Live runtime identifies the installed R2021b and eight critical files",
+      "passed": true
+    },
+    {
+      "name": "Identity survives JSON round trip without changing its signed text",
+      "passed": true
+    },
+    {
+      "name": "Relocation is detectable even when executable bytes match",
+      "passed": true
+    },
+    {
+      "name": "Solver mutation changes runtime identity",
+      "passed": true
+    },
+    {
+      "name": "Real acceptance entry rejects changed solver before spawning MATLAB",
+      "passed": true
+    },
+    {
+      "name": "Missing required solver is rejected",
+      "passed": true
+    },
+    {
+      "name": "Real resume entry rejects a different manifest before spawning MATLAB",
+      "passed": true
+    },
+    {
+      "name": "Real resume entry rejects a changed preference-isolation policy before spawning MATLAB",
+      "passed": true
+    },
+    {
+      "name": "Real resume entry rejects a changed startup entry mode before spawning MATLAB",
+      "passed": true
+    },
+    {
+      "name": "All three production PowerShell files parse",
+      "passed": true
+    }
+  ]
+}

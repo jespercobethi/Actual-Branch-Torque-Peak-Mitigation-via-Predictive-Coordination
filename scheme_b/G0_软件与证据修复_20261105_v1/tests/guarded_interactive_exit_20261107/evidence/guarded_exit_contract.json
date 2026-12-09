@@ -1,0 +1,15 @@
+{
+  "native_nonzero_exit_not_overridden": true,
+  "preference_mode": "fresh_per_process",
+  "launch_options": [
+    "-wait",
+    "-nojvm",
+    "-nodesktop",
+    "-nosplash",
+    "-r"
+  ],
+  "exit_route": "Explicit quit(code,force), with try/catch forwarding every MATLAB exception to exit 1",
+  "first_retested_task": "development_D001__govern_full",
+  "scientific_parameters_changed": false,
+  "scope": "Launch/exit diagnostic only, not G0 acceptance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "tool_receipt",
+  "step": "test_short_client_bridge",
+  "command": "runtime/test_short_clients.ps1",
+  "status": "passed",
+  "exit_status": 0,
+  "retries_used": 0,
+  "input_sha256": {
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\runtime\\broker_loop.m": "8fe7b53fbc4ced4b395cc324a919ccd247bee1c12e01a63867048471f14f2d91",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\runtime\\client.py": "73456a3b9ffa6b2c7372df49a508c677caa1e74e04d44f6f072e35913b2a8a54",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\后续修复_控制电磁与热验证_20261108_v1\\evidence\\short_client_test_receipt.json": "6d61825611d3a628ddb5adaa3c356ffcaa73ddae270dce788dc1fafe8db2a01a"
+  },
+  "gate_tokens": [
+    "BRIDGE_SMOKE_PASS",
+    "LEGACY_NATIVE_FAULT_OPEN"
+  ]
+}

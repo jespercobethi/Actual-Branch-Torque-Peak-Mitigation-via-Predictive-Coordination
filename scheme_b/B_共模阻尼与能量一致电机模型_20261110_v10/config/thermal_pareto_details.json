@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-10T08:35:27.581209+00:00",
+  "Schur_formula": "theta_w=(A_noncu+R_eff*P0)/(1-kappa*R_eff); R_eff=1/(Ga*cooling)+R11+1/Gw",
+  "target_constraint": "a/Ga+b/Gw<=c with a=(sum(other)+Pc_at_limit)/cooling, b=Pc_at_limit, c=theta_limit-R11*(Ps+Pc_at_limit)-R12*Pr",
+  "dominance": "Positive source/network: minimum cooling and maximum loss are worst; verify every one of the nine combinations numerically anyway",
+  "cost_proxy": "Gw/18+Ga/12, units normalized; not identified manufacturing cost",
+  "nonlinear_program_replaced_with_separable_convex_constraint": true
+}

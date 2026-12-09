@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-10T03:53:41.241072+00:00",
+  "development_actual_exit": 0,
+  "development_clean_shutdown": false,
+  "development_exit_errors": "Settings unidentified in exit; numeric inputs retained and zero-gain physical regression exact",
+  "interval_v1_actual_exit": 1,
+  "interval_v1_cause": "Vectorized exporter called interp1 on a single-row constant capacity schedule; zero new interval trajectories executed",
+  "fix": "New v2 exporter explicitly replicates the constant schedule, preserves scalar scenario_at comparisons; all failed sources/receipts retained",
+  "native_heap_root_cause_proven": false
+}

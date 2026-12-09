@@ -1,0 +1,127 @@
+{
+  "status": "OBSERVED_DEVELOPMENT_DESCRIPTIVE_COMPARISON",
+  "utc": "2026-11-10T11:28:03.186833+00:00",
+  "best": "lead_f1000_p1",
+  "cohorts": [
+    {
+      "cohort": "stress",
+      "tasks": 16,
+      "baseline_completion": 16,
+      "retained_completion": 16,
+      "candidate_completion": 16,
+      "candidate_tail": 16,
+      "metrics": {
+        "tau_peak_Nm": {
+          "paired_observed": 16,
+          "baseline_mean": 82025.0748217449,
+          "retained_actor_mean": 79573.83552816979,
+          "candidate_mean": 78570.86243336981
+        },
+        "angle_rmse_deg": {
+          "paired_observed": 16,
+          "baseline_mean": 0.6031142359938104,
+          "retained_actor_mean": 0.5870395794763067,
+          "candidate_mean": 0.5863889762034264
+        },
+        "completion_confirmed_s": {
+          "paired_observed": 16,
+          "baseline_mean": 4.7818375,
+          "retained_actor_mean": 4.914206249999999,
+          "candidate_mean": 4.913737500000001
+        },
+        "tail_settled_confirmed_s": {
+          "paired_observed": 16,
+          "baseline_mean": 4.9374875,
+          "retained_actor_mean": 5.071149999999999,
+          "candidate_mean": 5.070675000000001
+        },
+        "current_peak_A": {
+          "paired_observed": 16,
+          "baseline_mean": 80.18245366049155,
+          "retained_actor_mean": 80.17962565339523,
+          "candidate_mean": 80.17881649237837
+        },
+        "capacity_share_rms_Nm": {
+          "paired_observed": 16,
+          "baseline_mean": 1603.3968559451819,
+          "retained_actor_mean": 1593.1418268517093,
+          "candidate_mean": 1572.9702621624888
+        },
+        "reverse_duration_s": {
+          "paired_observed": 16,
+          "baseline_mean": 1.06456875,
+          "retained_actor_mean": 0.8606624999999999,
+          "candidate_mean": 0.8606812500000001
+        },
+        "minimum_blade_speed_deg_s": {
+          "paired_observed": 16,
+          "baseline_mean": -4.134732502265397,
+          "retained_actor_mean": -4.088661528093,
+          "candidate_mean": -4.088541514857942
+        }
+      }
+    },
+    {
+      "cohort": "primary",
+      "tasks": 80,
+      "baseline_completion": 80,
+      "retained_completion": 80,
+      "candidate_completion": 80,
+      "candidate_tail": 80,
+      "metrics": {
+        "tau_peak_Nm": {
+          "paired_observed": 80,
+          "baseline_mean": 50352.84703999186,
+          "retained_actor_mean": 49136.89362907753,
+          "candidate_mean": 48952.43608874907
+        },
+        "angle_rmse_deg": {
+          "paired_observed": 80,
+          "baseline_mean": 0.12062749739552547,
+          "retained_actor_mean": 0.11970851402390799,
+          "candidate_mean": 0.11974624460323247
+        },
+        "completion_confirmed_s": {
+          "paired_observed": 80,
+          "baseline_mean": 3.4694625,
+          "retained_actor_mean": 3.3675474999999997,
+          "candidate_mean": 3.3661875
+        },
+        "tail_settled_confirmed_s": {
+          "paired_observed": 80,
+          "baseline_mean": 5.4873175,
+          "retained_actor_mean": 5.37536875,
+          "candidate_mean": 5.37398625
+        },
+        "current_peak_A": {
+          "paired_observed": 80,
+          "baseline_mean": 52.20645664566605,
+          "retained_actor_mean": 52.2043297582346,
+          "candidate_mean": 52.20450399017803
+        },
+        "capacity_share_rms_Nm": {
+          "paired_observed": 80,
+          "baseline_mean": 730.9028550468372,
+          "retained_actor_mean": 710.266596276907,
+          "candidate_mean": 711.9760178824101
+        },
+        "reverse_duration_s": {
+          "paired_observed": 80,
+          "baseline_mean": 0.8877862499999999,
+          "retained_actor_mean": 0.75769125,
+          "candidate_mean": 0.757765
+        },
+        "minimum_blade_speed_deg_s": {
+          "paired_observed": 80,
+          "baseline_mean": -0.9504827078670001,
+          "retained_actor_mean": -0.942317787184324,
+          "candidate_mean": -0.9431269427173955
+        }
+      }
+    }
+  ],
+  "new_independent_control_units": 0,
+  "changed_controller_adopted": false,
+  "censored_times_not_imputed": true,
+  "raw_tables_are_explicit_computed_metric_whitelists": true
+}

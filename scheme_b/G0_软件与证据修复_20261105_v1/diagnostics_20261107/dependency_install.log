@@ -1,0 +1,54 @@
+Collecting Pybag==2.2.16
+  Downloading pybag-2.2.16-py3-none-any.whl.metadata (4.1 kB)
+Collecting scipy
+  Using cached scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Collecting capstone>=4.0.2 (from Pybag==2.2.16)
+  Downloading capstone-5.0.9-py3-none-win_amd64.whl.metadata (3.4 kB)
+Collecting comtypes>=1.1.14 (from Pybag==2.2.16)
+  Downloading comtypes-1.4.17-py3-none-any.whl.metadata (7.8 kB)
+Collecting pywin32>=301 (from Pybag==2.2.16)
+  Downloading pywin32-312-cp312-cp312-win_amd64.whl.metadata (11 kB)
+Collecting win32more>=0.5.8 (from Pybag==2.2.16)
+  Downloading win32more-0.8.1-py3-none-any.whl.metadata (6.2 kB)
+Collecting numpy<2.8,>=2.0.0 (from scipy)
+  Using cached numpy-2.5.4-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting win32more-appsdk==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_appsdk-0.8.3-py2.py3-none-any.whl.metadata (97 bytes)
+Collecting win32more-core==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_core-0.8.7-py2.py3-none-any.whl.metadata (58 bytes)
+Collecting win32more-microsoft-graphics-win2d==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_graphics_win2d-0.8.1.4.0-py2.py3-none-any.whl.metadata (192 bytes)
+Collecting win32more-microsoft-web-webview2==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_web_webview2-0.8.1.0.4314.35-py2.py3-none-any.whl.metadata (257 bytes)
+Collecting win32more-microsoft-windows-sdk-contracts==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_windows_sdk_contracts-0.8.10.0.28000.2957-py2.py3-none-any.whl.metadata (136 bytes)
+Collecting win32more-microsoft-windows-sdk-win32metadata==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_windows_sdk_win32metadata-0.8.71.0.37-py2.py3-none-any.whl.metadata (215 bytes)
+Collecting win32more-microsoft-windows-wdk-win32metadata==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_windows_wdk_win32metadata-0.8.0.13.25-py2.py3-none-any.whl.metadata (219 bytes)
+Collecting win32more-microsoft-windowsappsdk==0.8.* (from win32more>=0.5.8->Pybag==2.2.16)
+  Downloading win32more_microsoft_windowsappsdk-0.8.2.6.4-py2.py3-none-any.whl.metadata (362 bytes)
+Downloading pybag-2.2.16-py3-none-any.whl (158 kB)
+Using cached scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+Downloading capstone-5.0.9-py3-none-win_amd64.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 2.0 MB/s eta 0:00:00
+Downloading comtypes-1.4.17-py3-none-any.whl (298 kB)
+Using cached numpy-2.5.4-cp312-cp312-win_amd64.whl (12.6 MB)
+Downloading pywin32-312-cp312-cp312-win_amd64.whl (6.9 MB)
+   ---------------------------------------- 6.9/6.9 MB 505.6 kB/s eta 0:00:00
+Downloading win32more-0.8.1-py3-none-any.whl (3.7 kB)
+Downloading win32more_appsdk-0.8.3-py2.py3-none-any.whl (12 kB)
+Downloading win32more_core-0.8.7-py2.py3-none-any.whl (29 kB)
+Downloading win32more_microsoft_graphics_win2d-0.8.1.4.0-py2.py3-none-any.whl (2.0 MB)
+   ---------------------------------------- 2.0/2.0 MB 565.7 kB/s eta 0:00:00
+Downloading win32more_microsoft_web_webview2-0.8.1.0.4314.35-py2.py3-none-any.whl (898 kB)
+   -------------------------------------- 898.3/898.3 kB 484.9 kB/s eta 0:00:00
+Downloading win32more_microsoft_windows_sdk_contracts-0.8.10.0.28000.2957-py2.py3-none-any.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 563.2 kB/s eta 0:00:00
+Downloading win32more_microsoft_windows_sdk_win32metadata-0.8.71.0.37-py2.py3-none-any.whl (4.1 MB)
+   ---------------------------------------- 4.1/4.1 MB 517.2 kB/s eta 0:00:00
+Downloading win32more_microsoft_windows_wdk_win32metadata-0.8.0.13.25-py2.py3-none-any.whl (264 kB)
+Downloading win32more_microsoft_windowsappsdk-0.8.2.6.4-py2.py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 613.9 kB/s eta 0:00:00
+Installing collected packages: win32more-core, win32more-microsoft-windows-sdk-contracts, win32more-appsdk, pywin32, numpy, comtypes, capstone, win32more-microsoft-windows-sdk-win32metadata, win32more-microsoft-web-webview2, scipy, win32more-microsoft-windowsappsdk, win32more-microsoft-windows-wdk-win32metadata, win32more-microsoft-graphics-win2d, win32more, Pybag
+Successfully installed Pybag-2.2.16 capstone-5.0.9 comtypes-1.4.17 numpy-2.5.4 pywin32-312 scipy-1.18.1 win32more-0.8.1 win32more-appsdk-0.8.3 win32more-core-0.8.7 win32more-microsoft-graphics-win2d-0.8.1.4.0 win32more-microsoft-web-webview2-0.8.1.0.4314.35 win32more-microsoft-windows-sdk-contracts-0.8.10.0.28000.2957 win32more-microsoft-windows-sdk-win32metadata-0.8.71.0.37 win32more-microsoft-windows-wdk-win32metadata-0.8.0.13.25 win32more-microsoft-windowsappsdk-0.8.2.6.4

@@ -1,0 +1,73 @@
+{
+  "requested_stage": "all",
+  "status": "FAILED",
+  "records": [
+    {
+      "status": "DONE",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\preflight_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:38:28.5992754+09:00",
+      "command": "prepare_g0_run('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v6_original_serial','D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/week3_20261026_v2');",
+      "exit_code": 0,
+      "phase": "preflight",
+      "pid": 32556,
+      "end": "2026-11-06T20:38:37.6321625+09:00"
+    },
+    {
+      "status": "DONE",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch1_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:38:38.3287061+09:00",
+      "command": "run_week4_batch('observed_baselines',1,8);",
+      "exit_code": 0,
+      "phase": "observed_baselines_batch1",
+      "pid": 8496,
+      "end": "2026-11-06T20:39:05.4031498+09:00"
+    },
+    {
+      "status": "DONE",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch2_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:39:05.4205329+09:00",
+      "command": "run_week4_batch('observed_baselines',2,8);",
+      "exit_code": 0,
+      "phase": "observed_baselines_batch2",
+      "pid": 34016,
+      "end": "2026-11-06T20:40:02.5764585+09:00"
+    },
+    {
+      "status": "DONE",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch3_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:40:02.5951037+09:00",
+      "command": "run_week4_batch('observed_baselines',3,8);",
+      "exit_code": 0,
+      "phase": "observed_baselines_batch3",
+      "pid": 31588,
+      "end": "2026-11-06T20:40:35.6734166+09:00"
+    },
+    {
+      "status": "DONE",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch4_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:40:35.6916990+09:00",
+      "command": "run_week4_batch('observed_baselines',4,8);",
+      "exit_code": 0,
+      "phase": "observed_baselines_batch4",
+      "pid": 8644,
+      "end": "2026-11-06T20:41:20.8091866+09:00"
+    },
+    {
+      "status": "FAILED",
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch5_1.log",
+      "worker": 1,
+      "start": "2026-11-06T20:41:20.8248451+09:00",
+      "command": "run_week4_batch('observed_baselines',5,8);",
+      "exit_code": -1073740940,
+      "phase": "observed_baselines_batch5",
+      "pid": 13592,
+      "end": "2026-11-06T20:42:14.9410583+09:00"
+    }
+  ],
+  "error": "Exception: D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\run_repair_pipeline.ps1:109\r\nLine |\r\n 109 |  … ount -gt 0){throw \"MATLAB phase $phase failed: $($failures -join '; ' …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | MATLAB phase observed_baselines_batch5 failed: worker 1 exit=-1073740940\r\n     | log=D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\runs\\full_regression_v6_original_serial\\logs\\observed_baselines_batch5_1.log\r\n\r\n"
+}

@@ -1,0 +1,324 @@
+{
+  "utc": "2026-11-13T10:01:40.014994+00:00",
+  "status": "PASS_INDEPENDENT_COMPILED_COENERGY_RK4_AND_V2_PORT_SOFTWARE_VALIDATION",
+  "Material_Passport": {
+    "mode": "run/validate",
+    "type": "deterministic synthetic software comparison",
+    "source": "new isolated C++ backend vs frozen Python v2 interface",
+    "verification_status": "VERIFIED"
+  },
+  "tests": [
+    {
+      "name": "compiled_python_field_electrical_288_inputs",
+      "passed": true,
+      "maximum_absolute_difference": 7.275957614183426e-12,
+      "input_count": 288
+    },
+    {
+      "name": "analytic_energy_identity_fixed_Tpm_and_separate_Tw",
+      "passed": true,
+      "maximum_residual_W": 2.7284841053187847e-12
+    },
+    {
+      "name": "compiled_Hessian_finite_difference",
+      "passed": true,
+      "maximum_H_difference": 1.7220686682195563e-13
+    },
+    {
+      "name": "compiled_Hessian_reciprocity",
+      "passed": true
+    },
+    {
+      "name": "compiled_explicit_angle_term_nonzero",
+      "passed": true
+    },
+    {
+      "name": "reject_Id_outside",
+      "passed": true,
+      "reason": "FIELD_DOMAIN_id_A: value=6; allowed=[-5,5]"
+    },
+    {
+      "name": "reject_Iq_outside",
+      "passed": true,
+      "reason": "FIELD_DOMAIN_iq_A: value=83; allowed=[-20,82]"
+    },
+    {
+      "name": "reject_speed_outside",
+      "passed": true,
+      "reason": "FIELD_DOMAIN_omega_rad_s: value=61; allowed=[-60,60]"
+    },
+    {
+      "name": "reject_temperature_outside",
+      "passed": true,
+      "reason": "FIELD_DOMAIN_temperature_C: value=121; allowed=[20,120]"
+    },
+    {
+      "name": "reject_variable_PM_T",
+      "passed": true,
+      "reason": "VARIABLE_PM_TEMPERATURE_REQUIRES_INDEPENDENT_PHYSICAL_POTENTIAL_DATUM"
+    },
+    {
+      "name": "reject_nonpositive_Hessian",
+      "passed": true,
+      "reason": "NONPOSITIVE_DIFFERENTIAL_ENERGY_HESSIAN"
+    },
+    {
+      "name": "linear_map_old_dq_derivative_limit",
+      "passed": true
+    },
+    {
+      "name": "linear_map_old_torque_and_energy_limit",
+      "passed": true
+    },
+    {
+      "name": "compiled_14state_rhs_matches_python",
+      "passed": true,
+      "maximum_absolute_difference": 2.2737367544323206e-13
+    },
+    {
+      "name": "100_sequential_RK4_steps_match_python",
+      "passed": true,
+      "maximum_state_difference": 3.552713678800501e-15
+    },
+    {
+      "name": "14state_total_energy_balance",
+      "passed": true,
+      "finite_difference_energy_rate_W": 90.02693389104088,
+      "net_input_W": 90.02693388888889,
+      "residual_W": 2.151992362087185e-09
+    },
+    {
+      "name": "compiled_bulk_driver_completes",
+      "passed": true,
+      "completed_steps": 200
+    },
+    {
+      "name": "bulk_driver_matches_python_v2",
+      "passed": true,
+      "maximum_state_difference": 3.469446951953614e-18
+    },
+    {
+      "name": "outer_sees_only_original_contract",
+      "passed": true
+    },
+    {
+      "name": "controller_public_values_are_immutable",
+      "passed": true
+    },
+    {
+      "name": "final_state_in_current_peak",
+      "passed": true
+    },
+    {
+      "name": "future_load_not_visible_before_event",
+      "passed": true
+    },
+    {
+      "name": "actual_current_not_projected_to_capability",
+      "passed": true
+    },
+    {
+      "name": "reject_nominal_model_binding_mismatch",
+      "passed": true,
+      "reason": "NOMINAL_MODEL_BINDING_MISMATCH"
+    },
+    {
+      "name": "compiled_four_combinations_share_task",
+      "passed": true
+    },
+    {
+      "name": "formal_release_incomplete_rejected",
+      "passed": true,
+      "reason": "FORMAL_G4_NOT_RELEASED: M_ref.G2_pass,M_ref.G3_conditional_pass,M_ref.full_task_dynamic_map_validated,M_ref.design_id,M_ref.model_content_sha256,M_ref.resource_contract_sha256,M_new.G2_pass,M_new.G3_conditional_pass,M_new.full_task_dynamic_map_validated,M_new.design_id,M_new.model_content_sha256,M_new.resource_contract_sha256,distinct_motor_models_required,same_resource_contract_required,four_combinations_equal_tuning_budget_frozen,task_physics_and_gates_frozen,seeds_frozen_before_formal_outcomes,independent_80_tasks_sealed,original_information_contract_verified,all_actual_protection_metrics_defined"
+    },
+    {
+      "name": "new_nominal_full20_cache_binding",
+      "passed": true
+    },
+    {
+      "name": "new_design_rebuild_changes_cache_and_dynamics",
+      "passed": true
+    },
+    {
+      "name": "old_nominal_cache_reuse_rejected",
+      "passed": true,
+      "reason": "NOMINAL_CACHE_MOTOR_BINDING_MISMATCH"
+    },
+    {
+      "name": "actual_variation_separate_from_nominal_hash",
+      "passed": true
+    },
+    {
+      "name": "nominal_full20_predictor_is_finite",
+      "passed": true
+    }
+  ],
+  "test_count": 31,
+  "backend_path": "E:\\B_G34_20261113_v1\\g4_cpp\\build\\g4_fast_backend_build_v1_20261113a\\g4_fast_backend.dll",
+  "backend_sha256": "ea515ccea39e98e64aee9ddae84b455192db60fa929c050d02455158da57981d",
+  "source_files": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_build_v1.py",
+      "sha256": "aea58d4f2b769bcfed60ce63502547ba247f10da0262d08d80bd20f035c7baaf"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port.py",
+      "sha256": "418fcf94d5858d69bf6e5200ab2a5416849201755285a8c6512bb611fbd5e9a5"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_actor_port_v2.py",
+      "sha256": "3d196dac8353c6d51b31d45f6b16a9e0bceaa526836e2113ba45eae104329c46"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input.py",
+      "sha256": "51d9842aa5a46f50767736e8049cb6337e72b1856d1aab69a8a954a5db3e9891"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_b4_input_v2.py",
+      "sha256": "c07e597244eadf79cebc87791013626c6e2f770664d7ac748bae63d71a62bd9f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.cpp",
+      "sha256": "ad32eb1f514892c16739a42412f56be339aa36892c5cc5588d3be9d45ab92638"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.h",
+      "sha256": "fb9cb039641745e0e670439963ea266b9dbb9770813a981a446d51a2bd3db39b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend.py",
+      "sha256": "dfd25d4e92d89c43b7756ba6e82f97424548458cd7d0ae1ddeb05a3744a3ef79"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_backend_fast_v1.cpp",
+      "sha256": "5e533038ba49b394bf22b6ac4db920dd0ef92888afa60fa6cc1547d1e69afbea"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_build_v1.py",
+      "sha256": "ea17a54df0dfa013e8018340c82230fe2456596acbeb732cab48a98b9e181c05"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_common.py",
+      "sha256": "c5a425c4ba550bcc85802a8077e276ae9d0c45d812b0bd5325d8fc4d48b3052b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_cpp_validate_v1.py",
+      "sha256": "917aa258171bf745681c1243494f3c21d2c048fb0385183e67cf6eab2a2e5bbb"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_backend.cpp",
+      "sha256": "d51f2fad1d3c9aab1d062159c5b4e1a722e4404361b7798ff5ab33758543b0e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_build_v1.py",
+      "sha256": "41ba0c4a37347da8fef290b4ad43986ce23c03ea1a202601a95f8d1c181b3c21"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_dissipative_fast_v1.cpp",
+      "sha256": "90fd4771638b06c4ae87a62e712fd1bf4d0fdc0ad339dff15d1da78868455a3f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_export_dc_v1.py",
+      "sha256": "3c8dec1a23f7d057b1b89083d7c09a75e7233029235424fe82d1a1bc1c49c90b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_backend_build_v1.py",
+      "sha256": "b0593bfc30dd7139ea64f3f1c6596a0243e3e1bde8a348423df72ddd9b1bb053"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_helpers_v1.cpp",
+      "sha256": "b905cde467e6524bd8479b1452ad197aa96a61beafc8d0808cea56fa53cd5c77"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_ports_v1.py",
+      "sha256": "da726b7772fa582c75dc1430126e7b7ff479fc64ce575cfdafcfe575f6b16848"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_python_generation_v1.py",
+      "sha256": "165f33343f4ad69be55a67f6ed22f73a3e9a33d1bdadd36abdfffe927783a442"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_fast_regression_v1.py",
+      "sha256": "4504a80af634e4e4b8bcfc82bac61bc5ecbb55709f802acc7df1848b7f75cbcc"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_loss_backend.py",
+      "sha256": "9758f991282c2801269f49baa3b2dac0ec829d5a7e97ef288cf8a6008a035e50"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_loss_driver_fast_v1.py",
+      "sha256": "04fd06f94410e0b90fb18b4755016215af5320779b31da1058844e7778a7b249"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_cache.py",
+      "sha256": "58f8caa71d2226b201c7bf54dcc1e1a2bde8241194b2fc9d55aea92c553fb3ed"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_cache_fullH_v1.py",
+      "sha256": "edb244d4e767f1440d9af8e8f32a6fe290e1f16c93a99050e342a374c9b65e1b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_loss_cache.py",
+      "sha256": "6f0122898ead4ee037528de2bc1e72e0f662f8f46561fbc5fe06c62744ae324b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_nominal_loss_cache_fullH_v1.py",
+      "sha256": "d39ac5f3ad52bf40c351da08540a00b960e5f95c680306936d13c09cc4744f8f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v1.py",
+      "sha256": "52a4218829e63d4af2825010366ddcb2a00f8cac6e8a3107da99f7334cf42454"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_port_regression_v2.py",
+      "sha256": "36bea463bf15d978458fd0bb2b73a887050249dac078dd7c40dd31e71d3ba674"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_backend.cpp",
+      "sha256": "e77dfc39f01055353b71213847985365dac95f642ce42d1c1edfb7da67c1cb7e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_regression_fast_v1.cpp",
+      "sha256": "a79ca7bbf3f894711c2d422eac9c3f47c60ba5a340c1bc96083c78e8caad0b7e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\g4_schema_fix_v2.py",
+      "sha256": "62dbfb879f086b3443b263ada2e7b87d8197952496639125b533ccbb55b7f914"
+    }
+  ],
+  "reference_sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_coenergy.py",
+      "sha256": "357d373fd4969d5b46a65ca4fa3187d23390debe40d2fa7556799f439d11ca74"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_coenergy_v2.py",
+      "sha256": "b79a098b6afd0a144fe4b7eafa32bbd044ccfc300265ebfd9b2dd9a7fedadef3"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_fourway_driver_v2.py",
+      "sha256": "cb0b84ca41df795084cd6b202d96c1edece2a062efaa7c30ffae675498e2b3e6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_bridge.py",
+      "sha256": "335ade488328bbe17c4d1e39c52344c12246b27fc230f3bc706dea2d41b8c56b"
+    }
+  ],
+  "maximum_electrical_difference": 7.275957614183426e-12,
+  "maximum_electrical_energy_residual_W": 2.7284841053187847e-12,
+  "maximum_RK4_state_difference": 3.552713678800501e-15,
+  "software_outputs": "E:\\B_G34_20261113_v1\\g4_cpp\\validation\\g4_fast_regression_v1_20261113a_kernel",
+  "noncopper_loss_port_integrated": false,
+  "formal_G4_tasks": 0,
+  "G4_pass": false,
+  "scope": "Synthetic algebra/domain/14-state RK4/causal callbacks only. No accepted field map, physical closed-loop verification or formal motor/controller comparison.",
+  "unresolved": [
+    "PM/auxiliary core loss port and frozen low-speed law",
+    "Accepted FEA coefficient sets for both independent designs",
+    "Motor-specific K_ref/K_new ports and equal tuning budget",
+    "Nominal full20 local tangent is a candidate, not yet accepted controller cache",
+    "Root-frozen resources/thermal/duties/seeds and formal 320 trajectories"
+  ],
+  "C_project_cache_writes": false,
+  "old_G1_G2_mutated": false
+}

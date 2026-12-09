@@ -1,0 +1,20 @@
+function g0_clean_batch_entry(command,receipt)
+% Work-side batch entry. Uses ordinary explicit exit, never 'force'.
+% No installation or user preference files are modified.
+report=struct('schema_version','g0_batch_v1','command',command,'status','STARTED',...
+ 'exit_route','ordinary explicit exit from function after receipt commit');
+exitcode=0;timer=tic;
+try
+ evalin('base',command);
+ report.status='COMPLETED';
+catch ME
+ exitcode=1;report.status='FAILED';report.identifier=ME.identifier;
+ report.message=ME.message;report.error_report=getReport(ME,'extended','hyperlinks','off');
+ fprintf(2,'%s\n',report.error_report);
+end
+report.wall_seconds=toc(timer);report.requested_exit_code=exitcode;
+temporary=[receipt '.partial'];fid=fopen(temporary,'w');
+if fid<0,error('g0:receipt','Cannot write batch receipt');end
+fwrite(fid,jsonencode(report),'char');fclose(fid);movefile(temporary,receipt,'f');
+exit(exitcode);
+end

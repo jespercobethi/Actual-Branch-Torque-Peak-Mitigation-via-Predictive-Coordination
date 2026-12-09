@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-10T17:25:12.285538+00:00",
+  "before_outcomes": true,
+  "planned": [
+    [
+      "K",
+      24,
+      "calibration",
+      3397100
+    ]
+  ],
+  "policy_sha256": "26d0a630f9ad5dd2d6e6ed32f7f78501e0553b337b3c87a2ae7612d019bd5b41",
+  "baseline_build_sha256": "593f2e81cbc228da8b792f4ce020728b9be053ade7e8e20cb3acbeac555d54db",
+  "entry_sha256": "8b8a90285bb7feb89ca49f84aea0ac58bf7a38411eb33c5efd687dbc95f054ea",
+  "variants": [
+    "window_cost",
+    "recoverymargin_u625_m30"
+  ],
+  "calibration_rule": "max(original margin,1.10*maximum held-node absolute residual+1Nm), both contexts and all5nodes; diagnostic only, no actor or gate tuning",
+  "acceptance_trajectory_thresholds": "Original frozen evaluator, no changes"
+}

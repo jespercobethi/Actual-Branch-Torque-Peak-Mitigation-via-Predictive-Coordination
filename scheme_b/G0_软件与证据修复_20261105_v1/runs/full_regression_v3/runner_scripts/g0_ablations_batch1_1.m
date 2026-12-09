@@ -1,0 +1,1 @@
+g0_settings=settings;addpath('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v3/matlab');run_week4_batch('ablations',1,2);;g0.write_json('D:/方案B：电机参数化设计与实际支路转矩峰值约束协调/G0_软件与证据修复_20261105_v1/runs/full_regression_v3/logs/ablations_batch1_1_COMPLETE.json',struct('completed',true,'launch_mode','direct_base_command'));

@@ -1,0 +1,595 @@
+{
+  "status": "DIAGNOSTIC_FAILED",
+  "diagnostic_only": true,
+  "project": "E:\\B_remaining_optimization_20261109_v4\\em\\direct_current_rk_preflight_v3\\B4_rotating_loss.aedt",
+  "acceptance": false,
+  "points": [],
+  "native_excitations_after_group_removal": [
+    "Direct_Coil00T",
+    "Current",
+    "Direct_Coil00B",
+    "Current",
+    "Direct_Coil01T",
+    "Current",
+    "Direct_Coil01B",
+    "Current",
+    "Direct_Coil02T",
+    "Current",
+    "Direct_Coil02B",
+    "Current",
+    "Direct_Coil03T",
+    "Current",
+    "Direct_Coil03B",
+    "Current",
+    "Direct_Coil04T",
+    "Current",
+    "Direct_Coil04B",
+    "Current",
+    "Direct_Coil05T",
+    "Current",
+    "Direct_Coil05B",
+    "Current",
+    "Direct_Coil06T",
+    "Current",
+    "Direct_Coil06B",
+    "Current",
+    "Direct_Coil07T",
+    "Current",
+    "Direct_Coil07B",
+    "Current",
+    "Direct_Coil08T",
+    "Current",
+    "Direct_Coil08B",
+    "Current",
+    "Direct_Coil09T",
+    "Current",
+    "Direct_Coil09B",
+    "Current",
+    "Direct_Coil10T",
+    "Current",
+    "Direct_Coil10B",
+    "Current",
+    "Direct_Coil11T",
+    "Current",
+    "Direct_Coil11B",
+    "Current",
+    "Direct_Coil12T",
+    "Current",
+    "Direct_Coil12B",
+    "Current",
+    "Direct_Coil13T",
+    "Current",
+    "Direct_Coil13B",
+    "Current",
+    "Direct_Coil14T",
+    "Current",
+    "Direct_Coil14B",
+    "Current",
+    "Direct_Coil15T",
+    "Current",
+    "Direct_Coil15B",
+    "Current",
+    "Direct_Coil16T",
+    "Current",
+    "Direct_Coil16B",
+    "Current",
+    "Direct_Coil17T",
+    "Current",
+    "Direct_Coil17B",
+    "Current",
+    "Direct_Coil18T",
+    "Current",
+    "Direct_Coil18B",
+    "Current",
+    "Direct_Coil19T",
+    "Current",
+    "Direct_Coil19B",
+    "Current",
+    "Direct_Coil20T",
+    "Current",
+    "Direct_Coil20B",
+    "Current",
+    "Direct_Coil21T",
+    "Current",
+    "Direct_Coil21B",
+    "Current",
+    "Direct_Coil22T",
+    "Current",
+    "Direct_Coil22B",
+    "Current",
+    "Direct_Coil23T",
+    "Current",
+    "Direct_Coil23B",
+    "Current",
+    "Direct_Coil24T",
+    "Current",
+    "Direct_Coil24B",
+    "Current",
+    "Direct_Coil25T",
+    "Current",
+    "Direct_Coil25B",
+    "Current",
+    "Direct_Coil26T",
+    "Current",
+    "Direct_Coil26B",
+    "Current",
+    "Direct_Coil27T",
+    "Current",
+    "Direct_Coil27B",
+    "Current",
+    "Direct_Coil28T",
+    "Current",
+    "Direct_Coil28B",
+    "Current",
+    "Direct_Coil29T",
+    "Current",
+    "Direct_Coil29B",
+    "Current",
+    "Direct_Coil30T",
+    "Current",
+    "Direct_Coil30B",
+    "Current",
+    "Direct_Coil31T",
+    "Current",
+    "Direct_Coil31B",
+    "Current",
+    "Direct_Coil32T",
+    "Current",
+    "Direct_Coil32B",
+    "Current",
+    "Direct_Coil33T",
+    "Current",
+    "Direct_Coil33B",
+    "Current",
+    "Direct_Coil34T",
+    "Current",
+    "Direct_Coil34B",
+    "Current",
+    "Direct_Coil35T",
+    "Current",
+    "Direct_Coil35B",
+    "Current"
+  ],
+  "currents": [
+    {
+      "coil": "Coil00T",
+      "name": "Direct_Coil00T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil00B",
+      "name": "Direct_Coil00B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil01T",
+      "name": "Direct_Coil01T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil01B",
+      "name": "Direct_Coil01B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil02T",
+      "name": "Direct_Coil02T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil02B",
+      "name": "Direct_Coil02B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil03T",
+      "name": "Direct_Coil03T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil03B",
+      "name": "Direct_Coil03B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil04T",
+      "name": "Direct_Coil04T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil04B",
+      "name": "Direct_Coil04B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil05T",
+      "name": "Direct_Coil05T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil05B",
+      "name": "Direct_Coil05B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil06T",
+      "name": "Direct_Coil06T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil06B",
+      "name": "Direct_Coil06B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil07T",
+      "name": "Direct_Coil07T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil07B",
+      "name": "Direct_Coil07B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil08T",
+      "name": "Direct_Coil08T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil08B",
+      "name": "Direct_Coil08B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil09T",
+      "name": "Direct_Coil09T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil09B",
+      "name": "Direct_Coil09B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil10T",
+      "name": "Direct_Coil10T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil10B",
+      "name": "Direct_Coil10B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil11T",
+      "name": "Direct_Coil11T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil11B",
+      "name": "Direct_Coil11B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil12T",
+      "name": "Direct_Coil12T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil12B",
+      "name": "Direct_Coil12B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil13T",
+      "name": "Direct_Coil13T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil13B",
+      "name": "Direct_Coil13B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil14T",
+      "name": "Direct_Coil14T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil14B",
+      "name": "Direct_Coil14B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil15T",
+      "name": "Direct_Coil15T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil15B",
+      "name": "Direct_Coil15B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil16T",
+      "name": "Direct_Coil16T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil16B",
+      "name": "Direct_Coil16B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil17T",
+      "name": "Direct_Coil17T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil17B",
+      "name": "Direct_Coil17B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil18T",
+      "name": "Direct_Coil18T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil18B",
+      "name": "Direct_Coil18B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil19T",
+      "name": "Direct_Coil19T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil19B",
+      "name": "Direct_Coil19B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil20T",
+      "name": "Direct_Coil20T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil20B",
+      "name": "Direct_Coil20B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil21T",
+      "name": "Direct_Coil21T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil21B",
+      "name": "Direct_Coil21B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil22T",
+      "name": "Direct_Coil22T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil22B",
+      "name": "Direct_Coil22B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil23T",
+      "name": "Direct_Coil23T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil23B",
+      "name": "Direct_Coil23B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil24T",
+      "name": "Direct_Coil24T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil24B",
+      "name": "Direct_Coil24B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil25T",
+      "name": "Direct_Coil25T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil25B",
+      "name": "Direct_Coil25B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil26T",
+      "name": "Direct_Coil26T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil26B",
+      "name": "Direct_Coil26B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil27T",
+      "name": "Direct_Coil27T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil27B",
+      "name": "Direct_Coil27B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil28T",
+      "name": "Direct_Coil28T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil28B",
+      "name": "Direct_Coil28B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil29T",
+      "name": "Direct_Coil29T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil29B",
+      "name": "Direct_Coil29B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil30T",
+      "name": "Direct_Coil30T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil30B",
+      "name": "Direct_Coil30B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil31T",
+      "name": "Direct_Coil31T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": false
+    },
+    {
+      "coil": "Coil31B",
+      "name": "Direct_Coil31B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq)",
+      "positive": true
+    },
+    {
+      "coil": "Coil32T",
+      "name": "Direct_Coil32T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil32B",
+      "name": "Direct_Coil32B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil33T",
+      "name": "Direct_Coil33T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil33B",
+      "name": "Direct_Coil33B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq+120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil34T",
+      "name": "Direct_Coil34T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil34B",
+      "name": "Direct_Coil34B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    },
+    {
+      "coil": "Coil35T",
+      "name": "Direct_Coil35T",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": false
+    },
+    {
+      "coil": "Coil35B",
+      "name": "Direct_Coil35B",
+      "expression": "3*B4_Ipk*cos(2*pi*B4_fe*time+B4_thetaq-120deg)",
+      "positive": true
+    }
+  ],
+  "error": "Prescribed-current MMF representation did not match winding model",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_剩余边界优化_20261109_v4\\em\\preflight_direct_current_rk_v3.py\", line 53, in <module>\n    assert row['original_winding_torque_max_difference_Nm']<.02,'Prescribed-current MMF representation did not match winding model'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Prescribed-current MMF representation did not match winding model\n",
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 63169.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [info]  Normal completion of simulation on server: Local Machine. (06:07:03 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Script macro error: No trace data for quantity: InputCurrent(Direct_Coil00T) (06:07:05 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 81.30506730079651
+}

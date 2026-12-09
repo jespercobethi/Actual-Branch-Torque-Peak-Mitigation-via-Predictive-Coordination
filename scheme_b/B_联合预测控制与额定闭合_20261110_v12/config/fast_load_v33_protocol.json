@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-11T12:49:31.537262+00:00",
+  "before_outcomes": true,
+  "work": "E:\\B_scheme_workspaces_C_to_E_20261111_v1\\future_experiments\\B_G1_fast_load_response_20261111_v33",
+  "hypothesis": "Velocityminimumoccursattheendofcurrentlimitedoverload. Detectcurrentloadjumpwith1msmeasuredbladeacceleration, reactearlierthan5mswindow/ramp, and retainonlyactuallyexecutedpositiveburstimpulse.",
+  "detection": "Two consecutive current-only samples: Mfast-Mfiltered>0.2*receivedtotal and Mfast>0.95*receivedtotal, asymmetricreceivedcapacity only",
+  "cooldown_s": 0.1,
+  "burst_outer_periods": 8,
+  "burst_gains": [
+    0,
+    0.25,
+    0.5
+  ],
+  "retained_executed_impulse_fraction": [
+    0,
+    0.5,
+    1.0
+  ],
+  "variants": "activationonly; gain.25/.5 crossedretain.5/1",
+  "reserve": "Originalreserve+retainedactualpositiveburstimpulse, never an unearned fixed floor; original[0,JeqmaxRate]hardbounds unchanged",
+  "rawtask_hardware_current_voltage_slew_PI_and_information_unchanged": true,
+  "additional_late_recovery_same_as_v25": true,
+  "no_future_schedule_or_trueplant": false,
+  "controller_has_future_or_trueplant": false,
+  "maximum_oldscreen": 105,
+  "maximum_one_old96extension": 96,
+  "next_independent_bases_still_locked": [
+    3398100,
+    3398200,
+    3398300
+  ],
+  "all_outputs_on_E_or_D": true
+}

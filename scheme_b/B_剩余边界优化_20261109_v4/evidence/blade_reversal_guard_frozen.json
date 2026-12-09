@@ -1,0 +1,44 @@
+{
+  "status": "FROZEN_BEFORE_GUARD_PILOT",
+  "utc": "2026-11-09T09:32:20.975969+00:00",
+  "files": [
+    {
+      "path": "config/blade_reversal_guard_development.json",
+      "sha256": "1ade45b279778ddf0abe8be3e764610454b96565f70010780b5c6344d5b1f344"
+    },
+    {
+      "path": "config/observer_60.json",
+      "sha256": "af32a261e5d16c090aeaf760abf03b17e7aeab8af50adcb821cf7cea8574093e"
+    },
+    {
+      "path": "native/blade_reversal_guard_mex.c",
+      "sha256": "d281f920c5f06c4915d0b0be234e496cc52f797181efafa652ec58b782db3c2e"
+    },
+    {
+      "path": "native/bin/blade_reversal_guard_mex.mexw64",
+      "sha256": "360433cfcdedaa29668a7844c397ca1b66a9cfb54a3f69e21e58a1690ba2f2f7"
+    },
+    {
+      "path": "tools/blade_reversal_guard_entry.m",
+      "sha256": "2f783e902cc485f3c7cfa4dd472c026082ebf2d25b4f040ec0119d8b18b30c47"
+    },
+    {
+      "path": "tools/audit_blade_reversal_guard.py",
+      "sha256": "3411673ae969ef4f155c8ede76610837c573c7c791a417352a53a96f4cf19700"
+    },
+    {
+      "path": "src\\+gbrake\\make_cache.m",
+      "sha256": "50373bf627f077679395b700561da2a15bb2f319116f919fe312c44a663a8954"
+    },
+    {
+      "path": "src\\+gbrake\\simulate.m",
+      "sha256": "4c8f45ae18ed357dbab03518a13c56a07c499f85c3855028c45d3faec151a479"
+    },
+    {
+      "path": "src\\+gbrake\\step_frame.m",
+      "sha256": "380d8fac5380a3ac97241bb579a0096623942746afc0322b0b5197d37f8efb09"
+    }
+  ],
+  "shared_source_manifest": "evidence/noclr_source_freeze.json",
+  "post_outcome_changes_allowed": false
+}

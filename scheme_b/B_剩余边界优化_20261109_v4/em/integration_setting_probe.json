@@ -1,0 +1,103 @@
+{
+  "status": "SETTING_PROBE_COMPLETE_NO_SOLVE",
+  "source": "E:\\B_remaining_optimization_20261109_v4\\em\\rk3_excitation_preflight\\B4_rotating_loss.aedt",
+  "project": "E:\\B_remaining_optimization_20261109_v4\\em\\integration_setting_probe\\B4_rotating_loss.aedt",
+  "tests": [
+    {
+      "channel": "native_EditSetup",
+      "requested": "RungeKutta",
+      "properties": {
+        "Name": "Binding3ms",
+        "Enabled": "True",
+        "Stop Time": "0.003s",
+        "Time Step": "0.001s",
+        "Use Control Program": "False",
+        "Relaxation Factor": "1",
+        "Nonlinear Solver Residual": "0.005",
+        "Smooth BH Curve": "False",
+        "Output Error": "False",
+        "OutputPerObjectCoreLoss": "True",
+        "OutputPerObjectSolidLoss": "True",
+        "Fast Reach Steady State": "False",
+        "Auto Detect Steady State": "False",
+        "TDM Option": "General Transient",
+        "TDM Option/Choices": "['General Transient', 'Periodic', 'Half-periodic']",
+        "Use Nonlinear Iteration": "False"
+      },
+      "serialized_enum": "0"
+    },
+    {
+      "channel": "native_EditSetup",
+      "requested": "Runge-Kutta",
+      "properties": {
+        "Name": "Binding3ms",
+        "Enabled": "True",
+        "Stop Time": "0.003s",
+        "Time Step": "0.001s",
+        "Use Control Program": "False",
+        "Relaxation Factor": "1",
+        "Nonlinear Solver Residual": "0.005",
+        "Smooth BH Curve": "False",
+        "Output Error": "False",
+        "OutputPerObjectCoreLoss": "True",
+        "OutputPerObjectSolidLoss": "True",
+        "Fast Reach Steady State": "False",
+        "Auto Detect Steady State": "False",
+        "TDM Option": "General Transient",
+        "TDM Option/Choices": "['General Transient', 'Periodic', 'Half-periodic']",
+        "Use Nonlinear Iteration": "False"
+      },
+      "serialized_enum": "0"
+    },
+    {
+      "channel": "native_EditSetup",
+      "requested": "BackwardEuler",
+      "properties": {
+        "Name": "Binding3ms",
+        "Enabled": "True",
+        "Stop Time": "0.003s",
+        "Time Step": "0.001s",
+        "Use Control Program": "False",
+        "Relaxation Factor": "1",
+        "Nonlinear Solver Residual": "0.005",
+        "Smooth BH Curve": "False",
+        "Output Error": "False",
+        "OutputPerObjectCoreLoss": "True",
+        "OutputPerObjectSolidLoss": "True",
+        "Fast Reach Steady State": "False",
+        "Auto Detect Steady State": "False",
+        "TDM Option": "General Transient",
+        "TDM Option/Choices": "['General Transient', 'Periodic', 'Half-periodic']",
+        "Use Nonlinear Iteration": "False"
+      },
+      "serialized_enum": "0"
+    }
+  ],
+  "before": {
+    "properties": {
+      "Name": "Binding3ms",
+      "Enabled": "True",
+      "Stop Time": "0.003s",
+      "Time Step": "0.001s",
+      "Use Control Program": "False",
+      "Relaxation Factor": "1",
+      "Nonlinear Solver Residual": "0.005",
+      "Smooth BH Curve": "False",
+      "Output Error": "False",
+      "OutputPerObjectCoreLoss": "True",
+      "OutputPerObjectSolidLoss": "True",
+      "Fast Reach Steady State": "False",
+      "Auto Detect Steady State": "False",
+      "TDM Option": "General Transient",
+      "TDM Option/Choices": "['General Transient', 'Periodic', 'Half-periodic']",
+      "Use Nonlinear Iteration": "False"
+    },
+    "serialized_enum": "0"
+  },
+  "vendor_messages": [
+    "Project: *Global - Messages, [info]  GRPC server running on port: 52756.\n",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [warning]  The Runge Kutta method cannot be used with designs that have windings, the Backward Euler method will be used instead. (05:57:03 PM  Nov 09, 2026)",
+    "Project: B4_rotating_loss, Design: H36P6 (Transient, XY), [error]  Invalid Time Integration Method (TIM) option, TIM value can only be BackwardEuler or RungeKutta. (05:57:04 PM  Nov 09, 2026)"
+  ],
+  "elapsed_s": 25.543360948562622
+}

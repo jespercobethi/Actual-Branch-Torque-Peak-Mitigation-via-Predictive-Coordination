@@ -1,0 +1,43 @@
+{
+  "schema": "B_G4_GEAR_WITHDRAWAL_GEOMETRY_V1",
+  "utc": "2026-11-19T03:12:43.307788+00:00",
+  "params": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\机械齿形与装配设计_20261119_v1\\gear_design_numeric.json",
+    "sha256": "6f1ba48773a9428f17ac03f10716911a4072aee068130dd0ef58171343a77d13"
+  },
+  "checked_stations": [
+    90,
+    -30,
+    -150
+  ],
+  "symmetric_identical_mesh_paths": true,
+  "ring_fixed_at_each_index_during_each_withdrawal": true,
+  "need_drive_and_ring_unloaded_and_in_central_half_of_tooth_gap_at_start": true,
+  "radial_stage": [
+    {
+      "initial_centre_mm": 1247.47624,
+      "checked_fixed_tooth_phase_and_inward_positions": 9231,
+      "minimum_mid_backlash_guided_retraction_outline_gap_mm": 0.6841839751250518
+    },
+    {
+      "initial_centre_mm": 1248.0,
+      "checked_fixed_tooth_phase_and_inward_positions": 9231,
+      "minimum_mid_backlash_guided_retraction_outline_gap_mm": 0.43833963765746375
+    },
+    {
+      "initial_centre_mm": 1248.52376,
+      "checked_fixed_tooth_phase_and_inward_positions": 9231,
+      "minimum_mid_backlash_guided_retraction_outline_gap_mm": 0.19228092247112727
+    }
+  ],
+  "minimum_service_tip_cylinder_gap_mm": 12.41000000000009,
+  "axial_positions": 181,
+  "minimum_axial_gear_gap_after_withdrawal_mm": 25.0,
+  "minimum_tool_radial_reserve_mm": 29.25,
+  "minimum_tool_axial_reserve_mm": 5.0,
+  "required_mesh_to_hub_radial_stiffness_N_m_if_only_factored_radial_force": 761306971.590573,
+  "structural_global_loaded_ring_deflection_validated": false,
+  "installed_hub_collisions_checked": false,
+  "model_gear_geometry_withdrawal_pass": true,
+  "G4_pass": false
+}

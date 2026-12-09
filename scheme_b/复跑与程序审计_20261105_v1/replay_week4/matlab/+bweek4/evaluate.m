@@ -1,0 +1,19 @@
+function row=evaluate(r,variant,o)
+row=bweek3.evaluate(r,variant,o);d=r.motion;
+row.candidate_numeric_failures=sum([d.w4_candidate_numerical_failure]);
+row.admitted_updates=sum([d.w4_admitted]);row.task_block_updates=sum([d.w4_task_block]);row.monitor_block_updates=sum([d.w4_monitor_block]);
+row.executed_total_change_impulse_Nms=sum(abs([d.w4_applied_total_change_Nm]))*r.cfg.numerics.motion_period;
+row.executed_total_change_max_Nm=max(abs([d.w4_applied_total_change_Nm]));
+row.proposed_total_change_impulse_Nms=sum(abs([d.w4_candidate_total_Nm]-[d.w4_base_total_Nm]),'omitnan')*r.cfg.numerics.motion_period;
+row.execution_tightened_excess_peak_Nm=max([d.w4_execution_tightened_excess_Nm]);
+row.execution_tightened_violation_updates=sum([d.w4_execution_tightened_excess_Nm]>.02);
+row.minimum_blade_speed_deg_s=min(r.beta_dot)*180/pi;row.minimum_blade_angle_deg=min(r.beta)*180/pi;
+row.reverse_duration_s=sum(r.beta_dot(1:end-1)<-.05*pi/180)*r.cfg.numerics.Ts;
+row.consistency_residual_max_Nm=max([d.w4_consistency_residual_Nm],[],'omitnan');
+row.offline_replay_diagnostic=ismember(variant,{'reference_replay','request_replay'});
+row.total_command_variation_Nm=sum(abs(diff(sum(vertcat(d.U_requested),2))));
+ix=1:round(r.cfg.numerics.motion_period/r.cfg.numerics.Ts):size(r.Ud,1);
+pr=cat(3,d.b_node_predictions);actual=r.tau(ix+round(r.cfg.numerics.motion_period/r.cfg.numerics.Ts),:);err=abs(actual-squeeze(pr(:,1,:))');
+mar=cat(3,d.w4_margin_Nm);applied=squeeze(mar(:,1,:))';miss=err>applied+.02;
+row.applied_margin_uncovered_updates=sum(any(miss,2));row.applied_margin_trajectory_covered=~any(miss(:));
+end

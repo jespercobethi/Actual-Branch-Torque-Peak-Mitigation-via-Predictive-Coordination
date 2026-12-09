@@ -1,0 +1,1 @@
+g0_settings=settings;assert(~usejava('jvm'));assert(strcmpi(strrep(matlabroot,'\','/'),'E:/matlab'));assert(strcmp(strtok(version),'9.11.0.1769968'));error('g0:intentional','Expected failure verifies nonzero propagation');

@@ -1,0 +1,33 @@
+{
+  "checks": 6,
+  "passed": 6,
+  "process_partitions": 26,
+  "tasks": 176,
+  "launch_mode": "direct_base_command",
+  "details": [
+    {
+      "stage": "observed_baselines",
+      "passed": true
+    },
+    {
+      "stage": "ablations",
+      "passed": true
+    },
+    {
+      "stage": "development",
+      "passed": true
+    },
+    {
+      "stage": "calibration",
+      "passed": true
+    },
+    {
+      "stage": "context_development",
+      "passed": true
+    },
+    {
+      "stage": "validation",
+      "passed": true
+    }
+  ]
+}

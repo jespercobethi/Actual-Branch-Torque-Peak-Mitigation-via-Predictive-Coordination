@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-10T16:45:26.065652+00:00",
+  "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\window_cost_equivalent.exe",
+  "sha256": "2fc17320c0679b7151a5cefd9539558c6a52ce2f827ed8c4897e71c4e712a113",
+  "command": [
+    "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-windows-gnu",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-DV17_UTIL=1e100",
+    "-DV17_CHARGE=0",
+    "-DV11_LEAD=0",
+    "-DV6_BLEND=0",
+    "-DV7_SHARE_ALLOW=.05",
+    "-DV6_FUSED=0",
+    "-I",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+    "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\early_refined_simulator.c",
+    "-o",
+    "E:\\B_joint_prediction_rating_20261110_v12\\build\\window_cost_equivalent.exe"
+  ],
+  "actual_exit_code": 0,
+  "reason": "Force all new actions off. The common momentumobserver,ESO,governor and originalwindowQP remain; must pass old96equivalence before new task generation."
+}

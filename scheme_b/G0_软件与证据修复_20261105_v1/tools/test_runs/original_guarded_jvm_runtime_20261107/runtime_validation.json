@@ -1,0 +1,36 @@
+{
+  "core_passed": 13,
+  "preference_isolation_mode": "fresh_per_process",
+  "jvm_enabled": true,
+  "core_checks": 13,
+  "status": "RUNTIME_SMOKE_PASS_FULL_REGRESSION_PENDING",
+  "entry_mode": "guarded_r",
+  "processes": [
+    {
+      "pid": 37020,
+      "exit_code": 0,
+      "finished_utc": "2026-11-07T04:03:48.2903119Z",
+      "isolated_preference_directory": "E:\\G0_Guarded_JVM_Validation_20261107\\smoke_07755482ac20432a84dd0ec3d335e49e",
+      "name": "smoke",
+      "expected_exit_code": 0,
+      "timeout": false,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_guarded_jvm_runtime_20261107\\smoke.log"
+    },
+    {
+      "pid": 36860,
+      "exit_code": 1,
+      "finished_utc": "2026-11-07T04:04:00.3539405Z",
+      "isolated_preference_directory": "E:\\G0_Guarded_JVM_Validation_20261107\\intentional_error_b969d27741704135815224d2860601ca",
+      "name": "intentional_error",
+      "expected_exit_code": 1,
+      "timeout": false,
+      "log": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G0_软件与证据修复_20261105_v1\\tools\\test_runs\\original_guarded_jvm_runtime_20261107\\intentional_error.log"
+    }
+  ],
+  "expected_error_exit": 1,
+  "actual_root": "E:\\matlab",
+  "optimization_license": 1,
+  "full_G0_pass": false,
+  "actual_version": "9.11.0.1769968 (R2021b)",
+  "preference_isolation_root": "E:\\G0_Guarded_JVM_Validation_20261107"
+}

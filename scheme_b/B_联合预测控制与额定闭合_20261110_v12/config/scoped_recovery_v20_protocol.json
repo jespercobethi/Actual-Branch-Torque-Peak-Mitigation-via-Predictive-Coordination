@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-10T17:02:09.822191+00:00",
+  "before_outcomes": true,
+  "software_scope_fix": "V19common action was gated to asymmetric received capacities but protected minimax allocation was still unconditional. Gate BOTH interventions; balancedcapacity actor then equals originalwindowcost.",
+  "reverse_fractions": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "maximum_recovery_blend": 1.0,
+  "peak_and_share_protection": "Same asV19, no larger nominalpeak allowed",
+  "information_resources_PI_ledger_reference_and_thresholds_unchanged": true,
+  "failed_v17_used_only_as_explicit_observed_counterexample_regression": true,
+  "new_independent_bases": [
+    3397100,
+    3397200,
+    3397300
+  ],
+  "new_independent_seeds_locked": true,
+  "selection": "Largest reverse-start fraction among pilot and namedcounterexample qualified variants, then maxoneold96extension",
+  "maximum_pilot": 18,
+  "maximum_named_regression": 6,
+  "maximum_old96extension": 96
+}

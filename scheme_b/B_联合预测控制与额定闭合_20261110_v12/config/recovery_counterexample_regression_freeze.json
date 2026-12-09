@@ -1,0 +1,74 @@
+{
+  "utc": "2026-11-10T16:57:39.165313+00:00",
+  "before_outputs": true,
+  "observed_failed_cases": [
+    "V049",
+    "S012"
+  ],
+  "never_an_independent_validation": true,
+  "builds": [
+    {
+      "name": "recovery_r25_b50",
+      "enabled": true,
+      "reverse_fraction": 0.25,
+      "recovery_blend": 0.5,
+      "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\recovery_r25_b50.exe",
+      "sha256": "6bd0d237d1019cdd5399dbc30f16b057da261883d1feca8c223070b5ba45b2ee",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=.675",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=1",
+        "-DV6_BLEND=.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV18_REVERSE=0.25",
+        "-DV18_RECOVERY=0.5",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\recovery_simulator.c",
+        "-o",
+        "E:\\B_joint_prediction_rating_20261110_v12\\build\\recovery_r25_b50.exe"
+      ],
+      "actual_exit_code": 0
+    },
+    {
+      "name": "recovery_r40_b50",
+      "enabled": true,
+      "reverse_fraction": 0.4,
+      "recovery_blend": 0.5,
+      "exe": "E:\\B_joint_prediction_rating_20261110_v12\\build\\recovery_r40_b50.exe",
+      "sha256": "0360040bf1ab29772dff58435fc116cbe91bfbfcdc50226c0dfadcd6bc4d0e58",
+      "command": [
+        "E:\\B_G1_toolchain_20261108_v2\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-O2",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DV17_UTIL=.675",
+        "-DV17_CHARGE=0",
+        "-DV11_LEAD=1",
+        "-DV6_BLEND=.75",
+        "-DV7_SHARE_ALLOW=.05",
+        "-DV6_FUSED=0",
+        "-DV18_REVERSE=0.4",
+        "-DV18_RECOVERY=0.5",
+        "-I",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\runtime",
+        "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\csim\\recovery_simulator.c",
+        "-o",
+        "E:\\B_joint_prediction_rating_20261110_v12\\build\\recovery_r40_b50.exe"
+      ],
+      "actual_exit_code": 0
+    }
+  ],
+  "original_failure_sha256": "6da315f907d3988812ab7b9908e690f270590d0023b9e890b51537ab35a9198f"
+}

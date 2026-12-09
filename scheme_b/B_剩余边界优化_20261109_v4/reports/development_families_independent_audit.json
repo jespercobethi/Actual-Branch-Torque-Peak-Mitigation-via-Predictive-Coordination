@@ -1,0 +1,457 @@
+{
+  "status": "ALL12_EXPLORATORY_CONTROLLERS_REJECTED_OR_BELOW_STRESS_TARGET",
+  "new_development_trajectories": 72,
+  "unique_observed_tasks": 6,
+  "independent_raw_metric_checks": 1152,
+  "candidates": [
+    {
+      "family": "pilot_deficit025",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.903896154160904,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -4.057421659469263,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 14.596829295220882,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.01022735976752287,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -1.7472722577435484,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.007300000000000084,
+        "reverse_speed_worsening_deg_s": 0.24591952761907976
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "pilot_deficit05",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.903896154160904,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -4.057421659469263,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 14.596829295220882,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.01037967652168792,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -1.8477605485985205,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.009600000000000053,
+        "reverse_speed_worsening_deg_s": 0.24591952761907976
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "pilot_deficit10",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.903896154160904,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -4.057421659469263,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 14.596829295220882,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.01037967652168792,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -1.8477605485985205,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.009600000000000053,
+        "reverse_speed_worsening_deg_s": 0.24591952761907976
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "pilot_release",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.236095050975919,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.9598013509912655,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 14.596829295220882,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.010057994501866396,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -0.5496626468571186,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0041000000000001036,
+        "reverse_speed_worsening_deg_s": 0.24591952761907976
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "observer_45",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.724632017370068,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.895082176866227,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 5.859244245009254,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.01037139406698806,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -2.977001187233108,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.007800000000000029,
+        "reverse_speed_worsening_deg_s": 0.17893544051110055
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "observer_50",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.724460160662304,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.894400272187115,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": 5.859658234459841,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.010370174475538008,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": -2.8118284730246024,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.007800000000000029,
+        "reverse_speed_worsening_deg_s": 0.17872998582052002
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "observer_60",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.272773912118922,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.353558428832626,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 3.2751212604082314,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 0.002076654901261854,
+        "current_harm_pct_case": "S009",
+        "share_harm_pct": -1.2076106143498078,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0047000000000000375,
+        "reverse_speed_worsening_deg_s": 0.11251784718800995
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "observer_70",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 3.126430778868472,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -2.444281874942278,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.4120652675470255,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.00018309001799110547,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 1.8479151189896292,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0017999999999999128,
+        "reverse_speed_worsening_deg_s": 0.025797100809099582
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "modal_d050",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": -0.4877961968865252,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": false,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": 1.4994216404530025,
+        "peak_harm_pct_case": "S013",
+        "RMSE_harm_pct": -9.911595544189133,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": -0.00019596722777848186,
+        "current_harm_pct_case": "V067",
+        "share_harm_pct": 3.505458715289489,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.007699999999999929,
+        "reverse_speed_worsening_deg_s": -0.19746746485424982
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "modal_d075",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 3.5881538361789533,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -2.5395471634162115,
+        "peak_harm_pct_case": "S001",
+        "RMSE_harm_pct": -2.0430463290163625,
+        "RMSE_harm_pct_case": "S009",
+        "current_harm_pct": 6.904790901263169e-05,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": -0.2605578827687749,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0004999999999999449,
+        "reverse_speed_worsening_deg_s": -0.013611011141650309
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "modal_d125",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 5.351618440432803,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -3.6766938100171065,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 3.2634132765021473,
+        "RMSE_harm_pct_case": "S001",
+        "current_harm_pct": 0.002075421726832616,
+        "current_harm_pct_case": "S009",
+        "share_harm_pct": -2.1480990504872177,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": 0.0045000000000000595,
+        "reverse_speed_worsening_deg_s": 0.11692303575903917
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    },
+    {
+      "family": "modal_u65",
+      "observed_cases": 6,
+      "stress_pilot_mean_peak_reduction_percent": 3.3538727347862896,
+      "eligible_for_full_observed_screen": false,
+      "case_nondegradation": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true
+      },
+      "additional": {
+        "all_mean_peak_not_increased": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true
+      },
+      "worst": {
+        "peak_harm_pct": -2.6559477317336544,
+        "peak_harm_pct_case": "S005",
+        "RMSE_harm_pct": 2.5465357592078908,
+        "RMSE_harm_pct_case": "V039",
+        "current_harm_pct": 0.00019571904701365384,
+        "current_harm_pct_case": "S013",
+        "share_harm_pct": 0.163137486862186,
+        "share_harm_pct_case": "S001",
+        "reverse_extra_s": -0.0017999999999999128,
+        "reverse_speed_worsening_deg_s": 0.03080572290109984
+      },
+      "status": "REJECTED",
+      "stress_scope": "Four observed group representatives S001,S005,S009,S013, not the old formal S003,S007,S011,S015 heavy subset; no formal stress acceptance claim from this pilot"
+    }
+  ],
+  "original_frozen_controller_retained": true,
+  "old_primary80_validation_not_relabelled": true,
+  "old_stress_5percent_target_still_unmet": true,
+  "algorithm_used_for_predictor_audit": "original blade_handoff with unchanged actuator actions",
+  "interpretation": "No jointly acceptable candidate found in these predeclared families; not a proof of global control infeasibility"
+}
