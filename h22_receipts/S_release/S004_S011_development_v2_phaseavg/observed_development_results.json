@@ -1,0 +1,426 @@
+{
+  "utc": "2026-12-26T02:20:11.467803+00:00",
+  "qualified_model": {
+    "static_score": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_holdout_validation_v2.json",
+      "sha256": "65859ea51d4a1186e536bf626232b7439428ca33ddfcaa2832b5c88c26bf40f2"
+    },
+    "static_coefficients": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_endpoints_sealed_v2.json",
+      "sha256": "d9c73c671d6768bea1820ffd52cc1b20e6f993e7b1520a64bd1911ed882c7bd8"
+    },
+    "dynamic_score": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_validation_v6d.json",
+      "sha256": "5779a1ba21443860e27b7184402d9aa59f260ea40227755731e4ddc24ee1fce7"
+    },
+    "dynamic_coefficients": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_before_holdout_v6d.json",
+      "sha256": "893aae24eb0c3b898781f9cc5a2e59bc357c446b1454cc16061299a39ab657b5"
+    },
+    "nominal_registry": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_nominal_equilibrium_preflight_v1.json",
+      "sha256": "d2f64187fc9089b3746c5839562cb768829a133632837f5b2b18513dcada7748"
+    },
+    "backend": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\contact_port_v3\\g4_h22_contact_cycle_v3.dll",
+      "sha256": "c79a8c7cb6ab015d5c6d2c371994474b961ca9838bca8a348b8501977bd7f677"
+    },
+    "loss_kernel_law": "signed_logpchip_speed_onesided_iq_pchip_T_linear_Id_v3"
+  },
+  "phase_averaged_nominal_tangent": true,
+  "full_harmonic_actual_plant_and_inner_PI_preserved": true,
+  "retained_prior_v1_observed_failure": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v1\\observed_development_results.json",
+    "sha256": "f3586c098feba358cd3ac5223a5d5d3603a555ce63798a32cee4e651ebc1ef0c"
+  },
+  "total_attempts": 8,
+  "completed": 8,
+  "results": [
+    {
+      "task": "S004_T40",
+      "policy": "policy0_window",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S004_T40_policy0_window\\result.json",
+        "sha256": "9f48f2355a14f9a15bad19ebb609ae15fcf52fb347ecd2ab8991d85b24b39593"
+      },
+      "realization": {
+        "nominal_model": "7a4c228a20256014b8162d26d2150b951770e7980844f8bbcf9bdc1378f1a892",
+        "field": "a44baad0336eba8700810688a510ed8416bcbac800ac69ebf55702255165e87c",
+        "J": [
+          0.20006765181715064,
+          0.29991979033908434,
+          0.20006765181715064
+        ],
+        "Jbeta": 114884.1686194793,
+        "k": [
+          15000000.0,
+          25000000.0,
+          15000000.0
+        ],
+        "c": [
+          160000.0,
+          160000.0,
+          240000.0
+        ],
+        "b": [
+          0.0025294826877244585,
+          0.001866297430483046,
+          0.0015320165756596872
+        ],
+        "bbeta": 3012.1716427436754,
+        "bus": 205.97472182885235,
+        "R20_ratio": [
+          1.0199884732999638,
+          0.9032086663882729,
+          0.9249866770243051
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "e427de4f521b94e18b8cd7eb2538d58f59b509ba5cab3db27dbc5ae962a383f7"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S004_T40",
+      "policy": "risk_s45_e1000_a10",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S004_T40_risk_s45_e1000_a10\\result.json",
+        "sha256": "9bfe6ecb3d4f2bb8e10ef9bd158c180a3d82b3d0741dfc97de003a9dacb276b2"
+      },
+      "realization": {
+        "nominal_model": "7a4c228a20256014b8162d26d2150b951770e7980844f8bbcf9bdc1378f1a892",
+        "field": "a44baad0336eba8700810688a510ed8416bcbac800ac69ebf55702255165e87c",
+        "J": [
+          0.20006765181715064,
+          0.29991979033908434,
+          0.20006765181715064
+        ],
+        "Jbeta": 114884.1686194793,
+        "k": [
+          15000000.0,
+          25000000.0,
+          15000000.0
+        ],
+        "c": [
+          160000.0,
+          160000.0,
+          240000.0
+        ],
+        "b": [
+          0.0025294826877244585,
+          0.001866297430483046,
+          0.0015320165756596872
+        ],
+        "bbeta": 3012.1716427436754,
+        "bus": 205.97472182885235,
+        "R20_ratio": [
+          1.0199884732999638,
+          0.9032086663882729,
+          0.9249866770243051
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "e427de4f521b94e18b8cd7eb2538d58f59b509ba5cab3db27dbc5ae962a383f7"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S011_T40",
+      "policy": "policy0_window",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S011_T40_policy0_window\\result.json",
+        "sha256": "aa5779a459ed02e92b59c69e54b314c4bf84d673a34152c6f131808572e19222"
+      },
+      "realization": {
+        "nominal_model": "7a4c228a20256014b8162d26d2150b951770e7980844f8bbcf9bdc1378f1a892",
+        "field": "7542e6391076d21422927b6db14e76eae988b05a0aa690e595a3a8cba750c3d8",
+        "J": [
+          0.29027730344353647,
+          0.22972079201414639,
+          0.20632522470383263
+        ],
+        "Jbeta": 88770.26977286767,
+        "k": [
+          23443881.786114357,
+          22529217.741115488,
+          21055975.12404784
+        ],
+        "c": [
+          164003.98827973765,
+          165198.44298225408,
+          210783.0369999288
+        ],
+        "b": [
+          0.0017473028091478206,
+          0.0015684393870721706,
+          0.0017008690174240984
+        ],
+        "bbeta": 3313.5482191130445,
+        "bus": 190.0,
+        "R20_ratio": [
+          1.016337388100549,
+          1.0931723200598784,
+          0.9589364087217513
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "0a09a438c60aaeeec5a07a8ce99a863a0aaf49aaeb20b5a9f4797eb2c31ae2c1"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S011_T40",
+      "policy": "risk_s45_e1000_a10",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S011_T40_risk_s45_e1000_a10\\result.json",
+        "sha256": "36c340a9c76289c37c3b3cbf7d7289f4f1c8bca1140bb12f12f95b8fbb183c04"
+      },
+      "realization": {
+        "nominal_model": "7a4c228a20256014b8162d26d2150b951770e7980844f8bbcf9bdc1378f1a892",
+        "field": "7542e6391076d21422927b6db14e76eae988b05a0aa690e595a3a8cba750c3d8",
+        "J": [
+          0.29027730344353647,
+          0.22972079201414639,
+          0.20632522470383263
+        ],
+        "Jbeta": 88770.26977286767,
+        "k": [
+          23443881.786114357,
+          22529217.741115488,
+          21055975.12404784
+        ],
+        "c": [
+          164003.98827973765,
+          165198.44298225408,
+          210783.0369999288
+        ],
+        "b": [
+          0.0017473028091478206,
+          0.0015684393870721706,
+          0.0017008690174240984
+        ],
+        "bbeta": 3313.5482191130445,
+        "bus": 190.0,
+        "R20_ratio": [
+          1.016337388100549,
+          1.0931723200598784,
+          0.9589364087217513
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "0a09a438c60aaeeec5a07a8ce99a863a0aaf49aaeb20b5a9f4797eb2c31ae2c1"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S004_T100",
+      "policy": "policy0_window",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S004_T100_policy0_window\\result.json",
+        "sha256": "2f123c5207f72e886290498b5836d4b0639f60983f9b6f0350c46f674cdb99f5"
+      },
+      "realization": {
+        "nominal_model": "05605c346154255de5a45f6eb510e8ccc51c5d16e90a32c981f496db54bb62b5",
+        "field": "a44baad0336eba8700810688a510ed8416bcbac800ac69ebf55702255165e87c",
+        "J": [
+          0.20006765181715064,
+          0.29991979033908434,
+          0.20006765181715064
+        ],
+        "Jbeta": 114884.1686194793,
+        "k": [
+          15000000.0,
+          25000000.0,
+          15000000.0
+        ],
+        "c": [
+          160000.0,
+          160000.0,
+          240000.0
+        ],
+        "b": [
+          0.0025294826877244585,
+          0.001866297430483046,
+          0.0015320165756596872
+        ],
+        "bbeta": 3012.1716427436754,
+        "bus": 205.97472182885235,
+        "R20_ratio": [
+          1.0199884732999638,
+          0.9032086663882729,
+          0.9249866770243051
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "e427de4f521b94e18b8cd7eb2538d58f59b509ba5cab3db27dbc5ae962a383f7"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S004_T100",
+      "policy": "risk_s45_e1000_a10",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S004_T100_risk_s45_e1000_a10\\result.json",
+        "sha256": "4b616bf55accc4bd69739b5a2b97aed81e0918534d53a6985b665a970250b572"
+      },
+      "realization": {
+        "nominal_model": "05605c346154255de5a45f6eb510e8ccc51c5d16e90a32c981f496db54bb62b5",
+        "field": "a44baad0336eba8700810688a510ed8416bcbac800ac69ebf55702255165e87c",
+        "J": [
+          0.20006765181715064,
+          0.29991979033908434,
+          0.20006765181715064
+        ],
+        "Jbeta": 114884.1686194793,
+        "k": [
+          15000000.0,
+          25000000.0,
+          15000000.0
+        ],
+        "c": [
+          160000.0,
+          160000.0,
+          240000.0
+        ],
+        "b": [
+          0.0025294826877244585,
+          0.001866297430483046,
+          0.0015320165756596872
+        ],
+        "bbeta": 3012.1716427436754,
+        "bus": 205.97472182885235,
+        "R20_ratio": [
+          1.0199884732999638,
+          0.9032086663882729,
+          0.9249866770243051
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "e427de4f521b94e18b8cd7eb2538d58f59b509ba5cab3db27dbc5ae962a383f7"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S011_T100",
+      "policy": "policy0_window",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S011_T100_policy0_window\\result.json",
+        "sha256": "74b2d571e541c37478d3202ff17457ec2d2579cdb11dff4eabd792cdb986a9be"
+      },
+      "realization": {
+        "nominal_model": "05605c346154255de5a45f6eb510e8ccc51c5d16e90a32c981f496db54bb62b5",
+        "field": "7542e6391076d21422927b6db14e76eae988b05a0aa690e595a3a8cba750c3d8",
+        "J": [
+          0.29027730344353647,
+          0.22972079201414639,
+          0.20632522470383263
+        ],
+        "Jbeta": 88770.26977286767,
+        "k": [
+          23443881.786114357,
+          22529217.741115488,
+          21055975.12404784
+        ],
+        "c": [
+          164003.98827973765,
+          165198.44298225408,
+          210783.0369999288
+        ],
+        "b": [
+          0.0017473028091478206,
+          0.0015684393870721706,
+          0.0017008690174240984
+        ],
+        "bbeta": 3313.5482191130445,
+        "bus": 190.0,
+        "R20_ratio": [
+          1.016337388100549,
+          1.0931723200598784,
+          0.9589364087217513
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "0a09a438c60aaeeec5a07a8ce99a863a0aaf49aaeb20b5a9f4797eb2c31ae2c1"
+      },
+      "first_failure": null
+    },
+    {
+      "task": "S011_T100",
+      "policy": "risk_s45_e1000_a10",
+      "completed": true,
+      "result": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\S011_T100_risk_s45_e1000_a10\\result.json",
+        "sha256": "0939badd0d6e8a91c9c717ff8f7b748b87a3ac5e78562ca8ca934037167cfa7f"
+      },
+      "realization": {
+        "nominal_model": "05605c346154255de5a45f6eb510e8ccc51c5d16e90a32c981f496db54bb62b5",
+        "field": "7542e6391076d21422927b6db14e76eae988b05a0aa690e595a3a8cba750c3d8",
+        "J": [
+          0.29027730344353647,
+          0.22972079201414639,
+          0.20632522470383263
+        ],
+        "Jbeta": 88770.26977286767,
+        "k": [
+          23443881.786114357,
+          22529217.741115488,
+          21055975.12404784
+        ],
+        "c": [
+          164003.98827973765,
+          165198.44298225408,
+          210783.0369999288
+        ],
+        "b": [
+          0.0017473028091478206,
+          0.0015684393870721706,
+          0.0017008690174240984
+        ],
+        "bbeta": 3313.5482191130445,
+        "bus": 190.0,
+        "R20_ratio": [
+          1.016337388100549,
+          1.0931723200598784,
+          0.9589364087217513
+        ],
+        "gear_gap_half": [
+          0.00041454414844376003,
+          0.00041454414844376003,
+          0.00041454414844376003
+        ],
+        "actual_parameter_contract": "0a09a438c60aaeeec5a07a8ce99a863a0aaf49aaeb20b5a9f4797eb2c31ae2c1"
+      },
+      "first_failure": null
+    }
+  ],
+  "formal_new_S_or_V_run": 0,
+  "G4_pass": false
+}

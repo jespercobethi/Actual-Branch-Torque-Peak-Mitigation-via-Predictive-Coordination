@@ -1,0 +1,158 @@
+{
+  "utc": "2026-12-21T13:35:24.407981+00:00",
+  "manifest": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_v6d_diag1_manifest_v1.json",
+    "sha256": "14d9a549f70e1b44d1d32fd71e1a9f123bc86c1397112ac861466e4d7eeea4b1"
+  },
+  "completed_cases": 8,
+  "planned_cases": 8,
+  "all_pilot_cases_pass_5pct_gates": true,
+  "excluded_from_future_v6d_blind_holdout": true,
+  "records": [
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp10_Rp200_M1_A800",
+      "diagnostic_slice": "Iq_slice_T60",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 10,
+      "rpm": 200,
+      "field_balance_relative": 0.0005227211819870813,
+      "passed": true,
+      "PM_eddy_W": 0.22804564755806106,
+      "stator_core_W": 23.40119840839936,
+      "rotor_core_W": 0.22999059316553083,
+      "torque_Nm": 16.25628579359855,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp10_Rp200_M1_A800.json",
+        "sha256": "fa64045af0255d009f425d56e18a4fce97638a2c3dbcb02c5e765ba3fdbb1254"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp30_Rp200_M1_A800",
+      "diagnostic_slice": "Iq_slice_T60",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 30,
+      "rpm": 200,
+      "field_balance_relative": 0.00024433390014059174,
+      "passed": true,
+      "PM_eddy_W": 0.6962785930078846,
+      "stator_core_W": 27.756070722611604,
+      "rotor_core_W": 0.27683698167222553,
+      "torque_Nm": 48.31933107581745,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp30_Rp200_M1_A800.json",
+        "sha256": "97e889340bb264ff9f379541a020e9ff9ddc9031eecd362f1c7c8ee5c2e54c38"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp51_Rp200_M1_A800",
+      "diagnostic_slice": "Iq_slice_T60",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 51,
+      "rpm": 200,
+      "field_balance_relative": 0.00018556140830318414,
+      "passed": true,
+      "PM_eddy_W": 1.4731784752269894,
+      "stator_core_W": 31.689066120987118,
+      "rotor_core_W": 0.39851982592932905,
+      "torque_Nm": 80.28247278305966,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp51_Rp200_M1_A800.json",
+        "sha256": "07ab4a65d40a25e35eeb5970c49e2a3c2fda22a4ebf6ab6f0ebaa94eb90d78ea"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp30_Rp50_M1_A800",
+      "diagnostic_slice": "Iq30_rpm_T60",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 30,
+      "rpm": 50,
+      "field_balance_relative": 0.00024371081774603255,
+      "passed": true,
+      "PM_eddy_W": 0.10996698598542874,
+      "stator_core_W": 6.642556547756355,
+      "rotor_core_W": 0.04610033997268498,
+      "torque_Nm": 48.33225790606587,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp30_Rp50_M1_A800.json",
+        "sha256": "d289060fb3415dc13223f6395565f7b9956c4add3a40ef7a359e4e00eb98bc3a"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp30_Rp500_M1_A800",
+      "diagnostic_slice": "Iq30_rpm_T60",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 30,
+      "rpm": 500,
+      "field_balance_relative": 0.00024500537123531556,
+      "passed": true,
+      "PM_eddy_W": 1.3758736679728385,
+      "stator_core_W": 75.2173788645627,
+      "rotor_core_W": 1.170117773520682,
+      "torque_Nm": 48.325421388968145,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp30_Rp500_M1_A800.json",
+        "sha256": "42c2f6d110e4b257f11f3e75fd1d9ced2b2c0f47031855b764da0e84ef074d45"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T60_Dn2_Qp30_Rp125_M1_A800",
+      "diagnostic_slice": "Iq30_rpm_check",
+      "temperature_C": 60,
+      "id_A": -2,
+      "iq_A": 30,
+      "rpm": 125,
+      "field_balance_relative": 0.0002454601210062007,
+      "passed": true,
+      "PM_eddy_W": 0.42785000329978495,
+      "stator_core_W": 16.97874552167389,
+      "rotor_core_W": 0.14391312500280962,
+      "torque_Nm": 48.32027559815147,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T60_Dn2_Qp30_Rp125_M1_A800.json",
+        "sha256": "1bd4e3de7a3a65d999fc9898f2cfcd5280f20b3a618baf68657c293a5ed421f6"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T100_Dn2_Qp30_Rp200_M1_A800",
+      "diagnostic_slice": "Iq30_T100",
+      "temperature_C": 100,
+      "id_A": -2,
+      "iq_A": 30,
+      "rpm": 200,
+      "field_balance_relative": 0.0002509023317901257,
+      "passed": true,
+      "PM_eddy_W": 0.36205211996818143,
+      "stator_core_W": 25.76335513261642,
+      "rotor_core_W": 0.25425594161930415,
+      "torque_Nm": 45.76779318869108,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T100_Dn2_Qp30_Rp200_M1_A800.json",
+        "sha256": "0e0233468f6b66f3fc65d8fedb9f078224a58a4f3d2735d5065e5f2a1551ca4a"
+      }
+    },
+    {
+      "label": "h22a_v6ddiag1_T80_Dn2_Qp41_Rp200_M1_A800",
+      "diagnostic_slice": "T80_knee_check",
+      "temperature_C": 80,
+      "id_A": -2,
+      "iq_A": 41,
+      "rpm": 200,
+      "field_balance_relative": 0.0002100938725111268,
+      "passed": true,
+      "PM_eddy_W": 0.8541187202999292,
+      "stator_core_W": 29.169885385048858,
+      "rotor_core_W": 0.32088055445510866,
+      "torque_Nm": 63.764367655242154,
+      "receipt": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_v6d_diag1_readback_v1\\h22a_v6ddiag1_T80_Dn2_Qp41_Rp200_M1_A800.json",
+        "sha256": "0ee2c5abd023a71e08a6e37950743f301184f52838eace52012f42f6754ccfbe"
+      }
+    }
+  ],
+  "G4_pass": false
+}

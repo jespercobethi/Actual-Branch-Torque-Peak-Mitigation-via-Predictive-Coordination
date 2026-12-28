@@ -1,0 +1,292 @@
+{
+  "utc": "2026-12-25T02:59:17.329857+00:00",
+  "model": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_before_holdout_v6d.json",
+    "sha256": "893aae24eb0c3b898781f9cc5a2e59bc357c446b1454cc16061299a39ab657b5"
+  },
+  "manifest": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_manifest_v6d.json",
+    "sha256": "bf5a94113ae19f68a7f0e500caa790ba712c1e963c7682cce2854be62d47d327"
+  },
+  "loss_kernel_law": "signed_logpchip_speed_onesided_iq_pchip_T_linear_Id_v3",
+  "independent_native_receipts": [
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qn35_Rn125_M1_A800.json",
+      "sha256": "d98b1a88d700dc8b4dcd386676a7ce5a10f2f47a90270001bdc586e1e15b70ec"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qp35_Rn125_M1_A800.json",
+      "sha256": "b258724a119cd9df9e5728de1b5c316f7d7c6d83d215924e7e6a991a6be656eb"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qn35_Rp125_M1_A800.json",
+      "sha256": "9c1de2e462e72b104dc193fb23948710b6df8cf3fd9fc4ade4be320cebde5b48"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qp35_Rp125_M1_A800.json",
+      "sha256": "f4c29fcaf59bf6cbc84cc0a4413b6b5cc11a8c7d28f001afc58de916453c5629"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qn56_Rn320_M1_A800.json",
+      "sha256": "8cb28454e827d5f77dc48180fec3297b99492cb2c35e50ac2176fd1265c97356"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qp56_Rn320_M1_A800.json",
+      "sha256": "972d05918dc42f05efd286cedb2184b3d0532aa79caaa0395cf785e7157cc95a"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qn56_Rp320_M1_A800.json",
+      "sha256": "ab5c1ac69327dc48c4b30d7e2644ff13bd4afa3c536d76fac8694788d0722c5f"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\loss_grid_readback_v6d\\h22a_v6d_blind_T80_Dp0_Qp56_Rp320_M1_A800.json",
+      "sha256": "36b6709e6c14f99194aed508c97473bbc1ef58f04db6ca60326fb9423cee81f5"
+    }
+  ],
+  "per_component_relative_limit": 0.05,
+  "max_relative_error_by_component": {
+    "PM_eddy_W": 0.017811795478144907,
+    "stator_core_W": 0.00517022556983284,
+    "rotor_core_W": 0.0026546851701631847
+  },
+  "passed_blind_count": 8,
+  "total_blind_count": 8,
+  "independent_checks": [
+    {
+      "coordinates": [
+        80,
+        0,
+        -35,
+        -125
+      ],
+      "observed_W": [
+        0.3964062239219892,
+        17.244831880502954,
+        0.1520142165791344
+      ],
+      "predicted_W": [
+        0.3979998171360913,
+        17.15567220976691,
+        0.15191446678073847
+      ],
+      "relative_error": [
+        0.004020101395823908,
+        0.00517022556983284,
+        0.0006561873003765279
+      ],
+      "signed_relative_error": [
+        0.004020101395823908,
+        -0.00517022556983284,
+        -0.0006561873003765279
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        35,
+        -125
+      ],
+      "observed_W": [
+        0.4216515705981999,
+        17.14379093030783,
+        0.15115641085831177
+      ],
+      "predicted_W": [
+        0.42226898456672846,
+        17.058295850840263,
+        0.15095794901027584
+      ],
+      "relative_error": [
+        0.001464275272715377,
+        0.00498694132558647,
+        0.0013129568697020776
+      ],
+      "signed_relative_error": [
+        0.001464275272715377,
+        -0.00498694132558647,
+        -0.0013129568697020776
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        -35,
+        125
+      ],
+      "observed_W": [
+        0.39715608695925203,
+        17.233404017524883,
+        0.15303598792284837
+      ],
+      "predicted_W": [
+        0.3988458552942935,
+        17.14537228277513,
+        0.15282572825501678
+      ],
+      "relative_error": [
+        0.004254670620759853,
+        0.005108203501770806,
+        0.0013739230274227158
+      ],
+      "signed_relative_error": [
+        0.004254670620759853,
+        -0.005108203501770806,
+        -0.0013739230274227158
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        35,
+        125
+      ],
+      "observed_W": [
+        0.4204659081096275,
+        17.162188450591024,
+        0.1502588973664099
+      ],
+      "predicted_W": [
+        0.4210388803047215,
+        17.074939666822694,
+        0.150175557191082
+      ],
+      "relative_error": [
+        0.0013627078534619536,
+        0.0050837796135099695,
+        0.0005546438632827123
+      ],
+      "signed_relative_error": [
+        0.0013627078534619536,
+        -0.0050837796135099695,
+        -0.0005546438632827123
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        -56,
+        -320
+      ],
+      "observed_W": [
+        1.5956644278475114,
+        52.76134624573897,
+        0.854038122715402
+      ],
+      "predicted_W": [
+        1.6228795513331369,
+        52.830651634404866,
+        0.8517709203762754
+      ],
+      "relative_error": [
+        0.017055668479329093,
+        0.001313563690037439,
+        0.0026546851701631847
+      ],
+      "signed_relative_error": [
+        0.017055668479329093,
+        0.001313563690037439,
+        -0.0026546851701631847
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        56,
+        -320
+      ],
+      "observed_W": [
+        1.7333007644464578,
+        52.603875987044354,
+        0.8473409215466265
+      ],
+      "predicted_W": [
+        1.7641739631648903,
+        52.67272188137615,
+        0.8454024912542921
+      ],
+      "relative_error": [
+        0.017811795478144907,
+        0.0013087608667610318,
+        0.002287662784887416
+      ],
+      "signed_relative_error": [
+        0.017811795478144907,
+        0.0013087608667610318,
+        -0.002287662784887416
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        -56,
+        320
+      ],
+      "observed_W": [
+        1.5981624752864076,
+        52.718782221896625,
+        0.850250684807397
+      ],
+      "predicted_W": [
+        1.6259898380210005,
+        52.784816529488985,
+        0.848240059018878
+      ],
+      "relative_error": [
+        0.017412098685151454,
+        0.0012525764975833114,
+        0.0023647446858268834
+      ],
+      "signed_relative_error": [
+        0.017412098685151454,
+        0.0012525764975833114,
+        -0.0023647446858268834
+      ],
+      "passed": true
+    },
+    {
+      "coordinates": [
+        80,
+        0,
+        56,
+        320
+      ],
+      "observed_W": [
+        1.729275086403304,
+        52.65682203651972,
+        0.8506505546256248
+      ],
+      "predicted_W": [
+        1.759366145612634,
+        52.728133834947556,
+        0.848508370673557
+      ],
+      "relative_error": [
+        0.017400967287348114,
+        0.0013542746346974339,
+        0.002518289020584443
+      ],
+      "signed_relative_error": [
+        0.017400967287348114,
+        0.0013542746346974339,
+        -0.002518289020584443
+      ],
+      "passed": true
+    }
+  ],
+  "conditional_dynamic_loss_accepted": true,
+  "model_scope": "Conditional Maxwell V6d-Full-10A (816 grid + kernel v3 T-PCHIP) verified on 8 fresh unopened blind points",
+  "real_thermal_validated": false,
+  "G4_pass": false
+}

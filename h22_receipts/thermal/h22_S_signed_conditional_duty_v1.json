@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-26T02:20:17.452529+00:00",
+  "dynamic_loss_score": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_validation_v6d.json",
+    "sha256": "5779a1ba21443860e27b7184402d9aa59f260ea40227755731e4ddc24ee1fce7"
+  },
+  "coefficient_lock": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_before_holdout_v6d.json",
+    "sha256": "893aae24eb0c3b898781f9cc5a2e59bc357c446b1454cc16061299a39ab657b5"
+  },
+  "nominal": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_nominal_equilibrium_preflight_v1.json",
+    "sha256": "d2f64187fc9089b3746c5839562cb768829a133632837f5b2b18513dcada7748"
+  },
+  "uncertainty_source": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\sample.m",
+    "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028"
+  },
+  "implementation": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_conditional_duty_v6d.py",
+    "sha256": "166ab797867281bff7992b42c58f20afc39b38a4ca582df1a5a5dc74fc1c43be"
+  },
+  "duty_s": [
+    6,
+    54
+  ],
+  "cold_boundary_C": 45.0,
+  "initial_hot_C": 100.0,
+  "assumed_limit_C": 115.0,
+  "cooling_configuration": {
+    "name": "jacket_with_potted_endcaps_B",
+    "k_pack": 0.8,
+    "h_active": 650.0,
+    "h_end": 120.0,
+    "g_sh": 65.0,
+    "g_jacket": 100.0,
+    "boundary_C": 45.0,
+    "end_returns_to": "housing"
+  },
+  "loss_bound_sampled_W": [
+    119.5123289929044,
+    21.182662573418696,
+    7.12804762300898
+  ],
+  "phase_current_abs_bound_A": 82.02438661763951,
+  "field_speed_bound_rad_s": 52.35987755982988,
+  "worst_hot_start_upper_C": 102.85876064850302,
+  "time_and_mesh_pass": true,
+  "conditional_S_thermal_screen_pass": true,
+  "mean_loss_law_and_sampled_envelope_only": true,
+  "real_hardware_thermal_certified": false,
+  "G4_pass": false
+}
