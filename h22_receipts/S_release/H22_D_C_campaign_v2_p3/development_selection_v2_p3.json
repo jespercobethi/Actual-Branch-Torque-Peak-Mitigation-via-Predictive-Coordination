@@ -1,0 +1,113 @@
+{
+  "utc": "2026-12-28T10:00:59.037514+00:00",
+  "schema": "H22_V6DP3_RMSE_CONSTRAINED_D_SELECTION_V2",
+  "qualified_model": {
+    "static_score": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_holdout_validation_v2.json",
+      "sha256": "65859ea51d4a1186e536bf626232b7439428ca33ddfcaa2832b5c88c26bf40f2"
+    },
+    "static_coefficients": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_endpoints_sealed_v2.json",
+      "sha256": "d9c73c671d6768bea1820ffd52cc1b20e6f993e7b1520a64bd1911ed882c7bd8"
+    },
+    "dynamic_score": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_validation_v6d.json",
+      "sha256": "5779a1ba21443860e27b7184402d9aa59f260ea40227755731e4ddc24ee1fce7"
+    },
+    "dynamic_coefficients": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_before_holdout_v6d.json",
+      "sha256": "893aae24eb0c3b898781f9cc5a2e59bc357c446b1454cc16061299a39ab657b5"
+    },
+    "nominal_registry": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_nominal_equilibrium_preflight_v1.json",
+      "sha256": "d2f64187fc9089b3746c5839562cb768829a133632837f5b2b18513dcada7748"
+    },
+    "backend": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\contact_port_v3\\g4_h22_contact_cycle_v3.dll",
+      "sha256": "c79a8c7cb6ab015d5c6d2c371994474b961ca9838bca8a348b8501977bd7f677"
+    },
+    "loss_kernel_law": "signed_logpchip_speed_onesided_iq_pchip_T_linear_Id_v3"
+  },
+  "phase_averaged_nominal_tangent": true,
+  "observed_v2_phaseavg": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\observed_development_results.json",
+    "sha256": "e7f474772c49c112d9b3e131ac0821d8876056ff70f09f5b469af26d0463a0c9"
+  },
+  "retained_prior_v1_observed_failure": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v1\\observed_development_results.json",
+    "sha256": "f3586c098feba358cd3ac5223a5d5d3603a555ce63798a32cee4e651ebc1ef0c"
+  },
+  "source_sealed_D384_receipt": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v1\\development_selection.json",
+    "sha256": "7b3133de5a157513289b71e21eefa0aa037aa41ad792967f9f0d30ebc431dcc8"
+  },
+  "retained_prior_v1_independent_result": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_independent_campaign_result_v1.json",
+    "sha256": "8400f14dd5c07d8a3700a8e3527003b9c18df6e99ed0eafe3378a7c244dcd3d9"
+  },
+  "selection_rule": "Zero-leakage D384-only selection: baseline picks minimum-heavy-peak eligible scale; candidate picks minimum-heavy-peak eligible scale subject to all_mean_RMSE_deg <= 1.05 * baseline_all_mean_RMSE_deg.",
+  "rmse_harm_ratio_max": 1.05,
+  "baseline_all_mean_RMSE_deg": 0.05467869649833729,
+  "candidate_RMSE_cap_deg": 0.05741263132325415,
+  "ranking": {
+    "policy0_window": {
+      "0.8": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 87142.64848633764,
+        "all_mean_RMSE_deg": 0.07032866913495059
+      },
+      "1.0": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 85793.09938943312,
+        "all_mean_RMSE_deg": 0.05467869649833729
+      },
+      "1.2": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 86361.11276280996,
+        "all_mean_RMSE_deg": 0.04640502961658441
+      }
+    },
+    "risk_s45_e1000_a10": {
+      "0.8": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 84116.31777365011,
+        "all_mean_RMSE_deg": 0.06632239069501791
+      },
+      "1.0": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 85293.39491887728,
+        "all_mean_RMSE_deg": 0.05167405592626287
+      },
+      "1.2": {
+        "numerical_or_domain_failures": 0,
+        "eligible": true,
+        "physics_or_tracking_failures": 0,
+        "tracking_failures": 0,
+        "heavy_mean_peak_Nm": 85533.01170239325,
+        "all_mean_RMSE_deg": 0.044932140590412534
+      }
+    }
+  },
+  "selected": {
+    "policy0_window": 1.0,
+    "risk_s45_e1000_a10": 1.0
+  },
+  "trials": 384,
+  "independent_V2_or_S2_opened": false,
+  "G4_pass": false
+}

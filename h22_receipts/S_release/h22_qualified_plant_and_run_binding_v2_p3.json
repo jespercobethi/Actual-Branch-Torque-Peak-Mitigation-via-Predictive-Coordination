@@ -1,0 +1,88 @@
+{
+  "utc": "2026-12-28T11:33:03.846934+00:00",
+  "binding": {
+    "schema": "H22_CONDITIONALLY_QUALIFIED_VS_INPUT_RELEASE_V2_P3",
+    "qualified_model": {
+      "static_score": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_holdout_validation_v2.json",
+        "sha256": "65859ea51d4a1186e536bf626232b7439428ca33ddfcaa2832b5c88c26bf40f2"
+      },
+      "static_coefficients": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_static_model_endpoints_sealed_v2.json",
+        "sha256": "d9c73c671d6768bea1820ffd52cc1b20e6f993e7b1520a64bd1911ed882c7bd8"
+      },
+      "dynamic_score": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_validation_v6d.json",
+        "sha256": "5779a1ba21443860e27b7184402d9aa59f260ea40227755731e4ddc24ee1fce7"
+      },
+      "dynamic_coefficients": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_loss_grid_before_holdout_v6d.json",
+        "sha256": "893aae24eb0c3b898781f9cc5a2e59bc357c446b1454cc16061299a39ab657b5"
+      },
+      "nominal_registry": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_nominal_equilibrium_preflight_v1.json",
+        "sha256": "d2f64187fc9089b3746c5839562cb768829a133632837f5b2b18513dcada7748"
+      },
+      "backend": {
+        "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\contact_port_v3\\g4_h22_contact_cycle_v3.dll",
+        "sha256": "c79a8c7cb6ab015d5c6d2c371994474b961ca9838bca8a348b8501977bd7f677"
+      },
+      "loss_kernel_law": "signed_logpchip_speed_onesided_iq_pchip_T_linear_Id_v3"
+    },
+    "phase_averaged_nominal_tangent": true,
+    "rmse_constrained_d_selection": true,
+    "observed_v2_phaseavg": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v2_phaseavg\\observed_development_results.json",
+      "sha256": "e7f474772c49c112d9b3e131ac0821d8876056ff70f09f5b469af26d0463a0c9"
+    },
+    "retained_prior_v1_observed_failure": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\S004_S011_development_v1\\observed_development_results.json",
+      "sha256": "f3586c098feba358cd3ac5223a5d5d3603a555ce63798a32cee4e651ebc1ef0c"
+    },
+    "retained_prior_v1_independent_result": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_independent_campaign_result_v1.json",
+      "sha256": "8400f14dd5c07d8a3700a8e3527003b9c18df6e99ed0eafe3378a7c244dcd3d9"
+    },
+    "development_v2_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v2_p3\\development_selection_v2_p3.json",
+      "sha256": "48e410202060cf2c5b7da8a76d0cb4f388ce08f8d006a72be9dd1bef8b1f7ec7"
+    },
+    "calibration_v2_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v2_p3\\calibration_envelope_v2_p3.json",
+      "sha256": "37375da7e3bdead75a799df180c66afac6faecb622ba31936c72fed823d27b32"
+    },
+    "conditional_thermal": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\thermal\\h22_S_signed_conditional_duty_v1.json",
+      "sha256": "1ea4d493c6bfbae1559fc380c0b2fbe0c460a875a87c2f682d640138e95ed333"
+    },
+    "protocol": {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_experiment_protocol_root_v2.json",
+      "sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427"
+    },
+    "seed_registration_v2": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_v6dp3_seed_registration_v2.json",
+      "sha256": "caf04daeeb8efbe4880d3330421a733869e4c19346741a9b6b7b36bdd2a92f36"
+    },
+    "generator": {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\h22_S_export_vs_v2_p3.m",
+      "sha256": "abde6fed6ffc738c2f39df850421a7f2a425094508936ac6adcc3e12410a445e"
+    },
+    "independent_task_counts": {
+      "validation": 80,
+      "stress": 16
+    },
+    "preselected_gains": {
+      "policy0_window": 1.0,
+      "risk_s45_e1000_a10": 1.0
+    },
+    "same_H22_resources_and_exogenous_for_two_policies": true,
+    "original_public_input_widths": [
+      14,
+      2,
+      3
+    ],
+    "engineering_or_hardware_qualification": false
+  },
+  "formal_V2_S2_trajectories_run": 0,
+  "G4_pass": false
+}

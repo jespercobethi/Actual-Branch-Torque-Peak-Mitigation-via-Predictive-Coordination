@@ -1,0 +1,1018 @@
+{
+  "total_trials_checked": 864,
+  "total_trials_completed": 864,
+  "total_trials_failed": 0,
+  "failed_trials": [],
+  "sha256_checked": 864,
+  "sha256_ok": 864,
+  "sha256_fail": 0,
+  "receipt_hashes": {
+    "dc_dev_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v2_p3\\development_selection_v2_p3.json",
+      "sha256": "48e410202060cf2c5b7da8a76d0cb4f388ce08f8d006a72be9dd1bef8b1f7ec7"
+    },
+    "dc_cal_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v2_p3\\calibration_envelope_v2_p3.json",
+      "sha256": "37375da7e3bdead75a799df180c66afac6faecb622ba31936c72fed823d27b32"
+    },
+    "seed_reg_v2": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_v6dp3_seed_registration_v2.json",
+      "sha256": "caf04daeeb8efbe4880d3330421a733869e4c19346741a9b6b7b36bdd2a92f36"
+    },
+    "auth_v2": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_qualified_plant_and_run_binding_v2_p3.json",
+      "sha256": "837e139a0aac2e22071011b3962ef34d7b90db27228ef18ddcd87bb729244bed"
+    },
+    "vs_inputs_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_formal_VS_private_input_receipt_v3_p3.json",
+      "sha256": "3d0cdb79359d1e2fc21c80b3f0183d81248a7d4484171bb0f769dae4c2017e70"
+    },
+    "independent_campaign_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_independent_campaign_result_v2_p3.json",
+      "sha256": "857862762bfb72cfe2c6e46b66251abf523b4376a4cac069cee35f32cdbd9fde"
+    },
+    "ablation_p3": {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_ablation_robustness_result_v1_p3.json",
+      "sha256": "bd064217097350e2230234e06a47defcf4567ab421242bc0ae965129f282e742"
+    }
+  },
+  "p3_selection": {
+    "policy0_window": 1.0,
+    "risk_s45_e1000_a10": 1.0
+  },
+  "p3_c96_all_complete": true,
+  "p3_vs_export_rc": 0,
+  "p3_independent_completed_all_registered_pairs": true,
+  "p3_independent_cohorts": {
+    "validation": {
+      "registered_tasks": 80,
+      "complete_pairs": 80,
+      "full_cohort_complete": true,
+      "max_motor_rpm": {
+        "policy0_window": 273.63,
+        "risk_s45_e1000_a10": 273.63
+      },
+      "heavy_tasks": 20,
+      "heavy_mean_base_Nm": 91007.99,
+      "heavy_mean_candidate_Nm": 88071.82,
+      "heavy_mean_peak_reduction_pct": 3.2263,
+      "all_mean_peak_reduction_pct": 1.2499,
+      "base_mean_tau_peak_Nm": 58726.88,
+      "cand_mean_tau_peak_Nm": 57992.83,
+      "base_mean_rmse_deg": 0.04525,
+      "cand_mean_rmse_deg": 0.0424,
+      "base_excess_int_Nms": 208.8,
+      "cand_excess_int_Nms": 156.77,
+      "base_rev_dur_s": 0.6424,
+      "cand_rev_dur_s": 0.6386,
+      "gates_passed_count": 8,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "capacity_share_RMS_harm_at_most_5": 10,
+        "reverse_extra_duration_at_most_10ms": 5,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 2,
+        "excess_integral_not_increased": 2,
+        "excess_any_duration_not_increased": 8
+      },
+      "host_cycle_timings": {
+        "policy0_window": {
+          "samples": 480000,
+          "p99_ms": 2.1666,
+          "max_ms": 29.201,
+          "all_first_cycles_included": true,
+          "passes_numeric_limits_on_this_host": false
+        },
+        "risk_s45_e1000_a10": {
+          "samples": 480000,
+          "p99_ms": 2.604602000000002,
+          "max_ms": 25.711,
+          "all_first_cycles_included": true,
+          "passes_numeric_limits_on_this_host": false
+        }
+      }
+    },
+    "stress": {
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_cohort_complete": true,
+      "max_motor_rpm": {
+        "policy0_window": 271.019,
+        "risk_s45_e1000_a10": 271.019
+      },
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 86455.22,
+      "heavy_mean_candidate_Nm": 85811.53,
+      "heavy_mean_peak_reduction_pct": 0.7445,
+      "all_mean_peak_reduction_pct": 0.2681,
+      "base_mean_tau_peak_Nm": 60021.89,
+      "cand_mean_tau_peak_Nm": 59860.97,
+      "base_mean_rmse_deg": 0.05712,
+      "cand_mean_rmse_deg": 0.05288,
+      "base_excess_int_Nms": 82.46,
+      "cand_excess_int_Nms": 72.59,
+      "base_rev_dur_s": 0.6519,
+      "cand_rev_dur_s": 0.6564,
+      "gates_passed_count": 7,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 2,
+        "capacity_share_RMS_harm_at_most_5": 1,
+        "reverse_extra_duration_at_most_10ms": 3,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 3,
+        "excess_integral_not_increased": 2,
+        "excess_any_duration_not_increased": 2
+      },
+      "host_cycle_timings": {
+        "policy0_window": {
+          "samples": 96000,
+          "p99_ms": 1.7735009999999996,
+          "max_ms": 28.0235,
+          "all_first_cycles_included": true,
+          "passes_numeric_limits_on_this_host": false
+        },
+        "risk_s45_e1000_a10": {
+          "samples": 96000,
+          "p99_ms": 2.314703999999998,
+          "max_ms": 24.2298,
+          "all_first_cycles_included": true,
+          "passes_numeric_limits_on_this_host": false
+        }
+      }
+    }
+  },
+  "blockA_gain_ablation_S16_v2": {
+    "0.8": {
+      "block": "blockA_gain_0p8_S16_v2",
+      "T_C": 100.0,
+      "gain_scale": 0.8,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 262.891
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 262.891
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 84826.81,
+      "heavy_mean_candidate_Nm": 81817.03,
+      "heavy_mean_peak_reduction_pct": 3.5482,
+      "all_mean_peak_reduction_pct": 1.3026,
+      "base_mean_tau_peak_Nm": 57764.48,
+      "cand_mean_tau_peak_Nm": 57012.03,
+      "base_mean_rmse_deg": 0.07352,
+      "cand_mean_rmse_deg": 0.0709,
+      "base_excess_int_Nms": 60.35,
+      "cand_excess_int_Nms": 20.98,
+      "base_rev_dur_s": 0.7833,
+      "cand_rev_dur_s": 0.7342,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 9,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_raw_RMSE_harm_at_most_5": 1,
+        "capacity_share_RMS_harm_at_most_5": 4,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 4,
+        "excess_any_duration_not_increased": 1
+      }
+    },
+    "1.2": {
+      "block": "blockA_gain_1p2_S16_v2",
+      "T_C": 100.0,
+      "gain_scale": 1.2,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 277.002
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 277.002
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 89184.35,
+      "heavy_mean_candidate_Nm": 84721.04,
+      "heavy_mean_peak_reduction_pct": 5.0046,
+      "all_mean_peak_reduction_pct": 1.7953,
+      "base_mean_tau_peak_Nm": 62152.05,
+      "cand_mean_tau_peak_Nm": 61036.23,
+      "base_mean_rmse_deg": 0.04954,
+      "cand_mean_rmse_deg": 0.04838,
+      "base_excess_int_Nms": 120.34,
+      "cand_excess_int_Nms": 59.05,
+      "base_rev_dur_s": 0.6384,
+      "cand_rev_dur_s": 0.6693,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 8,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": false,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": true,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_raw_RMSE_harm_at_most_5": 1,
+        "actual_current_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 2,
+        "reverse_extra_duration_at_most_10ms": 6,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 4,
+        "excess_any_duration_not_increased": 1
+      }
+    }
+  },
+  "blockB_temp_sweep_S16_v2": {
+    "T20": {
+      "block": "blockB_temp_T20_S16_v2",
+      "T_C": 20.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.589
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.589
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 88560.94,
+      "heavy_mean_candidate_Nm": 87134.71,
+      "heavy_mean_peak_reduction_pct": 1.6105,
+      "all_mean_peak_reduction_pct": 0.5874,
+      "base_mean_tau_peak_Nm": 60702.27,
+      "cand_mean_tau_peak_Nm": 60345.72,
+      "base_mean_rmse_deg": 0.04221,
+      "cand_mean_rmse_deg": 0.03994,
+      "base_excess_int_Nms": 130.5,
+      "cand_excess_int_Nms": 92.22,
+      "base_rev_dur_s": 0.6833,
+      "cand_rev_dur_s": 0.6682,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 9,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 3,
+        "reverse_extra_duration_at_most_10ms": 1,
+        "excess_any_duration_not_increased": 1
+      }
+    },
+    "T40": {
+      "block": "blockB_temp_T40_S16_v2",
+      "T_C": 40.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.924
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.924
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 88111.1,
+      "heavy_mean_candidate_Nm": 88445.54,
+      "heavy_mean_peak_reduction_pct": -0.3796,
+      "all_mean_peak_reduction_pct": -0.1381,
+      "base_mean_tau_peak_Nm": 60557.91,
+      "cand_mean_tau_peak_Nm": 60641.52,
+      "base_mean_rmse_deg": 0.04377,
+      "cand_mean_rmse_deg": 0.04054,
+      "base_excess_int_Nms": 136.96,
+      "cand_excess_int_Nms": 114.5,
+      "base_rev_dur_s": 0.672,
+      "cand_rev_dur_s": 0.6602,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 7,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": false
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 2,
+        "capacity_share_RMS_harm_at_most_5": 2,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 1,
+        "excess_integral_not_increased": 1,
+        "excess_any_duration_not_increased": 1
+      }
+    },
+    "T60": {
+      "block": "blockB_temp_T60_S16_v2",
+      "T_C": 60.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.878
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.878
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 87593.78,
+      "heavy_mean_candidate_Nm": 88062.42,
+      "heavy_mean_peak_reduction_pct": -0.535,
+      "all_mean_peak_reduction_pct": -0.194,
+      "base_mean_tau_peak_Nm": 60399.06,
+      "cand_mean_tau_peak_Nm": 60516.22,
+      "base_mean_rmse_deg": 0.04612,
+      "cand_mean_rmse_deg": 0.04256,
+      "base_excess_int_Nms": 105.53,
+      "cand_excess_int_Nms": 104.76,
+      "base_rev_dur_s": 0.6589,
+      "cand_rev_dur_s": 0.6629,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 6,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": false
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 2,
+        "capacity_share_RMS_harm_at_most_5": 2,
+        "reverse_extra_duration_at_most_10ms": 2,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 2,
+        "excess_integral_not_increased": 2,
+        "excess_any_duration_not_increased": 2
+      }
+    },
+    "T80": {
+      "block": "blockB_temp_T80_S16_v2",
+      "T_C": 80.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.253
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.253
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 87012.62,
+      "heavy_mean_candidate_Nm": 87382.08,
+      "heavy_mean_peak_reduction_pct": -0.4246,
+      "all_mean_peak_reduction_pct": -0.1534,
+      "base_mean_tau_peak_Nm": 60207.19,
+      "cand_mean_tau_peak_Nm": 60299.56,
+      "base_mean_rmse_deg": 0.05,
+      "cand_mean_rmse_deg": 0.0463,
+      "base_excess_int_Nms": 95.98,
+      "cand_excess_int_Nms": 93.47,
+      "base_rev_dur_s": 0.6562,
+      "cand_rev_dur_s": 0.6513,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 7,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": true,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": false
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 2,
+        "reverse_extra_duration_at_most_10ms": 1,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 2,
+        "excess_integral_not_increased": 2,
+        "excess_any_duration_not_increased": 2
+      }
+    },
+    "T120": {
+      "block": "blockB_temp_T120_S16_v2",
+      "T_C": 120.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.579
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.579
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 85973.17,
+      "heavy_mean_candidate_Nm": 82433.04,
+      "heavy_mean_peak_reduction_pct": 4.1177,
+      "all_mean_peak_reduction_pct": 1.4786,
+      "base_mean_tau_peak_Nm": 59856.25,
+      "cand_mean_tau_peak_Nm": 58971.22,
+      "base_mean_rmse_deg": 0.06747,
+      "cand_mean_rmse_deg": 0.0649,
+      "base_excess_int_Nms": 66.52,
+      "cand_excess_int_Nms": 24.55,
+      "base_rev_dur_s": 0.664,
+      "cand_rev_dur_s": 0.6799,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 8,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": false,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "actual_current_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 4,
+        "reverse_extra_duration_at_most_10ms": 6,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 4,
+        "excess_any_duration_not_increased": 1
+      }
+    }
+  },
+  "blockC_physics_ablation_S16_v2": {
+    "no_backlash_ideal_contact": {
+      "block": "blockC_no_backlash_ideal_contact_S16_v2",
+      "T_C": 100.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.498
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.498
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 86034.45,
+      "heavy_mean_candidate_Nm": 84797.75,
+      "heavy_mean_peak_reduction_pct": 1.4375,
+      "all_mean_peak_reduction_pct": 0.5343,
+      "base_mean_tau_peak_Nm": 57864.28,
+      "cand_mean_tau_peak_Nm": 57555.1,
+      "base_mean_rmse_deg": 0.05594,
+      "cand_mean_rmse_deg": 0.05227,
+      "base_excess_int_Nms": 72.9,
+      "cand_excess_int_Nms": 53.73,
+      "base_rev_dur_s": 0.6509,
+      "cand_rev_dur_s": 0.6005,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 7,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": false,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 1,
+        "per_task_raw_RMSE_harm_at_most_5": 1,
+        "capacity_share_RMS_harm_at_most_5": 2,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 4,
+        "excess_integral_not_increased": 3,
+        "excess_any_duration_not_increased": 1
+      }
+    },
+    "zero_dynamic_loss": {
+      "block": "blockC_zero_dynamic_loss_S16_v2",
+      "T_C": 100.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.956
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 270.956
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 85305.23,
+      "heavy_mean_candidate_Nm": 83970.32,
+      "heavy_mean_peak_reduction_pct": 1.5649,
+      "all_mean_peak_reduction_pct": 0.557,
+      "base_mean_tau_peak_Nm": 59918.09,
+      "cand_mean_tau_peak_Nm": 59584.36,
+      "base_mean_rmse_deg": 0.06306,
+      "cand_mean_rmse_deg": 0.05709,
+      "base_excess_int_Nms": 54.85,
+      "cand_excess_int_Nms": 39.78,
+      "base_rev_dur_s": 0.6602,
+      "cand_rev_dur_s": 0.6641,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 7,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 3,
+        "reverse_extra_duration_at_most_10ms": 3,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 3,
+        "excess_integral_not_increased": 1,
+        "excess_any_duration_not_increased": 1
+      }
+    },
+    "harmonic0_ideal_motor": {
+      "block": "blockC_harmonic0_ideal_motor_S16_v2",
+      "T_C": 100.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.986
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 271.986
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 87779.93,
+      "heavy_mean_candidate_Nm": 84779.3,
+      "heavy_mean_peak_reduction_pct": 3.4184,
+      "all_mean_peak_reduction_pct": 1.2475,
+      "base_mean_tau_peak_Nm": 60130.79,
+      "cand_mean_tau_peak_Nm": 59380.63,
+      "base_mean_rmse_deg": 0.04845,
+      "cand_mean_rmse_deg": 0.04548,
+      "base_excess_int_Nms": 112.57,
+      "cand_excess_int_Nms": 51.84,
+      "base_rev_dur_s": 0.6463,
+      "cand_rev_dur_s": 0.6415,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 16,
+      "gates_passed_count": 12,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": true,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": true,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": true,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": true,
+        "reverse_speed_worsening_at_most_0p05_deg_s": true,
+        "excess_integral_not_increased": true,
+        "excess_any_duration_not_increased": true,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "capacity_share_RMS_harm_at_most_5": 2
+      }
+    }
+  },
+  "blockD_posthoc_v1_matched_gain_diag": {
+    "validation": {
+      "block": "posthoc_v1_risk_g1p0_validation",
+      "T_C": 40.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 80,
+      "complete_pairs": 80,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 80,
+          "completed": 80,
+          "failed": 0,
+          "max_motor_rpm_max": 277.132
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 80,
+          "completed": 80,
+          "failed": 0,
+          "max_motor_rpm_max": 334.371
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 20,
+      "heavy_mean_base_Nm": 90504.62,
+      "heavy_mean_candidate_Nm": 90140.13,
+      "heavy_mean_peak_reduction_pct": 0.4027,
+      "all_mean_peak_reduction_pct": 0.15,
+      "base_mean_tau_peak_Nm": 60800.04,
+      "cand_mean_tau_peak_Nm": 60708.87,
+      "base_mean_rmse_deg": 0.04531,
+      "cand_mean_rmse_deg": 0.04241,
+      "base_excess_int_Nms": 189.96,
+      "cand_excess_int_Nms": 259.42,
+      "base_rev_dur_s": 0.6667,
+      "cand_rev_dur_s": 0.6705,
+      "base_tail_settled": 80,
+      "cand_tail_settled": 79,
+      "gates_passed_count": 5,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": false,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": false,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 4,
+        "no_new_tail_completion_censoring": 1,
+        "actual_current_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 16,
+        "reverse_extra_duration_at_most_10ms": 10,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 1,
+        "excess_integral_not_increased": 4,
+        "excess_any_duration_not_increased": 7
+      }
+    },
+    "stress": {
+      "block": "posthoc_v1_risk_g1p0_stress",
+      "T_C": 100.0,
+      "gain_scale": 1.0,
+      "registered_tasks": 16,
+      "complete_pairs": 16,
+      "full_complete": true,
+      "per_policy": {
+        "policy0_window": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 265.351
+        },
+        "risk_s45_e1000_a10": {
+          "attempted": 16,
+          "completed": 16,
+          "failed": 0,
+          "max_motor_rpm_max": 265.351
+        }
+      },
+      "failures": [],
+      "heavy_tasks": 4,
+      "heavy_mean_base_Nm": 87566.99,
+      "heavy_mean_candidate_Nm": 87350.93,
+      "heavy_mean_peak_reduction_pct": 0.2467,
+      "all_mean_peak_reduction_pct": 0.0911,
+      "base_mean_tau_peak_Nm": 59320.09,
+      "cand_mean_tau_peak_Nm": 59266.07,
+      "base_mean_rmse_deg": 0.06519,
+      "cand_mean_rmse_deg": 0.05842,
+      "base_excess_int_Nms": 89.55,
+      "cand_excess_int_Nms": 92.13,
+      "base_rev_dur_s": 0.6443,
+      "cand_rev_dur_s": 0.6394,
+      "base_tail_settled": 16,
+      "cand_tail_settled": 15,
+      "gates_passed_count": 5,
+      "gates_total_count": 14,
+      "gates": {
+        "per_task_peak_harm_at_most_1": false,
+        "per_task_raw_RMSE_harm_at_most_5": true,
+        "no_new_legacy_failure": true,
+        "no_new_tail_completion_censoring": false,
+        "zero_numerical_failures": true,
+        "actual_current_peak_harm_at_most_1": false,
+        "capacity_share_RMS_harm_at_most_5": false,
+        "reverse_extra_duration_at_most_10ms": false,
+        "reverse_speed_worsening_at_most_0p05_deg_s": false,
+        "excess_integral_not_increased": false,
+        "excess_any_duration_not_increased": false,
+        "first_completion_not_lost": true,
+        "heavy_mean_peak_reduction_at_least_5": false,
+        "all_mean_peak_not_increased": true
+      },
+      "violated_counts": {
+        "per_task_peak_harm_at_most_1": 1,
+        "no_new_tail_completion_censoring": 1,
+        "actual_current_peak_harm_at_most_1": 1,
+        "capacity_share_RMS_harm_at_most_5": 2,
+        "reverse_extra_duration_at_most_10ms": 2,
+        "reverse_speed_worsening_at_most_0p05_deg_s": 2,
+        "excess_integral_not_increased": 2,
+        "excess_any_duration_not_increased": 2
+      }
+    }
+  },
+  "blockD_V003_v1_risk_gain1p0_check": {
+    "completed": true,
+    "completed_steps": 60000,
+    "first_failure": null,
+    "tau_peak_Nm": 132218.57,
+    "angle_rmse_deg": 0.04992,
+    "max_motor_rpm": 334.371,
+    "current_peak_A": 80.018,
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\H22_D_C_campaign_v2_p3\\ablation\\posthoc_v1_risk_g1p0_validation\\V003_T40.0_risk_s45_e1000_a10_gain_1.00\\result.json"
+  },
+  "blockE_hot_stress_large_V80_v2_T100": {
+    "block": "blockE_hot_stress_V80_v2_T100",
+    "T_C": 100.0,
+    "gain_scale": 1.0,
+    "registered_tasks": 80,
+    "complete_pairs": 80,
+    "full_complete": true,
+    "per_policy": {
+      "policy0_window": {
+        "attempted": 80,
+        "completed": 80,
+        "failed": 0,
+        "max_motor_rpm_max": 273.716
+      },
+      "risk_s45_e1000_a10": {
+        "attempted": 80,
+        "completed": 80,
+        "failed": 0,
+        "max_motor_rpm_max": 289.097
+      }
+    },
+    "failures": [],
+    "heavy_tasks": 20,
+    "heavy_mean_base_Nm": 88375.32,
+    "heavy_mean_candidate_Nm": 87324.7,
+    "heavy_mean_peak_reduction_pct": 1.1888,
+    "all_mean_peak_reduction_pct": 0.4531,
+    "base_mean_tau_peak_Nm": 57964.56,
+    "cand_mean_tau_peak_Nm": 57701.91,
+    "base_mean_rmse_deg": 0.06735,
+    "cand_mean_rmse_deg": 0.06204,
+    "base_excess_int_Nms": 123.65,
+    "cand_excess_int_Nms": 99.95,
+    "base_rev_dur_s": 0.6321,
+    "cand_rev_dur_s": 0.6271,
+    "base_tail_settled": 80,
+    "cand_tail_settled": 80,
+    "gates_passed_count": 6,
+    "gates_total_count": 14,
+    "gates": {
+      "per_task_peak_harm_at_most_1": false,
+      "per_task_raw_RMSE_harm_at_most_5": true,
+      "no_new_legacy_failure": true,
+      "no_new_tail_completion_censoring": true,
+      "zero_numerical_failures": true,
+      "actual_current_peak_harm_at_most_1": false,
+      "capacity_share_RMS_harm_at_most_5": false,
+      "reverse_extra_duration_at_most_10ms": false,
+      "reverse_speed_worsening_at_most_0p05_deg_s": false,
+      "excess_integral_not_increased": false,
+      "excess_any_duration_not_increased": false,
+      "first_completion_not_lost": true,
+      "heavy_mean_peak_reduction_at_least_5": false,
+      "all_mean_peak_not_increased": true
+    },
+    "violated_counts": {
+      "per_task_peak_harm_at_most_1": 6,
+      "actual_current_peak_harm_at_most_1": 1,
+      "capacity_share_RMS_harm_at_most_5": 15,
+      "reverse_extra_duration_at_most_10ms": 9,
+      "reverse_speed_worsening_at_most_0p05_deg_s": 8,
+      "excess_integral_not_increased": 5,
+      "excess_any_duration_not_increased": 6
+    }
+  }
+}

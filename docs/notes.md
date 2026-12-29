@@ -5970,3 +5970,81 @@
 - **方案 1 归档与备份**：已生成《H22_全套闭环实算验收与归因报告_20261228.md》及结构化审计 JSON，归档至 `E:\ChatGPT\第二论文\` 与 `E:\二论文\`，并按用户授权同步轻量化代码、文档与关键回执推送至 GitHub；未擅自重跑任何仿真。
 - **主机资源（全部达标，0 项异常）**：可用内存 `4.737 GiB`（>=3 GiB），E 盘可用 `228.632 GiB`（>=30 GiB），C 盘可用 `123.235 GiB`（较上次增 `0.005 GiB`），C 盘分页文件分配 `28937 MiB`（变化 `0 MiB`，当前 `4106 MiB`，峰值 `7594 MiB`）；唯一终止判据 `completed_all_registered_pairs === true` 未达成，等待项目负责人决定下一步（暂保留每 5 小时巡检任务 `task-6491`，或按指示取消）。
 - 资源基线 C 可用字节 132322115584，C 分页文件 MiB 28937。
+
+### 2026-12-28 11:19（北京时间）项目负责人拍板确认
+- **巡检任务**：不取消每 5 小时例行巡检任务（`task-6491` 保持运行，下一次巡检按原节拍 `12:00` 执行）。
+- **后续路线**：按《H22_全套闭环实算验收与归因报告_20261228.md》第五节路径 1 **直接诚实入文**——采信当前全套高保真 H22 实算结果（Stage 0–4 全过门、Stage 5 191/192 完赛、全任务降峰 `-4.445% / -3.992%`、超限积分降 `-30.3% / -27.2%`），如实报告 `V003` 反相扭振擦边 `-500.10 rpm` 与 D 阶段增益错配机理；不重跑新仿真、不改动任何 `v1..v6d_p2b` 原件与原 5% 门槛。
+
+## 2026-12-28 12:00:18（北京时间）每 5 小时例行巡检（状态未变，封存空闲中）
+- **状态与回执**：无变化。`independent_closed_loop_v6d_p2b` 维持 `all_registered_attempts_scored`（`2026-12-27 22:01:03` 落盘，`h22_S_independent_campaign_result_v1.json` 可解析，`completed_all_registered_pairs = false`、`191/192` 完赛）；按项目负责人 11:19 决策，保持全套原件只读封存供学位论文直接诚实入文，不启动新仿真，保留每 5 小时巡检任务 `task-6491`。
+- **进程与锁**：`h22_supervisor_count = 0`，`h22_python_count = 0`，`maxwell_count = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`。
+- **资源核查（全部达标，0 项异常）**：可用内存 `5.395 GiB`（>=3 GiB），E 盘可用 `228.587 GiB`（>=30 GiB），C 盘可用 `122.889 GiB`（较上次下降 `0.346 GiB < 1 GiB`），C 盘分页文件分配 `28937 MiB`（变化 `0 MiB`，当前 `4051 MiB`，峰值 `7594 MiB`）。
+- 资源基线 C 可用字节 131950895104，C 分页文件 MiB 28937。
+
+## 2026-12-28 17:00:15（北京时间）每 5 小时例行巡检（H22 封存空闲，⚠️ 检出 3 项非 H22 主机资源异常）
+- **状态与回执**：H22 状态无变化，维持 `all_registered_attempts_scored`（`2026-12-27 22:01:03` 落盘，`completed_all_registered_pairs = false`，`191/192` 完赛），按项目负责人决策只读封存直接入文，无新仿真运行。
+- **进程与锁**：`h22_supervisor_count = 0`，`h22_python_count = 0`，`maxwell_count = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`（本轮资源变动非 H22 引起）。
+- **⚠️ 资源核查（3 项异常提醒，未做任何 C 盘清理）**：
+  1. 可用内存 **`0.811 GiB`**（低于 `3 GiB` 门槛）；
+  2. C 盘可用空间 **`113.294 GiB`**（`121648398336` 字节，较上次 `122.889 GiB` 下降 **`9.595 GiB >= 1 GiB`**）；
+  3. C 盘分页文件分配 **`30998 MiB`**（较上次 `28937 MiB` 增长 **`+2061 MiB`**，当前 `7289 MiB`，峰值 `7626 MiB`）；
+  - E 盘可用 `228.600 GiB`（>=30 GiB，正常）。
+- 资源基线 C 可用字节 121648398336，C 分页文件 MiB 30998。
+
+## 2026-12-28 17:51:12（北京时间）内存释放后实查（主机资源全面恢复达标）
+- **状态与进程**：H22 全套五阶段（`v6d_p2b`）已于 `2026-12-27 22:01:03` 完工封存，当前队列空闲（`h22_supervisor_count = 0`，`h22_python_count = 0`，`maxwell_count = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`）。
+- **资源核查（全部恢复达标，0 项异常）**：可用内存 **`5.826 GiB`**（>=3 GiB），E 盘可用 **`228.568 GiB`**（>=30 GiB），C 盘可用 **`120.446 GiB`**（`129328123904` 字节，较 17:00 回升 **`+7.152 GiB`**），C 盘分页文件分配 **`30998 MiB`**（变化 `0 MiB`，当前 `5169 MiB`，峰值 `7781 MiB`）。等待用户确认 24 小时连续自动计划所选增量路线后再启动。
+- 资源基线 C 可用字节 129328123904，C 分页文件 MiB 30998。
+
+## 2026-12-28 18:00:55（北京时间）路线 I（`v6d_p3` 24 小时连续自动计划）正式启动
+- **授权与范围**：用户授权启动路线 I（`v6d_p3`，`2026-12-28 17:54 -> 2026-12-29 17:54`），100% 增量独立目录（`S_release/H22_D_C_campaign_v2_p3/`），零覆盖全部 `v1..v6d_p2b` 原件与原 5% 门槛，串行四阶段共 `864` 次 C++ 闭环仿真（预计纯算约 `13.5–15.5` 小时）：
+  1. `dc_calibration_v6d_p3`：仅基于已封存 `D384` 回执按 `RMSE <= 1.05 * 基线` 约束选定同刚度 `policy0 -> 1.0 / risk -> 1.0`，重跑 `C96_v2` 标定（96 次）；
+  2. `independent_inputs_v6d_p3`：注册全新不重叠随机种子集 `V80_v2`（`base=3405100`）+ `S16_v2`（`base=3406100`），MATLAB `-noFigureWindows + pause(5)` 干净重导（要求 `actual_exit_code == 0`）；
+  3. `independent_closed_loop_v6d_p3`：`V80_v2`（40 ℃，160 次）+ `S16_v2`（100 ℃，32 次）共 192 次独立配对验证，输出 `h22_S_independent_campaign_result_v2_p3.json`；
+  4. `ablation_robustness_v6d_p3`：Block A（`S16_v2` 增益 `0.8/1.2`，64 次）+ Block B（`S16_v2` 全温区 `20/40/60/80/120 ℃`，160 次）+ Block C（去齿隙 / 去动态损耗 / 零齿槽谐波三项物理消融，96 次）+ Block D（`V80_v1 + S16_v1` 事后 `risk @ 1.0` 对照含 `V003`，96 次）+ Block E（`V80_v2 @ 100 ℃` 大样本 80 对高温验证，160 次），共 576 次，输出 `h22_S_ablation_robustness_result_v1_p3.json`。
+- **预检与启动**：E 盘 `40 GiB` 增量预算预留回执 `h22_S_e_round_storage_20261228_v6d_p3.json` 已落盘（保留工作区 `124.863 GiB`，E 盘余量 `228.568 GiB`）；全温区 `20/60/80/120 ℃` 及 3 项物理消融 `A20` 预检全部稳定通过。计划任务 `H22_V6dP3_NoConsole_20261228` 已注册并启动（`State=Running`，`ExecutionTimeLimit=PT0S`，`StopIfGoingOnBatteries=False`，防休眠开启，包装器 `PID 57008` → 监督器 `PID 59184`，`stage=dc_calibration_v6d_p3`，`status=running`）。
+- **锁与资源（0 项异常）**：`active.lock = false`，`pause.native_queue = false`；可用内存 `4.684 GiB`（>=3 GiB），E 盘可用 `228.568 GiB`（>=30 GiB），C 盘可用 `120.423 GiB`（较上次下降 `0.023 GiB < 1 GiB`），C 盘分页文件分配 `30998 MiB`（变化 `0 MiB`，当前 `5250 MiB`，峰值 `7781 MiB`）。
+- 资源基线 C 可用字节 129303564288，C 分页文件 MiB 30998。
+
+## 2026-12-28 18:04:35（北京时间）路线 I（`v6d_p3`）启动 3 分钟健康初检（全部通过）
+- **D 阶段同刚度优选已落盘**：`H22_D_C_campaign_v2_p3/development_selection_v2_p3.json` 已成功写入，`selected = {'policy0_window': 1.0, 'risk_s45_e1000_a10': 1.0}`。
+- **`C96_v2` 首批试算流畅推进**：已完成 **`3 / 96`**（`C001_T40.0 policy0_window 1.0 True`、`C001_T40.0 risk_s45_e1000_a10 1.0 True`、`C001_T100.0 policy0_window 1.0 True`），按当前速度预计 `~19:30` 完成 `C96_v2` 并自动进入 `V80_v2 + S16_v2` 导出与闭环。
+- **进程、锁与资源（0 项异常）**：单实例监督器 `PID 59184`（`h22_supervisor_count = 1`，`h22_python_count = 5`，`maxwell = 0`，`matlab = 0`），`active.lock = false`，`pause.native_queue = false`；可用内存 `4.820 GiB`（>=3 GiB），E 盘可用 `228.537 GiB`（>=30 GiB），C 盘可用 `120.416 GiB`（较上次降 `0.007 GiB < 1 GiB`），C 盘分页文件分配 `30998 MiB`（变化 `0 MiB`，当前 `5242 MiB`，峰值 `7781 MiB`）。
+- 资源基线 C 可用字节 129296171008，C 分页文件 MiB 30998。
+
+## 2026-12-29 11:42:21（北京时间）路线 I（`v6d_p3`）隔夜巡检（前 3 阶段 100% 全通，Block C 断言停机留存现场）
+- **重大里程碑（`v6d_p3` 前 512 / 864 次全部 100% 数值完赛，0 失败）**：
+  1. `dc_cal_p3`（`C96_v2`，96/96）于 `2026-12-28 19:33:00` 全通（`all_numerically_complete = true`）；
+  2. `vs_inputs_p3`（`V80_v2 + S16_v2` MATLAB 重导）于 `19:34:26` 干净过门（`actual_exit_code = 0`，`verified_independent_inputs = true`）；
+  3. **`independent_campaign_p3`（`h22_S_independent_campaign_result_v2_p3.json`）于 `22:24:12` 全部跑完并实现 `completed_all_registered_pairs = true`**（`V80_v2` 80/80 对 + `S16_v2` 16/16 对 = **192/192 零失败**；同刚度 `1.0 vs 1.0` 下 `V80_v2` 重载降峰 `+3.226%`、超限积分 `-24.9%`、RMSE 优化 `-6.3%`（`0.04525°->0.04240°`，80/80 过 RMSE/峰值/电流/尾稳门）；`S16_v2` 重载降峰 `+0.745%`、超限积分 `-12.0%`、RMSE 优化 `-7.4%`（`0.05712°->0.05288°`，16/16 过 RMSE/电流/尾稳门））；
+  4. `ablation_robustness_v6d_p3` 已全部跑完 **Block A（64/64 全通：`gain=0.8` 重载降峰 `+3.548%`，`gain=1.2` 重载降峰 `+5.005%` 且 RMSE 同步优化）** 与 **Block B（160/160 全通：`20/40/60/80/120 ℃` 全温区 RMSE 均优化，且 `120 ℃` 重载降峰 `+4.118%`）**；全部 512 次最大转速 `<= 277.0 rpm`。
+- **异常停机诊断（严守纪律未擅自重启、未删半成品目录）**：
+  - `2026-12-29 01:39:44`，监督器 `PID 59184` 在 `ablation_robustness_v6d_p3` 的 `blockC_no_backlash_ideal_contact_S16_v2/S001_T100_policy0_window_gain_1.00` 触发 `AssertionError: assert error < 1e-7`（位于 `h22_S_observed_development_v6d.py:147`）并安全退出（`status = stopped_for_diagnosis`）。
+  - **精确根因**：C++ 内核 `g4_backend_fast_v1.cpp` 在 `half_gap == 0.0` 时执行真实双边无齿隙公式 `tau = k*rel + c*dv`（60,000/60,000 步已成功算完并写出 `.npy`），但 `run_one()` 的 Python 后验断言仍用单边接触公式 `contact_torques()` 复算对比，导致非物理的代码断言不匹配。仅需在增量脚本 `h22_S_ablation_v6d_p3.py` 内为 `half_gap == 0.0` 使用匹配 C++ 的双边轴转矩校验并移除该 1 个半成品目录后即可断点续跑剩余 352 次（约 5.3–5.8 小时），等待用户明确授权后执行。
+- **进程、锁与资源（0 项异常）**：`h22_supervisor_count = 0`，`h22_python_count = 0`，`maxwell = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`；可用内存 `3.417 GiB`（>=3 GiB），E 盘可用 `222.485 GiB`（>=30 GiB），C 盘可用 `120.705 GiB`（较上次增 `0.289 GiB`），C 盘分页文件分配 `30988 MiB`（较上次缩减 `10 MiB`，当前 `4507 MiB`，峰值 `7781 MiB`）。原 `v1` 回执 `completed_all_registered_pairs = false` 未变，`task-6491` 继续保留运行。
+- 资源基线 C 可用字节 129606467584，C 分页文件 MiB 30988。
+
+### 2026-12-29 11:46（北京时间）用户授权修复 Block C 双边轴转矩校验并续跑
+- 已仅在增量消融脚本 `h22_S_ablation_v6d_p3.py` 内增加与 C++ `g4_backend_fast_v1.cpp` 完全一致的 `exact_cpp_branch_torques()`（`half_gap > 0` 保持原单边接触，`half_gap == 0` 使用双边 `k*angle + c*rate`），未改动任何 `v1..v6d_p2b` 及 `h22_S_observed_development_v6d.py` / `h22_S_dc_v6d_p3.py` / C++ DLL 原件。
+- 已清理 `blockC_no_backlash_ideal_contact_S16_v2/S001_T100_policy0_window_gain_1.00` 单一未落盘半成品目录，并重启计划任务 `H22_V6dP3_NoConsole_20261228`（包装器 `PID 59840` → 监督器 `PID 34552`，`execution_tag = h22_S_v6dp3_ablation_robustness_v6d_p3_1798515959416`），自动断点复用前 512 次并续跑剩余 352 次（约 5.3–5.8 小时）。
+
+## 2026-12-29 11:49:24（北京时间）Block C 修复续跑 3 分钟验收（修复验证通过）
+- **修复与断点续跑一次通过**：前 224 次 Block A/B 100% 通过 SHA256 校验并自动复用，原停机点 `blockC_no_backlash_ideal_contact_S16_v2 1/32 S001 policy0_window` 已顺利输出 **`True`** 并落盘 `result.json`（双边无齿隙轴转矩与 C++ 内核误差 `< 1e-7`），当前总进度 `513 / 864`，剩余 `351` 次（约 `5.2–5.7` 小时）。
+- **进程与锁**：单实例监督器 `PID 34552` 运行中（`h22_supervisor_count = 1`，`h22_python_count = 5`，`maxwell = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`）。
+- **资源核查**：可用内存 **`2.926 GiB`**（⚠️ 略低于 `3 GiB` 门槛 `0.074 GiB`，提醒稍释放少许内存避免触发自动等待），E 盘可用 `222.484 GiB`（>=30 GiB），C 盘可用 `120.704 GiB`（较上次降 `0.002 GiB < 1 GiB`），C 盘分页文件分配 `30988 MiB`（变化 `0 MiB`，当前 `4481 MiB`，峰值 `7781 MiB`）。
+- 资源基线 C 可用字节 129604612096，C 分页文件 MiB 30988。
+
+## 2026-12-29 18:10:45（北京时间）路线 I（`v6d_p3`）24 小时连续计划圆满收官总验收
+- **完工状态**：全部 4 阶段共 **`864 / 864`（100.00%）** C++ 闭环试算已于 **`2026-12-29 16:49:15`** 圆满跑完并安全退出（`status = v6d_p3_full_24h_suite_complete`，`0` 例数值/场域失败；全部 `864 / 864` 个 `result.json` 与 7 份核心回执 SHA256 校验 **100% 一致**；全部历史 `v1..v6d_p2b` 原件零改动完整保留）。
+- **核心实算成果**：
+  1. **P3-1 / P3-2**：`C96_v2` 96/96 全通，`V80_v2 + S16_v2` 全新不重叠种子 MATLAB 导出 `actual_exit_code = 0`。
+  2. **P3-3（`h22_S_independent_campaign_result_v2_p3.json`）**：实现 **`completed_all_registered_pairs = true`**（`80/80 + 16/16 = 192/192` 零失败）；同刚度 `1.0 vs 1.0` 下 `V80_v2` 重载降峰 `+3.226%`、超限积分 `-24.9%`、RMSE 优化 `-6.3%`（80/80 全过峰值/RMSE/电流/尾稳门），`S16_v2` 重载降峰 `+0.745%`、超限积分 `-12.0%`、RMSE 优化 `-7.4%`。
+  3. **P3-4（`h22_S_ablation_robustness_result_v1_p3.json`，576/576 全通）**：
+     - Block A（增益）：`gain=0.8` 重载降峰 `+3.548%`（9/14 门），`gain=1.2` 重载降峰 **`+5.005%`（超 5% 门）**且 RMSE 优化；
+     - Block B（全温区 `20–120 ℃`）：全温区 RMSE 均占优，`120 ℃` 重载降峰达 **`+4.118%`**、超限积分 **`-63.1%`**；
+     - Block C（物理模块消融）：去齿隙 `+1.438%`（7/14 门），去动态损耗 `+1.565%`（7/14 门），**去齿槽谐波（`harmonic0`）跃升至 `+3.418%`（4.6×）、超限积分 `-53.9%`、硬门 `12 / 14`**，定量证实真实齿槽谐波是高保真闭环降峰衰减的首要物理因素；
+     - Block D（`v1` 同刚度事后诊断）：`V80_v1` 80/80 + `S16_v1` 16/16 全通，原 `v1` 唯一越界算例 `V003` 在 `gain=1.0` 下完整跑完 60,000 步（最大转速 `334.371 rpm`，RMSE `0.04992°`，峰转矩 `132,218.57 N·m`）；
+     - Block E（`V80_v2 @ 100 ℃` 80 对大样本热态）：80/80 全通，重载降峰 `+1.189%`，超限积分 `-19.2%`，RMSE 优化 `-7.9%`。
+- **交付与归档**：已生成《H22_路线I_v6dp3_24小时全量验收与消融报告_20261229.md》、机器可读审计 `h22_final_audit_v6dp3_20261229.json` 及 4 张 300 dpi 学位论文高清插图（`Fig1–Fig4`），双备份至 `E:\ChatGPT\第二论文\` 与 `E:\二论文\`（待用户确认后再决定是否同步推送本轮增量至 GitHub）。
+- **进程、锁与资源（0 项异常）**：`h22_supervisor_count = 0`，`h22_python_count = 0`，`maxwell = 0`，`matlab = 0`，`active.lock = false`，`pause.native_queue = false`；可用内存 `4.366 GiB`（>=3 GiB），E 盘可用 `219.271 GiB`（>=30 GiB），C 盘可用 `120.513 GiB`（较上次降 `0.190 GiB < 1 GiB`），C 盘分页文件分配 `30988 MiB`（变化 `0 MiB`，当前 `4183 MiB`，峰值 `7781 MiB`）。另注：核查后台任务列表显示因会话宿主曾重启，原 `task-6491` 与 `task-6820` 已自动停止，待用户确认后续是否还需例行巡检。
+- 资源基线 C 可用字节 129400176640，C 分页文件 MiB 30988。

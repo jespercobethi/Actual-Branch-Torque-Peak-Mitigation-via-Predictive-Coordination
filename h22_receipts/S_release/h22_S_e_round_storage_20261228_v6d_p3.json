@@ -1,0 +1,46 @@
+{
+  "utc": "2026-12-28T10:00:30.949112+00:00",
+  "policy": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_e_round_reserve_v6d_p3.py",
+    "sha256": "110029af4600efc9188ca26c09a74dcd1703a0495990711475ee5bb9620b1675"
+  },
+  "host_storage": "E:",
+  "preceding_v6dp2b_storage_allocation": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_e_round_storage_20261227_v6d_p2b.json",
+    "sha256": "8a37b3859a12615f947fb7288e9b4f3c5879fe2ff801ae133147cb9d25002948"
+  },
+  "preserved_v1_independent_campaign_receipt": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_S_independent_campaign_result_v1.json",
+    "sha256": "8400f14dd5c07d8a3700a8e3527003b9c18df6e99ed0eafe3378a7c244dcd3d9"
+  },
+  "measured_preserved_workspace_bytes": 134070505366,
+  "round_incremental_budget_bytes": 42949672960,
+  "E_free_bytes_at_admission": 245423259648,
+  "E_minimum_free_headroom_bytes": 32212254720,
+  "original_evidence_and_native_jobs_retained": true,
+  "only_h22_remaining_stages_admitted": [
+    "g4_cpp/h22_S_dc_v6d_p3.py",
+    "g4_cpp/h22_S_export_vs_v6d_p3.py",
+    "g4_cpp/h22_S_vs_campaign_v6d_p3.py",
+    "g4_cpp/h22_S_ablation_v6d_p3.py"
+  ],
+  "native_ram_C_pagefile_and_C_free_guards_retained": true,
+  "guard_sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_native_queue_runner_v3.py",
+      "sha256": "e274c5134bf6c310658111e5b1acdeb5b4541c065b56d13f3d1407117d5e028f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\g4_native_queue_runner_two_speed_v1.py",
+      "sha256": "d53b8437909e732e247478df9e6316428ea86561bc5acfd5cd08991a738f154c"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_runner_v1.py",
+      "sha256": "221e1e8ba5164d49b17185114cacbd78957bab9b4f2ee5185903d36d4156037f"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4\\h22_S_loss_precision_runner_v2.py",
+      "sha256": "3088e0809d1891a919b83f2035f598d29dcd070571bac14ea41abeb874bcb3fc"
+    }
+  ]
+}

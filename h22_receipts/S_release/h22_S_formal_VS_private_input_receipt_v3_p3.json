@@ -1,0 +1,85 @@
+{
+  "utc": "2026-12-28T11:34:26.844198+00:00",
+  "schema": "H22_V6DP3_INDEPENDENT_VS_V2_INPUT_RECEIPT",
+  "release": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_qualified_plant_and_run_binding_v2_p3.json",
+    "sha256": "837e139a0aac2e22071011b3962ef34d7b90db27228ef18ddcd87bb729244bed"
+  },
+  "seed_registration_v2": {
+    "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_v6dp3_seed_registration_v2.json",
+    "sha256": "caf04daeeb8efbe4880d3330421a733869e4c19346741a9b6b7b36bdd2a92f36"
+  },
+  "manifest_sources": [
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\h22_S_export_vs_v2_p3.m",
+      "sha256": "abde6fed6ffc738c2f39df850421a7f2a425094508936ac6adcc3e12410a445e"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_cpp\\h22_S_export_vs_v6d_p3.py",
+      "sha256": "0b7fcde01034986583cad7f30f1b91ada1405e92d6f7a03ca43cb34ecc5aede6"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\src\\setup_g1.m",
+      "sha256": "1d9f0ffe2faa4911a0d2b025b9d73cd8abd595764a27d3efdf42527914bea101"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\dependency\\week3_matlab\\+bweek3\\sample.m",
+      "sha256": "3bb8ee877db50ae8eb365e8b3dcba5eeb8bdb28c56ad3c1e51eb5df6e3d2f028"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+coord\\case_config.m",
+      "sha256": "3cbefb83881caad1cda913f6703015d1cafabe7b6ec9cf9380c75b3cc6a035c0"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\parameters.m",
+      "sha256": "ac296d410b8495e35003eef3f4edee8e506c7bfefef1951bc12e3aa97723457d"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\reference.m",
+      "sha256": "3f7cc59b7e6834d2975700834f0a75ad31d1f54acb40657ae52f5e1bf0005d5b"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\G1_控制性能修复_20261109_v3\\source_g0\\vendor\\source\\+pitch\\scenario_at.m",
+      "sha256": "abea73348143325b32d7118a5d28a6d2eb705d677ac27107e235b246db3cc8b9"
+    },
+    {
+      "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\g34_repair_20261113_v1\\g4_experiment_protocol_root_v2.json",
+      "sha256": "24008bfd01cc1ca0e003fafe028dc7042985980aacd2dd60611e71f61bf65427"
+    },
+    {
+      "path": "E:\\B_G34_20261113_v1\\g4\\h22_fullsuite_20261119ag\\S_release\\h22_v6dp3_seed_registration_v2.json",
+      "sha256": "caf04daeeb8efbe4880d3330421a733869e4c19346741a9b6b7b36bdd2a92f36"
+    }
+  ],
+  "stages": [
+    {
+      "stage": "validation",
+      "count": 80,
+      "manifest": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\tasks\\validation_h22_S_vs_inputs_20261228v6dp3\\verified_metadata\\manifest.json",
+        "sha256": "04e5ba3ad9c6ca51557f8b56b7b8debc6a74bcadb30b2ecfc17cee577142771b"
+      }
+    },
+    {
+      "stage": "stress",
+      "count": 16,
+      "manifest": {
+        "path": "E:\\B_G34_20261113_v1\\g4_cpp\\tasks\\stress_h22_S_vs_inputs_20261228v6dp3\\verified_metadata\\manifest.json",
+        "sha256": "8d4fe2acf658eb3cd8780f87033f5b6c9d54348e657b9f51c4f4e0029a425dc7"
+      }
+    }
+  ],
+  "matlab": {
+    "path": "D:\\方案B：电机参数化设计与实际支路转矩峰值约束协调\\B_联合预测控制与额定闭合_20261110_v12\\logs\\h22_S_vs_inputs_20261228v6dp3.matlab.log",
+    "sha256": "1f022ae87cf3ff46edac7d1d718d1034db8618a7a242e18660f32c6adb2ae083"
+  },
+  "stdout": {
+    "path": "E:\\B_G34_20261113_v1\\g4_cpp\\h22_S_vs_inputs_20261228v6dp3_matlab_stdout.log",
+    "sha256": "0d23653f85096673b81144b9276d8e3515f287f33b5209546d35dbb96d0be60e"
+  },
+  "actual_exit_code": 0,
+  "verified_independent_inputs": true,
+  "audit_error": null,
+  "control_outcomes_generated": 0,
+  "G4_pass": false
+}
